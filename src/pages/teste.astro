@@ -4,6 +4,7 @@ import Logo from "../components/Logo.astro";
 import ThemeToggle from "../components/ThemeToggle.astro";
 import { AXES } from "../data/axes";
 import { QUESTIONS } from "../data/questions";
+import { UNCLEAR } from "../lib/score";
 import "../styles/result.css";
 
 // Raios da rosa de progresso: um por afirmação
@@ -58,7 +59,10 @@ const options = [
           </button>
         ))}
       </div>
-      <button type="button" class="q-skip" data-value="0">Não sei / prefiro pular</button>
+      <div class="q-skips">
+        <button type="button" class="q-skip" data-value="0">Não sei</button>
+        <button type="button" class="q-skip" data-value={UNCLEAR}>Não entendi a pergunta</button>
+      </div>
 
       <details class="q-understand" id="q-understand">
         <summary><span aria-hidden="true">¹</span> Entenda: quem concordaria e quem discordaria</summary>
@@ -105,12 +109,12 @@ const options = [
 <script>
   import { QUESTIONS } from "../data/questions";
   import { AXES, AXIS_BY_ID, DIM_BY_ID, isAxis } from "../data/axes";
-  import { encodeAnswers } from "../lib/score";
+  import { UNCLEAR, encodeAnswers } from "../lib/score";
   import { exampleItem } from "../lib/render";
 
   // A versão no nome evita retomar respostas dadas às perguntas antigas
   const KEY = "logos-respostas-v2";
-  // -1 = ainda não respondida; 0 = pulou; 1..5 = resposta
+  // -1 = ainda não respondida; 0 = não sei; 1..5 = resposta; UNCLEAR = não entendeu
   let answers: number[] = new Array(QUESTIONS.length).fill(-1);
   let current = 0;
 
@@ -125,7 +129,7 @@ const options = [
 
   const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
   const opts = [...document.querySelectorAll<HTMLButtonElement>(".q-opt")];
-  const skip = document.querySelector<HTMLButtonElement>(".q-skip")!;
+  const skips = [...document.querySelectorAll<HTMLButtonElement>(".q-skip")];
   const spokes = [...document.querySelectorAll<SVGLineElement>(".q-spoke")];
   const tracks = [...document.querySelectorAll<SVGLineElement>(".q-spoke-bg")];
   const spokeEnds = tracks.map((l) => [Number(l.getAttribute("x2")), Number(l.getAttribute("y2"))]);
@@ -189,7 +193,7 @@ const options = [
       o.classList.toggle("is-on", on);
       o.setAttribute("aria-checked", String(on));
     });
-    skip.classList.toggle("is-on", value === 0);
+    skips.forEach((s) => s.classList.toggle("is-on", Number(s.dataset.value) === value));
     renderProgress();
 
     $<HTMLButtonElement>("prev").disabled = current === 0;
@@ -225,7 +229,7 @@ const options = [
   }
 
   opts.forEach((o) => o.addEventListener("click", () => answer(Number(o.dataset.value))));
-  skip.addEventListener("click", () => answer(0));
+  skips.forEach((s) => s.addEventListener("click", () => answer(Number(s.dataset.value))));
   $("prev").addEventListener("click", () => go(-1));
   $("next").addEventListener("click", () => go(1));
   $("restart").addEventListener("click", () => {
@@ -423,8 +427,13 @@ const options = [
     cursor: pointer;
   }
 
+  .q-skips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+  }
+
   .q-skip {
-    justify-self: start;
     text-decoration: underline;
     text-underline-offset: 3px;
   }

@@ -18,6 +18,7 @@ const s = SCHOOL_BY_ID[Astro.props.id];
   <div class="tl-body">
     <span class="tl-era">{s.era}</span>
     <p>{s.description}</p>
+    <p class="tl-lead">A rosa mostra as posições de {s.lead.name}.</p>
     <ul class="school-members">
       {s.members.map((m) => (
         <li><Fragment set:html={avatar(m.name, 24)} />{m.name}</li>
@@ -61,6 +62,11 @@ const s = SCHOOL_BY_ID[Astro.props.id];
 
   .tl-era {
     font-size: 0.72rem;
+    color: var(--ink-3);
+  }
+
+  .tl-lead {
+    font-size: 0.8rem;
     color: var(--ink-3);
   }
 

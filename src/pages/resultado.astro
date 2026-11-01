@@ -18,6 +18,11 @@ import "../styles/result.css";
       <button class="btn btn-primary" type="button" data-open-length>Fazer o teste <span aria-hidden="true">→</span></button>
     </div>
 
+    <aside class="res-feedback" id="feedback" hidden>
+      <span class="eyebrow">Fase de teste</span>
+      <p>Está testando o logos? Mande o link deste resultado para quem te convidou e conte se ele combinou com você.<span id="feedback-unclear"></span></p>
+    </aside>
+
     <div class="res-actions" id="actions" hidden>
       <button class="btn btn-primary" type="button" id="share">Compartilhar resultado</button>
       <a class="btn btn-ghost" href="/teste" id="redo">Refazer o teste</a>
@@ -29,7 +34,7 @@ import "../styles/result.css";
 </Base>
 
 <script>
-  import { decodeAnswers, profileFromAnswers, rankPhilosophers } from "../lib/score";
+  import { UNCLEAR, decodeAnswers, profileFromAnswers, rankPhilosophers } from "../lib/score";
   import { SCHOOL_BY_ID } from "../data/schools";
   import { resultPage } from "../lib/render";
 
@@ -50,6 +55,14 @@ import "../styles/result.css";
   } else {
     document.getElementById("result")!.innerHTML = resultPage(profile);
     document.getElementById("actions")!.hidden = false;
+    document.getElementById("feedback")!.hidden = false;
+
+    // As perguntas marcadas como "não entendi" são o retorno mais útil da fase de teste
+    const unclear = (answers as number[]).flatMap((v, i) => (v === UNCLEAR ? [i + 1] : []));
+    if (unclear.length) {
+      const list = unclear.length > 1 ? `${unclear.slice(0, -1).join(", ")} e ${unclear.at(-1)}` : String(unclear[0]);
+      document.getElementById("feedback-unclear")!.textContent = ` Conte também o que confundiu ${unclear.length > 1 ? "nas perguntas" : "na pergunta"} ${list}, que você marcou como "não entendi".`;
+    }
 
     const top = ranked[0];
     const school = SCHOOL_BY_ID[top.item.school].name;
@@ -122,6 +135,7 @@ import "../styles/result.css";
   }
 
   .res-empty[hidden],
+  .res-feedback[hidden],
   .res-actions[hidden] {
     display: none;
   }
@@ -133,6 +147,17 @@ import "../styles/result.css";
     gap: 12px;
     padding: 40px 0 72px;
     border-top: 1px solid var(--line);
+  }
+
+  .res-feedback {
+    display: grid;
+    gap: 8px;
+    margin: 8px 0 32px;
+    padding: 20px 22px;
+    border-radius: var(--radius);
+    background: var(--surface-2);
+    max-width: 720px;
+    color: var(--ink-2);
   }
 
   .res-copied {

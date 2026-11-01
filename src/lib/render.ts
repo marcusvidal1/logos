@@ -240,7 +240,7 @@ export function resultPage(profile: Profile): string {
     <div class="res-coverage">
       <p>Comparamos <strong>${top.compared.length} temas, em ${top.areas} áreas</strong>: só aqueles em que você respondeu e há uma posição documentada de ${top.item.name} (recorte: ${top.item.recorte}). A afinidade é um índice do site, não uma porcentagem da obra. Quanto menos temas comparados, mais ela é puxada para o meio, para que um filósofo com poucas posições documentadas não vença só por ter menos chances de discordar.</p>
       ${undocumented.length ? `<p class="muted">Sem posição documentada de ${top.item.name}: ${names(undocumented)}.</p>` : ""}
-      ${unanswered.length ? `<p class="muted">Você respondeu "não sei" em: ${names(unanswered)}.</p>` : ""}
+      ${unanswered.length ? `<p class="muted">Ficaram sem resposta ("não sei" ou "não entendi"): ${names(unanswered)}.</p>` : ""}
     </div>
     ${
       ties.length

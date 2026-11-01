@@ -3,8 +3,10 @@ import { PHILOSOPHERS, type Philosopher } from "../data/philosophers";
 import { SCHOOLS_WITH_PROFILE, type SchoolWithProfile } from "../data/schools";
 import { QUESTIONS } from "../data/questions";
 
-// Resposta: 1 (discordo totalmente) a 5 (concordo totalmente); 0 = não sei.
+// Resposta: 1 (discordo totalmente) a 5 (concordo totalmente); 0 = não sei;
+// UNCLEAR = não entendi a pergunta. As duas últimas ficam fora da conta.
 export type Answers = number[];
+export const UNCLEAR = 6;
 
 // -1..+1 por afirmação ou tema; null = nenhuma resposta utilizável
 export type Profile = Record<DimId, number | null>;
@@ -14,7 +16,7 @@ export function profileFromAnswers(answers: Answers): Profile {
   const sums = Object.fromEntries(DIMENSIONS.map((d) => [d.id, { total: 0, count: 0 }])) as Record<DimId, { total: number; count: number }>;
   QUESTIONS.forEach((q, i) => {
     const v = answers[i];
-    if (!v) return;
+    if (!v || v === UNCLEAR) return;
     // 1..5 → -1..+1, orientado pelo sentido da pergunta
     sums[q.dim].total += ((v - 3) / 2) * q.dir;
     sums[q.dim].count += 1;
@@ -114,7 +116,7 @@ export function stanceLabel(value: number | null): string {
   return `${strength(value)} · ${value > 0 ? "concorda" : "discorda"}`;
 }
 
-// Respostas viajam na URL como uma sequência de dígitos (0–5), uma por pergunta.
+// Respostas viajam na URL como uma sequência de dígitos (0–6), uma por pergunta.
 // A versão evita ler um link do teste antigo com o significado das perguntas novas.
 export const VERSION = "2";
 
@@ -126,6 +128,6 @@ export function decodeAnswers(hash: string): Answers | "antigo" | null {
   const params = new URLSearchParams(hash);
   const code = params.get("r") ?? "";
   if (params.get("v") !== VERSION) return code ? "antigo" : null;
-  if (!new RegExp(`^[0-5]{${QUESTIONS.length}}$`).test(code)) return null;
+  if (!new RegExp(`^[0-${UNCLEAR}]{${QUESTIONS.length}}$`).test(code)) return null;
   return code.split("").map(Number);
 }

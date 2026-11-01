@@ -10,6 +10,10 @@ export interface School {
 
 export interface SchoolWithProfile extends School {
   members: Philosopher[];
+  // Membro que representa a escola na mini-rosa: o que tem mais afirmações
+  // documentadas (no empate, o primeiro do catálogo), salvo as exceções em LEAD.
+  // Não é uma média: a média pode não corresponder a nenhum filósofo real.
+  lead: Philosopher;
   position: Record<AxisId, number | null>;
 }
 
@@ -43,15 +47,17 @@ const SCHOOLS: School[] = [
   { id: "budismo", name: "Budismo", era: "Índia Antiga", description: "Tudo é impermanente e o apego é a raiz do sofrimento. Com atenção, ética e meditação, a mente pode se libertar das ilusões, inclusive a de um eu fixo." },
 ];
 
+// Onde o critério de mais afirmações documentadas escolheria um nome pouco
+// associado à escola: Sexto Empírico é a principal fonte do ceticismo pirrônico,
+// e Sartre, o nome mais ligado ao existencialismo.
+const LEAD: Record<string, string> = { ceticismo: "sexto", existencialismo: "sartre" };
+
 export const SCHOOLS_WITH_PROFILE: SchoolWithProfile[] = SCHOOLS.map((s) => {
   const members = PHILOSOPHERS.filter((p) => p.school === s.id);
-  const position = Object.fromEntries(
-    AXES.map((a) => {
-      const known = members.map((m) => m.position[a.id]).filter((v): v is number => v !== null);
-      return [a.id, known.length ? known.reduce((sum, v) => sum + v, 0) / known.length : null];
-    }),
-  ) as Record<AxisId, number | null>;
-  return { ...s, members, position };
+  const documented = (p: Philosopher) => AXES.filter((a) => p.position[a.id] !== null).length;
+  const lead = members.find((m) => m.id === LEAD[s.id]) ?? members.reduce((best, m) => (documented(m) > documented(best) ? m : best));
+  const position = Object.fromEntries(AXES.map((a) => [a.id, lead.position[a.id]])) as Record<AxisId, number | null>;
+  return { ...s, members, lead, position };
 });
 
 export const SCHOOL_BY_ID = Object.fromEntries(SCHOOLS_WITH_PROFILE.map((s) => [s.id, s])) as Record<string, SchoolWithProfile>;
