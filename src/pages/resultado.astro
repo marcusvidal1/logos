@@ -1,0 +1,142 @@
+---
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import LengthPicker from "../components/LengthPicker.astro";
+import "../styles/result.css";
+---
+
+<Base title="Seu resultado · logos" description="Sua escola filosófica, o filósofo que pensa como você, seu oposto e livros recomendados.">
+  <Header />
+  <main class="wrap">
+    <div id="result"></div>
+
+    <div class="res-empty" id="empty" hidden>
+      <span class="eyebrow">Nenhum resultado</span>
+      <h1>Ainda não há nada para examinar.</h1>
+      <p class="lead" id="empty-text">Este link não tem respostas válidas. Faça o teste para ver o seu resultado.</p>
+      <button class="btn btn-primary" type="button" data-open-length>Fazer o teste <span aria-hidden="true">→</span></button>
+    </div>
+
+    <div class="res-actions" id="actions" hidden>
+      <button class="btn btn-primary" type="button" id="share">Compartilhar resultado</button>
+      <a class="btn btn-ghost" href="/teste" id="redo">Refazer o teste</a>
+      <span class="res-copied" id="copied" role="status"></span>
+    </div>
+  </main>
+  <Footer />
+  <LengthPicker />
+</Base>
+
+<script>
+  import { decodeAnswers, profileFromAnswers, rankPhilosophers } from "../lib/score";
+  import { SCHOOL_BY_ID } from "../data/schools";
+  import { resultPage } from "../lib/render";
+
+  const answers = decodeAnswers(location.hash.slice(1));
+  const profile = Array.isArray(answers) ? profileFromAnswers(answers) : null;
+  const ranked = profile ? rankPhilosophers(profile) : [];
+  const empty = (text?: string) => {
+    document.getElementById("empty")!.hidden = false;
+    if (text) document.getElementById("empty-text")!.textContent = text;
+  };
+
+  if (answers === "antigo") {
+    empty("Este link é de uma versão anterior do teste. As perguntas mudaram, então as respostas antigas não valem mais. Refaça o teste para ver o resultado atual.");
+  } else if (!profile) {
+    empty();
+  } else if (!ranked[0].eligible) {
+    empty('Você respondeu "não sei" em muitas perguntas, e sobraram poucos temas para comparar com algum filósofo. Refaça o teste respondendo as que puder.');
+  } else {
+    document.getElementById("result")!.innerHTML = resultPage(profile);
+    document.getElementById("actions")!.hidden = false;
+
+    const top = ranked[0];
+    const school = SCHOOL_BY_ID[top.item.school].name;
+    document.title = `${top.item.name} · ${school} · logos`;
+
+    // Empate: setas e contador do carrossel do topo
+    const track = document.querySelector<HTMLElement>("[data-tie-track]");
+    if (track) {
+      const slides = [...track.children] as HTMLElement[];
+      const prev = document.querySelector<HTMLButtonElement>("[data-tie-prev]")!;
+      const next = document.querySelector<HTMLButtonElement>("[data-tie-next]")!;
+      const at = document.querySelector<HTMLElement>("[data-tie-at]")!;
+      const current = () => Math.round(track.scrollLeft / track.clientWidth);
+      const go = (i: number) => track.scrollTo({ left: i * track.clientWidth, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      // O aviso de empate aparece uma vez e some sozinho, ou assim que a pessoa passa
+      const hint = document.querySelector<HTMLElement>("[data-tie-hint]")!;
+      const hideHint = () => hint.classList.add("is-gone");
+      setTimeout(hideHint, 4500);
+      const sync = () => {
+        const i = current();
+        if (i > 0) hideHint();
+        at.textContent = String(i + 1);
+        prev.disabled = i === 0;
+        next.disabled = i === slides.length - 1;
+        slides.forEach((s, j) => s.setAttribute("aria-hidden", String(j !== i)));
+      };
+      prev.addEventListener("click", () => go(current() - 1));
+      next.addEventListener("click", () => go(current() + 1));
+      track.addEventListener("scroll", () => requestAnimationFrame(sync), { passive: true });
+      track.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowRight") go(current() + 1);
+        if (e.key === "ArrowLeft") go(current() - 1);
+      });
+      sync();
+    }
+
+    document.getElementById("redo")!.addEventListener("click", () => {
+      try {
+        localStorage.removeItem("logos-respostas-v2");
+      } catch {}
+    });
+
+    const status = document.getElementById("copied")!;
+    document.getElementById("share")!.addEventListener("click", async () => {
+      const text = `Minhas respostas se aproximam de ${top.item.name} (${school.toLowerCase()}). E as suas?`;
+      const url = location.href;
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: "logos", text, url });
+          return;
+        } catch {}
+      }
+      try {
+        await navigator.clipboard.writeText(`${text} ${url}`);
+        status.textContent = "Link copiado!";
+      } catch {
+        status.textContent = "Copie o endereço da página para compartilhar.";
+      }
+    });
+  }
+</script>
+
+<style>
+  .res-empty {
+    display: grid;
+    gap: 18px;
+    justify-items: start;
+    padding: 96px 0;
+    max-width: 640px;
+  }
+
+  .res-empty[hidden],
+  .res-actions[hidden] {
+    display: none;
+  }
+
+  .res-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding: 40px 0 72px;
+    border-top: 1px solid var(--line);
+  }
+
+  .res-copied {
+    font-size: 0.9rem;
+    color: var(--good);
+  }
+</style>

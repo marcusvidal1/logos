@@ -1,0 +1,13 @@
+---
+// Faixa grega (meandro) como componente, para usar nas páginas Astro
+import { meandro } from "../lib/render";
+
+interface Props {
+  width?: number;
+  repeats?: number;
+}
+
+const { width, repeats } = Astro.props;
+---
+
+<Fragment set:html={meandro(width, repeats)} />

@@ -1,0 +1,666 @@
+/* Estilos do HTML gerado por src/lib/render.ts (por isso globais) */
+
+.muted {
+  color: var(--ink-3);
+  font-size: 0.88rem;
+}
+
+/* Linha de eixo */
+.axis-row {
+  display: grid;
+  gap: 6px;
+}
+
+.axis-row-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.84rem;
+}
+
+.axis-row-head strong {
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+
+.axis-row-head span {
+  color: var(--ink-3);
+  text-align: right;
+}
+
+.axis-row-poles {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.74rem;
+  color: var(--ink-3);
+}
+
+/* Página de resultado */
+.res-hero {
+  display: grid;
+  gap: 40px;
+  align-items: center;
+  padding: 40px 0 24px;
+}
+
+@media (min-width: 900px) {
+  .res-hero {
+    grid-template-columns: 1.25fr 1fr;
+    gap: 64px;
+    padding: 64px 0 40px;
+  }
+}
+
+.res-hero-text {
+  display: grid;
+  gap: 16px;
+}
+
+.res-hero-text h1 {
+  font-size: clamp(2.6rem, 7vw, 4.2rem);
+}
+
+.res-school-tag {
+  justify-self: start;
+  margin-top: -6px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--primary);
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.res-match {
+  font-size: 1rem;
+  color: var(--ink-2);
+}
+
+.res-match b {
+  color: var(--accent);
+  font-family: var(--font-display);
+}
+
+.res-members {
+  font-size: 0.92rem;
+  color: var(--ink-2);
+}
+
+.res-axes {
+  display: grid;
+  gap: 14px;
+  margin-top: 8px;
+  max-width: 480px;
+}
+
+.res-hero-rosa {
+  display: flex;
+  justify-content: center;
+}
+
+.res-divider {
+  display: flex;
+  justify-content: center;
+  padding-top: 24px;
+}
+
+.res-section {
+  padding: 40px 0 48px;
+}
+
+.res-section .section-head {
+  margin-bottom: 28px;
+}
+
+.res-pair {
+  display: grid;
+  gap: 16px;
+}
+
+@media (min-width: 820px) {
+  .res-pair {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.res-person {
+  padding: 24px;
+  display: grid;
+  gap: 16px;
+  align-content: start;
+}
+
+.res-person-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.res-person-head > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.res-person-head h2,
+.res-person-head h3 {
+  font-size: 1.5rem;
+}
+
+.res-pct {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.6rem;
+  letter-spacing: -0.03em;
+  color: var(--good);
+}
+
+.res-nemesis .res-pct {
+  color: var(--accent);
+}
+
+.res-nemesis .avatar {
+  background: var(--accent);
+}
+
+.res-idea {
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 0.98rem;
+}
+
+.res-idea span {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-bottom: 2px;
+}
+
+.res-close {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+@media (min-width: 720px) {
+  .res-close {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 1000px) {
+  .res-close {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+.res-close li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+}
+
+.res-close li > div {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+
+.res-close b {
+  font-family: var(--font-display);
+}
+
+.meter {
+  height: 5px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+.meter span {
+  display: block;
+  height: 100%;
+  background: var(--good);
+}
+
+.res-books {
+  display: grid;
+  gap: 16px;
+}
+
+@media (min-width: 900px) {
+  .res-books {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.book {
+  display: flex;
+  gap: 18px;
+  padding: 20px;
+}
+
+.book h3 {
+  font-size: 1.08rem;
+}
+
+.book > div:last-child {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+}
+
+.book-spine {
+  flex: none;
+  width: 58px;
+  height: 86px;
+  border-radius: 4px 8px 8px 4px;
+  background: var(--primary);
+  color: var(--primary-ink);
+  display: grid;
+  place-items: center;
+  padding: 6px;
+  box-shadow: inset 5px 0 0 rgb(0 0 0 / 0.18);
+  overflow: hidden;
+}
+
+.book-spine span {
+  font-family: var(--font-display);
+  font-size: 0.56rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.res-branch {
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin: 28px 0 12px;
+}
+
+.res-profile {
+  display: grid;
+  gap: 12px;
+}
+
+@media (min-width: 720px) {
+  .res-profile {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.res-axis {
+  padding: 18px;
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+
+.res-axis-q {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.98rem;
+}
+
+.res-axis-side {
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  display: grid;
+  gap: 8px;
+}
+
+.res-axis-side > span {
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  font-weight: 600;
+}
+
+.res-axis-side ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.res-axis-side li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px 3px 3px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  font-size: 0.8rem;
+}
+
+.res-schools {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+@media (min-width: 720px) {
+  .res-schools {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.res-schools li {
+  padding: 20px;
+  display: grid;
+  gap: 8px;
+}
+
+.res-schools-head {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-display);
+}
+
+.res-schools-head b {
+  color: var(--good);
+}
+
+/* Exemplos (Entenda) */
+.example {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.example strong {
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.example p {
+  font-size: 0.84rem;
+  color: var(--ink-2);
+  line-height: 1.45;
+}
+
+/* Por que este filósofo: afinidades e a maior divergência */
+.res-why {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+@media (min-width: 720px) {
+  .res-why {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.res-why li {
+  padding: 18px 20px;
+  display: grid;
+  gap: 4px;
+  font-size: 0.92rem;
+  color: var(--ink-2);
+}
+
+.res-why strong {
+  color: var(--ink);
+}
+
+.res-why-apart {
+  box-shadow: inset 3px 0 0 var(--gold);
+}
+
+.res-school {
+  display: grid;
+  gap: 10px;
+  max-width: 720px;
+  margin-bottom: 28px;
+}
+
+/* Régua de concordância: tracejado no meio = equilíbrio */
+.scale {
+  position: relative;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--surface-2);
+}
+
+.scale-mid {
+  position: absolute;
+  left: 50%;
+  top: -3px;
+  bottom: -3px;
+  border-left: 1.5px dashed var(--ink-3);
+}
+
+.scale-dot {
+  position: absolute;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--primary);
+  border: 2px solid var(--surface);
+  transform: translate(-50%, -50%);
+}
+
+.scale-dot.is-them {
+  width: 18px;
+  height: 18px;
+  background: var(--surface);
+  border: 3px solid var(--gold);
+}
+
+.res-legend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.res-legend .key {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+.res-legend .key.is-them {
+  background: transparent;
+  border: 2.5px solid var(--gold);
+}
+
+.res-why .res-axis-q {
+  margin-bottom: 6px;
+}
+
+.res-source {
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+.res-source span {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.76rem;
+  color: var(--ink-3);
+}
+
+.res-coverage {
+  display: grid;
+  gap: 6px;
+  max-width: 720px;
+  margin-top: 24px;
+  font-size: 0.92rem;
+  color: var(--ink-2);
+}
+
+.res-ties {
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  font-size: 0.95rem;
+  color: var(--ink-2);
+}
+
+.res-ties strong {
+  color: var(--ink);
+}
+
+/* Empate: carrossel no topo, um filósofo por vez */
+.res-tie {
+  min-width: 0;
+}
+
+.res-tie-hint {
+  white-space: nowrap;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--accent);
+  transition: opacity 0.6s, visibility 0.6s;
+}
+
+.res-tie-hint.is-gone {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.res-tie-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.res-tie-count {
+  white-space: nowrap;
+  font-size: 0.88rem;
+  color: var(--ink-3);
+}
+
+.res-tie-count b {
+  font-family: var(--font-display);
+  color: var(--accent);
+}
+
+.res-tie-arrow {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--primary);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.res-tie-arrow:hover:not(:disabled) {
+  border-color: var(--primary);
+}
+
+.res-tie-arrow:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.res-tie-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+
+.res-tie-track::-webkit-scrollbar {
+  display: none;
+}
+
+.res-tie-track:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 6px;
+  border-radius: var(--radius-sm);
+}
+
+.res-tie-slide {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  display: grid;
+  gap: 16px;
+  align-content: start;
+}
+
+.res-tie-slide h1 {
+  font-size: clamp(2.6rem, 7vw, 4.2rem);
+}
+
+/* Perfil completo: cor pelo lado da resposta (azul discorda, ouro concorda) */
+.scale-fill {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: 999px;
+}
+
+.scale-fill.is-against {
+  background: var(--left);
+}
+
+.scale-fill.is-for {
+  background: var(--right);
+}
+
+.res-axis.is-against {
+  box-shadow: inset 0 3px 0 var(--left), var(--shadow);
+}
+
+.res-axis.is-for {
+  box-shadow: inset 0 3px 0 var(--right), var(--shadow);
+}
+
+.scale-dot.is-for {
+  background: var(--right);
+}
+
+.scale-dot.is-mid {
+  background: var(--ink-3);
+}
+
+.axis-row-head .is-against {
+  color: var(--left);
+  font-weight: 600;
+}
+
+.axis-row-head .is-for {
+  color: var(--right);
+  font-weight: 600;
+}
+
+.res-why-nemesis {
+  margin-top: 12px;
+}

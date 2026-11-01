@@ -1,0 +1,82 @@
+---
+// Uma escola na linha do tempo: mini-rosa e nome; ao tocar, abre a descrição
+import { SCHOOL_BY_ID } from "../data/schools";
+import { avatar, rosaMini } from "../lib/render";
+
+interface Props {
+  id: string;
+}
+
+const s = SCHOOL_BY_ID[Astro.props.id];
+---
+
+<details class="tl-school">
+  <summary>
+    <Fragment set:html={rosaMini(s.position)} />
+    <span>{s.name}</span>
+  </summary>
+  <div class="tl-body">
+    <span class="tl-era">{s.era}</span>
+    <p>{s.description}</p>
+    <ul class="school-members">
+      {s.members.map((m) => (
+        <li><Fragment set:html={avatar(m.name, 24)} />{m.name}</li>
+      ))}
+    </ul>
+  </div>
+</details>
+
+<style>
+  .tl-school summary {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 4px 0;
+    cursor: pointer;
+    list-style: none;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+
+  .tl-school summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .tl-school summary:hover,
+  .tl-school[open] summary {
+    color: var(--primary);
+  }
+
+  .tl-body {
+    display: grid;
+    gap: 8px;
+    padding: 6px 0 14px;
+  }
+
+  .tl-body p {
+    color: var(--ink-2);
+    font-size: 0.88rem;
+  }
+
+  .tl-era {
+    font-size: 0.72rem;
+    color: var(--ink-3);
+  }
+
+  .school-members {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 6px;
+  }
+
+  .school-members li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.8rem;
+    line-height: 1.25;
+  }
+</style>

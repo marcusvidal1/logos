@@ -1,0 +1,22 @@
+name: Verificação
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Gerar os dados a partir de conteudo/
+        run: npm run dados
+      - name: Conferir se os dados gerados estão no commit
+        run: git diff --exit-code src/data/
+      - run: npm run build

@@ -1,0 +1,25 @@
+{
+  "name": "logos",
+  "private": true,
+  "type": "module",
+  "description": "Teste de filosofia: descubra com quais filósofos você pensa parecido.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marcusvidal1/logos"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "dados": "node scripts/gerar-dados.mjs"
+  },
+  "dependencies": {
+    "@fontsource/poppins": "^5.2.0",
+    "@fontsource/sora": "^5.2.0",
+    "astro": "^7.4.2"
+  }
+}

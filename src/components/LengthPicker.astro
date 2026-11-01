@@ -1,0 +1,161 @@
+---
+import { QUESTIONS } from "../data/questions";
+---
+
+<dialog class="picker" id="length-picker" aria-labelledby="picker-title">
+  <div class="picker-inner">
+    <div class="picker-head">
+      <div>
+        <span class="eyebrow">Escolha o formato</span>
+        <h2 id="picker-title">Uma conversa rápida ou um <span class="em">exame completo?</span></h2>
+      </div>
+      <button class="picker-close" type="button" aria-label="Fechar" data-close>×</button>
+    </div>
+    <ul class="picker-list">
+      <li>
+        <a class="picker-opt" href="/teste">
+          <span class="picker-text">
+            <b>Diálogo</b>
+            <span>Como os de Platão: curto, direto, com dilemas clássicos no caminho.</span>
+          </span>
+          <span class="picker-meta">{QUESTIONS.length} perguntas<br />~6 min →</span>
+        </a>
+      </li>
+      <li>
+        <div class="picker-opt is-soon" aria-disabled="true">
+          <span class="picker-text">
+            <b>Ensaio</b>
+            <span>Mais dilemas e mais precisão em cada uma das 12 afirmações.</span>
+          </span>
+          <span class="picker-meta">60 perguntas<br />em breve</span>
+        </div>
+      </li>
+      <li>
+        <div class="picker-opt is-soon" aria-disabled="true">
+          <span class="picker-text">
+            <b>Tratado</b>
+            <span>Para quem quer discutir com Kant até o fim.</span>
+          </span>
+          <span class="picker-meta">120 perguntas<br />em breve</span>
+        </div>
+      </li>
+    </ul>
+  </div>
+</dialog>
+
+<script>
+  const dialog = document.getElementById("length-picker") as HTMLDialogElement;
+  document.querySelectorAll("[data-open-length]").forEach((el) =>
+    el.addEventListener("click", () => dialog.showModal()),
+  );
+  dialog.querySelector("[data-close]")?.addEventListener("click", () => dialog.close());
+  dialog.addEventListener("click", (e) => {
+    if (e.target === dialog) dialog.close();
+  });
+</script>
+
+<style>
+  .picker {
+    width: min(620px, calc(100% - 24px));
+    max-height: calc(100dvh - 24px);
+    padding: 0;
+    border: none;
+    border-radius: 24px;
+    background: var(--bg);
+    color: var(--ink);
+  }
+
+  .picker::backdrop {
+    background: rgb(20 20 19 / 0.5);
+    backdrop-filter: blur(4px);
+  }
+
+  .picker-inner {
+    padding: 24px 16px;
+    display: grid;
+    gap: 24px;
+  }
+
+  @media (min-width: 720px) {
+    .picker-inner {
+      padding: 36px;
+    }
+  }
+
+  .picker-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .picker-head h2 {
+    margin-top: 10px;
+    font-size: clamp(1.5rem, 3.4vw, 2.2rem);
+  }
+
+  .picker-close {
+    flex: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    font-size: 1.4rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .picker-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .picker-opt {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 4px;
+    border-bottom: 1px solid var(--line);
+    color: var(--ink-2);
+    text-decoration: none;
+    transition: padding 0.15s ease;
+  }
+
+  .picker-text {
+    display: grid;
+    gap: 2px;
+    font-size: 0.9rem;
+  }
+
+  .picker-text b {
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    color: var(--ink);
+  }
+
+  .picker-meta {
+    font-size: 0.82rem;
+    color: var(--ink-3);
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  a.picker-opt:hover,
+  a.picker-opt:focus-visible {
+    padding-left: 14px;
+    box-shadow: inset 3px 0 0 var(--primary);
+  }
+
+  a.picker-opt:hover .picker-text b,
+  a.picker-opt:focus-visible .picker-text b {
+    color: var(--primary);
+  }
+
+  .picker-opt.is-soon {
+    opacity: 0.55;
+  }
+</style>

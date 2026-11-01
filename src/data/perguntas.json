@@ -1,0 +1,1767 @@
+[
+ {
+  "id": "materia",
+  "dim": "fisico",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "Tudo o que existe é, no fundo, feito de matéria e energia.",
+  "understand": "É a pergunta mais antiga da metafísica: o mundo se resume ao que a física descreve, ou existe algo além disso, como ideias, almas ou espírito? A melhor razão para concordar é o sucesso da ciência: até hoje, cada fenômeno bem explicado foi explicado por causas físicas. A melhor razão para discordar é que algumas coisas, como a experiência de sentir, os números ou o próprio pensamento, parecem não caber nessa descrição. A resposta não diz se você é religioso: há dualistas sem religião e religiosos que tentam conciliar fé e fisicalismo.",
+  "examples": {
+   "pro": "Uma pedra, uma árvore e o seu cérebro são feitos das mesmas partículas.",
+   "con": "A dor de bater o dedo na quina da mesa não parece ser só partículas em movimento."
+  },
+  "terms": "<em>fisicalismo</em> (ou materialismo) contra <em>dualismo</em> e <em>idealismo</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Epicuro",
+      "id": "epicuro",
+      "note": "tudo, até a alma, é feito de átomos que se movem no vazio (<em>Carta a Heródoto</em> 39–44, 63–67)."
+     },
+     {
+      "name": "Hobbes",
+      "id": "hobbes",
+      "note": "cada parte do universo é corpo (<em>Leviatã</em> 46)."
+     },
+     {
+      "name": "Marx",
+      "id": "marx",
+      "note": "as ideias vêm da vida material, não o contrário (<em>A Ideologia Alemã</em>)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Platão",
+      "id": "platao",
+      "note": "as Formas e a alma não são corpos (<em>Fédon</em> 78b–80b)."
+     },
+     {
+      "name": "Descartes",
+      "id": "descartes",
+      "note": "mente e corpo são substâncias distintas (<em>Meditações</em> VI)."
+     },
+     {
+      "name": "Agostinho",
+      "id": "agostinho",
+      "note": "Deus e a alma são incorpóreos (<em>Confissões</em> VII)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/physicalism/\">physicalism</a>, SEP <a href=\"https://plato.stanford.edu/entries/dualism/\">dualism</a>."
+ },
+ {
+  "id": "mente",
+  "dim": "fisico",
+  "dir": -1,
+  "kind": "dilema",
+  "origin": "dilema (histórico: Jackson, 1982)",
+  "scene": "Uma cientista passou a vida num quarto preto e branco estudando tudo o que a física sabe sobre cores. Um dia ela sai e vê o vermelho pela primeira vez.",
+  "text": "Ao ver o vermelho, ela aprende algo novo, que nenhuma ciência física poderia ter ensinado.",
+  "understand": "É o \"quarto de Mary\", experimento mental de Frank Jackson (1982). Se ela aprende algo, a experiência consciente seria mais do que fatos físicos. A melhor razão para concordar: parece óbvio que ver o vermelho traz uma novidade. A melhor razão para discordar: talvez ela só ganhe uma nova <em>habilidade</em> (reconhecer, imaginar), ou talvez, sabendo mesmo <em>toda</em> a física, já soubesse como é. Concordar não obriga você a acreditar em almas; obriga só a duvidar de que a física diga tudo.",
+  "examples": null,
+  "terms": "<em>argumento do conhecimento</em>, <em>qualia</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Frank Jackson",
+      "note": "criou o caso para mostrar isso, e em 2003 mudou de ideia (\"Epiphenomenal Qualia\", 1982)."
+     },
+     {
+      "name": "Descartes",
+      "id": "descartes",
+      "note": "a mente é outra substância (<em>Meditações</em> VI)."
+     },
+     {
+      "name": "Schopenhauer",
+      "id": "schopenhauer",
+      "note": "a experiência interna revela o que a explicação causal não alcança (MVR I §18)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Hobbes",
+      "id": "hobbes",
+      "note": "sensações são movimentos no corpo (<em>Leviatã</em> 1)."
+     },
+     {
+      "name": "Daniel Dennett",
+      "note": "sabendo toda a física, Mary não se surpreenderia (<em>Consciousness Explained</em>, 1991)."
+     },
+     {
+      "name": "David Lewis",
+      "note": "ela ganha uma habilidade, não um fato (\"What Experience Teaches\", 1988)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/qualia-knowledge/\">qualia-knowledge</a>; IEP <a href=\"https://iep.utm.edu/know-arg/\">know-arg</a>."
+ },
+ {
+  "id": "escolha-propria",
+  "dim": "livre",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "Quando faço o que decidi, por minhas próprias razões e sem ninguém me forçar, a escolha é livre de verdade.",
+  "understand": "A pergunta é se existe liberdade de verdade nas nossas escolhas. Para os <strong>compatibilistas</strong> (Hobbes, Locke, Hume, Mill), ser livre é agir pela própria vontade, sem coação, mesmo que essa vontade tenha causas. Para os <strong>libertaristas</strong> (Kant, Sartre, William James), é preciso mais, mas eles também concordariam com esta frase. Quem discorda são os que veem a sensação de liberdade como ilusão. A melhor razão para concordar: é exatamente essa diferença, entre decidir e ser forçado, que usamos para elogiar, culpar e prometer. A melhor razão para discordar: se as minhas razões vieram de causas que eu não escolhi, \"minhas próprias razões\" é só o nome do último elo da corrente. Concordar não diz se você acredita que tudo tem causa; isso é a pergunta 25. Quem concorda com as duas está perto do compatibilismo.",
+  "examples": {
+   "pro": "Você pensou, pesou os prós e os contras e decidiu mudar de emprego, sem ninguém mandar nem ameaçar.",
+   "con": "As razões que pesaram vieram da sua criação, do seu temperamento e do que você viveu, e você não escolheu nada disso."
+  },
+  "terms": "<em>compatibilismo</em>, <em>libertarismo</em> (sobre o livre-arbítrio, não o político), <em>possibilidades alternativas</em>, <em>determinismo radical</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Hume",
+      "id": "hume",
+      "note": "liberdade é o poder de agir ou não conforme a vontade, e é compatível com a necessidade (<em>Investigação</em> VIII.23)."
+     },
+     {
+      "name": "Locke",
+      "id": "locke",
+      "note": "liberdade é o poder de agir conforme se quer (<em>Ensaio</em> II.21.8–27)."
+     },
+     {
+      "name": "Kant",
+      "id": "kant",
+      "note": "deves, logo podes: a lei moral pressupõe a liberdade (<em>Crítica da Razão Prática</em> 5:30)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Espinosa",
+      "id": "espinosa",
+      "note": "os homens se julgam livres porque ignoram as causas das suas ações (<em>Ética</em> I, apêndice)."
+     },
+     {
+      "name": "Schopenhauer",
+      "id": "schopenhauer",
+      "note": "posso fazer o que quero, mas não querer o que quero (<em>Sobre a Liberdade da Vontade</em>, 3)."
+     },
+     {
+      "name": "Nietzsche",
+      "id": "nietzsche",
+      "note": "a vontade livre é um erro inventado para julgar e punir (<em>Crepúsculo dos Ídolos</em>, \"Os quatro grandes erros\" 7)."
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Para ir além: se o tempo voltasse e tudo fosse igual, você poderia ter escolhido diferente? Libertaristas dizem que sim; compatibilistas, em geral, que não, e que isso não tira a liberdade. SEP <a href=\"https://plato.stanford.edu/entries/alternative-possibilities/\">alternative-possibilities</a>."
+  ],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/freewill/\">freewill</a>, SEP <a href=\"https://plato.stanford.edu/entries/compatibilism/\">compatibilism</a>, SEP <a href=\"https://plato.stanford.edu/entries/incompatibilism-theories/\">incompatibilism-theories</a>."
+ },
+ {
+  "id": "cerebro",
+  "dim": "livre",
+  "dir": -1,
+  "kind": "dilema",
+  "origin": "dilema (histórico: Libet, 1983)",
+  "scene": "Num experimento de 1983, Benjamin Libet pediu que pessoas mexessem o dedo quando quisessem. Ele registrou atividade no cérebro preparando o movimento alguns décimos de segundo antes de elas relatarem que tinham decidido. Os cientistas ainda discutem o que essa atividade significa.",
+  "text": "Se o cérebro se prepara antes de eu perceber que decidi, a sensação de escolher livremente é uma ilusão.",
+  "understand": "A questão é se a sensação de ser o autor das próprias escolhas corresponde ao que acontece. A melhor razão para concordar: se a decisão já está em curso antes da consciência, \"eu escolhi\" parece um comentário feito depois. A melhor razão para discordar: o experimento mede um movimento trivial, sem razões em jogo; o próprio Libet achava que ainda podemos vetar o movimento; e críticos como Alfred Mele mostram que a atividade medida pode ser preparação, não decisão. Concordar não diz que você acha que ninguém é responsável por nada; diz só que desconfia da sensação de liberdade.",
+  "examples": null,
+  "terms": "<em>epifenomenismo da vontade</em>, <em>experimentos de Libet</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Espinosa",
+      "id": "espinosa",
+      "note": "os homens têm consciência das suas vontades, mas ignoram as causas delas (<em>Ética</em> II, prop. 35, escólio)."
+     },
+     {
+      "name": "Schopenhauer",
+      "id": "schopenhauer",
+      "note": "a sensação de \"posso fazer o que quero\" não prova a liberdade da vontade (<em>Sobre a Liberdade da Vontade</em>, 2–3)."
+     },
+     {
+      "name": "Nietzsche",
+      "id": "nietzsche",
+      "note": "a vontade livre é uma invenção para julgar e punir (<em>Crepúsculo dos Ídolos</em>, \"Os quatro grandes erros\" 7)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Hume",
+      "id": "hume",
+      "note": "liberdade é poder agir conforme a própria vontade, e isso é real mesmo com causas (<em>Investigação</em> VIII.23)."
+     },
+     {
+      "name": "Kant",
+      "id": "kant",
+      "note": "a liberdade é condição da moral (<em>Fundamentação</em> III)."
+     },
+     {
+      "name": "Sartre",
+      "id": "sartre",
+      "note": "os motivos só pesam porque escolhemos dar peso a eles (<em>O Ser e o Nada</em> IV.1)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/freewill/\">freewill</a>, SEP <a href=\"https://plato.stanford.edu/entries/compatibilism/\">compatibilism</a>. Leitura crítica: Alfred Mele, <em>Free: Why Science Hasn't Disproved Free Will</em> (2014)."
+ },
+ {
+  "id": "matematica",
+  "dim": "razao",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "Algumas verdades, como as da matemática, podem ser conhecidas só pensando, sem observar o mundo.",
+  "understand": "O debate é sobre a fonte do conhecimento. A melhor razão para concordar: certas verdades parecem necessárias e universais, e nenhuma observação mostra que algo <em>tem</em> de ser assim. A melhor razão para discordar: talvez a matemática seja uma generalização muito antiga da experiência, ou uma ferramenta que poderíamos revisar. Concordar não faz de você alguém que despreza a ciência; quase todos os racionalistas também observam o mundo.",
+  "examples": {
+   "pro": "Você não precisa contar maçãs para saber que 7 + 5 = 12.",
+   "con": "Uma criança só aprende o que é \"sete\" contando coisas."
+  },
+  "terms": "<em>conhecimento a priori</em>, <em>racionalismo</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Platão",
+      "id": "platao",
+      "note": "aprender é recordar o que a alma já sabia (<em>Mênon</em> 81–86)."
+     },
+     {
+      "name": "Descartes",
+      "id": "descartes",
+      "note": "as verdades geométricas são conhecidas pela razão (<em>Meditações</em> V)."
+     },
+     {
+      "name": "Kant",
+      "id": "kant",
+      "note": "7 + 5 = 12 é conhecimento <em>a priori</em> (<em>Crítica da Razão Pura</em> B14–16)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Mill",
+      "id": "mill",
+      "note": "até a matemática vem de generalizações da experiência (<em>Sistema de Lógica</em> II.5–6)."
+     },
+     {
+      "name": "Ayn Rand",
+      "id": "rand",
+      "note": "todo conhecimento começa pela percepção (<em>Introdução à Epistemologia Objetivista</em>)."
+     },
+     {
+      "name": "W. V. O. Quine",
+      "note": "nenhuma crença está imune a ser revista pela experiência (\"Dois Dogmas do Empirismo\", 1951)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/apriori/\">apriori</a>, SEP <a href=\"https://plato.stanford.edu/entries/rationalism-empiricism/\">rationalism-empiricism</a>."
+ },
+ {
+  "id": "folha-branco",
+  "dim": "razao",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "Nascemos como uma folha em branco: tudo o que sabemos vem da experiência.",
+  "understand": "É a tese da <em>tábula rasa</em>. A pergunta é se a mente já vem com ideias ou estruturas prontas, ou se é toda preenchida pelo que vivemos. A melhor razão para concordar: não há como apontar uma ideia que alguém tenha sem nunca ter vivido nada. A melhor razão para discordar: aprender exige alguma estrutura prévia, como as noções de espaço, tempo e causa, sem a qual a experiência nem se organizaria. Atenção: concordar com a origem das ideias não obriga a negar a pergunta 5. Locke, o pai da \"folha em branco\", achava a matemática demonstrável só pensando, a partir das ideias já adquiridas.",
+  "examples": {
+   "pro": "Um recém-nascido não sabe nada sobre o mundo.",
+   "con": "Nas primeiras horas de vida, um bebê já segue com os olhos um desenho de rosto mais do que um desenho embaralhado (Goren, Sarty e Wu, 1975), e com poucos dias prefere a voz da mãe à de outra mulher (DeCasper e Fifer, 1980)."
+  },
+  "terms": "<em>empirismo</em>, <em>inatismo</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Locke",
+      "id": "locke",
+      "note": "a mente é como papel em branco (<em>Ensaio</em> II.1.2), embora aceite demonstrações na matemática (<em>Ensaio</em> IV.2–3)."
+     },
+     {
+      "name": "Mill",
+      "id": "mill",
+      "note": "até os axiomas vêm da experiência (<em>Sistema de Lógica</em> II.5)."
+     },
+     {
+      "name": "Epicuro",
+      "id": "epicuro",
+      "note": "as sensações são o critério da verdade (DL X.31)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Platão",
+      "id": "platao",
+      "note": "a alma conhece as Formas antes de nascer (<em>Fédon</em> 72e–77a)."
+     },
+     {
+      "name": "Descartes",
+      "id": "descartes",
+      "note": "as ideias de Deus e de si mesmo são inatas (<em>Meditações</em> III)."
+     },
+     {
+      "name": "Kant",
+      "id": "kant",
+      "note": "todo conhecimento começa com a experiência, mas nem todo vem dela (<em>Crítica da Razão Pura</em> B1)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/innateness-history/\">innateness-history</a>, SEP <a href=\"https://plato.stanford.edu/entries/rationalism-empiricism/\">rationalism-empiricism</a>."
+ },
+ {
+  "id": "verdade-independente",
+  "dim": "verdade",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "Existe uma verdade sobre as coisas que não depende do que pessoas ou culturas pensam.",
+  "understand": "Para realistas, a verdade está no mundo; para outros, ela depende de linguagem, cultura ou utilidade. A melhor razão para concordar: sem uma verdade independente, não haveria sentido em dizer que alguém se enganou. A melhor razão para discordar: nunca temos acesso ao mundo fora da nossa linguagem e dos nossos conceitos, então \"a verdade em si\" seria uma ideia vazia. Concordar não quer dizer achar que já sabemos a verdade sobre tudo; dá para ser realista e muito cauteloso ao mesmo tempo (veja o raio 5).",
+  "examples": {
+   "pro": "Se toda a humanidade acreditasse que a Terra é plana, ela continuaria redonda.",
+   "con": "Plutão deixou de ser planeta em 2006 porque a União Astronômica Internacional mudou a definição de \"planeta\"."
+  },
+  "terms": "<em>realismo</em>, <em>teoria da correspondência</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Aristóteles",
+      "id": "aristoteles",
+      "note": "dizer do que é que é, e do que não é que não é, é verdadeiro (<em>Metafísica</em> IV.7)."
+     },
+     {
+      "name": "Russell",
+      "id": "russell",
+      "note": "uma crença é verdadeira quando corresponde a um fato (<em>Os Problemas da Filosofia</em> 12)."
+     },
+     {
+      "name": "Ayn Rand",
+      "id": "rand",
+      "note": "a existência existe, quer saibamos ou não (<em>A Revolta de Atlas</em>)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Protágoras",
+      "note": "o homem é a medida de todas as coisas (Platão, <em>Teeteto</em> 152a)."
+     },
+     {
+      "name": "Richard Rorty",
+      "note": "não há como comparar nossas crenças com um mundo sem descrição (<em>A Filosofia e o Espelho da Natureza</em>, 1979)."
+     },
+     {
+      "name": "Hobbes",
+      "id": "hobbes",
+      "note": "verdadeiro e falso são atributos da fala, não das coisas (<em>Leviatã</em> 4)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/truth/\">truth</a>, SEP <a href=\"https://plato.stanford.edu/entries/truth-correspondence/\">truth-correspondence</a>."
+ },
+ {
+  "id": "poder-verdade",
+  "dim": "verdade",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "O que uma sociedade aceita como verdade é definido por quem tem poder, e não existe um ponto de vista neutro acima disso.",
+  "understand": "O item antigo dizia só que a verdade aceita \"depende muito\" do poder, o que quase todo mundo aceita sem tomar posição sobre a verdade em si. A segunda metade (\"não existe um ponto de vista neutro\") liga a frase ao raio. A melhor razão para concordar: a história mostra \"verdades\" científicas e morais que serviam a quem mandava. A melhor razão para discordar: descobrir a origem de uma ideia não diz se ela é falsa, e a própria denúncia do poder pressupõe que existem fatos sobre o poder. Concordar não é achar que todo conhecimento é mentira; é achar que nenhum está acima da disputa. Marx, Nietzsche e Foucault são citados com frequência aqui, mas a posição deles sobre a verdade em si é disputada (veja os dossiês), por isso não aparecem abaixo.",
+  "examples": {
+   "pro": "A homossexualidade constou como doença na classificação da Organização Mundial da Saúde até 1990, quando a Assembleia Mundial da Saúde aprovou retirá-la.",
+   "con": "A Terra girava em torno do Sol mesmo quando Galileu foi condenado, em 1633, por defender isso."
+  },
+  "terms": "<em>construtivismo social</em>, <em>genealogia</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Hobbes",
+      "id": "hobbes",
+      "note": "cabe ao soberano julgar quais doutrinas podem ser ensinadas (<em>Leviatã</em> 18)."
+     },
+     {
+      "name": "Protágoras",
+      "note": "o homem é a medida (Platão, <em>Teeteto</em> 152a)."
+     },
+     {
+      "name": "Richard Rorty",
+      "note": "a verdade é o que nossos pares nos deixam afirmar (<em>A Filosofia e o Espelho da Natureza</em>, 1979)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Arendt",
+      "id": "arendt",
+      "note": "os fatos são teimosos, e nenhum poder consegue apagá-los de todo (\"Verdade e Política\", 1967)."
+     },
+     {
+      "name": "Platão",
+      "id": "platao",
+      "note": "contra Trasímaco, a justiça não é o interesse do mais forte (<em>República</em> I)."
+     },
+     {
+      "name": "Paul Boghossian",
+      "note": "a tese de que todo fato é construção social é incoerente (<em>Fear of Knowledge</em>, 2006)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/truth/\">truth</a>, SEP <a href=\"https://plato.stanford.edu/entries/foucault/\">foucault</a>."
+ },
+ {
+  "id": "certeza",
+  "dim": "certeza",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "Podemos ter certeza absoluta de pelo menos algumas coisas.",
+  "understand": "Os céticos dizem que sempre podemos estar enganados; outros procuram ao menos um ponto firme que resista a qualquer dúvida. A melhor razão para concordar: algumas coisas parecem impossíveis de negar, como \"estou pensando agora\" ou \"algo não pode ser e não ser ao mesmo tempo\". A melhor razão para discordar: até essas certezas dependem do nosso raciocínio, que pode falhar. Discordar não faz de você alguém que não acredita em nada; dá para viver com crenças firmes sem certeza absoluta.",
+  "examples": {
+   "pro": "Mesmo duvidando de tudo, você não pode duvidar de que está duvidando.",
+   "con": "Você já teve certeza de algo que depois descobriu estar errado."
+  },
+  "terms": "<em>fundacionismo</em>, <em>ceticismo</em>, <em>falibilismo</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Descartes",
+      "id": "descartes",
+      "note": "mesmo duvidando de tudo, não posso duvidar de que penso (<em>Meditações</em> II)."
+     },
+     {
+      "name": "Aristóteles",
+      "id": "aristoteles",
+      "note": "o princípio de não contradição é o mais certo de todos (<em>Metafísica</em> IV.3)."
+     },
+     {
+      "name": "Agostinho",
+      "id": "agostinho",
+      "note": "\"se me engano, existo\" (<em>A Cidade de Deus</em> XI.26)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Montaigne",
+      "id": "montaigne",
+      "note": "\"que sei eu?\" (<em>Ensaios</em> II.12)."
+     },
+     {
+      "name": "Hume",
+      "id": "hume",
+      "note": "um ceticismo mitigado, em que a natureza nos faz crer sem que a razão prove (<em>Investigação</em> XII)."
+     },
+     {
+      "name": "Russell",
+      "id": "russell",
+      "note": "o valor da filosofia está na própria incerteza (<em>Os Problemas da Filosofia</em> 15)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/skepticism/\">skepticism</a>, SEP <a href=\"https://plato.stanford.edu/entries/skepticism-ancient/\">skepticism-ancient</a>."
+ },
+ {
+  "id": "sonho",
+  "dim": "certeza",
+  "dir": -1,
+  "kind": "dilema",
+  "origin": "dilema (cenário do site, com base em Descartes)",
+  "scene": "Ontem à noite você sonhou que estava acordado, lendo algo numa tela. No sonho, tudo parecia perfeitamente real.",
+  "text": "É impossível provar que eu não estou sonhando ou vivendo numa simulação agora.",
+  "understand": "Descartes usou o sonho e um gênio maligno para duvidar de tudo; a versão moderna é a hipótese da simulação. A melhor razão para concordar: qualquer prova que eu desse poderia fazer parte do sonho. A melhor razão para discordar: a própria ideia de sonho só faz sentido em contraste com a vigília, e exigir prova de tudo é pedir demais. O cenário é do site; a dúvida do sonho é de Descartes (<em>Meditações</em> I). Concordar não quer dizer que você acha que está sonhando, só que não dá para provar o contrário.",
+  "examples": null,
+  "terms": "<em>argumento do sonho</em>, <em>ceticismo radical</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Montaigne",
+      "id": "montaigne",
+      "note": "nossos sentidos e nosso juízo mudam o tempo todo (<em>Ensaios</em> II.12)."
+     },
+     {
+      "name": "Zhuangzi",
+      "note": "sonhou que era uma borboleta e não soube mais quem sonhava quem (<em>Zhuangzi</em>, cap. 2)."
+     },
+     {
+      "name": "Barry Stroud",
+      "note": "o desafio cético não tem resposta fácil (<em>The Significance of Philosophical Scepticism</em>, 1984)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Descartes",
+      "id": "descartes",
+      "note": "levantou a dúvida, mas achou que Deus garante que não somos enganados (<em>Meditações</em> VI)."
+     },
+     {
+      "name": "Aristóteles",
+      "id": "aristoteles",
+      "note": "perguntar se estamos acordados é exigir razão para tudo (<em>Metafísica</em> IV.6)."
+     },
+     {
+      "name": "Ayn Rand",
+      "id": "rand",
+      "note": "duvidar da realidade já pressupõe que ela existe (<em>Introdução à Epistemologia Objetivista</em>)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/skepticism/\">skepticism</a>, SEP <a href=\"https://plato.stanford.edu/entries/descartes-epistemology/\">descartes-epistemology</a>."
+ },
+ {
+  "id": "causa-primeira",
+  "dim": "divino",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "A existência do universo exige uma causa primeira, que podemos chamar de Deus.",
+  "understand": "É o argumento cosmológico: a cadeia de causas não pode recuar ao infinito, então algo teria começado tudo. A melhor razão para concordar: \"por que existe algo, e não nada?\" parece pedir uma resposta que não seja mais uma coisa do mundo. A melhor razão para discordar: se tudo precisa de causa, a causa primeira também precisaria; e talvez o universo simplesmente exista, ou a cadeia seja infinita. Atenção: dá para acreditar em Deus e rejeitar esta prova. Kant fez exatamente isso.",
+  "examples": {
+   "pro": "Cada coisa tem uma causa, que tem outra causa, que tem outra…, e a cadeia parece precisar de um começo.",
+   "con": "Se tudo precisa de uma causa, a causa primeira também precisaria de uma."
+  },
+  "terms": "<em>argumento cosmológico</em>, <em>primeiro motor</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Tomás de Aquino",
+      "id": "aquino",
+      "note": "três das cinco vias partem do movimento, da causa e da contingência (<em>Suma Teológica</em> I, q.2, a.3)."
+     },
+     {
+      "name": "Aristóteles",
+      "id": "aristoteles",
+      "note": "deve existir um primeiro motor imóvel (<em>Metafísica</em> XII.7)."
+     },
+     {
+      "name": "Descartes",
+      "id": "descartes",
+      "note": "a ideia de um ser perfeito exige uma causa perfeita (<em>Meditações</em> III)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Schopenhauer",
+      "id": "schopenhauer",
+      "note": "a prova usa o princípio de causa como um táxi, que se dispensa ao chegar ao destino (<em>Sobre a Quádrupla Raiz do Princípio de Razão Suficiente</em> §20)."
+     },
+     {
+      "name": "Ayn Rand",
+      "id": "rand",
+      "note": "a existência existe e não precisa de criador (<em>A Revolta de Atlas</em>)."
+     },
+     {
+      "name": "Kant",
+      "id": "kant",
+      "note": "acredita em Deus por razões morais, mas mostra que esta prova não se sustenta (<em>Crítica da Razão Pura</em> A603)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/cosmological-argument/\">cosmological-argument</a>."
+ },
+ {
+  "id": "mal",
+  "dim": "divino",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "Se existisse um Deus bom e todo-poderoso, não haveria tanto sofrimento inútil no mundo.",
+  "understand": "É o problema do mal, que desde Lactâncio (séc. IV) se atribui a Epicuro, embora não esteja nos textos dele. A melhor razão para concordar: um Deus que pode impedir o mal e não impede não seria bom. A melhor razão para discordar: talvez o sofrimento seja o preço de um bem maior, como a liberdade, ou talvez não tenhamos como julgar o que é \"inútil\". Concordar não é necessariamente ser ateu: o argumento atinge um Deus <em>bom e todo-poderoso</em>, não qualquer ideia do divino.",
+  "examples": {
+   "pro": "Terremotos e doenças fazem crianças sofrerem sem ter feito nada.",
+   "con": "Talvez um mundo com liberdade e leis naturais estáveis traga junto um sofrimento cujo sentido não conseguimos ver."
+  },
+  "terms": "<em>problema do mal</em>, <em>teodiceia</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Camus",
+      "id": "camus",
+      "note": "em <em>A Peste</em> (1947), o médico Rieux recusa uma criação em que crianças são torturadas."
+     },
+     {
+      "name": "Schopenhauer",
+      "id": "schopenhauer",
+      "note": "o otimismo, diante do sofrimento do mundo, é uma forma de pensar perversa (MVR I §59; II, cap. 46)."
+     },
+     {
+      "name": "J. L. Mackie",
+      "note": "\"Evil and Omnipotence\" (1955)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Agostinho",
+      "id": "agostinho",
+      "note": "o mal vem do mau uso da liberdade, não de Deus (<em>Enchiridion</em> 11)."
+     },
+     {
+      "name": "Tomás de Aquino",
+      "id": "aquino",
+      "note": "Deus permite males para tirar deles bens maiores (<em>Suma Teológica</em> I, q.2, a.3, ad 1)."
+     },
+     {
+      "name": "Leibniz",
+      "note": "este é o melhor dos mundos possíveis (<em>Teodiceia</em>, 1710)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/evil/\">evil</a>."
+ },
+ {
+  "id": "errado-sempre",
+  "dim": "moral",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "Algumas coisas são erradas em qualquer época e em qualquer cultura.",
+  "understand": "A escravidão já era errada antes de ser proibida, ou passou a ser errada quando mudamos de opinião? A melhor razão para concordar: se a moral dependesse só da época, não daria para dizer que uma sociedade <em>progrediu</em> ao abolir a escravidão. A melhor razão para discordar: os valores variam muito entre culturas, e cada uma chama de natural o que aprendeu. Concordar não quer dizer achar que a <em>sua</em> cultura acertou em tudo, só que existe algo em que se pode acertar ou errar.",
+  "examples": {
+   "pro": "Hoje quase todos concordam que a escravidão era errada mesmo quando muitas sociedades a aceitavam.",
+   "con": "Comer certos animais é normal numa cultura e proibido em outra."
+  },
+  "terms": "<em>realismo moral</em>, <em>universalismo</em>, <em>relativismo</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Tomás de Aquino",
+      "id": "aquino",
+      "note": "a lei natural é a mesma para todos nos primeiros princípios (<em>Suma Teológica</em> I-II, q.94, a.4)."
+     },
+     {
+      "name": "Kant",
+      "id": "kant",
+      "note": "a lei moral vale para todo ser racional (<em>Fundamentação</em> 4:389)."
+     },
+     {
+      "name": "Platão",
+      "id": "platao",
+      "note": "a Justiça é uma Forma, igual para todos (<em>República</em> VI–VII)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Nietzsche",
+      "id": "nietzsche",
+      "note": "os valores têm história, e não existe uma moral única para todos (<em>Genealogia da Moral</em>, prefácio)."
+     },
+     {
+      "name": "Sartre",
+      "id": "sartre",
+      "note": "não existem valores <em>a priori</em> (<em>O Existencialismo é um Humanismo</em>)."
+     },
+     {
+      "name": "J. L. Mackie",
+      "note": "não existem valores objetivos (<em>Ethics: Inventing Right and Wrong</em>, 1977)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/moral-relativism/\">moral-relativism</a>, SEP <a href=\"https://plato.stanford.edu/entries/natural-law-ethics/\">natural-law-ethics</a>."
+ },
+ {
+  "id": "criacao-humana",
+  "dim": "moral",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "Os valores morais são criações humanas, assim como a língua ou a culinária.",
+  "understand": "Se não existe um Deus nem uma natureza que defina o bem, a moral seria algo que inventamos. Isso a tornaria arbitrária, ou apenas humana? A melhor razão para concordar: é difícil dizer onde, no mundo físico, estaria o \"errado\". A melhor razão para discordar: se a moral fosse como a culinária, condenar a crueldade seria só uma questão de gosto. Concordar não quer dizer achar que tudo vale: uma língua também tem regras, e há criações humanas melhores que outras.",
+  "examples": {
+   "pro": "Cada povo tem a sua língua, a sua culinária e as suas regras.",
+   "con": "É difícil achar uma cultura que aprove torturar uma criança por diversão."
+  },
+  "terms": "<em>antirrealismo moral</em>, <em>construtivismo</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Nietzsche",
+      "id": "nietzsche",
+      "note": "o ser humano é o animal que avalia, e os valores são criados (<em>Zaratustra</em> I, \"Das mil e uma metas\")."
+     },
+     {
+      "name": "Sartre",
+      "id": "sartre",
+      "note": "ao escolher, criamos os valores (<em>O Existencialismo é um Humanismo</em>)."
+     },
+     {
+      "name": "J. L. Mackie",
+      "note": "a moral é inventada, não descoberta (<em>Ethics: Inventing Right and Wrong</em>, 1977)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Platão",
+      "id": "platao",
+      "note": "o Bem existe independente de nós (<em>República</em> VI)."
+     },
+     {
+      "name": "Ayn Rand",
+      "id": "rand",
+      "note": "os valores derivam da natureza objetiva do ser humano (\"A Ética Objetivista\", 1964)."
+     },
+     {
+      "name": "Kant",
+      "id": "kant",
+      "note": "a lei moral vem da razão, a mesma em todos (<em>Fundamentação</em>)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/moral-anti-realism/\">moral-anti-realism</a>, SEP <a href=\"https://plato.stanford.edu/entries/moral-relativism/\">moral-relativism</a>."
+ },
+ {
+  "id": "bonde",
+  "dim": "resultado",
+  "dir": 1,
+  "kind": "dilema",
+  "origin": "dilema (histórico: Foot, 1967; Thomson, 1976)",
+  "scene": "Um bonde desgovernado vai atropelar cinco pessoas. Você está ao lado de uma alavanca que desvia o bonde para outro trilho, onde há uma pessoa.",
+  "text": "Eu devo puxar a alavanca: uma morte é menos ruim do que cinco.",
+  "understand": "É o dilema do bonde. Philippa Foot criou o caso em 1967, com o condutor do bonde; a versão da alavanca é de Judith Jarvis Thomson (1976). A melhor razão para concordar: cinco vidas contam mais que uma. A melhor razão para discordar: desviar faz de você a causa de uma morte que não aconteceria sem você, e as pessoas não são números que se somam. Concordar com este caso não faz de você utilitarista; muita gente puxa a alavanca e se recusa a empurrar alguém de uma ponte para parar o bonde.",
+  "examples": null,
+  "terms": "<em>consequencialismo</em>, <em>deontologia</em>, <em>doutrina do duplo efeito</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Bentham",
+      "id": "bentham",
+      "note": "o certo é o que produz mais felicidade e menos dor (<em>Introdução aos Princípios da Moral e da Legislação</em> I)."
+     },
+     {
+      "name": "Peter Singer",
+      "id": "singer",
+      "note": "o certo é o que tem as melhores consequências para todos os afetados (<em>Ética Prática</em> 1)."
+     },
+     {
+      "name": "Philippa Foot",
+      "note": "no caso original, o condutor pode desviar, porque é escolher entre matar um ou matar cinco (\"The Problem of Abortion and the Doctrine of the Double Effect\", 1967)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Judith Jarvis Thomson",
+      "note": "revendo o caso, concluiu que quem só passa pela alavanca não deve desviar (\"Turning the Trolley\", 2008)."
+     },
+     {
+      "name": "John Taurek",
+      "note": "o número de pessoas não decide sozinho quem deve ser salvo (\"Should the Numbers Count?\", 1977)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/doing-allowing/\">doing-allowing</a>, SEP <a href=\"https://plato.stanford.edu/entries/double-effect/\">double-effect</a>, SEP <a href=\"https://plato.stanford.edu/entries/consequentialism/\">consequentialism</a>."
+ },
+ {
+  "id": "mentira",
+  "dim": "resultado",
+  "dir": -1,
+  "kind": "dilema",
+  "origin": "dilema (histórico: Kant e Constant, 1797)",
+  "scene": "Um assassino bate à sua porta e pergunta onde está o seu amigo, que se escondeu dentro da sua casa.",
+  "text": "Mentir continua sendo errado, mesmo nessa situação.",
+  "understand": "Kant discutiu exatamente esse caso em 1797, respondendo a Benjamin Constant, e manteve que mentir é sempre errado. É um dos exemplos mais discutidos da ética do dever. A melhor razão para concordar: se a regra pode ser quebrada sempre que o resultado parece melhor, ela deixa de ser uma regra. A melhor razão para discordar: ninguém tem direito à verdade que vai usar para matar. Concordar não quer dizer que você entregaria o amigo; Kant mesmo admitia ficar calado ou recusar a resposta. A questão é se a mentira em si se torna certa.",
+  "examples": null,
+  "terms": "<em>deontologia</em>, <em>imperativo categórico</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Kant",
+      "id": "kant",
+      "note": "\"Sobre um suposto direito de mentir por amor à humanidade\" (1797)."
+     },
+     {
+      "name": "Agostinho",
+      "id": "agostinho",
+      "note": "não se deve mentir nem para salvar uma vida (<em>Sobre a Mentira</em>)."
+     },
+     {
+      "name": "Tomás de Aquino",
+      "id": "aquino",
+      "note": "a mentira é má em si (<em>Suma Teológica</em> II-II, q.110, a.3)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Mill",
+      "id": "mill",
+      "note": "esconder uma informação de um malfeitor é uma exceção aceita à regra de não mentir (<em>Utilitarismo</em> 2)."
+     },
+     {
+      "name": "Bentham",
+      "id": "bentham",
+      "note": "nenhum ato é errado em si; o que conta são os efeitos (<em>Introdução aos Princípios da Moral e da Legislação</em> I–II)."
+     },
+     {
+      "name": "Benjamin Constant",
+      "note": "ninguém tem direito a uma verdade que vai prejudicar outros (<em>Des réactions politiques</em>, 1797)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/kant-moral/\">kant-moral</a>, SEP <a href=\"https://plato.stanford.edu/entries/lying-definition/\">lying-definition</a>."
+ },
+ {
+  "id": "vida-prazerosa",
+  "dim": "prazer",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "Uma vida boa é, acima de tudo, uma vida com muito prazer e pouco sofrimento.",
+  "understand": "É o hedonismo. A melhor razão para concordar: caráter, amizade e sucesso parecem importar justamente porque nos fazem bem. A melhor razão para discordar: dá para imaginar uma vida cheia de prazer e vazia de sentido, e uma vida difícil que valeu a pena. Concordar não é defender festa sem fim: o hedonismo de Epicuro é feito de amigos, conversa e coisas simples.",
+  "examples": {
+   "pro": "Uma vida cheia de alegrias e quase sem dor parece uma vida boa.",
+   "con": "Muita gente admira uma vida difícil dedicada a uma causa, mesmo com pouco prazer."
+  },
+  "terms": "<em>hedonismo</em>, <em>eudaimonia</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Epicuro",
+      "id": "epicuro",
+      "note": "o prazer é o começo e o fim da vida feliz (<em>Carta a Meneceu</em> 128)."
+     },
+     {
+      "name": "Bentham",
+      "id": "bentham",
+      "note": "a natureza nos pôs sob dois senhores, a dor e o prazer (<em>Introdução aos Princípios da Moral e da Legislação</em> I.1)."
+     },
+     {
+      "name": "Montaigne",
+      "id": "montaigne",
+      "note": "todas as opiniões do mundo concordam que o prazer é o nosso objetivo (<em>Ensaios</em> I.20)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Aristóteles",
+      "id": "aristoteles",
+      "note": "a vida de prazer é \"vida de gado\"; a felicidade é atividade virtuosa (<em>Ética a Nicômaco</em> I.5)."
+     },
+     {
+      "name": "Sêneca",
+      "id": "seneca",
+      "note": "a virtude é o único bem, e o prazer vem de acréscimo (<em>Sobre a Vida Feliz</em> 9)."
+     },
+     {
+      "name": "Kant",
+      "id": "kant",
+      "note": "mais que ser feliz, importa ser digno de ser feliz (<em>Fundamentação</em> 4:393)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/hedonism/\">hedonism</a>, SEP <a href=\"https://plato.stanford.edu/entries/well-being/\">well-being</a>."
+ },
+ {
+  "id": "maquina",
+  "dim": "prazer",
+  "dir": -1,
+  "kind": "dilema",
+  "origin": "dilema (histórico: Nozick, 1974)",
+  "scene": "Cientistas criaram uma máquina que dá uma vida perfeita: sucesso, amor e prazer sem fim. Lá dentro, você não saberia que é tudo simulado.",
+  "text": "Eu recusaria a máquina: prefiro uma vida real, mesmo com menos prazer.",
+  "understand": "É a máquina de experiências de Robert Nozick (1974). Se só o prazer importa, entrar seria óbvio; Nozick achava que quase todos recusariam, porque queremos <em>fazer</em> coisas e <em>ser</em> alguém, não só ter a sensação. A melhor razão para concordar: o que conta é a vida acontecer de verdade. A melhor razão para discordar: quando a pergunta é invertida (você já está na máquina e pode sair), muita gente prefere ficar, o que sugere que a recusa pode ser apego ao conhecido. Concordar não diz que você despreza o prazer, só que ele não é tudo.",
+  "examples": null,
+  "terms": "<em>máquina de experiências</em>, <em>hedonismo</em>, <em>viés do status quo</em>.",
+  "sides": [
+   {
+    "label": "Concordariam (recusariam)",
+    "agree": true,
+    "people": [
+     {
+      "name": "Robert Nozick",
+      "note": "queremos fazer as coisas, não só ter a experiência de fazê-las (<em>Anarquia, Estado e Utopia</em>, 1974, p. 42–45)."
+     },
+     {
+      "name": "Aristóteles",
+      "id": "aristoteles",
+      "note": "a felicidade é agir bem no mundo (<em>Ética a Nicômaco</em> I.7)."
+     },
+     {
+      "name": "Nietzsche",
+      "id": "nietzsche",
+      "note": "uma vida confortável e sem esforço é a do \"último homem\" (<em>Zaratustra</em>, prólogo 5)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam (entrariam)",
+    "agree": false,
+    "people": [
+     {
+      "name": "Bentham",
+      "id": "bentham",
+      "note": "se prazer e dor são os únicos padrões de valor, a origem do prazer não importa (<em>Introdução aos Princípios da Moral e da Legislação</em> I.1; reconstruído)."
+     },
+     {
+      "name": "Roger Crisp",
+      "note": "a intuição contra a máquina não derruba o hedonismo (\"Hedonism Reconsidered\", 2006)."
+     },
+     {
+      "name": "Felipe De Brigard",
+      "note": "quem já está na máquina tende a ficar (\"If you like it, does it matter if it's real?\", 2010)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/hedonism/\">hedonism</a>; IEP <a href=\"https://iep.utm.edu/experience-machine/\">experience-machine</a>."
+ },
+ {
+  "id": "dano",
+  "dim": "individuo",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "O Estado só deveria limitar a liberdade de alguém para impedir que essa pessoa prejudique os outros.",
+  "understand": "É o princípio do dano, de John Stuart Mill (<em>Sobre a Liberdade</em>, 1859). Ele exclui leis que protegem a pessoa dela mesma ou que impõem a moral da maioria. A melhor razão para concordar: cada um sabe melhor o que é bom para a própria vida, e o poder de decidir por outros costuma ser abusado. A melhor razão para discordar: ninguém vive isolado, e uma comunidade também forma, educa e protege. Concordar não quer dizer aprovar o que as pessoas fazem com a própria vida, só não querer o Estado decidindo por elas.",
+  "examples": {
+   "pro": "Uma lei proíbe um adulto de fazer algo arriscado que só pode prejudicar a ele mesmo.",
+   "con": "A lei obriga a usar cinto de segurança (Código de Trânsito Brasileiro, art. 65), e isso salva vidas."
+  },
+  "terms": "<em>princípio do dano</em>, <em>paternalismo</em>, <em>liberalismo</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Mill",
+      "id": "mill",
+      "note": "sobre si mesmo, o indivíduo é soberano (<em>Sobre a Liberdade</em> 1)."
+     },
+     {
+      "name": "Locke",
+      "id": "locke",
+      "note": "o governo nasce do consentimento de pessoas livres e iguais (<em>Segundo Tratado</em> §§4, 95)."
+     },
+     {
+      "name": "Ayn Rand",
+      "id": "rand",
+      "note": "a menor minoria da Terra é o indivíduo (<em>Capitalismo: o Ideal Desconhecido</em>, 1966)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Rousseau",
+      "id": "rousseau",
+      "note": "quem recusar a vontade geral será forçado a ser livre (<em>Contrato Social</em> I.7)."
+     },
+     {
+      "name": "Confúcio",
+      "id": "confucio",
+      "note": "o bom governo forma as pessoas pelo exemplo e pelos ritos (<em>Analectos</em> 2.3)."
+     },
+     {
+      "name": "Platão",
+      "id": "platao",
+      "note": "a cidade deve buscar a felicidade do todo (<em>República</em> IV 420b)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/liberalism/\">liberalism</a>, SEP <a href=\"https://plato.stanford.edu/entries/mill-moral-political/\">mill-moral-political</a>."
+ },
+ {
+  "id": "comunidade",
+  "dim": "individuo",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "Somos quem somos por causa da comunidade em que crescemos, e não apesar dela.",
+  "understand": "Para uns, o indivíduo vem antes da sociedade; para outros, a ideia de um eu isolado é uma ilusão. A melhor razão para concordar: ninguém inventa sozinho a linguagem nem os valores com que pensa. A melhor razão para discordar: crescer também é aprender a discordar do próprio grupo, e muitas das pessoas que admiramos foram contra ele. Concordar não quer dizer defender que o grupo mande em você; dá para reconhecer a dívida e ainda querer liberdade.",
+  "examples": {
+   "pro": "A língua em que você pensa, os valores que tem e até o seu nome vieram de outras pessoas.",
+   "con": "Muita gente se tornou quem é justamente rompendo com o lugar onde cresceu."
+  },
+  "terms": "<em>comunitarismo</em>, <em>individualismo</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Aristóteles",
+      "id": "aristoteles",
+      "note": "a cidade vem antes do indivíduo, como o todo vem antes da parte (<em>Política</em> I.2)."
+     },
+     {
+      "name": "Hegel",
+      "id": "hegel",
+      "note": "o indivíduo se realiza como membro do Estado (<em>Filosofia do Direito</em> §258)."
+     },
+     {
+      "name": "Confúcio",
+      "id": "confucio",
+      "note": "cada um se define pelo seu papel, e a piedade filial é a raiz (<em>Analectos</em> 1.2, 12.11)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Kierkegaard",
+      "id": "kierkegaard",
+      "note": "a multidão é a inverdade (<em>O Ponto de Vista da Minha Obra</em>)."
+     },
+     {
+      "name": "Nietzsche",
+      "id": "nietzsche",
+      "note": "critica a moral de rebanho e valoriza o indivíduo excepcional (<em>Além do Bem e do Mal</em> 199, 212)."
+     },
+     {
+      "name": "Ayn Rand",
+      "id": "rand",
+      "note": "a menor minoria da Terra é o indivíduo (<em>Capitalismo: o Ideal Desconhecido</em>, 1966)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/communitarianism/\">communitarianism</a>."
+ },
+ {
+  "id": "inventar",
+  "dim": "sentido",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "A vida não tem sentido em si mesma: cabe a cada um criar o seu.",
+  "understand": "Para existencialistas, isso é libertador. A melhor razão para concordar: se não há um propósito dado por Deus ou pela natureza, o sentido só pode vir de nós. A melhor razão para discordar: um sentido inventado talvez não tenha força para nos orientar quando as coisas ficam difíceis, e parece que descobrimos o que importa mais do que inventamos. Concordar não é achar que a vida não vale nada; é achar que o valor não vem pronto.",
+  "examples": {
+   "pro": "Ninguém entregou a você um manual de instruções ao nascer.",
+   "con": "Quase todo mundo sente que algumas vidas são desperdiçadas, como se houvesse algo a acertar."
+  },
+  "terms": "<em>existencialismo</em>, <em>subjetivismo sobre o sentido da vida</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Sartre",
+      "id": "sartre",
+      "note": "o ser humano não é nada além do que faz de si mesmo (<em>O Existencialismo é um Humanismo</em>)."
+     },
+     {
+      "name": "Camus",
+      "id": "camus",
+      "note": "o mundo não responde, e é preciso viver mesmo assim (<em>O Mito de Sísifo</em>)."
+     },
+     {
+      "name": "Nietzsche",
+      "id": "nietzsche",
+      "note": "queremos ser os que dão leis a si mesmos (<em>A Gaia Ciência</em> §335)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Agostinho",
+      "id": "agostinho",
+      "note": "fomos feitos para Deus (<em>Confissões</em> I.1)."
+     },
+     {
+      "name": "Aristóteles",
+      "id": "aristoteles",
+      "note": "o ser humano tem uma função própria (<em>Ética a Nicômaco</em> I.7)."
+     },
+     {
+      "name": "Marco Aurélio",
+      "id": "marco-aurelio",
+      "note": "levanta-se para fazer o trabalho de um ser humano (<em>Meditações</em> 5.1)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/life-meaning/\">life-meaning</a>, SEP <a href=\"https://plato.stanford.edu/entries/existentialism/\">existentialism</a>."
+ },
+ {
+  "id": "proposito",
+  "dim": "sentido",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "Cada ser humano nasce com uma natureza e um propósito que precisa descobrir.",
+  "understand": "O ser humano também teria uma função própria, ou é o único ser que precisa decidir para que existe? A melhor razão para concordar: certas coisas, como amizade, conhecimento e saúde, parecem boas para qualquer pessoa, e isso sugere uma natureza comum. A melhor razão para discordar: dizer que alguém nasceu \"para\" algo já foi usado para prender pessoas a papéis que não escolheram. Concordar não quer dizer acreditar num destino escrito, só que há algo a descobrir.",
+  "examples": {
+   "pro": "Uma faca existe para cortar; talvez o ser humano também exista para algo.",
+   "con": "A faca foi feita por alguém com um objetivo, e não é claro que alguém nos fez assim."
+  },
+  "terms": "<em>teleologia</em>, <em>essencialismo</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Aristóteles",
+      "id": "aristoteles",
+      "note": "o bem humano é a atividade da razão, a nossa função (<em>Ética a Nicômaco</em> I.7)."
+     },
+     {
+      "name": "Tomás de Aquino",
+      "id": "aquino",
+      "note": "o fim último do ser humano é Deus (<em>Suma Teológica</em> I-II, q.1–3)."
+     },
+     {
+      "name": "Confúcio",
+      "id": "confucio",
+      "note": "aos cinquenta, conheceu o mandato do Céu (<em>Analectos</em> 2.4)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Sartre",
+      "id": "sartre",
+      "note": "a existência precede a essência (<em>O Existencialismo é um Humanismo</em>)."
+     },
+     {
+      "name": "Beauvoir",
+      "id": "beauvoir",
+      "note": "a existência não tem sentido dado; cabe a nós criá-lo (<em>Por uma Moral da Ambiguidade</em> I)."
+     },
+     {
+      "name": "Nietzsche",
+      "id": "nietzsche",
+      "note": "os valores são criados (<em>Zaratustra</em> I, \"Das mil e uma metas\")."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/life-meaning/\">life-meaning</a>, SEP <a href=\"https://plato.stanford.edu/entries/aristotle-ethics/\">aristotle-ethics</a>."
+ },
+ {
+  "id": "transformar",
+  "dim": "mudanca",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "Não basta entender o mundo: é preciso transformar as instituições que produzem injustiça.",
+  "understand": "O item antigo dizia que \"a filosofia deve servir\" para transformar o mundo, o que fala do papel da filosofia. A nova versão fala das instituições, que é o tema do raio. A melhor razão para concordar: muitas injustiças só acabaram porque alguém insistiu em mudar leis e costumes. A melhor razão para discordar: instituições guardam um equilíbrio difícil de reconstruir, e mudanças grandes costumam ter efeitos que ninguém previu. Concordar não quer dizer apoiar revolução; reforma também é transformação.",
+  "examples": {
+   "pro": "Filósofos passaram séculos discutindo a justiça enquanto as leis e os governos continuavam mais ou menos como estavam.",
+   "con": "Revoluções que prometiam acabar com a injustiça às vezes produziram injustiças piores."
+  },
+  "terms": "<em>teoria crítica</em>, <em>reformismo</em>, <em>quietismo</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Marx",
+      "id": "marx",
+      "note": "os filósofos só interpretaram o mundo; o que importa é transformá-lo (<em>Teses sobre Feuerbach</em> XI)."
+     },
+     {
+      "name": "Beauvoir",
+      "id": "beauvoir",
+      "note": "a condição das mulheres exige mudar as instituições (<em>O Segundo Sexo</em>, conclusão)."
+     },
+     {
+      "name": "Bentham",
+      "id": "bentham",
+      "note": "propôs reformar o Parlamento, o direito e as prisões (<em>Plan of Parliamentary Reform</em>, 1817)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Hegel",
+      "id": "hegel",
+      "note": "a filosofia chega sempre tarde demais para dizer como o mundo deve ser (<em>Filosofia do Direito</em>, prefácio)."
+     },
+     {
+      "name": "Montaigne",
+      "id": "montaigne",
+      "note": "o mal de mudar as leis costuma ser maior que o ganho (<em>Ensaios</em> I.23)."
+     },
+     {
+      "name": "Burke",
+      "id": "burke",
+      "note": "reforma gradual, e preservar a herança (<em>Reflexões</em>, 1790)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/conservatism/\">conservatism</a>, SEP <a href=\"https://plato.stanford.edu/entries/critical-theory/\">critical-theory</a>."
+ },
+ {
+  "id": "tradicao",
+  "dim": "mudanca",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "Instituições que duraram séculos guardam uma sabedoria que não devemos descartar com facilidade.",
+  "understand": "Os conservadores confiam na experiência acumulada; os críticos veem nela injustiças acumuladas. A melhor razão para concordar: o que sobreviveu por gerações resolveu problemas que talvez nem lembremos mais. A melhor razão para discordar: durar muito não prova que algo seja bom, e a escravidão também durou séculos. Concordar não quer dizer ser contra toda mudança, só exigir boas razões para ela.",
+  "examples": {
+   "pro": "\"Antes de derrubar uma cerca, descubra por que ela foi colocada ali\", dizia Chesterton.",
+   "con": "A escravidão também durou séculos."
+  },
+  "terms": "<em>conservadorismo</em>, <em>cerca de Chesterton</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Burke",
+      "id": "burke",
+      "note": "a sociedade é uma parceria entre mortos, vivos e quem vai nascer (<em>Reflexões</em>, 1790)."
+     },
+     {
+      "name": "Confúcio",
+      "id": "confucio",
+      "note": "transmito, não invento (<em>Analectos</em> 7.1)."
+     },
+     {
+      "name": "Hume",
+      "id": "hume",
+      "note": "um governo estabelecido tem uma vantagem infinita só por estar estabelecido (\"Ideia de uma República Perfeita\", 1777)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Marx",
+      "id": "marx",
+      "note": "a tradição das gerações mortas pesa como um pesadelo sobre o cérebro dos vivos (<em>O 18 de Brumário</em> I)."
+     },
+     {
+      "name": "Foucault",
+      "id": "foucault",
+      "note": "o que parece natural tem uma história e pode mudar (\"Verdade e Poder\", 1977)."
+     },
+     {
+      "name": "Bentham",
+      "id": "bentham",
+      "note": "propôs reformas radicais do direito herdado (<em>Plan of Parliamentary Reform</em>, 1817)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/conservatism/\">conservatism</a>, SEP <a href=\"https://plato.stanford.edu/entries/burke/\">burke</a>."
+ },
+ {
+  "id": "genes",
+  "dim": "causa",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "Cada decisão que eu tomo é resultado de causas anteriores que eu não escolhi.",
+  "understand": "Esta é a pergunta do determinismo, separada da pergunta sobre a liberdade (raio 2). O item antigo falava em \"genes, criação e circunstâncias\"; a nova versão diz \"causas anteriores\", que é a tese em debate. A melhor razão para concordar: tudo o mais na natureza tem causas, e não há por que a mente ser exceção. A melhor razão para discordar: escolher parece justamente começar algo novo, que nada antes fixou. Concordar <strong>não</strong> quer dizer achar que você não é livre: quem concorda aqui e também com a pergunta 3 (ou discorda da 4) está perto do compatibilismo, a posição de Hobbes, Hume e Mill.",
+  "examples": {
+   "pro": "Você não escolheu seus pais, seu cérebro, a época em que nasceu nem as coisas que viveu na infância.",
+   "con": "Na leitura mais comum da física quântica, alguns eventos não são fixados por nada que veio antes."
+  },
+  "terms": "<em>determinismo</em>, <em>compatibilismo</em>, <em>indeterminismo</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Espinosa",
+      "id": "espinosa",
+      "note": "nada na natureza é contingente (<em>Ética</em> I, prop. 29)."
+     },
+     {
+      "name": "Hume",
+      "id": "hume",
+      "note": "as ações seguem dos motivos como os efeitos das causas (<em>Investigação</em> VIII)."
+     },
+     {
+      "name": "Schopenhauer",
+      "id": "schopenhauer",
+      "note": "toda ação segue necessariamente do caráter e dos motivos (<em>Sobre a Liberdade da Vontade</em> 3)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "William James",
+      "id": "james",
+      "note": "o universo tem possibilidades reais em aberto (\"O Dilema do Determinismo\", 1884)."
+     },
+     {
+      "name": "Kierkegaard",
+      "id": "kierkegaard",
+      "note": "tudo o que vem a existir vem por liberdade, não por necessidade (<em>Migalhas Filosóficas</em>, Interlúdio)."
+     },
+     {
+      "name": "Epicuro",
+      "id": "epicuro",
+      "note": "o desvio dos átomos rompe a cadeia da necessidade (<em>Carta a Meneceu</em> 133–134; Lucrécio II.251–293)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/freewill/\">freewill</a>, SEP <a href=\"https://plato.stanford.edu/entries/compatibilism/\">compatibilism</a>."
+ },
+ {
+  "id": "veu",
+  "dim": "pior",
+  "dir": 1,
+  "kind": "dilema",
+  "origin": "dilema (histórico: Rawls, 1971)",
+  "scene": "Imagine que você vai nascer de novo, mas não sabe em que país, família, classe ou corpo. Antes disso, pode escolher as regras da sociedade.",
+  "text": "Eu escolheria uma sociedade que protegesse primeiro quem está na pior situação.",
+  "understand": "É o \"véu da ignorância\" de John Rawls (<em>Uma Teoria da Justiça</em>, 1971): sem saber quem você será, escolheria regras justas para qualquer posição. A melhor razão para concordar: ninguém escolhe onde nasce, então ninguém merece começar em desvantagem. A melhor razão para discordar: o que importa é se cada um adquiriu o que tem de forma justa, e não o desenho final da distribuição; além disso, quem escolhe sob o véu pode preferir arriscar. Concordar não quer dizer ser contra o mercado; Rawls aceita desigualdades que melhorem a vida dos mais pobres.",
+  "examples": null,
+  "terms": "<em>posição original</em>, <em>princípio da diferença</em>, <em>prioritarismo</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Rawls",
+      "id": "rawls",
+      "note": "as desigualdades só são justas se beneficiam os menos favorecidos (<em>Uma Teoria da Justiça</em> §13)."
+     },
+     {
+      "name": "Kant",
+      "id": "kant",
+      "note": "o Estado pode cobrar impostos para sustentar quem não consegue se manter (<em>Metafísica dos Costumes</em> 6:326)."
+     },
+     {
+      "name": "Confúcio",
+      "id": "confucio",
+      "note": "o problema não é a escassez, mas a distribuição desigual (<em>Analectos</em> 16.1)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Ayn Rand",
+      "id": "rand",
+      "note": "ninguém tem direito ao fruto do trabalho de outro (\"Man's Rights\", 1963)."
+     },
+     {
+      "name": "Hume",
+      "id": "hume",
+      "note": "a igualdade perfeita de posses é impraticável e destrutiva (<em>Investigação sobre os Princípios da Moral</em> III.2)."
+     },
+     {
+      "name": "Burke",
+      "id": "burke",
+      "note": "o governo não deve socorrer os pobres intervindo no mercado (<em>Pensamentos e Detalhes sobre a Escassez</em>, 1795)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/original-position/\">original-position</a>, SEP <a href=\"https://plato.stanford.edu/entries/justice-distributive/\">justice-distributive</a>."
+ },
+ {
+  "id": "teletransporte",
+  "dim": "copia",
+  "dir": 1,
+  "kind": "dilema",
+  "origin": "dilema (histórico: Parfit, 1984)",
+  "scene": "Um teletransportador escaneia seu corpo na Terra, destrói o original e monta em Marte uma cópia exata, com as mesmas memórias e a mesma personalidade.",
+  "text": "Quem sai em Marte sou eu, e não uma cópia que tomou o meu lugar.",
+  "understand": "O caso é de Derek Parfit (<em>Reasons and Persons</em>, 1984, cap. 10). A pergunta é o que precisa continuar para você continuar sendo você: o mesmo corpo, ou as mesmas memórias, o mesmo caráter e a mesma continuidade mental. A melhor razão para concordar: tudo o que importa em você chega a Marte, e nada distingue a pessoa de lá de você numa manhã comum. A melhor razão para discordar: se a máquina não destruísse o original, haveria duas pessoas, e você não estaria nas duas; então a cópia é outra pessoa. A resposta não diz se você usaria a máquina: dá para achar que a cópia seria você e ainda ter medo de entrar.",
+  "examples": null,
+  "terms": "<em>identidade pessoal</em>, <em>continuidade psicológica</em>, <em>animalismo</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Locke",
+      "id": "locke",
+      "note": "a pessoa vai até onde vai a consciência, e não o corpo (o príncipe e o sapateiro, <em>Ensaio</em> II.27.15; reconstruído)."
+     },
+     {
+      "name": "Derek Parfit",
+      "note": "o que importa é a continuidade psicológica, não a identidade (<em>Reasons and Persons</em>, 1984, cap. 10–12)."
+     },
+     {
+      "name": "Sydney Shoemaker",
+      "note": "defende o critério psicológico em <em>Personal Identity</em> (com Richard Swinburne, 1984)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Bernard Williams",
+      "note": "imaginar-se no lugar de quem vai ser \"copiado\" mostra que o corpo importa (\"The Self and the Future\", 1970)."
+     },
+     {
+      "name": "Eric Olson",
+      "note": "somos organismos humanos, e um organismo novo não é o mesmo animal (<em>The Human Animal</em>, 1997)."
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Os dossiês só têm posição reconstruída para Locke; Hume e o Buda são lidos às vezes como precursores de Parfit, mas a leitura é disputada."
+  ],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/identity-personal/\">identity-personal</a>."
+ },
+ {
+  "id": "eletrons",
+  "dim": "eletrons",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "afirmação",
+  "scene": "",
+  "text": "Os elétrons existem de verdade, e não são só um modelo útil para prever o que vemos.",
+  "understand": "É o debate do realismo científico. A melhor razão para concordar: se as melhores teorias acertam tanto, seria um milagre que falassem de coisas inexistentes. A melhor razão para discordar: a história da ciência está cheia de entidades que pareciam reais e foram abandonadas, como o éter, e uma teoria pode funcionar sem descrever o mundo como ele é. Discordar não é negar a ciência: quem discorda confia nas previsões e duvida só que a teoria descreva o que não se vê.",
+  "examples": {
+   "pro": "Ninguém jamais viu um elétron, mas a teoria que fala deles faz funcionar o celular em que você talvez esteja lendo isto.",
+   "con": "A ciência já teve teorias que funcionavam bem e falavam de coisas que não existiam, como o éter, que a física abandonou no começo do século XX."
+  },
+  "terms": "<em>realismo científico</em>, <em>instrumentalismo</em>, <em>empirismo construtivo</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Epicuro",
+      "id": "epicuro",
+      "note": "os átomos são invisíveis, mas reais, inferidos a partir do que se vê (<em>Carta a Heródoto</em> 38–39)."
+     },
+     {
+      "name": "Descartes",
+      "id": "descartes",
+      "note": "explica tudo por partículas pequenas demais para serem vistas (<em>Princípios</em> IV.201)."
+     },
+     {
+      "name": "Hilary Putnam",
+      "note": "o realismo é a única filosofia que não torna o sucesso da ciência um milagre (<em>Mathematics, Matter and Method</em>, 1975)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "William James",
+      "id": "james",
+      "note": "as teorias são instrumentos, não cópias da realidade (<em>Pragmatismo</em> II)."
+     },
+     {
+      "name": "Pierre Duhem",
+      "note": "a teoria física resume e classifica leis, não explica a realidade (<em>A Teoria Física</em>, 1906)."
+     },
+     {
+      "name": "Bas van Fraassen",
+      "note": "basta que a teoria seja adequada ao que se observa (<em>The Scientific Image</em>, 1980)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/scientific-realism/\">scientific-realism</a>."
+ },
+ {
+  "id": "beleza",
+  "dim": "gosto",
+  "dir": 1,
+  "kind": "dilema",
+  "origin": "dilema (cenário do site)",
+  "scene": "Duas amigas saem do cinema. Uma acha o filme uma obra-prima; a outra, uma bobagem bonita. Elas discutem até a pizza esfriar.",
+  "text": "Numa discussão sobre se uma obra é bela, uma pessoa pode ter razões melhores do que a outra.",
+  "understand": "O cenário é do site. A pergunta não é se todos devem concordar, mas se há algo a acertar. A melhor razão para concordar: a gente aprende a ver melhor uma obra, e algumas críticas nos fazem perceber o que não tínhamos notado. A melhor razão para discordar: a beleza parece estar em quem olha, e \"melhor\" aqui pode ser só o gosto de quem tem mais prestígio. Concordar não quer dizer que exista uma única resposta certa para cada obra, nem que você tenha de gostar do que os críticos gostam.",
+  "examples": null,
+  "terms": "<em>juízo estético</em>, <em>objetivismo</em> e <em>subjetivismo estético</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Hume",
+      "id": "hume",
+      "note": "há um padrão do gosto, fixado pelo veredito de críticos qualificados (\"Do Padrão do Gosto\", 1757)."
+     },
+     {
+      "name": "Kant",
+      "id": "kant",
+      "note": "o juízo de gosto pede a concordância de todos, embora não se prove por conceitos (<em>Crítica do Juízo</em> §§7–8)."
+     },
+     {
+      "name": "Platão",
+      "id": "platao",
+      "note": "o Belo em si é o mesmo para todos (<em>Banquete</em> 210e–211b)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Espinosa",
+      "id": "espinosa",
+      "note": "beleza e feiura são modos de imaginar, relativos a quem vê (<em>Ética</em> I, apêndice)."
+     },
+     {
+      "name": "Bentham",
+      "id": "bentham",
+      "note": "o jogo de alfinetes vale tanto quanto a poesia, se der o mesmo prazer (<em>The Rationale of Reward</em>, 1825)."
+     },
+     {
+      "name": "Nietzsche",
+      "id": "nietzsche",
+      "note": "nada é belo em si; o homem projeta a própria imagem nas coisas (<em>Crepúsculo dos Ídolos</em>, \"Incursões\" 19–20)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/aesthetic-judgment/\">aesthetic-judgment</a>."
+ },
+ {
+  "id": "animais",
+  "dim": "dor",
+  "dir": 1,
+  "kind": "dilema",
+  "origin": "dilema (cenário do site)",
+  "scene": "Suponha que um polvo sente dor, mas não fala, não faz planos para o futuro e não entende promessas.",
+  "text": "Só o fato de poder sofrer já basta para que o sofrimento dele importe moralmente por si mesmo.",
+  "understand": "O cenário é do site; em 2021, um relatório para o governo britânico (coordenado por Jonathan Birch) concluiu que há boas evidências de que polvos sentem dor. A pergunta é o que faz um ser merecer consideração: sentir, pensar, ter planos, fazer parte das nossas relações? A melhor razão para concordar: a dor é ruim para quem a sente, seja quem for. A melhor razão para discordar: a moral nasce entre seres que podem ter razões e assumir compromissos, e os deveres para com animais seriam, no fundo, deveres de não sermos cruéis. Discordar não é aprovar a crueldade: Kant e Tomás de Aquino condenam maltratar animais, só que por outras razões. Concordar também não quer dizer que um polvo valha o mesmo que uma pessoa.",
+  "examples": null,
+  "terms": "<em>senciência</em>, <em>estatuto moral</em>, <em>deveres indiretos</em>.",
+  "sides": [
+   {
+    "label": "Concordariam",
+    "agree": true,
+    "people": [
+     {
+      "name": "Bentham",
+      "id": "bentham",
+      "note": "a questão não é se podem raciocinar, mas se podem sofrer (<em>Introdução aos Princípios da Moral e da Legislação</em> 17)."
+     },
+     {
+      "name": "Peter Singer",
+      "id": "singer",
+      "note": "se um ser sofre, não há justificativa para ignorar esse sofrimento (<em>Libertação Animal</em> 1)."
+     },
+     {
+      "name": "Schopenhauer",
+      "id": "schopenhauer",
+      "note": "a compaixão se estende aos animais (<em>Sobre o Fundamento da Moral</em> §19)."
+     }
+    ]
+   },
+   {
+    "label": "Discordariam",
+    "agree": false,
+    "people": [
+     {
+      "name": "Kant",
+      "id": "kant",
+      "note": "só há deveres para com seres racionais; a crueldade com animais é errada por embrutecer quem a pratica (<em>Metafísica dos Costumes</em> 6:442–443)."
+     },
+     {
+      "name": "Tomás de Aquino",
+      "id": "aquino",
+      "note": "não há deveres diretos para com os animais (<em>Suma contra os Gentios</em> III.112)."
+     },
+     {
+      "name": "Espinosa",
+      "id": "espinosa",
+      "note": "os animais sentem, mas podemos usá-los como quisermos (<em>Ética</em> IV, prop. 37, escólio 1)."
+     }
+    ]
+   }
+  ],
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/moral-animal/\">moral-animal</a>."
+ }
+]

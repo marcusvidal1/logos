@@ -1,0 +1,627 @@
+---
+import Base from "../layouts/Base.astro";
+import Logo from "../components/Logo.astro";
+import ThemeToggle from "../components/ThemeToggle.astro";
+import { AXES } from "../data/axes";
+import { QUESTIONS } from "../data/questions";
+import "../styles/result.css";
+
+// Raios da rosa de progresso: um por afirmação
+const R = 34;
+const spokes = AXES.map((_, i) => {
+  const a = (i / AXES.length) * Math.PI * 2 - Math.PI / 2;
+  return [Math.cos(a) * R, Math.sin(a) * R].map((n) => +n.toFixed(2));
+});
+
+const options = [
+  { value: 5, key: "a", label: "Concordo totalmente" },
+  { value: 4, key: "b", label: "Concordo" },
+  { value: 3, key: "c", label: "Depende" },
+  { value: 2, key: "d", label: "Discordo" },
+  { value: 1, key: "e", label: "Discordo totalmente" },
+];
+---
+
+<Base title="Teste · logos" description="Responda às perguntas e descubra com quais filósofos você pensa parecido.">
+  <header class="q-header">
+    <div class="wrap q-header-inner">
+      <Logo />
+      <ThemeToggle />
+    </div>
+  </header>
+
+  <main class="wrap q-main">
+    <div class="q-top">
+      <p class="q-where">
+        <span id="q-branch"></span> · <span id="q-axis"></span><span class="q-dilema" id="q-kind" hidden> · Dilema</span>
+      </p>
+      <div class="q-progress" role="img" id="q-progress-label">
+        <svg viewBox="-42 -42 84 84" aria-hidden="true">
+          <circle class="q-ring" r={R} />
+          {spokes.map(([x, y]) => <line class="q-spoke-bg" x1="0" y1="0" x2={x} y2={y} />)}
+          {spokes.map(() => <line class="q-spoke" x1="0" y1="0" x2="0" y2="0" />)}
+          <circle class="q-hub" r="3.5" />
+        </svg>
+        <span><b id="q-index">1</b> / {QUESTIONS.length}</span>
+      </div>
+    </div>
+
+    <article class="q-body" aria-live="polite">
+      <p class="q-scene" id="q-scene" hidden></p>
+      <h1 class="q-text" id="q-text"><span id="q-text-inner"></span><a class="q-ref" href="#q-understand" aria-label="Entenda a pergunta">¹</a></h1>
+
+      <div class="q-options" role="radiogroup" aria-labelledby="q-text">
+        {options.map((o) => (
+          <button type="button" class="q-opt" data-value={o.value} role="radio">
+            <b aria-hidden="true">{o.key}</b>
+            {o.label}
+          </button>
+        ))}
+      </div>
+      <button type="button" class="q-skip" data-value="0">Não sei / prefiro pular</button>
+
+      <details class="q-understand" id="q-understand">
+        <summary><span aria-hidden="true">¹</span> Entenda: quem concordaria e quem discordaria</summary>
+        <div class="q-understand-body">
+          <div class="q-sides">
+            <div>
+              <h2 id="q-agree-label"></h2>
+              <ul id="q-agree"></ul>
+            </div>
+            <div>
+              <h2 id="q-disagree-label"></h2>
+              <ul id="q-disagree"></ul>
+            </div>
+          </div>
+          <details class="q-deep" id="q-deep">
+            <summary>Aprofunde: o que está em jogo, exemplos e leituras</summary>
+            <div class="q-deep-body">
+              <p class="q-context" id="q-context"></p>
+              <div class="q-examples" id="q-examples">
+                <p><span>Um exemplo a favor</span><span id="q-pro"></span></p>
+                <p><span>Um exemplo contra</span><span id="q-con"></span></p>
+              </div>
+              <p class="q-meta"><span>Termos</span><span id="q-terms"></span></p>
+              <ul class="q-notes" id="q-notes"></ul>
+              <p class="q-meta"><span>Verbetes</span><span id="q-refs"></span></p>
+            </div>
+          </details>
+        </div>
+      </details>
+    </article>
+
+    <nav class="q-nav" aria-label="Navegação do teste">
+      <button type="button" class="q-link" id="prev">← Voltar</button>
+      <label class="q-auto">
+        <input type="checkbox" id="auto" checked />
+        <span>Seguir sozinho</span>
+      </label>
+      <button type="button" class="btn btn-primary btn-small" id="next">Próxima →</button>
+    </nav>
+    <p class="q-keys">Atalhos: a–e para responder, ← e → para navegar. <button type="button" class="q-link" id="restart">Recomeçar do zero</button></p>
+  </main>
+</Base>
+
+<script>
+  import { QUESTIONS } from "../data/questions";
+  import { AXES, AXIS_BY_ID, DIM_BY_ID, isAxis } from "../data/axes";
+  import { encodeAnswers } from "../lib/score";
+  import { exampleItem } from "../lib/render";
+
+  // A versão no nome evita retomar respostas dadas às perguntas antigas
+  const KEY = "logos-respostas-v2";
+  // -1 = ainda não respondida; 0 = pulou; 1..5 = resposta
+  let answers: number[] = new Array(QUESTIONS.length).fill(-1);
+  let current = 0;
+
+  try {
+    const saved = JSON.parse(localStorage.getItem(KEY) ?? "null");
+    if (Array.isArray(saved) && saved.length === QUESTIONS.length) {
+      answers = saved;
+      const firstOpen = answers.indexOf(-1);
+      current = firstOpen === -1 ? QUESTIONS.length - 1 : firstOpen;
+    }
+  } catch {}
+
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const opts = [...document.querySelectorAll<HTMLButtonElement>(".q-opt")];
+  const skip = document.querySelector<HTMLButtonElement>(".q-skip")!;
+  const spokes = [...document.querySelectorAll<SVGLineElement>(".q-spoke")];
+  const tracks = [...document.querySelectorAll<SVGLineElement>(".q-spoke-bg")];
+  const spokeEnds = tracks.map((l) => [Number(l.getAttribute("x2")), Number(l.getAttribute("y2"))]);
+  const perAxis = AXES.map((a) => QUESTIONS.filter((q) => q.dim === a.id).length);
+  const deep = $<HTMLDetailsElement>("q-deep");
+  const auto = $<HTMLInputElement>("auto");
+  const understand = $<HTMLDetailsElement>("q-understand");
+
+  function save() {
+    try {
+      localStorage.setItem(KEY, JSON.stringify(answers));
+    } catch {}
+  }
+
+  // Cada raio cresce conforme as perguntas daquela afirmação são respondidas
+  function renderProgress() {
+    AXES.forEach((a, i) => {
+      const done = QUESTIONS.filter((q, qi) => q.dim === a.id && answers[qi] >= 0).length;
+      const k = perAxis[i] ? done / perAxis[i] : 0;
+      const [x, y] = spokeEnds[i];
+      spokes[i].setAttribute("x2", String(x * k));
+      spokes[i].setAttribute("y2", String(y * k));
+      spokes[i].classList.toggle("is-current", a.id === QUESTIONS[current].dim);
+      tracks[i].classList.toggle("is-current", a.id === QUESTIONS[current].dim);
+    });
+    const total = answers.filter((v) => v >= 0).length;
+    $("q-progress-label").setAttribute("aria-label", `${total} de ${QUESTIONS.length} perguntas respondidas`);
+  }
+
+  function render() {
+    const q = QUESTIONS[current];
+    $("q-index").textContent = String(current + 1);
+    $("q-branch").textContent = isAxis(q.dim) ? AXIS_BY_ID[q.dim].branch : "Outros temas";
+    $("q-axis").textContent = DIM_BY_ID[q.dim].name;
+    $("q-kind").hidden = q.kind !== "dilema";
+    // Os textos vêm de conteudo/perguntas.md, já em HTML
+    const scene = $("q-scene");
+    scene.hidden = !q.scene;
+    scene.innerHTML = q.scene;
+    $("q-text-inner").innerHTML = q.text;
+    $("q-context").innerHTML = q.understand;
+    $("q-examples").hidden = !q.examples;
+    $("q-pro").innerHTML = q.examples?.pro ?? "";
+    $("q-con").innerHTML = q.examples?.con ?? "";
+    $("q-terms").innerHTML = q.terms;
+    const [agree, disagree] = [q.sides.find((s) => s.agree)!, q.sides.find((s) => !s.agree)!];
+    $("q-agree-label").textContent = agree.label;
+    $("q-agree").innerHTML = agree.people.map(exampleItem).join("");
+    $("q-disagree-label").textContent = disagree.label;
+    $("q-disagree").innerHTML = disagree.people.map(exampleItem).join("");
+    const notes = $("q-notes");
+    notes.hidden = !q.notes.length;
+    notes.innerHTML = q.notes.map((n) => `<li>${n}</li>`).join("");
+    $("q-refs").innerHTML = q.refs;
+    understand.open = false;
+    deep.open = false;
+
+    const value = answers[current];
+    opts.forEach((o) => {
+      const on = Number(o.dataset.value) === value;
+      o.classList.toggle("is-on", on);
+      o.setAttribute("aria-checked", String(on));
+    });
+    skip.classList.toggle("is-on", value === 0);
+    renderProgress();
+
+    $<HTMLButtonElement>("prev").disabled = current === 0;
+    const next = $<HTMLButtonElement>("next");
+    const last = current === QUESTIONS.length - 1;
+    next.textContent = last ? "Ver resultado →" : "Próxima →";
+    next.disabled = value < 0;
+  }
+
+  function finish() {
+    if (answers.some((a) => a < 0)) {
+      current = answers.indexOf(-1);
+      render();
+      return;
+    }
+    location.href = `/resultado#${encodeAnswers(answers)}`;
+  }
+
+  function go(delta: number) {
+    const target = current + delta;
+    if (target < 0) return;
+    if (target >= QUESTIONS.length) return finish();
+    current = target;
+    render();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function answer(value: number) {
+    answers[current] = value;
+    save();
+    render();
+    if (auto.checked) setTimeout(() => go(1), 220);
+  }
+
+  opts.forEach((o) => o.addEventListener("click", () => answer(Number(o.dataset.value))));
+  skip.addEventListener("click", () => answer(0));
+  $("prev").addEventListener("click", () => go(-1));
+  $("next").addEventListener("click", () => go(1));
+  $("restart").addEventListener("click", () => {
+    answers = new Array(QUESTIONS.length).fill(-1);
+    current = 0;
+    save();
+    render();
+  });
+  document.querySelector(".q-ref")!.addEventListener("click", () => {
+    understand.open = true;
+  });
+
+  const keyValue: Record<string, number> = { a: 5, b: 4, c: 3, d: 2, e: 1 };
+  document.addEventListener("keydown", (e) => {
+    if (e.target instanceof HTMLInputElement || e.altKey || e.ctrlKey || e.metaKey) return;
+    const key = e.key.toLowerCase();
+    if (key in keyValue) answer(keyValue[key]);
+    else if (e.key === "ArrowLeft") go(-1);
+    else if (e.key === "ArrowRight" && answers[current] >= 0) go(1);
+  });
+
+  render();
+</script>
+
+<style>
+  .q-header {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .q-header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 64px;
+  }
+
+  .q-main {
+    max-width: 720px;
+    padding-top: 32px;
+    padding-bottom: 64px;
+    display: grid;
+    gap: 28px;
+  }
+
+  .q-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .q-where {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  .q-dilema[hidden] {
+    display: none;
+  }
+
+  .q-progress {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    font-size: 0.86rem;
+    color: var(--ink-3);
+  }
+
+  .q-progress b {
+    color: var(--ink);
+    font-family: var(--font-display);
+  }
+
+  .q-progress svg {
+    width: 64px;
+    height: 64px;
+  }
+
+  .q-ring {
+    fill: none;
+    stroke: var(--line);
+    stroke-width: 1;
+  }
+
+  .q-spoke-bg,
+  .q-spoke {
+    stroke-linecap: round;
+  }
+
+  .q-spoke-bg {
+    stroke: var(--line);
+    stroke-width: 2;
+  }
+
+  .q-spoke {
+    stroke: var(--primary);
+    stroke-width: 3.5;
+  }
+
+  .q-spoke-bg.is-current {
+    stroke: color-mix(in srgb, var(--gold) 45%, transparent);
+  }
+
+  .q-spoke.is-current {
+    stroke: var(--gold);
+  }
+
+  .q-hub {
+    fill: var(--gold);
+  }
+
+  .q-body {
+    display: grid;
+    gap: 22px;
+  }
+
+  .q-scene {
+    padding-left: 16px;
+    border-left: 2px solid var(--gold);
+    color: var(--ink-2);
+    font-size: 0.98rem;
+  }
+
+  .q-scene[hidden] {
+    display: none;
+  }
+
+  .q-text {
+    font-size: clamp(1.45rem, 4vw, 2rem);
+    letter-spacing: -0.02em;
+    line-height: 1.22;
+  }
+
+  .q-ref {
+    font-size: 0.55em;
+    vertical-align: super;
+    margin-left: 4px;
+    color: var(--primary);
+    text-decoration: none;
+  }
+
+  .q-options {
+    display: grid;
+    border-top: 1px solid var(--line);
+  }
+
+  .q-opt {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    width: 100%;
+    min-height: 52px;
+    padding: 14px 4px;
+    text-align: left;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    background: none;
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    cursor: pointer;
+    transition: color 0.15s ease, padding 0.15s ease;
+  }
+
+  .q-opt b {
+    width: 14px;
+    font-family: var(--font-display);
+    color: var(--accent);
+  }
+
+  .q-opt:hover {
+    color: var(--primary);
+    padding-left: 10px;
+  }
+
+  .q-opt.is-on {
+    color: var(--primary);
+    font-weight: 600;
+    padding-left: 10px;
+    box-shadow: inset 3px 0 0 var(--primary);
+  }
+
+  .q-skip,
+  .q-link {
+    background: none;
+    border: none;
+    padding: 4px 0;
+    font: inherit;
+    font-size: 0.88rem;
+    color: var(--ink-3);
+    cursor: pointer;
+  }
+
+  .q-skip {
+    justify-self: start;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .q-skip.is-on {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .q-link:hover {
+    color: var(--primary);
+  }
+
+  .q-link:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+
+  .q-understand {
+    border-top: 1px solid var(--line);
+    padding-top: 14px;
+    font-size: 0.9rem;
+  }
+
+  .q-understand summary {
+    cursor: pointer;
+    list-style: none;
+    color: var(--ink-2);
+  }
+
+  .q-understand summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .q-understand summary span {
+    color: var(--primary);
+    margin-right: 4px;
+  }
+
+  .q-understand-body {
+    display: grid;
+    gap: 18px;
+    padding-top: 16px;
+  }
+
+  .q-context {
+    color: var(--ink-2);
+    font-size: 0.94rem;
+  }
+
+  .q-deep-body :global(em),
+  .q-scene :global(em) {
+    font-style: italic;
+  }
+
+  .q-examples {
+    display: grid;
+    gap: 12px;
+  }
+
+  .q-examples[hidden] {
+    display: none;
+  }
+
+  .q-examples p {
+    display: grid;
+    gap: 4px;
+    padding-left: 12px;
+    border-left: 2px solid var(--line);
+    color: var(--ink-2);
+  }
+
+  .q-examples p > span:first-child {
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  .q-deep {
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    padding: 12px 16px;
+  }
+
+  .q-deep > summary {
+    cursor: pointer;
+    color: var(--primary);
+    font-weight: 500;
+  }
+
+  .q-deep-body {
+    display: grid;
+    gap: 18px;
+    padding-top: 16px;
+  }
+
+  .q-meta {
+    display: grid;
+    gap: 4px;
+    color: var(--ink-2);
+  }
+
+  .q-meta > span:first-child,
+  .q-sides h2 {
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  .q-meta :global(a) {
+    color: var(--primary);
+  }
+
+  .q-notes {
+    margin: 0;
+    padding-left: 18px;
+    display: grid;
+    gap: 8px;
+    color: var(--ink-2);
+  }
+
+  .q-notes[hidden] {
+    display: none;
+  }
+
+  .q-sides {
+    display: grid;
+    gap: 20px;
+  }
+
+  @media (min-width: 680px) {
+    .q-sides {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .q-sides h2 {
+    margin-bottom: 10px;
+  }
+
+  .q-sides ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 12px;
+  }
+
+  .q-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .q-nav .btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+
+  .q-auto {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.82rem;
+    color: var(--ink-3);
+    cursor: pointer;
+  }
+
+  .q-auto input {
+    accent-color: var(--primary);
+    width: 15px;
+    height: 15px;
+  }
+
+  .q-keys {
+    font-size: 0.78rem;
+    color: var(--ink-3);
+    text-align: center;
+  }
+
+  .q-keys .q-link {
+    font-size: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    margin-left: 6px;
+  }
+
+  @media (hover: none) {
+    .q-keys {
+      font-size: 0;
+    }
+
+    .q-keys .q-link {
+      font-size: 0.82rem;
+    }
+  }
+</style>

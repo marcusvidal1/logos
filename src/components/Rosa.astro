@@ -1,0 +1,28 @@
+---
+// Rosa das 12 afirmações com um perfil de exemplo, para a capa
+import { rosa } from "../lib/render";
+import { SCHOOL_BY_ID } from "../data/schools";
+import { rankPhilosophers, type Profile } from "../lib/score";
+
+interface Props {
+  profile: Profile;
+}
+
+const { profile } = Astro.props;
+const top = rankPhilosophers(profile)[0];
+const school = SCHOOL_BY_ID[top.item.school];
+---
+
+<Fragment set:html={rosa(profile, "Exemplo de resultado", `<strong>${top.item.name}</strong> · ${school.name.toLowerCase()}`)} />
+
+<script>
+  // Desenha a rosa só quando ela entra na tela (no celular ela fica abaixo da dobra)
+  for (const rosa of document.querySelectorAll<HTMLElement>(".rosa")) {
+    rosa.dataset.esperando = "";
+    new IntersectionObserver((entries, obs) => {
+      if (!entries[0].isIntersecting) return;
+      delete rosa.dataset.esperando;
+      obs.disconnect();
+    }, { threshold: 0.4 }).observe(rosa);
+  }
+</script>
