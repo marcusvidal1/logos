@@ -17,7 +17,7 @@ import ThemeToggle from "./ThemeToggle.astro";
     </nav>
     <div class="site-header-actions">
       <ThemeToggle />
-      <button class="btn btn-primary btn-small" type="button" data-open-length>Começar <span aria-hidden="true">→</span></button>
+      <button class="btn btn-primary btn-small" type="button" data-open-length>Começar <span class="site-cta-arrow" aria-hidden="true">→</span></button>
     </div>
   </div>
 </header>
@@ -76,6 +76,33 @@ import ThemeToggle from "./ThemeToggle.astro";
     display: flex;
     align-items: center;
     gap: 10px;
+  }
+
+  /* Celulares estreitos: tudo precisa caber em uma linha, sem passar da tela */
+  @media (max-width: 420px) {
+    .site-header-inner,
+    .site-header-actions {
+      gap: 8px;
+    }
+
+    .site-header-brand {
+      gap: 6px;
+    }
+
+    .site-beta {
+      padding: 2px 7px;
+      font-size: 0.64rem;
+    }
+
+    .site-cta-arrow {
+      display: none;
+    }
+  }
+
+  @media (max-width: 340px) {
+    .site-beta {
+      display: none;
+    }
   }
 
   @media (min-width: 880px) {

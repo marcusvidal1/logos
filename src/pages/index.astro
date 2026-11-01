@@ -400,6 +400,12 @@ const faq = [
     gap: 40px;
   }
 
+  /* Sem isto, a fileira que desliza estica o ramo além da tela no celular,
+     e a página inteira ganha rolagem lateral (aparece ao dar zoom de pinça) */
+  .branch {
+    min-width: 0;
+  }
+
   .branch-name {
     font-size: 0.78rem;
     font-weight: 600;
