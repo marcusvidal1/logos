@@ -4,7 +4,7 @@
 
 Um teste de filosofia em português: você responde 30 perguntas e descobre com quais filósofos pensa parecido.
 
-**[logos-nine-sigma.vercel.app](https://logos-nine-sigma.vercel.app)** · em fase de teste · projeto pessoal · sem cadastro
+**[logos-filosofia.vercel.app](https://logos-filosofia.vercel.app)** · em fase de teste · projeto pessoal · sem cadastro
 
 </div>
 
