@@ -4,7 +4,7 @@ Como o logos transforma respostas num resultado. O código está em [`src/lib/sc
 
 ## O que o teste mede
 
-A pessoa responde 30 perguntas numa escala de concordância (concordo totalmente, concordo, depende, discordo, discordo totalmente) ou diz que não sabe. Elas medem:
+A pessoa responde 30 perguntas numa escala de concordância (concordo totalmente, concordo, depende, discordo, discordo totalmente) ou marca "não sei" ou "não entendi a pergunta". Essas duas ficam fora da conta. Elas medem:
 
 - **12 afirmações**, que formam a rosa do resultado: tudo é físico; nossas escolhas são livres; existe uma realidade divina; dá para saber coisas só pensando; a verdade não depende de nós; é possível ter certeza; há certo e errado para todos; o que importa é o resultado; prazer é o centro da vida boa; o indivíduo vem antes do grupo; as instituições precisam mudar; o sentido da vida é criado por nós.
 - **6 temas fora da rosa**: tudo tem uma causa; priorizar quem está pior; a cópia do teletransporte seria você; elétrons existem; gosto se discute; sentir dor basta para contar moralmente.
