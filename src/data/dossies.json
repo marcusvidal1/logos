@@ -2435,7 +2435,7 @@
     "value": 1,
     "status": "explicita",
     "source": "<em>Meditações</em> II",
-    "why": "\"Penso, existo\" resiste a qualquer dúvida."
+    "why": "\"Eu sou, eu existo\" é necessariamente verdadeiro cada vez que o penso, e resiste a qualquer dúvida."
    },
    "divino": {
     "value": 1,
@@ -2542,8 +2542,8 @@
    "carater": {
     "value": 0.5,
     "status": "explicita",
-    "source": "<em>As paixões da alma</em> 153; <em>Discurso</em> III",
-    "why": "A generosidade é \"a chave de todas as virtudes\"; a moral provisória é feita de máximas de conduta."
+    "source": "<em>As paixões da alma</em> 153, 161; <em>Discurso</em> III",
+    "why": "A generosidade é \"a chave de todas as outras virtudes\" (art. 161); a moral provisória é feita de máximas de conduta."
    },
    "paixoes": {
     "value": -1,
@@ -3671,7 +3671,7 @@
     "value": 0.5,
     "status": "reconstruida",
     "source": "<em>Reflexões</em>",
-    "why": "A Revolução de 1688 só se justificou por uma \"necessidade grave e inevitável\"."
+    "why": "A Revolução de 1688 só se justificou por uma \"necessidade grave e imperiosa\"."
    },
    "propriedade": {
     "value": 1,
@@ -3741,8 +3741,8 @@
    "moral": {
     "value": 0.5,
     "status": "reconstruida",
-    "source": "IPML I",
-    "why": "O princípio de utilidade é um padrão único para todos; os \"direitos naturais\" seriam um disparate."
+    "source": "IPML I; <em>Falácias anárquicas</em> (c. 1796)",
+    "why": "O princípio de utilidade é um padrão único para todos; os direitos naturais seriam um \"disparate sobre pernas de pau\"."
    },
    "resultado": {
     "value": 1,
@@ -5539,7 +5539,7 @@
     "value": 1,
     "status": "explicita",
     "source": "<em>As mãos sujas</em> (1948); prefácio a <em>Os condenados da terra</em>",
-    "why": "\"Tenho as mãos sujas até os cotovelos\"; a violência anticolonial como resposta à violência colonial."
+    "why": "Na peça, Hoederer diz ter as mãos sujas \"até os cotovelos\" e defende que a política exige isso; a violência anticolonial como resposta à violência colonial."
    },
    "natureza": {
     "value": null,

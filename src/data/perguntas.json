@@ -1416,7 +1416,7 @@
   "text": "Instituições que duraram séculos guardam uma sabedoria que não devemos descartar com facilidade.",
   "understand": "Os conservadores confiam na experiência acumulada; os críticos veem nela injustiças acumuladas. A melhor razão para concordar: o que sobreviveu por gerações resolveu problemas que talvez nem lembremos mais. A melhor razão para discordar: durar muito não prova que algo seja bom, e a escravidão também durou séculos. Concordar não quer dizer ser contra toda mudança, só exigir boas razões para ela.",
   "examples": {
-   "pro": "\"Antes de derrubar uma cerca, descubra por que ela foi colocada ali\", dizia Chesterton.",
+   "pro": "Chesterton dizia que, antes de derrubar uma cerca, é preciso descobrir por que ela foi colocada ali.",
    "con": "A escravidão também durou séculos."
   },
   "options": null,
@@ -2429,7 +2429,7 @@
   "origin": "dilema (histórico: Kant, 1785)",
   "scene": "Duas pessoas ajudam um estranho do mesmo jeito. Uma ajuda com gosto, porque é generosa. A outra não sente vontade nenhuma, mas ajuda porque acha que é o certo.",
   "text": "Quem ajudou sem vontade, só por dever, merece pelo menos tanto mérito quanto quem ajudou com gosto.",
-  "understand": "O caso é de Kant (<em>Fundamentação</em>, 1785): um homem que perdeu toda simpatia pelos outros e ainda assim ajuda, só por dever, mostra o valor moral \"em sua forma mais pura\". Para Aristóteles, o contrário: quem faz o bem sofrendo ainda não é virtuoso, porque o virtuoso gosta de agir bem. A melhor razão para concordar: a generosidade de quem nasceu generoso é sorte; vencer a falta de vontade é mérito. A melhor razão para discordar: preferimos amigos que nos ajudam porque se importam, não porque acham que devem. Concordar não quer dizer que sentimentos não importam, só que não são eles que dão o mérito.",
+  "understand": "O caso é de Kant (<em>Fundamentação</em>, 1785): um homem que perdeu toda simpatia pelos outros e ainda assim ajuda, só por dever, é o que mostra, segundo ele, o verdadeiro valor moral. Para Aristóteles, o contrário: quem faz o bem sofrendo ainda não é virtuoso, porque o virtuoso gosta de agir bem. A melhor razão para concordar: a generosidade de quem nasceu generoso é sorte; vencer a falta de vontade é mérito. A melhor razão para discordar: preferimos amigos que nos ajudam porque se importam, não porque acham que devem. Concordar não quer dizer que sentimentos não importam, só que não são eles que dão o mérito.",
   "examples": null,
   "options": null,
   "terms": "<em>agir por dever</em>, <em>inclinação</em>, <em>virtude</em>.",
@@ -3175,7 +3175,7 @@
      {
       "name": "Sartre",
       "id": "sartre",
-      "note": "\"tenho as mãos sujas até os cotovelos\" (<em>As Mãos Sujas</em>, 1948)."
+      "note": "na peça <em>As Mãos Sujas</em> (1948), Hoederer defende que não se faz política sem sujar as mãos \"até os cotovelos\"."
      },
      {
       "name": "Marx",

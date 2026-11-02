@@ -657,7 +657,7 @@ Cobertura: **12 de 12** afirmações e 11 de 18 temas.
 | 2. Nossas escolhas são livres | +1 | explícita | *Meditações* IV; *Princípios* I.39 | A vontade é livre e, em certo sentido, infinita. |
 | 3. Dá para saber coisas só pensando | +1 | explícita | *Meditações* III, V | Ideias inatas, como as de Deus e das figuras geométricas, são conhecidas pela razão. |
 | 4. A verdade não depende de nós | +1 | reconstruída | *Meditações* IV; cartas a Mersenne (1630) | O que se percebe clara e distintamente é verdadeiro; as verdades eternas dependem de Deus, não de nós. |
-| 5. É possível ter certeza | +1 | explícita | *Meditações* II | "Penso, existo" resiste a qualquer dúvida. |
+| 5. É possível ter certeza | +1 | explícita | *Meditações* II | "Eu sou, eu existo" é necessariamente verdadeiro cada vez que o penso, e resiste a qualquer dúvida. |
 | 6. Existe uma realidade divina | +1 | explícita | *Meditações* III, V | Prova a existência de Deus por dois argumentos. |
 | 7. Há certo e errado para todos | +0,5 | reconstruída | *Discurso* III; carta a Elisabeth, 4/8/1645 | Busca uma moral firme e universal, ainda que provisória. |
 | 8. O que importa é o resultado | -0,5 | reconstruída | carta a Elisabeth, 4/8/1645 | O bem supremo é a resolução firme de fazer o melhor; o resultado não depende de nós. |
@@ -675,7 +675,7 @@ Cobertura: **12 de 12** afirmações e 11 de 18 temas.
 | Tema: o divino se importa conosco | +0,5 | reconstruída | *Meditações* IV; *Princípios* I.28 | Deus é bom e não enganador, mas seus fins são impenetráveis. |
 | Tema: algo continua após a morte | +0,5 | explícita | Sinopse das *Meditações* | A distinção entre mente e corpo basta para esperar a imortalidade, embora não a demonstre. |
 | Tema: números e formas existem por si | +1 | explícita | *Meditações* V | O triângulo tem uma natureza verdadeira e imutável, que não depende da minha mente, exista ou não um triângulo no mundo. |
-| Tema: agir bem é questão de caráter | +0,5 | explícita | *As paixões da alma* 153; *Discurso* III | A generosidade é "a chave de todas as virtudes"; a moral provisória é feita de máximas de conduta. |
+| Tema: agir bem é questão de caráter | +0,5 | explícita | *As paixões da alma* 153, 161; *Discurso* III | A generosidade é "a chave de todas as outras virtudes" (art. 161); a moral provisória é feita de máximas de conduta. |
 | Tema: emoções fortes devem ser eliminadas | -1 | explícita | *As paixões da alma* 211–212 | As paixões são boas por natureza; só se evita o mau uso e o excesso. |
 | Tema: devemos mais a quem é próximo | — | não documentada | — | Sem base encontrada. |
 | Tema: obedecer à lei mesmo injusta | +0,5 | explícita | *Discurso* III | A primeira máxima é obedecer às leis e aos costumes do país. |
@@ -930,7 +930,7 @@ Cobertura: **12 de 12** afirmações e 16 de 18 temas.
 | Tema: agir bem é questão de caráter | +0,5 | reconstruída | *Reflexões* | A prudência vale mais que princípios abstratos. |
 | Tema: emoções fortes devem ser eliminadas | — | não documentada | — | Sem base encontrada. |
 | Tema: devemos mais a quem é próximo | +1 | explícita | *Reflexões* | Amar o "pequeno pelotão" a que pertencemos é o primeiro princípio dos afetos públicos. |
-| Tema: obedecer à lei mesmo injusta | +0,5 | reconstruída | *Reflexões* | A Revolução de 1688 só se justificou por uma "necessidade grave e inevitável". |
+| Tema: obedecer à lei mesmo injusta | +0,5 | reconstruída | *Reflexões* | A Revolução de 1688 só se justificou por uma "necessidade grave e imperiosa". |
 | Tema: o que foi ganho com justiça é seu | +1 | explícita | *Reflexões*; "Pensamentos e detalhes sobre a escassez" (1795) | Condena o confisco dos bens da Igreja; defende a herança e o mercado livre de cereais. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
 | Tema: grandes fins justificam meios violentos | -0,5 | reconstruída | *Reflexões* | Condena a violência revolucionária, embora defenda a guerra contra a França revolucionária. |
@@ -953,7 +953,7 @@ Cobertura: **8 de 12** afirmações e 8 de 18 temas.
 | 4. A verdade não depende de nós | — | não documentada | — | Sem base encontrada. |
 | 5. É possível ter certeza | — | não documentada | — | Sem base encontrada. |
 | 6. Existe uma realidade divina | -0,5 | disputada | SEP `bentham`; *Not Paul, but Jesus* (1823) | Critica a religião e a tira da ciência moral, mas não se declara ateu. |
-| 7. Há certo e errado para todos | +0,5 | reconstruída | IPML I | O princípio de utilidade é um padrão único para todos; os "direitos naturais" seriam um disparate. |
+| 7. Há certo e errado para todos | +0,5 | reconstruída | IPML I; *Falácias anárquicas* (c. 1796) | O princípio de utilidade é um padrão único para todos; os direitos naturais seriam um "disparate sobre pernas de pau". |
 | 8. O que importa é o resultado | +1 | explícita | IPML I.2 | Uma ação é aprovada conforme aumente ou diminua a felicidade dos afetados. |
 | 9. Prazer é o centro da vida boa | +1 | explícita | IPML I.1 | A natureza nos pôs sob dois senhores: a dor e o prazer. |
 | 10. O indivíduo vem antes do grupo | +0,5 | explícita | IPML I.4 | A comunidade é um corpo fictício; o interesse dela é só a soma dos interesses dos seus membros. |
@@ -1357,7 +1357,7 @@ Cobertura: **9 de 12** afirmações e 9 de 18 temas.
 | Tema: obedecer à lei mesmo injusta | -1 | reconstruída | Prefácio a *Os condenados da terra* (1961) | Apoio à luta anticolonial contra a ordem legal francesa. |
 | Tema: o que foi ganho com justiça é seu | -0,5 | reconstruída | *Crítica da razão dialética* | Adere ao marxismo como "filosofia insuperável do nosso tempo". |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | +1 | explícita | *As mãos sujas* (1948); prefácio a *Os condenados da terra* | "Tenho as mãos sujas até os cotovelos"; a violência anticolonial como resposta à violência colonial. |
+| Tema: grandes fins justificam meios violentos | +1 | explícita | *As mãos sujas* (1948); prefácio a *Os condenados da terra* | Na peça, Hoederer diz ter as mãos sujas "até os cotovelos" e defende que a política exige isso; a violência anticolonial como resposta à violência colonial. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
 Cobertura: **8 de 12** afirmações e 7 de 18 temas.

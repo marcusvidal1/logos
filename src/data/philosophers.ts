@@ -252,7 +252,7 @@ const BASE: Base[] = [
     dates: "1770–1831",
     origin: "Stuttgart",
     school: "idealismo",
-    idea: "O real é racional e o racional é real.",
+    idea: "O que é racional é efetivo, e o que é efetivo é racional.",
     bio: "Viu a história como o espírito tomando consciência de si através de conflitos que vão sendo superados. Sua dialética influenciou de Marx aos existencialistas.",
     book: { title: "Fenomenologia do Espírito", year: "1807", note: "A jornada da consciência até o saber absoluto, com a famosa dialética do senhor e do escravo." },
   },

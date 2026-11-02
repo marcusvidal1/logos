@@ -382,7 +382,7 @@ Os temas fora da rosa têm uma pergunta cada, por isso não há como equilibrar 
 
 **Entenda.** Os conservadores confiam na experiência acumulada; os críticos veem nela injustiças acumuladas. A melhor razão para concordar: o que sobreviveu por gerações resolveu problemas que talvez nem lembremos mais. A melhor razão para discordar: durar muito não prova que algo seja bom, e a escravidão também durou séculos. Concordar não quer dizer ser contra toda mudança, só exigir boas razões para ela.
 
-**Exemplos.** A favor: "Antes de derrubar uma cerca, descubra por que ela foi colocada ali", dizia Chesterton. Contra: A escravidão também durou séculos.
+**Exemplos.** A favor: Chesterton dizia que, antes de derrubar uma cerca, é preciso descobrir por que ela foi colocada ali. Contra: A escravidão também durou séculos.
 
 **Aprofunde.** Termos: *conservadorismo*, *cerca de Chesterton*.
 - Concordariam: **Burke**: a sociedade é uma parceria entre mortos, vivos e quem vai nascer (*Reflexões*, 1790). **Confúcio**: transmito, não invento (*Analectos* 7.1). **Hume**: um governo estabelecido tem uma vantagem infinita só por estar estabelecido ("Ideia de uma República Perfeita", 1777).
