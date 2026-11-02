@@ -75,7 +75,7 @@ Os temas fora da rosa têm uma pergunta cada, por isso não há como equilibrar 
 **Entenda.** É o "quarto de Mary", experimento mental de Frank Jackson (1982). Se ela aprende algo, a experiência consciente seria mais do que fatos físicos. A melhor razão para concordar: parece óbvio que ver o vermelho traz uma novidade. A melhor razão para discordar: talvez ela só ganhe uma nova *habilidade* (reconhecer, imaginar), ou talvez, sabendo mesmo *toda* a física, já soubesse como é. Concordar não obriga você a acreditar em almas; obriga só a duvidar de que a física diga tudo.
 
 **Aprofunde.** Termos: *argumento do conhecimento*, *qualia*.
-- Concordariam: **Frank Jackson** (fora do catálogo): criou o caso para mostrar isso, e em 2003 mudou de ideia ("Epiphenomenal Qualia", 1982). **Descartes**: a mente é outra substância (*Meditações* VI). **Schopenhauer**: a experiência interna revela o que a explicação causal não alcança (MVR I §18).
+- Concordariam: **Frank Jackson** (fora do catálogo): criou o caso para mostrar isso ("Epiphenomenal Qualia", 1982), mas mudou de ideia em 1998 ("Postscript on Qualia"). **Descartes**: a mente é outra substância (*Meditações* VI). **Schopenhauer**: a experiência interna revela o que a explicação causal não alcança (MVR I §18).
 - Discordariam: **Hobbes**: sensações são movimentos no corpo (*Leviatã* 1). **Daniel Dennett** (fora do catálogo): sabendo toda a física, Mary não se surpreenderia (*Consciousness Explained*, 1991). **David Lewis** (fora do catálogo): ela ganha uma habilidade, não um fato ("What Experience Teaches", 1988).
 - Verbetes: SEP `qualia-knowledge`; IEP `know-arg`.
 
@@ -219,7 +219,7 @@ Os temas fora da rosa têm uma pergunta cada, por isso não há como equilibrar 
 
 **Aprofunde.** Termos: *problema do mal*, *teodiceia*.
 - Concordariam: **Camus**: em *A Peste* (1947), o médico Rieux recusa uma criação em que crianças são torturadas. **Schopenhauer**: o otimismo, diante do sofrimento do mundo, é uma forma de pensar perversa (MVR I §59; II, cap. 46). **J. L. Mackie** (fora do catálogo): "Evil and Omnipotence" (1955).
-- Discordariam: **Agostinho**: o mal vem do mau uso da liberdade, não de Deus (*Enchiridion* 11). **Tomás de Aquino**: Deus permite males para tirar deles bens maiores (*Suma Teológica* I, q.2, a.3, ad 1). **Leibniz** (fora do catálogo): este é o melhor dos mundos possíveis (*Teodiceia*, 1710).
+- Discordariam: **Agostinho**: o mal não é uma substância criada por Deus, mas a vontade que se afasta dele (*Confissões* VII.12–16; *Do Livre-Arbítrio* I). **Tomás de Aquino**: Deus permite males para tirar deles bens maiores (*Suma Teológica* I, q.2, a.3, ad 1). **Leibniz** (fora do catálogo): este é o melhor dos mundos possíveis (*Teodiceia*, 1710).
 - Verbetes: SEP `evil`.
 
 ## Raio 7 · Há certo e errado para todos

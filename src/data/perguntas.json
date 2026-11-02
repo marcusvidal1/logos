@@ -82,7 +82,7 @@
     "people": [
      {
       "name": "Frank Jackson",
-      "note": "criou o caso para mostrar isso, e em 2003 mudou de ideia (\"Epiphenomenal Qualia\", 1982)."
+      "note": "criou o caso para mostrar isso (\"Epiphenomenal Qualia\", 1982), mas mudou de ideia em 1998 (\"Postscript on Qualia\")."
      },
      {
       "name": "Descartes",
@@ -718,7 +718,7 @@
      {
       "name": "Agostinho",
       "id": "agostinho",
-      "note": "o mal vem do mau uso da liberdade, não de Deus (<em>Enchiridion</em> 11)."
+      "note": "o mal não é uma substância criada por Deus, mas a vontade que se afasta dele (<em>Confissões</em> VII.12–16; <em>Do Livre-Arbítrio</em> I)."
      },
      {
       "name": "Tomás de Aquino",
@@ -2599,7 +2599,7 @@
      {
       "name": "Buda",
       "id": "buda",
-      "note": "a sede é a origem do sofrimento (<em>Dhammapada</em> 221)."
+      "note": "da sede nascem a tristeza e o medo (<em>Dhammapada</em> 216)."
      },
      {
       "name": "Schopenhauer",

@@ -210,7 +210,7 @@ Com estas, todo tema do Ensaio tem duas perguntas, uma em cada sentido.
 
 **Aprofunde.** Termos: *paixões*, *ataraxia*, *ascese*.
 - Concordariam: **Nietzsche**: atacar as paixões pela raiz é atacar a vida pela raiz (*Crepúsculo dos Ídolos*, "A Moral como Antinatureza"). **Hume**: a razão é, e deve ser, escrava das paixões (*Tratado* 2.3.3). **Hegel**: nada de grande no mundo foi feito sem paixão (*Filosofia da História*, introdução). **Rousseau**: querer destruir as paixões é vão e ridículo (*Emílio* IV). **Mill**: desejos e impulsos fortes fazem parte de um ser humano completo (*Sobre a Liberdade* III).
-- Discordariam: **Sêneca**: *Da Ira* I. **Buda**: a sede é a origem do sofrimento (*Dhammapada* 221). **Schopenhauer**: MVR I §68.
+- Discordariam: **Sêneca**: *Da Ira* I. **Buda**: da sede nascem a tristeza e o medo (*Dhammapada* 216). **Schopenhauer**: MVR I §68.
 - Verbetes: SEP `emotion`.
 
 ## Próximos e distantes
