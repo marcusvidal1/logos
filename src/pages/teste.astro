@@ -124,10 +124,10 @@ const options = [
 
   try {
     const saved = JSON.parse(localStorage.getItem(KEY) ?? "null");
-    if (Array.isArray(saved) && saved.length === QUESTIONS.length) {
+    // Só retoma um teste pela metade; um já concluído começa de novo
+    if (Array.isArray(saved) && saved.length === QUESTIONS.length && saved.includes(-1)) {
       answers = saved;
-      const firstOpen = answers.indexOf(-1);
-      current = firstOpen === -1 ? QUESTIONS.length - 1 : firstOpen;
+      current = answers.indexOf(-1);
     }
   } catch {}
 
@@ -234,6 +234,9 @@ const options = [
       render();
       return;
     }
+    try {
+      localStorage.removeItem(KEY);
+    } catch {}
     location.href = `/resultado#${encodeAnswers(answers)}`;
   }
 
