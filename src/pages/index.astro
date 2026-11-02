@@ -3,6 +3,7 @@ import Base from "../layouts/Base.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import LengthPicker from "../components/LengthPicker.astro";
+import Meandro from "../components/Meandro.astro";
 import Rosa from "../components/Rosa.astro";
 import SchoolItem from "../components/SchoolItem.astro";
 import { AXES } from "../data/axes";
@@ -17,6 +18,8 @@ const sample: Profile = {
   fisico: 0.4, livre: 0.8, divino: -0.9, razao: -0.3, verdade: -0.4, certeza: -0.2,
   moral: -0.8, resultado: 0, prazer: 0, individuo: -0.4, mudanca: 0.9, sentido: 1,
   causa: -0.5, pior: 0.5, copia: null, eletrons: null, gosto: null, dor: null,
+  evidencia: null, pessoal: null, depois: null, formas: null, carater: null, paixoes: null,
+  proximos: null, obedecer: null, propriedade: null, dependencia: null, meios: null, natureza: null,
 };
 
 // Espectro de cada afirmação. As posições seguem uma escala de cinco pontos (-1 a 1);
@@ -78,6 +81,8 @@ const faq = [
         <Rosa profile={sample} />
       </div>
     </section>
+
+    <div class="hero-divider"><Meandro /></div>
 
     <section class="section">
       <div class="wrap">
@@ -270,6 +275,14 @@ const faq = [
       padding-top: 72px;
       padding-bottom: 88px;
     }
+  }
+
+  /* Faixa grega entre a capa e o resto da página, como no resultado */
+  .hero-divider {
+    display: flex;
+    justify-content: center;
+    /* mesma distância acima e abaixo, contando o respiro da seção seguinte */
+    margin: 8px 0 -8px;
   }
 
   .hero-text {
