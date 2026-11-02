@@ -192,7 +192,8 @@ const names = (ids: DimId[]) => ids.map((id) => DIM_BY_ID[id].name.toLowerCase()
 
 // Página completa de resultado: o filósofo mais próximo é o destaque, e o resto
 // (porquê, cobertura, escola, filósofos parecidos, livros, oposto, perfil) vem embaixo.
-export function resultPage(profile: Profile): string {
+// `asked` são os temas que o formato respondido pergunta: o Diálogo não mostra os do Ensaio.
+export function resultPage(profile: Profile, asked: Set<DimId>): string {
   const phil = rankPhilosophers(profile);
   const top = phil[0];
   const ties = nearTies(phil);
@@ -210,14 +211,14 @@ export function resultPage(profile: Profile): string {
   const together = close3.length ? close3 : compared.slice(0, 2);
   const apart = compared[compared.length - 1];
 
-  const dims = Object.keys(profile) as DimId[];
+  const dims = (Object.keys(profile) as DimId[]).filter((id) => asked.has(id));
   const unanswered = dims.filter((id) => profile[id] === null);
   const undocumented = dims.filter((id) => profile[id] !== null && top.item.position[id] === null);
 
   const nemesisGaps = nemesis ? gaps(profile, nemesis).reverse().slice(0, 2) : [];
   const groups = [
     ...branches.map((br) => ({ title: br, dims: AXES.filter((a) => a.branch === br) as Dimension[] })),
-    { title: "Outros temas", dims: THEMES as Dimension[] },
+    { title: "Outros temas", dims: THEMES.filter((t) => asked.has(t.id)) as Dimension[] },
   ];
 
   return `

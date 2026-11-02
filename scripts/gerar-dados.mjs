@@ -7,7 +7,7 @@ const root = new URL("..", import.meta.url);
 const read = (p) => readFileSync(new URL(p, root), "utf8").replace(/\r\n/g, "\n");
 const problems = [];
 
-// Raio n (1–12) e temas, na numeração da versão de 30 perguntas
+// Raio n (1–12) e temas fora da rosa (os 6 do Diálogo e os 12 que o Ensaio acrescenta)
 const RAIOS = ["fisico", "livre", "razao", "verdade", "certeza", "divino", "moral", "resultado", "prazer", "individuo", "sentido", "mudanca"];
 const TEMAS = {
   "tudo tem uma causa": "causa",
@@ -19,7 +19,20 @@ const TEMAS = {
   "gosto se discute": "gosto",
   "sentir dor basta para contar moralmente": "dor",
   "sentir dor basta": "dor",
+  "crer exige evidência": "evidencia",
+  "o divino se importa conosco": "pessoal",
+  "algo continua após a morte": "depois",
+  "números e formas existem por si": "formas",
+  "agir bem é questão de caráter": "carater",
+  "emoções fortes devem ser eliminadas": "paixoes",
+  "devemos mais a quem é próximo": "proximos",
+  "obedecer à lei mesmo injusta": "obedecer",
+  "o que foi ganho com justiça é seu": "propriedade",
+  "ser livre é não depender de ninguém": "dependencia",
+  "grandes fins justificam meios violentos": "meios",
+  "a natureza tem valor por si": "natureza",
 };
+const N_DIMS = RAIOS.length + new Set(Object.values(TEMAS)).size;
 
 function dimFromLabel(label) {
   const raio = label.match(/^(\d+)[.·\s]/);
@@ -111,13 +124,17 @@ for (const part of dossiesMd.split(/\n<a id="/).slice(1)) {
       problems.push(`dossiê ${id}/${dim}: posição e estado não combinam (${pos}, ${status})`);
     entry.dims[dim] = { value, status: st, source: fonte === "—" ? "" : inline(fonte), why: inline(why) };
   }
-  if (Object.keys(entry.dims).length !== 18) problems.push(`dossiê ${id}: ${Object.keys(entry.dims).length} linhas em vez de 18`);
+  if (Object.keys(entry.dims).length !== N_DIMS) problems.push(`dossiê ${id}: ${Object.keys(entry.dims).length} linhas em vez de ${N_DIMS}`);
   dossies[id] = entry;
 }
 for (const { id } of catalog) if (!dossies[id]) problems.push(`filósofo sem dossiê: ${id}`);
 
 // ---------- perguntas ----------
-const perguntasMd = read("conteudo/perguntas.md");
+// O Diálogo são as 30 de perguntas.md; o Ensaio, essas mais as 30 de perguntas-ensaio.md
+const DIALOGO = 30;
+const perguntasMd = read("conteudo/perguntas.md") + "\n" + read("conteudo/perguntas-ensaio.md");
+// Alternativas: cada opção vale um ponto da escala, na mesma codificação das respostas (5 = +1, 3 = 0, 1 = −1, 0 = não sei)
+const OPTION_VALUE = { "+1": 5, "0": 3, "−1": 1, "não entra na conta": 0 };
 
 // Tabela-resumo: número, id, raio ou tema, sentido e tipo
 const summary = new Map();
@@ -125,7 +142,8 @@ for (const m of perguntasMd.matchAll(/^\| (\d+) \| `([^`]+)` \| ([^|]+) \| (.) \
   const [, n, id, where, sense, kind] = m;
   const dim = dimFromLabel(where.replace(/^Tema · /, "Tema: ").trim());
   if (!dim) problems.push(`pergunta ${id}: raio ou tema desconhecido: ${where}`);
-  summary.set(id, { n: Number(n), dim, dir: sense === "+" ? 1 : -1, kind: kind.startsWith("dilema") ? "dilema" : "afirmacao", origin: kind.trim() });
+  const k = kind.startsWith("dilema") ? "dilema" : kind.startsWith("alternativas") ? "alternativas" : "afirmacao";
+  summary.set(id, { n: Number(n), dim, dir: sense === "+" ? 1 : -1, kind: k, origin: kind.trim() });
 }
 
 function people(body) {
@@ -163,8 +181,15 @@ for (const block of perguntasMd.split(/\n### /).slice(1)) {
   const ex = field("Exemplos")?.match(/^A favor: (.+) Contra: (.+)$/);
   if (meta.kind === "afirmacao" && !ex) problems.push(`afirmação ${id} sem exemplos a favor e contra`);
 
+  const options = [...body.matchAll(/^> - (.+) \(([^)]+)\)$/gm)].map(([, label, v]) => {
+    if (!(v in OPTION_VALUE)) problems.push(`pergunta ${id}: valor de alternativa desconhecido: ${v}`);
+    return { label: inline(label), value: OPTION_VALUE[v] };
+  });
+  if ((meta.kind === "alternativas") !== options.length > 0) problems.push(`pergunta ${id}: alternativas só no tipo "alternativas"`);
+
   const q = {
     id,
+    mode: meta.n <= DIALOGO ? "dialogo" : "ensaio",
     dim: meta.dim,
     dir: meta.dir,
     kind: meta.kind,
@@ -173,6 +198,7 @@ for (const block of perguntasMd.split(/\n### /).slice(1)) {
     text: inline(text ?? ""),
     understand: inline(field("Entenda") ?? ""),
     examples: ex ? { pro: inline(ex[1]), con: inline(ex[2]) } : null,
+    options: options.length ? options : null,
     terms: inline((deep?.[1] ?? "").replace(/^Termos?: /, "")),
     sides: [],
     notes: [],

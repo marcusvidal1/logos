@@ -4,12 +4,15 @@ Como o logos transforma respostas num resultado. O código está em [`src/lib/sc
 
 ## O que o teste mede
 
-A pessoa responde 30 perguntas numa escala de concordância (concordo totalmente, concordo, depende, discordo, discordo totalmente) ou marca "não sei" ou "não entendi a pergunta". Essas duas ficam fora da conta. Elas medem:
+Há dois formatos: o **Diálogo**, com 30 perguntas, e o **Ensaio**, que repete as 30 e acrescenta outras 30. A pessoa responde cada uma numa escala de concordância (concordo totalmente, concordo, depende, discordo, discordo totalmente) ou marca "não sei" ou "não entendi a pergunta". Essas duas ficam fora da conta. As perguntas medem:
 
 - **12 afirmações**, que formam a rosa do resultado: tudo é físico; nossas escolhas são livres; existe uma realidade divina; dá para saber coisas só pensando; a verdade não depende de nós; é possível ter certeza; há certo e errado para todos; o que importa é o resultado; prazer é o centro da vida boa; o indivíduo vem antes do grupo; as instituições precisam mudar; o sentido da vida é criado por nós.
 - **6 temas fora da rosa**: tudo tem uma causa; priorizar quem está pior; a cópia do teletransporte seria você; elétrons existem; gosto se discute; sentir dor basta para contar moralmente.
+- **12 temas que só o Ensaio pergunta**: crer exige evidência; o divino se importa conosco; algo continua após a morte; números e formas existem por si; agir bem é questão de caráter; emoções fortes devem ser eliminadas; devemos mais a quem é próximo; obedecer à lei mesmo injusta; o que foi ganho com justiça é seu; ser livre é não depender de ninguém; grandes fins justificam meios violentos; a natureza tem valor por si. Foram escolhidos por separar filósofos que, nas 30 perguntas do Diálogo, concordam em quase tudo.
 
-Cada afirmação tem duas perguntas, uma a favor e outra contra, para equilibrar quem tende a concordar com tudo. Cada tema tem uma. O texto das perguntas está em [`conteudo/perguntas.md`](../conteudo/perguntas.md).
+Cada afirmação tem duas perguntas, uma a favor e outra contra, para equilibrar quem tende a concordar com tudo. No Diálogo, cada tema fora da rosa tem uma; no Ensaio, todos têm duas, uma em cada sentido. Uma pergunta do Ensaio (a 33) é de alternativas: cada opção equivale a um ponto da escala. O texto das perguntas está em [`conteudo/perguntas.md`](../conteudo/perguntas.md) e [`conteudo/perguntas-ensaio.md`](../conteudo/perguntas-ensaio.md).
+
+O link do resultado guarda as respostas como uma sequência de dígitos, uma por pergunta; o tamanho dela (30 ou 60) diz o formato. O resultado do Diálogo só mostra os temas do Diálogo.
 
 ## As posições dos filósofos
 
@@ -24,7 +27,7 @@ Cada um dos 40 filósofos tem um dossiê em [`conteudo/dossies.md`](../conteudo/
 
 1. **Só entra o que dá para comparar**: os temas em que a pessoa respondeu e o filósofo tem posição.
 2. **Distância em cada tema**: `d = |você − filósofo| / 2`, de 0 (mesma posição) a 1 (extremos opostos).
-3. **Peso igual por área**: os 18 temas são agrupados em 11 áreas da filosofia (o código de cada uma está no campo `area` de [`src/data/axes.ts`](../src/data/axes.ts)):
+3. **Peso igual por área**: os temas (18 no Diálogo, 30 no Ensaio) são agrupados em 11 áreas da filosofia (o código de cada uma está no campo `area` de [`src/data/axes.ts`](../src/data/axes.ts)):
    - A01 · realidade e existência das coisas;
    - A02 · mente, identidade e liberdade;
    - A03 · conhecimento e verdade;

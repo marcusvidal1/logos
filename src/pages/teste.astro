@@ -3,7 +3,7 @@ import Base from "../layouts/Base.astro";
 import Logo from "../components/Logo.astro";
 import ThemeToggle from "../components/ThemeToggle.astro";
 import { AXES } from "../data/axes";
-import { QUESTIONS } from "../data/questions";
+import { MODES } from "../data/questions";
 import { UNCLEAR } from "../lib/score";
 import "../styles/result.css";
 
@@ -43,7 +43,7 @@ const options = [
           {spokes.map(() => <line class="q-spoke" x1="0" y1="0" x2="0" y2="0" />)}
           <circle class="q-hub" r="3.5" />
         </svg>
-        <span><b id="q-index">1</b> / {QUESTIONS.length}</span>
+        <span><b id="q-index">1</b> / <span id="q-total">{MODES[0].questions.length}</span></span>
       </div>
     </div>
 
@@ -51,7 +51,7 @@ const options = [
       <p class="q-scene" id="q-scene" hidden></p>
       <h1 class="q-text" id="q-text"><span id="q-text-inner"></span><a class="q-ref" href="#q-understand" aria-label="Entenda a pergunta">¹</a></h1>
 
-      <div class="q-options" role="radiogroup" aria-labelledby="q-text">
+      <div class="q-options" id="q-scale" role="radiogroup" aria-labelledby="q-text">
         {options.map((o) => (
           <button type="button" class="q-opt" data-value={o.value} role="radio">
             <b aria-hidden="true">{o.key}</b>
@@ -59,8 +59,9 @@ const options = [
           </button>
         ))}
       </div>
+      <div class="q-options" id="q-alts" role="radiogroup" aria-labelledby="q-text" hidden></div>
       <div class="q-skips">
-        <button type="button" class="q-skip" data-value="0">Não sei</button>
+        <button type="button" class="q-skip" id="q-dunno" data-value="0">Não sei</button>
         <button type="button" class="q-skip" data-value={UNCLEAR}>Não entendi a pergunta</button>
       </div>
 
@@ -107,13 +108,16 @@ const options = [
 </Base>
 
 <script>
-  import { QUESTIONS } from "../data/questions";
+  import { MODES, MODE_BY_ID, type ModeId } from "../data/questions";
   import { AXES, AXIS_BY_ID, DIM_BY_ID, isAxis } from "../data/axes";
   import { UNCLEAR, encodeAnswers } from "../lib/score";
   import { exampleItem } from "../lib/render";
 
-  // A versão no nome evita retomar respostas dadas às perguntas antigas
-  const KEY = "logos-respostas-v2";
+  // Formato pelo endereço (/teste?modo=ensaio); sem ele, o Diálogo
+  const mode = MODE_BY_ID[new URLSearchParams(location.search).get("modo") as ModeId] ?? MODES[0];
+  const QUESTIONS = mode.questions;
+  // A versão no nome evita retomar respostas dadas às perguntas antigas; cada formato guarda as suas
+  const KEY = mode.id === "dialogo" ? "logos-respostas-v2" : `logos-respostas-v2-${mode.id}`;
   // -1 = ainda não respondida; 0 = não sei; 1..5 = resposta; UNCLEAR = não entendeu
   let answers: number[] = new Array(QUESTIONS.length).fill(-1);
   let current = 0;
@@ -137,6 +141,11 @@ const options = [
   const deep = $<HTMLDetailsElement>("q-deep");
   const auto = $<HTMLInputElement>("auto");
   const understand = $<HTMLDetailsElement>("q-understand");
+  const scale = $("q-scale");
+  const alts = $("q-alts");
+  const letters = "abcde";
+  $("q-total").textContent = String(QUESTIONS.length);
+  if (mode.id !== "dialogo") document.title = `${mode.name} · logos`;
 
   function save() {
     try {
@@ -188,12 +197,28 @@ const options = [
     deep.open = false;
 
     const value = answers[current];
-    opts.forEach((o) => {
-      const on = Number(o.dataset.value) === value;
+    // Alternativas trocam a escala por opções próprias; a que vale "não sei" substitui o botão
+    scale.hidden = Boolean(q.options);
+    alts.hidden = !q.options;
+    // Cópias de um botão da escala, com o atributo de escopo do Astro, para manter o estilo
+    alts.replaceChildren(
+      ...(q.options ?? []).map((o, i) => {
+        const b = opts[0].cloneNode(true) as HTMLButtonElement;
+        b.dataset.value = String(o.value);
+        const key = b.firstElementChild!;
+        key.textContent = letters[i];
+        b.replaceChildren(key);
+        b.insertAdjacentHTML("beforeend", o.label);
+        return b;
+      }),
+    );
+    $("q-dunno").hidden = Boolean(q.options?.some((o) => o.value === 0));
+    [...opts, ...alts.querySelectorAll<HTMLButtonElement>(".q-opt")].forEach((o) => {
+      const on = Number(o.dataset.value) === value && !o.closest("[hidden]");
       o.classList.toggle("is-on", on);
       o.setAttribute("aria-checked", String(on));
     });
-    skips.forEach((s) => s.classList.toggle("is-on", Number(s.dataset.value) === value));
+    skips.forEach((s) => s.classList.toggle("is-on", Number(s.dataset.value) === value && !(s.hidden && value === 0)));
     renderProgress();
 
     $<HTMLButtonElement>("prev").disabled = current === 0;
@@ -229,6 +254,10 @@ const options = [
   }
 
   opts.forEach((o) => o.addEventListener("click", () => answer(Number(o.dataset.value))));
+  alts.addEventListener("click", (e) => {
+    const o = (e.target as HTMLElement).closest<HTMLButtonElement>(".q-opt");
+    if (o) answer(Number(o.dataset.value));
+  });
   skips.forEach((s) => s.addEventListener("click", () => answer(Number(s.dataset.value))));
   $("prev").addEventListener("click", () => go(-1));
   $("next").addEventListener("click", () => go(1));
@@ -246,7 +275,11 @@ const options = [
   document.addEventListener("keydown", (e) => {
     if (e.target instanceof HTMLInputElement || e.altKey || e.ctrlKey || e.metaKey) return;
     const key = e.key.toLowerCase();
-    if (key in keyValue) answer(keyValue[key]);
+    const options = QUESTIONS[current].options;
+    if (options) {
+      const o = options[letters.indexOf(key)];
+      if (key.length === 1 && o) answer(o.value);
+    } else if (key in keyValue) answer(keyValue[key]);
     else if (e.key === "ArrowLeft") go(-1);
     else if (e.key === "ArrowRight" && answers[current] >= 0) go(1);
   });
@@ -378,6 +411,11 @@ const options = [
   .q-options {
     display: grid;
     border-top: 1px solid var(--line);
+  }
+
+  .q-options[hidden],
+  .q-skip[hidden] {
+    display: none;
   }
 
   .q-opt {

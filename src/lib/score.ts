@@ -1,7 +1,7 @@
 import { DIMENSIONS, DIM_BY_ID, type DimId } from "../data/axes";
 import { PHILOSOPHERS, type Philosopher } from "../data/philosophers";
 import { SCHOOLS_WITH_PROFILE, type SchoolWithProfile } from "../data/schools";
-import { QUESTIONS } from "../data/questions";
+import { QUESTIONS, modeOfLength } from "../data/questions";
 
 // Resposta: 1 (discordo totalmente) a 5 (concordo totalmente); 0 = não sei;
 // UNCLEAR = não entendi a pergunta. As duas últimas ficam fora da conta.
@@ -12,9 +12,11 @@ export const UNCLEAR = 6;
 export type Profile = Record<DimId, number | null>;
 export type Position = Record<DimId, number | null>;
 
+// As respostas cobrem o começo da lista de perguntas: 30 no Diálogo, 60 no Ensaio.
+// Os temas que o formato não pergunta ficam null, como os sem resposta.
 export function profileFromAnswers(answers: Answers): Profile {
   const sums = Object.fromEntries(DIMENSIONS.map((d) => [d.id, { total: 0, count: 0 }])) as Record<DimId, { total: number; count: number }>;
-  QUESTIONS.forEach((q, i) => {
+  QUESTIONS.slice(0, answers.length).forEach((q, i) => {
     const v = answers[i];
     if (!v || v === UNCLEAR) return;
     // 1..5 → -1..+1, orientado pelo sentido da pergunta
@@ -116,8 +118,15 @@ export function stanceLabel(value: number | null): string {
   return `${strength(value)} · ${value > 0 ? "concorda" : "discorda"}`;
 }
 
+// Temas que o formato respondido pergunta (os outros não aparecem no resultado)
+export function askedDims(answers: Answers): Set<DimId> {
+  return new Set(QUESTIONS.slice(0, answers.length).map((q) => q.dim));
+}
+
 // Respostas viajam na URL como uma sequência de dígitos (0–6), uma por pergunta.
 // A versão evita ler um link do teste antigo com o significado das perguntas novas.
+// O Ensaio só acrescenta perguntas ao fim, então fica na mesma versão: o tamanho
+// da sequência diz o formato.
 export const VERSION = "2";
 
 export function encodeAnswers(answers: Answers): string {
@@ -128,6 +137,6 @@ export function decodeAnswers(hash: string): Answers | "antigo" | null {
   const params = new URLSearchParams(hash);
   const code = params.get("r") ?? "";
   if (params.get("v") !== VERSION) return code ? "antigo" : null;
-  if (!new RegExp(`^[0-${UNCLEAR}]{${QUESTIONS.length}}$`).test(code)) return null;
+  if (!new RegExp(`^[0-${UNCLEAR}]+$`).test(code) || !modeOfLength(code.length)) return null;
   return code.split("").map(Number);
 }

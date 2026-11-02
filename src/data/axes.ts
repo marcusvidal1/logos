@@ -1,5 +1,6 @@
 // O teste mede concordância com afirmações: -1 discorda totalmente, +1 concorda
-// totalmente, 0 dividido. São 12 afirmações na rosa e 6 temas fora dela
+// totalmente, 0 dividido. São 12 afirmações na rosa e 18 temas fora dela (12 deles
+// só o Ensaio pergunta)
 // (conteudo/dossies.md). A área agrupa temas do mesmo campo da filosofia e serve
 // para os pesos da pontuação.
 export type AxisId =
@@ -16,7 +17,25 @@ export type AxisId =
   | "mudanca"
   | "sentido";
 
-export type ThemeId = "causa" | "pior" | "copia" | "eletrons" | "gosto" | "dor";
+export type ThemeId =
+  | "causa"
+  | "pior"
+  | "copia"
+  | "eletrons"
+  | "gosto"
+  | "dor"
+  | "evidencia"
+  | "pessoal"
+  | "depois"
+  | "formas"
+  | "carater"
+  | "paixoes"
+  | "proximos"
+  | "obedecer"
+  | "propriedade"
+  | "dependencia"
+  | "meios"
+  | "natureza";
 
 export type DimId = AxisId | ThemeId;
 
@@ -194,6 +213,91 @@ export const THEMES: Theme[] = [
     area: "A12",
     question: "O que faz um ser merecer consideração?",
     description: "Se a capacidade de sofrer basta para que o sofrimento de um ser importe por si mesmo.",
+  },
+  // Só o Ensaio pergunta
+  {
+    id: "evidencia",
+    name: "Crer exige evidência",
+    area: "A09",
+    question: "Dá para crer sem provas?",
+    description: "Se acreditar além do que a evidência sustenta é um erro, mesmo na religião e mesmo quando a crença faz bem.",
+  },
+  {
+    id: "pessoal",
+    name: "O divino se importa conosco",
+    area: "A09",
+    question: "Que tipo de divino faria sentido?",
+    description: "Se, havendo algo divino, ele conhece e cuida de cada pessoa, ou se seria um princípio que não se ocupa de nós.",
+  },
+  {
+    id: "depois",
+    name: "Algo continua após a morte",
+    area: "A11",
+    question: "A morte é o fim da pessoa?",
+    description: "Se a pessoa, ou algo dela, sobrevive à morte do corpo.",
+  },
+  {
+    id: "formas",
+    name: "Números e formas existem por si",
+    area: "A01",
+    question: "Do que fala a matemática?",
+    description: "Se números, formas e ideias como a justiça existem por si, ou se são nomes e conceitos que tiramos das coisas.",
+  },
+  {
+    id: "carater",
+    name: "Agir bem é questão de caráter",
+    area: "A07",
+    question: "O que vem primeiro na moral?",
+    description: "Se a avaliação moral começa pelo caráter e pela sabedoria de quem age, e não por regras ou resultados.",
+  },
+  {
+    id: "paixoes",
+    name: "Emoções fortes devem ser eliminadas",
+    area: "A11",
+    question: "O que fazer com as paixões?",
+    description: "Se o sábio deve extirpar as paixões, como os estoicos, ou só moderá-las, como Aristóteles.",
+  },
+  {
+    id: "proximos",
+    name: "Devemos mais a quem é próximo",
+    area: "A07",
+    question: "A família vem antes dos desconhecidos?",
+    description: "Se família, amigos e concidadãos têm prioridade moral sobre pessoas distantes.",
+  },
+  {
+    id: "obedecer",
+    name: "Obedecer à lei mesmo injusta",
+    area: "A08",
+    question: "E quando a lei é injusta?",
+    description: "Se a obrigação de obedecer às leis vale mesmo quando elas são injustas.",
+  },
+  {
+    id: "propriedade",
+    name: "O que foi ganho com justiça é seu",
+    area: "A08",
+    question: "Redistribuir é justo?",
+    description: "Se o que alguém adquiriu sem fraude nem dano pode ser redistribuído em impostos sem injustiça.",
+  },
+  {
+    id: "dependencia",
+    name: "Ser livre é não depender de ninguém",
+    area: "A08",
+    question: "O que é ser livre?",
+    description: "Se a liberdade exige não estar à mercê da vontade de outro, ou se basta que ninguém interfira.",
+  },
+  {
+    id: "meios",
+    name: "Grandes fins justificam meios violentos",
+    area: "A07",
+    question: "Os fins justificam os meios?",
+    description: "Se, na política, violência e engano podem ser justificados pelo que conseguem.",
+  },
+  {
+    id: "natureza",
+    name: "A natureza tem valor por si",
+    area: "A12",
+    question: "A natureza importa por si mesma?",
+    description: "Se a natureza tem valor próprio, ou se importa só pelo que dá às pessoas e aos seres que sentem.",
   },
 ];
 

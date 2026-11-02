@@ -34,7 +34,8 @@ import "../styles/result.css";
 </Base>
 
 <script>
-  import { UNCLEAR, decodeAnswers, profileFromAnswers, rankPhilosophers } from "../lib/score";
+  import { UNCLEAR, askedDims, decodeAnswers, profileFromAnswers, rankPhilosophers } from "../lib/score";
+  import { modeOfLength } from "../data/questions";
   import { SCHOOL_BY_ID } from "../data/schools";
   import { resultPage } from "../lib/render";
 
@@ -53,7 +54,10 @@ import "../styles/result.css";
   } else if (!ranked[0].eligible) {
     empty('Você respondeu "não sei" em muitas perguntas, e sobraram poucos temas para comparar com algum filósofo. Refaça o teste respondendo as que puder.');
   } else {
-    document.getElementById("result")!.innerHTML = resultPage(profile);
+    document.getElementById("result")!.innerHTML = resultPage(profile, askedDims(answers as number[]));
+    // Refazer no mesmo formato
+    const mode = modeOfLength((answers as number[]).length);
+    if (mode && mode.id !== "dialogo") document.getElementById("redo")!.setAttribute("href", `/teste?modo=${mode.id}`);
     document.getElementById("actions")!.hidden = false;
     document.getElementById("feedback")!.hidden = false;
 

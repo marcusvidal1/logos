@@ -1,7 +1,8 @@
 import type { DimId } from "./axes";
 import data from "./perguntas.json";
 
-// Gerado de conteudo/perguntas.md por scripts/gerar-dados.mjs (npm run dados).
+// Gerado de conteudo/perguntas.md e conteudo/perguntas-ensaio.md por
+// scripts/gerar-dados.mjs (npm run dados).
 // Os textos já vêm em HTML (itálicos, links de verbetes).
 
 // Quem defende um lado. `id` liga ao catálogo; quem está fora dele aparece só com o nome.
@@ -11,12 +12,16 @@ export interface Example {
   note: string;
 }
 
+export type ModeId = "dialogo" | "ensaio";
+
 export interface Question {
   id: string;
+  // Primeiro formato em que a pergunta aparece; o Ensaio inclui as do Diálogo
+  mode: ModeId;
   dim: DimId;
   // +1: concordar reforça a afirmação; -1: enfraquece.
   dir: 1 | -1;
-  kind: "afirmacao" | "dilema";
+  kind: "afirmacao" | "dilema" | "alternativas";
   origin: string;
   // Três camadas: situação + enunciado, entenda, aprofunde
   scene: string;
@@ -24,10 +29,27 @@ export interface Question {
   understand: string;
   // Só nas afirmações: um exemplo de cada lado, mostrado no Aprofunde
   examples: { pro: string; con: string } | null;
+  // Só nas alternativas: cada opção já traz a resposta equivalente (5, 3, 1 ou 0)
+  options: { label: string; value: number }[] | null;
   terms: string;
   sides: { label: string; agree: boolean; people: Example[] }[];
   notes: string[];
   refs: string;
 }
 
+// Todas as perguntas, na ordem do teste: as 30 do Diálogo e depois as do Ensaio
 export const QUESTIONS = data as Question[];
+
+export interface Mode {
+  id: ModeId;
+  name: string;
+  questions: Question[];
+}
+
+// Cada formato é um começo da lista: o Diálogo são as primeiras 30, o Ensaio todas
+export const MODES: Mode[] = [
+  { id: "dialogo", name: "Diálogo", questions: QUESTIONS.filter((q) => q.mode === "dialogo") },
+  { id: "ensaio", name: "Ensaio", questions: QUESTIONS },
+];
+export const MODE_BY_ID = Object.fromEntries(MODES.map((m) => [m.id, m])) as Record<ModeId, Mode>;
+export const modeOfLength = (n: number) => MODES.find((m) => m.questions.length === n);

@@ -1,5 +1,7 @@
 ---
-import { QUESTIONS } from "../data/questions";
+import { MODE_BY_ID } from "../data/questions";
+
+const { dialogo, ensaio } = MODE_BY_ID;
 ---
 
 <dialog class="picker" id="length-picker" aria-labelledby="picker-title">
@@ -18,17 +20,17 @@ import { QUESTIONS } from "../data/questions";
             <b>Diálogo</b>
             <span>Como os de Platão: curto, direto, com dilemas clássicos no caminho.</span>
           </span>
-          <span class="picker-meta">{QUESTIONS.length} perguntas<br />~6 min →</span>
+          <span class="picker-meta">{dialogo.questions.length} perguntas<br />~6 min →</span>
         </a>
       </li>
       <li>
-        <div class="picker-opt is-soon" aria-disabled="true">
+        <a class="picker-opt" href="/teste?modo=ensaio">
           <span class="picker-text">
             <b>Ensaio</b>
-            <span>Mais dilemas e mais precisão em cada uma das 12 afirmações.</span>
+            <span>O Diálogo e mais {ensaio.questions.length - dialogo.questions.length} perguntas, para separar bem quem pensa parecido.</span>
           </span>
-          <span class="picker-meta">60 perguntas<br />em breve</span>
-        </div>
+          <span class="picker-meta">{ensaio.questions.length} perguntas<br />~12 min →</span>
+        </a>
       </li>
       <li>
         <div class="picker-opt is-soon" aria-disabled="true">

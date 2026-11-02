@@ -2,7 +2,7 @@
 
 # logos
 
-Um teste de filosofia em português: você responde 30 perguntas e descobre com quais filósofos pensa parecido.
+Um teste de filosofia em português: você responde 30 perguntas (ou 60, no Ensaio) e descobre com quais filósofos pensa parecido.
 
 **[logos-filosofia.vercel.app](https://logos-filosofia.vercel.app)** · em fase de teste · projeto pessoal · sem cadastro
 
@@ -12,13 +12,13 @@ Um teste de filosofia em português: você responde 30 perguntas e descobre com 
 
 ## O que é
 
-A pessoa responde 30 perguntas, entre afirmações e dilemas clássicos (o bonde, a máquina de experiências, o véu da ignorância), dizendo o quanto concorda com cada uma. O resultado mostra:
+A pessoa escolhe o Diálogo (30 perguntas) ou o Ensaio (60) e responde, entre afirmações e dilemas clássicos (o bonde, a máquina de experiências, o véu da ignorância), dizendo o quanto concorda com cada uma. O resultado mostra:
 
 - o filósofo mais próximo, entre 40, e em que temas vocês pensam parecido;
 - a escola e a linha de pensamento dele;
 - outros filósofos próximos e livros para começar;
 - o oposto: quem mais discorda de você nos temas comparados;
-- o perfil completo, numa rosa com 12 afirmações e mais 6 temas.
+- o perfil completo, numa rosa com 12 afirmações e mais 6 temas (18 no Ensaio).
 
 Cada posição de filósofo tem fonte e um estado (explícita, reconstruída ou disputada). Quando não há base nos textos, o tema fica sem posição em vez de ser preenchido por suposição. A [metodologia](docs/metodologia.md) explica o cálculo.
 
@@ -48,7 +48,8 @@ O site abre em `http://localhost:4321`.
 
 ```
 conteudo/            fonte do conteúdo, em Markdown
-  perguntas.md       as 30 perguntas, com as camadas que o site mostra
+  perguntas.md       as 30 perguntas do Diálogo, com as camadas que o site mostra
+  perguntas-ensaio.md as 30 que o Ensaio acrescenta
   dossies.md         posição de cada filósofo em cada tema, com fonte
 docs/
   metodologia.md     como a afinidade e o resultado são calculados

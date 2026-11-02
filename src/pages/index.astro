@@ -8,7 +8,7 @@ import SchoolItem from "../components/SchoolItem.astro";
 import { AXES } from "../data/axes";
 import { PHILOSOPHERS } from "../data/philosophers";
 import { ORIENT, PERIODS, SCHOOLS_WITH_PROFILE } from "../data/schools";
-import { QUESTIONS } from "../data/questions";
+import { MODE_BY_ID } from "../data/questions";
 import { initials } from "../lib/render";
 import type { Profile } from "../lib/score";
 
@@ -36,13 +36,13 @@ const discover = [
   { title: "Escola e linha de pensamento", text: "A tradição a que esse pensamento pertence e outras próximas de você, do estoicismo ao existencialismo." },
   { title: "Seu oposto", text: "O filósofo que mais discorda de você nos temas comparados. Todo mundo precisa de um." },
   { title: "Livros recomendados", text: "Por onde começar a ler: uma obra de cada filósofo que pensa parecido com você." },
-  { title: "Seu perfil completo", text: "O quanto você concorda com cada uma das 12 afirmações e com 6 outros temas, e quem está do seu lado em cada um." },
+  { title: "Seu perfil completo", text: "O quanto você concorda com cada uma das 12 afirmações e com os outros temas (6 no Diálogo, 18 no Ensaio), e quem está do seu lado em cada um." },
   { title: "Dilemas clássicos", text: "O bonde, a máquina de experiências, o véu da ignorância e outros experimentos mentais." },
 ];
 
 const faq = [
   { q: "O teste é científico?", a: "Não. É uma forma de explorar ideias. Cada posição de filósofo tem uma fonte nas obras e um estado: explícita (ele diz isso), reconstruída (decorre do que ele diz) ou disputada (os intérpretes divergem). Quando não achamos base, o tema fica sem posição, e um mesmo autor pode ter mudado de ideia ao longo da vida." },
-  { q: "Como o resultado é calculado?", a: "Cada resposta mostra o quanto você concorda com uma de 12 afirmações ou com um de 6 outros temas. Comparamos você com cada filósofo só nos temas em que você respondeu e em que há uma posição documentada dele. Cada área da filosofia pesa o mesmo, para que nenhuma domine só por ter mais perguntas. Para aparecer em destaque, o filósofo precisa de pelo menos 6 temas comparados em 3 áreas; quando dois empatam com a mesma afinidade, mostramos os dois." },
+  { q: "Como o resultado é calculado?", a: "Cada resposta mostra o quanto você concorda com uma de 12 afirmações ou com um dos outros temas (6 no Diálogo, 18 no Ensaio). Comparamos você com cada filósofo só nos temas em que você respondeu e em que há uma posição documentada dele. Cada área da filosofia pesa o mesmo, para que nenhuma domine só por ter mais perguntas. Para aparecer em destaque, o filósofo precisa de pelo menos 6 temas comparados em 3 áreas; quando dois empatam com a mesma afinidade, mostramos os dois." },
   { q: "Por que existe a opção “não sei”?", a: "Porque algumas perguntas filosóficas não têm resposta fácil. Pular uma pergunta não puxa você para nenhum lado: aquele tema é calculado só com as outras respostas, ou fica fora da comparação." },
   { q: "Meus dados ficam salvos?", a: "Não pedimos nome, e-mail nem cadastro. Suas respostas ficam só no seu navegador e no link do resultado, que só existe se você compartilhar." },
   { q: "Posso sugerir um filósofo?", a: "Pode, e queremos. O logos ainda está em desenvolvimento, e as sugestões nos ajudam a atualizar o catálogo e a deixar o Ensaio e o Tratado, as versões mais longas do teste, mais completos e mais precisos." },
@@ -60,7 +60,7 @@ const faq = [
         <span class="eyebrow">Teste de filosofia</span>
         <h1>Que filósofo pensa <span class="em">como você?</span></h1>
         <p class="lead">
-          Todo mundo tem uma filosofia, mesmo sem saber o nome dela. Responda {QUESTIONS.length} perguntas e conheça o pensador
+          Todo mundo tem uma filosofia, mesmo sem saber o nome dela. Responda {MODE_BY_ID.dialogo.questions.length} perguntas e conheça o pensador
           que concorda com você, a escola a que pertence e aquele que passaria a vida discutindo com você.
         </p>
         <div class="hero-actions">
@@ -70,7 +70,7 @@ const faq = [
         <ul class="hero-facts">
           <li>Grátis</li>
           <li>Sem cadastro</li>
-          <li>{QUESTIONS.length} perguntas</li>
+          <li>{MODE_BY_ID.dialogo.questions.length} ou {MODE_BY_ID.ensaio.questions.length} perguntas</li>
           <li>{PHILOSOPHERS.length} filósofos</li>
         </ul>
       </div>
@@ -129,7 +129,7 @@ const faq = [
         <div class="section-head">
           <span class="eyebrow">12 afirmações</span>
           <h2>As 12 grandes perguntas</h2>
-          <p class="lead">Cada raio da rosa é uma afirmação que a filosofia discute há séculos, e você diz o quanto concorda com ela. Na linha, onde alguns pensadores do teste se posicionam, segundo as obras deles. Outros 6 temas aparecem só no resultado.</p>
+          <p class="lead">Cada raio da rosa é uma afirmação que a filosofia discute há séculos, e você diz o quanto concorda com ela. Na linha, onde alguns pensadores do teste se posicionam, segundo as obras deles. Os outros temas (6 no Diálogo, 18 no Ensaio) aparecem só no resultado.</p>
         </div>
         <div class="branches">
           {branches.map((br) => (

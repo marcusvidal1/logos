@@ -109,6 +109,78 @@
     "status": "nao-documentada",
     "source": "",
     "why": "Sem base encontrada."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "pessoal": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Apologia</em> 41c–d",
+    "why": "Nada de mal acontece ao homem bom, e os deuses não descuidam do que é dele."
+   },
+   "depois": {
+    "value": 0,
+    "status": "explicita",
+    "source": "<em>Apologia</em> 40c–41c",
+    "why": "A morte é um sono sem sonhos ou uma mudança de lugar; ele não decide."
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Apologia</em> 29d–30b; <em>Laques</em>, <em>Eutífron</em>",
+    "why": "Procura o que as virtudes são e exorta a cuidar da alma; não oferece regras de conduta."
+   },
+   "paixoes": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "proximos": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "obedecer": {
+    "value": 0.5,
+    "status": "disputada",
+    "source": "<em>Críton</em> 50a–54d; <em>Apologia</em> 29c–d",
+    "why": "No <em>Críton</em> recusa fugir de uma condenação injusta; na <em>Apologia</em> diz que não obedeceria a uma ordem de parar de filosofar. A tensão é um debate clássico."
+   },
+   "propriedade": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "<em>Críton</em> 49a–d",
+    "why": "Nunca se deve cometer injustiça nem retribuir o mal com o mal."
+   },
+   "natureza": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
    }
   }
  },
@@ -218,6 +290,78 @@
     "why": "O Belo em si é eterno e o mesmo para todos."
    },
    "dor": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Distingue opinião e conhecimento, mas aceita mitos e a nobre mentira para quem não filosofa; sem posição segura."
+   },
+   "pessoal": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Leis</em> X 899d–905d",
+    "why": "Argumenta contra quem pensa que os deuses descuidam das coisas humanas, mesmo as pequenas."
+   },
+   "depois": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Fédon</em> 105c–107a; <em>República</em> X 614b–621d",
+    "why": "A alma é imortal; o mito de Er descreve o destino dela."
+   },
+   "formas": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>República</em> VI 509d–511e; <em>Fédon</em> 74a–75d",
+    "why": "O igual em si e as Formas existem à parte das coisas sensíveis, que só participam delas."
+   },
+   "carater": {
+    "value": 1,
+    "status": "reconstruida",
+    "source": "<em>República</em> IV 443c–e",
+    "why": "A justiça é uma ordem da alma, não um conjunto de atos externos."
+   },
+   "paixoes": {
+    "value": 0,
+    "status": "disputada",
+    "source": "<em>Fédon</em> 64d–67a; <em>República</em> IV 441e–442b",
+    "why": "O <em>Fédon</em> pede a purificação dos prazeres do corpo; a <em>República</em> põe a razão no comando das outras partes da alma, com o ânimo como aliado."
+   },
+   "proximos": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>República</em> V 457c–464d",
+    "why": "Os guardiões não têm família própria, para que todos se tratem como parentes."
+   },
+   "obedecer": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Leis</em> IV 715c–d; <em>Críton</em>",
+    "why": "Os governantes devem ser servidores das leis; o <em>Críton</em> dá a voz às leis da cidade."
+   },
+   "propriedade": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>República</em> III 416d–417b; <em>Leis</em> V 744d–745a",
+    "why": "Os guardiões não têm propriedade; nas <em>Leis</em>, a riqueza máxima é limitada a quatro vezes o lote mínimo."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>República</em> III 389b, 414b–c; <em>Político</em> 293c–e",
+    "why": "O governante pode mentir pelo bem da cidade (a \"nobre mentira\"), e o verdadeiro político pode matar ou exilar para curá-la."
+   },
+   "natureza": {
     "value": null,
     "status": "nao-documentada",
     "source": "",
@@ -335,6 +479,78 @@
     "status": "reconstruida",
     "source": "<em>Política</em> I.8, 1256b",
     "why": "Os animais existem em vista dos seres humanos."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "A <em>EN</em> I.3 pede a precisão própria de cada assunto, mas isso não responde à pergunta."
+   },
+   "pessoal": {
+    "value": -1,
+    "status": "disputada",
+    "source": "<em>Metafísica</em> XII.9 1074b; <em>EN</em> X.8 1179a",
+    "why": "O primeiro motor pensa só a si mesmo. Na <em>EN</em> há uma frase condicional (\"se os deuses se ocupam das coisas humanas\"), que alguns leem como abertura."
+   },
+   "depois": {
+    "value": -0.5,
+    "status": "disputada",
+    "source": "<em>Da alma</em> II.1 413a; III.5 430a",
+    "why": "A alma é a forma do corpo e não se separa dele; só o intelecto agente seria imortal, e sem memória."
+   },
+   "formas": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>Metafísica</em> I.9; VII.13; XIII.3",
+    "why": "Critica as Formas separadas: os universais existem nas coisas, e os objetos matemáticos são abstraídos delas. Não é nominalista, por isso não fica em −1."
+   },
+   "carater": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>EN</em> II.1–6",
+    "why": "A virtude é uma disposição formada pelo hábito, e a mediania é definida pelo homem prudente."
+   },
+   "paixoes": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>EN</em> II.6 1106b; IV.5 1125b–1126a",
+    "why": "Sentir raiva, medo ou prazer na hora e na medida certas é próprio da virtude; não sentir raiva quando se deve é um defeito."
+   },
+   "proximos": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>EN</em> VIII.9–12; IX.2 1165a",
+    "why": "Os deveres variam com a relação: aos pais, aos amigos e aos concidadãos devemos coisas diferentes."
+   },
+   "obedecer": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "propriedade": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Política</em> II.5 1263a; II.7",
+    "why": "Defende a propriedade privada com uso comum, contra Platão, e critica igualar as propriedades."
+   },
+   "dependencia": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Retórica</em> I.9 1367a; <em>Política</em> III.5",
+    "why": "É sinal do homem livre não viver às ordens de outro; mas ele aceita a escravidão natural, por isso não chega a +1."
+   },
+   "meios": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "natureza": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Política</em> I.8 1256b",
+    "why": "As plantas existem para os animais, e os animais para o ser humano."
    }
   }
  },
@@ -448,6 +664,78 @@
     "status": "explicita",
     "source": "KD 32",
     "why": "Com os animais que não podem fazer pactos não há justiça nem injustiça."
+   },
+   "evidencia": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Carta a Heródoto</em> 38, 50–52",
+    "why": "O critério é o que os sentidos atestam; o que não é evidente se julga pelo que é. Mas aceita várias explicações quando a evidência não decide."
+   },
+   "pessoal": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Máximas</em> 1; <em>Carta a Meneceu</em> 123–124",
+    "why": "Os deuses existem, felizes e imperturbáveis, e não se ocupam de nós."
+   },
+   "depois": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Carta a Meneceu</em> 124–125; <em>Máximas</em> 2",
+    "why": "A morte não é nada para nós: quando ela está, nós não estamos."
+   },
+   "formas": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "<em>Carta a Heródoto</em> 39–40",
+    "why": "Só existem átomos e vazio."
+   },
+   "carater": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>Carta a Meneceu</em> 132",
+    "why": "As virtudes são inseparáveis da vida agradável, mas valem como meio para o prazer."
+   },
+   "paixoes": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Carta a Meneceu</em> 127–128; <em>Máximas</em> 29",
+    "why": "O fim é a ausência de perturbação, cortando os desejos vãos; o sábio ainda sente dor."
+   },
+   "proximos": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Máximas</em> 27–28; <em>Sentenças Vaticanas</em> 23",
+    "why": "A amizade é o maior bem da vida sábia."
+   },
+   "obedecer": {
+    "value": 0,
+    "status": "reconstruida",
+    "source": "<em>Máximas</em> 31–38",
+    "why": "A justiça é um pacto de não causar dano; uma lei que deixou de ser útil deixa de ser justa, mas o sábio não viola pactos, porque nunca terá certeza de escapar."
+   },
+   "propriedade": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "dependencia": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Sentenças Vaticanas</em> 77; <em>Carta a Meneceu</em> 130",
+    "why": "O maior fruto da autossuficiência é a liberdade. É liberdade pessoal, não política."
+   },
+   "meios": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "natureza": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
    }
   }
  },
@@ -557,6 +845,78 @@
     "why": "Sem base encontrada."
    },
    "dor": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "pessoal": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "depois": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "formas": {
+    "value": -1,
+    "status": "explicita",
+    "source": "DL VI.53",
+    "why": "A Platão: \"vejo a mesa, mas não a 'mesidade'\"."
+   },
+   "carater": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "DL VI.70–71",
+    "why": "O treino (<em>askēsis</em>) do corpo e da alma é o caminho da virtude."
+   },
+   "paixoes": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "DL VI.70–71",
+    "why": "O treino serve para tornar a pessoa indiferente ao prazer e à dor."
+   },
+   "proximos": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "DL VI.63",
+    "why": "Dizia-se \"cidadão do mundo\"."
+   },
+   "obedecer": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "DL VI.20–21, 71",
+    "why": "\"Falsificar a moeda\": recusar as convenções da cidade em nome da natureza."
+   },
+   "propriedade": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "dependencia": {
+    "value": 1,
+    "status": "reconstruida",
+    "source": "DL VI.38, 74–75",
+    "why": "Pede a Alexandre que saia do seu sol; vendido como escravo, manda vendê-lo a quem precise de um senhor."
+   },
+   "meios": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "natureza": {
     "value": null,
     "status": "nao-documentada",
     "source": "",
@@ -674,6 +1034,78 @@
     "status": "nao-documentada",
     "source": "",
     "why": "Sem base encontrada."
+   },
+   "evidencia": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "PH I.13",
+    "why": "Não dá assentimento ao que não é evidente; só às aparências. Não afirma que crer seja um erro, porque isso seria outro dogma."
+   },
+   "pessoal": {
+    "value": 0,
+    "status": "explicita",
+    "source": "PH III.2–12",
+    "why": "Diz, seguindo o costume, que os deuses existem e providenciam, sem crer dogmaticamente; os argumentos sobre a providência se equilibram."
+   },
+   "depois": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "formas": {
+    "value": 0,
+    "status": "reconstruida",
+    "source": "PH II.219–227",
+    "why": "Suspende o juízo sobre gêneros e espécies."
+   },
+   "carater": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "paixoes": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "PH I.25–30",
+    "why": "O cético busca imperturbabilidade nas opiniões e moderação (<em>metriopatheia</em>) nos afetos inevitáveis, como a fome e a dor."
+   },
+   "proximos": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "obedecer": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "PH I.17, 23–24",
+    "why": "Segue as leis e os costumes do lugar como guia da vida, sem afirmar que são justos."
+   },
+   "propriedade": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "natureza": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
    }
   }
  },
@@ -787,6 +1219,78 @@
     "status": "disputada",
     "source": "<em>Cartas</em> 108.17–22; <em>Sobre a Ira</em> I.3",
     "why": "Foi vegetariano na juventude por argumentos pitagóricos, mas segue a tese estoica de que os animais não têm razão."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "pessoal": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Da providência</em> I–II",
+    "why": "Deus ama os bons como um pai severo e os põe à prova."
+   },
+   "depois": {
+    "value": 0,
+    "status": "disputada",
+    "source": "<em>Cartas</em> 24, 65, 102; <em>Consolação a Márcia</em> 19, 25–26",
+    "why": "Ora diz que a morte é extinção ou passagem, ora descreve a alma subindo."
+   },
+   "formas": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>Cartas</em> 58, 65; SEP <a href=\"https://plato.stanford.edu/entries/stoicism/\">stoicism</a>",
+    "why": "Expõe as ideias de Platão, mas, para os estoicos, só os corpos existem e os universais são conceitos."
+   },
+   "carater": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Cartas</em> 94–95",
+    "why": "Preceitos não bastam sem as doutrinas e a disposição do sábio."
+   },
+   "paixoes": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Da ira</em> I.8–12; <em>Cartas</em> 116",
+    "why": "As paixões devem ser extirpadas, não moderadas; o homem bom protege o pai por dever, sem raiva."
+   },
+   "proximos": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>Do ócio</em> IV; <em>Cartas</em> 95.52",
+    "why": "Somos membros de um grande corpo; há duas repúblicas, e a maior é a do mundo."
+   },
+   "obedecer": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "propriedade": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>Da clemência</em> I",
+    "why": "Aconselha a Nero clemência, e não crueldade, como base do poder."
+   },
+   "natureza": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "Cícero, <em>Da natureza dos deuses</em> II.154–162",
+    "why": "Para os estoicos, o mundo foi feito para deuses e homens. É doutrina da escola, não uma passagem dele."
    }
   }
  },
@@ -900,6 +1404,78 @@
     "status": "explicita",
     "source": "<em>Meditações</em> 6.23",
     "why": "Trate com generosidade os animais, que não têm razão, como quem tem razão trata quem não tem."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "pessoal": {
+    "value": 0.5,
+    "status": "disputada",
+    "source": "<em>Meditações</em> II.11; IV.3; VI.10; IX.39",
+    "why": "Afirma a providência, mas volta várias vezes ao dilema \"providência ou átomos\" e diz que a conduta não muda em nenhum dos casos."
+   },
+   "depois": {
+    "value": 0,
+    "status": "explicita",
+    "source": "<em>Meditações</em> IV.21; VII.32",
+    "why": "A morte é dispersão ou mudança; não decide."
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": 1,
+    "status": "reconstruida",
+    "source": "<em>Meditações</em> VI.30; XI.18",
+    "why": "Exorta a si mesmo a ser simples, bom, justo e piedoso, a exemplo de Antonino."
+   },
+   "paixoes": {
+    "value": 1,
+    "status": "reconstruida",
+    "source": "<em>Meditações</em> XI.18; VII.24",
+    "why": "A raiva é indigna do ser racional; mansidão é força."
+   },
+   "proximos": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>Meditações</em> VI.44; IV.4",
+    "why": "\"Como Antonino, minha cidade é Roma; como homem, o mundo.\""
+   },
+   "obedecer": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "propriedade": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "A liberdade de que fala é interior; não responde à pergunta política."
+   },
+   "meios": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "natureza": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
    }
   }
  },
@@ -1013,6 +1589,78 @@
     "status": "explicita",
     "source": "<em>A Cidade de Deus</em> I.20",
     "why": "Não há comunidade de direitos com os animais."
+   },
+   "evidencia": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>Sermão</em> 43.9; <em>Da utilidade de crer</em>",
+    "why": "\"Crê para compreender\": crer pela autoridade vem antes de entender, e é razoável."
+   },
+   "pessoal": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Confissões</em> I.1; III.11.19",
+    "why": "Deus cuida de cada um como se fosse o único."
+   },
+   "depois": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Cidade de Deus</em> XIII; XXII",
+    "why": "Alma imortal e ressurreição do corpo."
+   },
+   "formas": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Oitenta e três questões</em> q.46",
+    "why": "As ideias são formas eternas e imutáveis na mente de Deus."
+   },
+   "carater": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Tratado sobre a 1ª carta de João</em> 7.8",
+    "why": "\"Ama e faz o que quiseres\": a ordem do amor vem antes das regras."
+   },
+   "paixoes": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Cidade de Deus</em> XIV.9",
+    "why": "Critica a apatia estoica: os cidadãos da cidade de Deus sentem medo, desejo, dor e alegria."
+   },
+   "proximos": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Da doutrina cristã</em> I.28.29",
+    "why": "Todos devem ser amados igualmente, mas, como não se pode ajudar a todos, cuida-se primeiro de quem a circunstância aproximou."
+   },
+   "obedecer": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>Do livre-arbítrio</em> I.5.11; <em>Cidade de Deus</em> XIX.17",
+    "why": "\"Uma lei injusta não parece ser lei\"; mas pede obediência à paz terrena."
+   },
+   "propriedade": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>Tratados sobre João</em> 6.25–26",
+    "why": "A propriedade existe por direito humano, dado pelos imperadores, não por natureza."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>Contra Fausto</em> XXII.74–75; <em>Contra a mentira</em>",
+    "why": "Admite a guerra justa, mas nunca fazer o mal para obter um bem, nem mentir."
+   },
+   "natureza": {
+    "value": 0.5,
+    "status": "disputada",
+    "source": "<em>Cidade de Deus</em> XII.4; I.20",
+    "why": "Todas as naturezas são boas pelo que são, não pela conveniência humana; mas o \"não matarás\" não vale para animais e plantas."
    }
   }
  },
@@ -1126,6 +1774,78 @@
     "status": "explicita",
     "source": "<em>Suma contra os Gentios</em> III.112",
     "why": "Não há deveres diretos para com os animais; a crueldade importa porque pode endurecer contra os homens."
+   },
+   "evidencia": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>ST</em> II-II q.1 a.4; q.2 a.1, a.9",
+    "why": "A fé assente ao que não se vê, movida pela vontade e pela graça; há motivos de credibilidade, mas não evidência da coisa crida."
+   },
+   "pessoal": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>ST</em> I q.20; q.22",
+    "why": "Deus ama todas as coisas, e a providência alcança cada uma."
+   },
+   "depois": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>ST</em> I q.75 a.6; <em>Suma contra os gentios</em> IV.79",
+    "why": "A alma é incorruptível, e o corpo ressuscita."
+   },
+   "formas": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>ST</em> I q.15; q.85 a.1",
+    "why": "Os universais existem nas coisas e como ideias em Deus; o intelecto humano os abstrai."
+   },
+   "carater": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>ST</em> I-II q.55–67; q.94",
+    "why": "Grande teoria das virtudes, mas também da lei natural."
+   },
+   "paixoes": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>ST</em> I-II q.24 a.2; q.59 a.2",
+    "why": "Contra os estoicos: as paixões moderadas pela razão são boas."
+   },
+   "proximos": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>ST</em> II-II q.26 a.6–8; q.31 a.3",
+    "why": "A ordem da caridade manda amar mais e ajudar primeiro os mais próximos."
+   },
+   "obedecer": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>ST</em> I-II q.96 a.4",
+    "why": "Leis injustas não obrigam em consciência, salvo para evitar escândalo ou desordem."
+   },
+   "propriedade": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>ST</em> II-II q.66 a.2, a.7",
+    "why": "A posse privada é lícita, mas o uso deve ser comum; na necessidade extrema, tomar o alheio não é furto."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>ST</em> II-II q.40; q.64 a.6",
+    "why": "Há guerra justa, mas nunca é lícito matar o inocente."
+   },
+   "natureza": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Suma contra os gentios</em> III.112; <em>ST</em> II-II q.64 a.1",
+    "why": "Plantas e animais existem para o uso humano."
    }
   }
  },
@@ -1235,6 +1955,78 @@
     "why": "Sem base encontrada."
    },
    "dor": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "pessoal": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "depois": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>O Príncipe</em> 15",
+    "why": "O príncipe precisa aprender a poder não ser bom; a <em>virtù</em> política não é a virtude moral."
+   },
+   "paixoes": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "proximos": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "obedecer": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "propriedade": {
+    "value": 0,
+    "status": "disputada",
+    "source": "<em>O Príncipe</em> 17; <em>Discursos</em> I.37",
+    "why": "Manda o príncipe não tocar nos bens dos súditos, mas elogia as repúblicas que mantêm o público rico e os cidadãos pobres."
+   },
+   "dependencia": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Discursos</em> I.16; II.2; SEP <a href=\"https://plato.stanford.edu/entries/republicanism/\">republicanism</a>",
+    "why": "A liberdade das cidades é não viver sob a vontade de outro; a leitura republicana de Skinner e Pettit parte dele."
+   },
+   "meios": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>O Príncipe</em> 8, 15, 18; <em>Discursos</em> I.9",
+    "why": "A crueldade \"bem usada\"; \"o fato acusa, o efeito escusa\"."
+   },
+   "natureza": {
     "value": null,
     "status": "nao-documentada",
     "source": "",
@@ -1352,6 +2144,78 @@
     "status": "explicita",
     "source": "<em>Ensaios</em> II.11, II.12",
     "why": "Diz sentir compaixão pelos animais e condena a crueldade contra eles."
+   },
+   "evidencia": {
+    "value": 0,
+    "status": "disputada",
+    "source": "<em>Ensaios</em> II.12; III.11",
+    "why": "Na \"Apologia de Raymond Sebond\", a fé vem da graça, não da razão (fideísmo); em \"Dos coxos\", pede prova antes de condenar feiticeiras: \"é dar um preço alto às próprias conjecturas queimar um homem vivo por elas\"."
+   },
+   "pessoal": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "depois": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "paixoes": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>Ensaios</em> III.10; III.13",
+    "why": "Recomenda poupar a vontade e moderar, não arrancar, as paixões."
+   },
+   "proximos": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "obedecer": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Ensaios</em> I.23; III.13",
+    "why": "\"As leis mantêm o crédito não por serem justas, mas por serem leis\"; desconfia de toda inovação."
+   },
+   "propriedade": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>Ensaios</em> III.1",
+    "why": "\"Do útil e do honesto\": reconhece que o Estado às vezes precisa de ações vis, mas recusa fazê-las."
+   },
+   "natureza": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Ensaios</em> II.11; II.12",
+    "why": "Devemos justiça aos homens e benevolência às outras criaturas, \"até às árvores e plantas\"; critica a presunção humana sobre os animais."
    }
   }
  },
@@ -1465,6 +2329,78 @@
     "status": "reconstruida",
     "source": "<em>Leviatã</em> 14",
     "why": "Não é possível fazer pactos com animais, e sem pacto não há justiça."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "pessoal": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Deus é incompreensível; Hobbes evita atributos que respondam à pergunta."
+   },
+   "depois": {
+    "value": 0.5,
+    "status": "disputada",
+    "source": "<em>Leviatã</em> 38, 44",
+    "why": "Nega a imortalidade natural da alma, mas aceita a ressurreição (mortalismo cristão); há quem leia isso como prudência."
+   },
+   "formas": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Leviatã</em> 4",
+    "why": "Não há nada universal além dos nomes."
+   },
+   "carater": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>Leviatã</em> 15",
+    "why": "As virtudes morais são as leis de natureza, meios para a paz."
+   },
+   "paixoes": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "<em>Leviatã</em> 6, 11",
+    "why": "As paixões movem toda ação; a felicidade é um contínuo desejo, não a quietude."
+   },
+   "proximos": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "obedecer": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Leviatã</em> 18, 21",
+    "why": "O soberano não comete injustiça contra os súditos; a exceção é a própria preservação."
+   },
+   "propriedade": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Leviatã</em> 24, 29",
+    "why": "A propriedade existe pelo soberano, e o súdito não a tem contra ele."
+   },
+   "dependencia": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Leviatã</em> 21",
+    "why": "Liberdade é ausência de impedimentos externos; o cidadão de Luca não é mais livre que o de Constantinopla por isso."
+   },
+   "meios": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Leviatã</em> 18",
+    "why": "O soberano pode usar todos os meios necessários para a paz."
+   },
+   "natureza": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
    }
   }
  },
@@ -1578,6 +2514,78 @@
     "status": "explicita",
     "source": "<em>Discurso</em> V; carta a Newcastle, 23/11/1646",
     "why": "Os animais são autômatos, sem pensamento."
+   },
+   "evidencia": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Meditações</em> IV",
+    "why": "O erro vem de julgar além do que se percebe clara e distintamente; mas ele exclui as verdades da fé (<em>Discurso</em> III)."
+   },
+   "pessoal": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Meditações</em> IV; <em>Princípios</em> I.28",
+    "why": "Deus é bom e não enganador, mas seus fins são impenetráveis."
+   },
+   "depois": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "Sinopse das <em>Meditações</em>",
+    "why": "A distinção entre mente e corpo basta para esperar a imortalidade, embora não a demonstre."
+   },
+   "formas": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Meditações</em> V",
+    "why": "O triângulo tem uma natureza verdadeira e imutável, que não depende da minha mente, exista ou não um triângulo no mundo."
+   },
+   "carater": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>As paixões da alma</em> 153; <em>Discurso</em> III",
+    "why": "A generosidade é \"a chave de todas as virtudes\"; a moral provisória é feita de máximas de conduta."
+   },
+   "paixoes": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>As paixões da alma</em> 211–212",
+    "why": "As paixões são boas por natureza; só se evita o mau uso e o excesso."
+   },
+   "proximos": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "obedecer": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Discurso</em> III",
+    "why": "A primeira máxima é obedecer às leis e aos costumes do país."
+   },
+   "propriedade": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "natureza": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Discurso</em> VI",
+    "why": "Tornar-nos \"senhores e possuidores da natureza\"."
    }
   }
  },
@@ -1691,6 +2699,78 @@
     "status": "explicita",
     "source": "<em>Ética</em> IV, prop. 37, escólio 1",
     "why": "Podemos usar os animais como quisermos; não há laço moral com eles."
+   },
+   "evidencia": {
+    "value": 0,
+    "status": "disputada",
+    "source": "<em>Tratado teológico-político</em> XIV–XV",
+    "why": "Para a filosofia, só ideias adequadas; mas a fé pede apenas obediência e piedade, não verdade, e ele a deixa livre."
+   },
+   "pessoal": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Ética</em> V prop. 17 cor.; I apêndice",
+    "why": "Deus não tem paixões e não ama nem odeia ninguém; a ideia de um Deus que age por fins é preconceito."
+   },
+   "depois": {
+    "value": 0,
+    "status": "disputada",
+    "source": "<em>Ética</em> V prop. 21, 23",
+    "why": "Algo da mente é eterno, mas sem memória nem imaginação; os intérpretes divergem sobre o que sobra da pessoa."
+   },
+   "formas": {
+    "value": 0,
+    "status": "disputada",
+    "source": "<em>Ética</em> II prop. 40 esc. 1; <em>Tratado da emenda do intelecto</em> 95–96",
+    "why": "Universais como \"homem\" e \"cavalo\" nascem de imagens confusas, mas as essências (como a do círculo) são eternas em Deus."
+   },
+   "carater": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Ética</em> IV prop. 18 esc.; prop. 67–73",
+    "why": "A ética descreve o \"homem livre\", guiado pela razão, mais do que regras."
+   },
+   "paixoes": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Ética</em> V prop. 3",
+    "why": "Um afeto que é paixão deixa de sê-lo quando formamos dele uma ideia clara; não se eliminam os afetos, transformam-se."
+   },
+   "proximos": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "obedecer": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Tratado teológico-político</em> XX",
+    "why": "Agir conforme as leis do soberano, com liberdade de pensar e de dizer o que pensa."
+   },
+   "propriedade": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "dependencia": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Tratado político</em> II.9–11",
+    "why": "Distingue quem está \"sob o próprio direito\" de quem está \"sob o direito de outro\"."
+   },
+   "meios": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "natureza": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Ética</em> IV prop. 37 esc. 1",
+    "why": "A proibição de matar animais vem de superstição; podemos usá-los como convier."
    }
   }
  },
@@ -1804,6 +2884,78 @@
     "status": "explicita",
     "source": "<em>Alguns Pensamentos sobre a Educação</em> §116",
     "why": "A crueldade com animais é má porque endurece as crianças contra os homens."
+   },
+   "evidencia": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Ensaio</em> IV.19.1; IV.18",
+    "why": "O amor à verdade é não receber nenhuma proposição com mais segurança do que as provas permitem; mesmo a revelação é julgada pela razão."
+   },
+   "pessoal": {
+    "value": 1,
+    "status": "reconstruida",
+    "source": "<em>Segundo tratado</em> II.6",
+    "why": "Somos obra de Deus, enviados ao mundo por ordem dele e para servi-lo."
+   },
+   "depois": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Ensaio</em> II.27.26; IV.18.7",
+    "why": "Ressurreição e juízo, onde a pessoa responde pelo que fez."
+   },
+   "formas": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Ensaio</em> III.3.11",
+    "why": "Gerais e universais são criaturas do entendimento."
+   },
+   "carater": {
+    "value": 0,
+    "status": "disputada",
+    "source": "<em>Ensaio</em> II.28; <em>Alguns pensamentos sobre a educação</em> §§33, 135",
+    "why": "A moral é obediência a uma lei; mas, na educação, a virtude formada pelo hábito vem em primeiro lugar."
+   },
+   "paixoes": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "proximos": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "obedecer": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Segundo tratado</em> XIX",
+    "why": "O povo tem direito de resistir ao governo que viola a confiança recebida."
+   },
+   "propriedade": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Segundo tratado</em> V; XI.138–140",
+    "why": "A propriedade nasce do trabalho, e impostos só com o consentimento da maioria; mas há a ressalva de deixar \"o bastante e tão bom\" aos outros."
+   },
+   "dependencia": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Segundo tratado</em> IV.22; VI.57",
+    "why": "Liberdade é não estar sujeito à vontade inconstante, incerta e arbitrária de outro homem."
+   },
+   "meios": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "natureza": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Segundo tratado</em> V.37, 42",
+    "why": "A terra deixada sem cultivo é desperdício; o trabalho é que dá valor a quase tudo."
    }
   }
  },
@@ -1913,6 +3065,78 @@
     "why": "Há um padrão do gosto, fixado pelo veredito de críticos qualificados."
    },
    "dor": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "evidencia": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Investigação sobre o entendimento</em> X",
+    "why": "O sábio proporciona sua crença à evidência."
+   },
+   "pessoal": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>Diálogos sobre a religião natural</em> XI–XII",
+    "why": "A causa da ordem talvez tenha alguma analogia remota com a inteligência, mas não há como inferir bondade."
+   },
+   "depois": {
+    "value": -1,
+    "status": "explicita",
+    "source": "\"Da imortalidade da alma\" (1777)",
+    "why": "Os argumentos pela imortalidade não se sustentam."
+   },
+   "formas": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Tratado</em> 1.1.7",
+    "why": "Toda ideia abstrata é uma ideia particular usada de modo geral."
+   },
+   "carater": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Tratado</em> 3.2.1; 3.3.1",
+    "why": "As ações só têm mérito como sinais do caráter; a virtude é uma qualidade da mente aprovada por quem a observa."
+   },
+   "paixoes": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Tratado</em> 2.3.3",
+    "why": "A razão é, e deve ser, escrava das paixões."
+   },
+   "proximos": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Tratado</em> 3.2.2; 3.3.3",
+    "why": "A generosidade humana é limitada e começa pelos próximos; a moral corrige isso, mas parte daí."
+   },
+   "obedecer": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Tratado</em> 3.2.10; \"Do contrato original\"",
+    "why": "Resistir só em casos extremos de tirania."
+   },
+   "propriedade": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Investigação sobre os princípios da moral</em> III",
+    "why": "A igualdade perfeita de bens é impraticável e destruiria a indústria; a estabilidade da posse é base da justiça."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "natureza": {
     "value": null,
     "status": "nao-documentada",
     "source": "",
@@ -2030,6 +3254,78 @@
     "status": "explicita",
     "source": "<em>Discurso sobre a Desigualdade</em>, prefácio",
     "why": "Os animais são sensíveis e por isso participam do direito natural: não devem ser maltratados sem necessidade."
+   },
+   "evidencia": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>Emílio</em> IV (\"Profissão de fé do vigário saboiano\")",
+    "why": "O sentimento interior guia onde a razão não decide."
+   },
+   "pessoal": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Emílio</em> IV; carta a Voltaire (1756)",
+    "why": "Deus é bom e há uma providência geral, não uma que cuide de cada acontecimento."
+   },
+   "depois": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Emílio</em> IV",
+    "why": "O vigário espera a imortalidade da alma, sem a demonstrar."
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "paixoes": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Emílio</em> IV",
+    "why": "As paixões são os principais instrumentos da nossa conservação; querer destruí-las é vão e ridículo."
+   },
+   "proximos": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Emílio</em> I",
+    "why": "Desconfiar dos cosmopolitas que buscam nos livros os deveres que desdenham em casa."
+   },
+   "obedecer": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Uma lei da vontade geral não pode ser injusta por definição (<em>Contrato</em> II.6), o que não responde à pergunta."
+   },
+   "propriedade": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Discurso sobre a desigualdade</em> II; <em>Contrato social</em> I.9",
+    "why": "\"O primeiro que, tendo cercado um terreno, disse 'isto é meu'…\"; o Estado é senhor dos bens dos membros."
+   },
+   "dependencia": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Contrato social</em> II.11; <em>Emílio</em> II",
+    "why": "Nenhum cidadão tão rico que possa comprar outro, nem tão pobre que precise se vender; a dependência dos homens é a que corrompe."
+   },
+   "meios": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "natureza": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Emílio</em> I",
+    "why": "\"Tudo é bom ao sair das mãos do Autor das coisas; tudo degenera nas mãos do homem.\""
    }
   }
  },
@@ -2143,6 +3439,78 @@
     "status": "explicita",
     "source": "MC 6:442–443",
     "why": "Só há deveres para com seres racionais; a crueldade com animais é errada por embrutecer quem a pratica."
+   },
+   "evidencia": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>Crítica da razão pura</em> B xxx; <em>Crítica da razão prática</em> 5:122–132",
+    "why": "\"Tive de suprimir o saber para dar lugar à fé\": crer em Deus e na imortalidade se justifica pela razão prática, não por evidência."
+   },
+   "pessoal": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Crítica da razão prática</em> 5:124–132",
+    "why": "Postula um Deus moral que proporciona a felicidade à virtude, sem conhecimento teórico dele."
+   },
+   "depois": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Crítica da razão prática</em> 5:122",
+    "why": "A imortalidade é um postulado, não um conhecimento."
+   },
+   "formas": {
+    "value": 0,
+    "status": "reconstruida",
+    "source": "<em>Crítica da razão pura</em> A713/B741",
+    "why": "Os objetos da matemática são construídos na intuição pura: nem coisas em si, nem só nomes."
+   },
+   "carater": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Fundamentação</em> 4:393, 4:398",
+    "why": "Só a boa vontade é boa sem restrição; o mérito está em agir por dever, mesmo sem inclinação."
+   },
+   "paixoes": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Metafísica dos costumes</em> 6:407–409; <em>Antropologia</em> §§73–74",
+    "why": "Defende a \"apatia moral\" e trata as paixões como doenças da mente; mas há um dever de cultivar a simpatia (6:456)."
+   },
+   "proximos": {
+    "value": 0,
+    "status": "explicita",
+    "source": "<em>Metafísica dos costumes</em> 6:451–452",
+    "why": "Os deveres de amor podem ter graus conforme a proximidade, mas a lei moral é a mesma para todos."
+   },
+   "obedecer": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Metafísica dos costumes</em> 6:318–323; \"Teoria e prática\" 8:299",
+    "why": "Não há direito de resistência ao soberano."
+   },
+   "propriedade": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>Metafísica dos costumes</em> 6:326",
+    "why": "O Estado pode tributar os ricos para sustentar quem não consegue se manter."
+   },
+   "dependencia": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Metafísica dos costumes</em> 6:237; 6:314",
+    "why": "O direito inato é a independência em relação ao arbítrio coercitivo de outro."
+   },
+   "meios": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>À paz perpétua</em> 8:346–347; <em>Fundamentação</em> 4:429",
+    "why": "Nenhum fim autoriza tratar uma pessoa só como meio; mesmo na guerra há atos proibidos."
+   },
+   "natureza": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>Metafísica dos costumes</em> 6:443",
+    "why": "Destruir o que é belo na natureza viola um dever para consigo mesmo, não para com ela."
    }
   }
  },
@@ -2252,6 +3620,78 @@
     "why": "Os princípios do gosto são os mesmos em todos os seres humanos."
    },
    "dor": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "evidencia": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>Reflexões</em>",
+    "why": "Defende o \"preconceito justo\": em vez de descartá-lo por não ter razões explícitas, guardá-lo, porque ele faz da virtude um hábito."
+   },
+   "pessoal": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "depois": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Reflexões</em>",
+    "why": "A prudência vale mais que princípios abstratos."
+   },
+   "paixoes": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "proximos": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Reflexões</em>",
+    "why": "Amar o \"pequeno pelotão\" a que pertencemos é o primeiro princípio dos afetos públicos."
+   },
+   "obedecer": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Reflexões</em>",
+    "why": "A Revolução de 1688 só se justificou por uma \"necessidade grave e inevitável\"."
+   },
+   "propriedade": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Reflexões</em>; \"Pensamentos e detalhes sobre a escassez\" (1795)",
+    "why": "Condena o confisco dos bens da Igreja; defende a herança e o mercado livre de cereais."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>Reflexões</em>",
+    "why": "Condena a violência revolucionária, embora defenda a guerra contra a França revolucionária."
+   },
+   "natureza": {
     "value": null,
     "status": "nao-documentada",
     "source": "",
@@ -2369,6 +3809,78 @@
     "status": "explicita",
     "source": "IPML 17",
     "why": "A questão não é se podem raciocinar ou falar, mas se podem sofrer."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Escreveu contra a religião natural, mas sem a tese da ética da crença."
+   },
+   "pessoal": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "depois": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "formas": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Fragmento sobre a ontologia</em>",
+    "why": "Distingue entidades reais das \"fictícias\", que só existem na linguagem."
+   },
+   "carater": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Introdução aos princípios</em> X",
+    "why": "Nenhum motivo é bom ou mau em si; só as consequências contam."
+   },
+   "paixoes": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "proximos": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "Mill, <em>Utilitarismo</em> V",
+    "why": "\"Cada um conta como um, ninguém como mais de um\", fórmula que Mill atribui a ele."
+   },
+   "obedecer": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Fragmento sobre o governo</em>, prefácio; IV.21",
+    "why": "\"Obedecer pontualmente, censurar livremente\"; resistir só quando o dano da obediência superar o da resistência."
+   },
+   "propriedade": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Princípios do código civil</em> I",
+    "why": "A segurança da propriedade vem antes da igualdade, embora a igualdade aumente a utilidade."
+   },
+   "dependencia": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "SEP <a href=\"https://plato.stanford.edu/entries/liberty-positive-negative/\">liberty-positive-negative</a>; Pettit, <em>Republicanism</em>",
+    "why": "É uma das origens da ideia de liberdade como simples ausência de coerção."
+   },
+   "meios": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Introdução aos princípios</em> I; manuscritos sobre a tortura (1804)",
+    "why": "Só as consequências contam; chegou a admitir a tortura em casos extremos."
+   },
+   "natureza": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
    }
   }
  },
@@ -2482,6 +3994,78 @@
     "status": "reconstruida",
     "source": "<em>Filosofia do Direito</em> §§44, 47",
     "why": "Os animais não têm direito sobre a própria vida; podem ser propriedade."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "pessoal": {
+    "value": 0,
+    "status": "disputada",
+    "source": "<em>Filosofia da religião</em>; SEP <a href=\"https://plato.stanford.edu/entries/hegel/\">hegel</a>",
+    "why": "O absoluto como espírito; os intérpretes divergem entre um Deus pessoal e um panteísmo."
+   },
+   "depois": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Filosofia do direito</em> §§135, 150",
+    "why": "Critica o formalismo do dever kantiano; a virtude é a retidão dentro da vida ética da comunidade."
+   },
+   "paixoes": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Filosofia da história</em>, introdução",
+    "why": "Nada de grande no mundo foi feito sem paixão."
+   },
+   "proximos": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Filosofia do direito</em> §§158–181",
+    "why": "A família é o primeiro momento da vida ética."
+   },
+   "obedecer": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Filosofia do direito</em> §§257–268",
+    "why": "O Estado é a efetivação da liberdade; não há um direito de resistência."
+   },
+   "propriedade": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Filosofia do direito</em> §§41–49; 241–245",
+    "why": "A propriedade é a existência exterior da liberdade; mas a pobreza é um problema que a sociedade civil não resolve sozinha."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": 0.5,
+    "status": "disputada",
+    "source": "<em>Filosofia da história</em>, introdução",
+    "why": "Os indivíduos históricos pisam \"flores inocentes\" a caminho; é descrição ou aprovação, conforme o intérprete."
+   },
+   "natureza": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>Filosofia do direito</em> §44",
+    "why": "A vontade tem o direito de se apropriar de toda coisa."
    }
   }
  },
@@ -2595,6 +4179,78 @@
     "status": "explicita",
     "source": "<em>Sobre o Fundamento da Moral</em> §19",
     "why": "A compaixão se estende aos animais; maltratá-los é cruel e errado."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "pessoal": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "<em>Parerga</em> II, \"Sobre a religião\"",
+    "why": "Nega Deus pessoal; o fundo do mundo é uma vontade cega."
+   },
+   "depois": {
+    "value": -0.5,
+    "status": "disputada",
+    "source": "MVR I §54; II cap. 41",
+    "why": "O indivíduo acaba; a vontade, que é o em-si, não. Há quem leia isso como uma forma de continuidade."
+   },
+   "formas": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "MVR I §30–32",
+    "why": "As Ideias, no sentido de Platão, são o objeto da arte."
+   },
+   "carater": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Sobre o fundamento da moral</em> §§16–19; MVR I §55",
+    "why": "A moral nasce da compaixão, não de regras; o caráter não muda."
+   },
+   "paixoes": {
+    "value": 1,
+    "status": "explicita",
+    "source": "MVR I §68",
+    "why": "A salvação está em negar a vontade, pela ascese."
+   },
+   "proximos": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>Sobre o fundamento da moral</em> §§16–19",
+    "why": "A compaixão alcança todo ser que sofre, sem distinção."
+   },
+   "obedecer": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "propriedade": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "MVR I §62",
+    "why": "A propriedade fundada no trabalho é legítima."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "natureza": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "MVR II; <em>Sobre o fundamento da moral</em> §19",
+    "why": "A mesma vontade se manifesta em todos os seres; condena a crueldade com animais."
    }
   }
  },
@@ -2708,6 +4364,78 @@
     "status": "explicita",
     "source": "<em>Utilitarismo</em> 2; \"Whewell on Moral Philosophy\" (1852)",
     "why": "A felicidade de toda a criação senciente conta."
+   },
+   "evidencia": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "\"Teísmo\" (1874), parte V",
+    "why": "Avalia a religião pela evidência e conclui pelo ceticismo, mas admite a esperança."
+   },
+   "pessoal": {
+    "value": 0,
+    "status": "disputada",
+    "source": "\"Teísmo\"; \"Natureza\"",
+    "why": "Considera possível um criador benevolente de poder limitado; não chega a afirmá-lo."
+   },
+   "depois": {
+    "value": 0,
+    "status": "explicita",
+    "source": "\"Teísmo\"",
+    "why": "Não há evidência a favor nem contra; a esperança é permitida."
+   },
+   "formas": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Sistema de lógica</em> II.5–6",
+    "why": "As verdades da matemática são generalizações da experiência."
+   },
+   "carater": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>Utilitarismo</em> II",
+    "why": "O motivo não muda a moralidade do ato, embora mude o mérito de quem age."
+   },
+   "paixoes": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Sobre a liberdade</em> III",
+    "why": "Desejos e impulsos fortes são parte de um ser humano completo."
+   },
+   "proximos": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>Utilitarismo</em> II",
+    "why": "O utilitarismo pede imparcialidade de espectador desinteressado e benevolente."
+   },
+   "obedecer": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "propriedade": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>Princípios de economia política</em> II.2 §4",
+    "why": "Propõe limitar o quanto cada um pode receber por herança."
+   },
+   "dependencia": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>A sujeição das mulheres</em> II",
+    "why": "A esposa sob um marido bom continua sujeita: a bondade dele não muda a condição de dependência."
+   },
+   "meios": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "natureza": {
+    "value": 0,
+    "status": "disputada",
+    "source": "\"Natureza\"; <em>Princípios</em> IV.6",
+    "why": "Diz que a natureza não é modelo moral, mas lamenta um mundo sem lugares selvagens."
    }
   }
  },
@@ -2817,6 +4545,78 @@
     "why": "Sem base encontrada."
    },
    "dor": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "evidencia": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Pós-escrito conclusivo</em>",
+    "why": "A fé é a incerteza objetiva apropriada com a paixão mais interior."
+   },
+   "pessoal": {
+    "value": 1,
+    "status": "reconstruida",
+    "source": "<em>As obras do amor</em>; <em>Discursos edificantes</em>",
+    "why": "Deus pessoal, diante de quem cada indivíduo está sozinho."
+   },
+   "depois": {
+    "value": 1,
+    "status": "reconstruida",
+    "source": "<em>Discursos cristãos</em>; <em>As obras do amor</em>",
+    "why": "A imortalidade como juízo sobre o indivíduo."
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "paixoes": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Temor e tremor</em>; <em>Pós-escrito</em>",
+    "why": "A fé é a paixão mais alta; falta paixão à época, não razão."
+   },
+   "proximos": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>As obras do amor</em> II",
+    "why": "O \"próximo\" é todo ser humano; o amor preferencial é amor de si."
+   },
+   "obedecer": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "propriedade": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "natureza": {
     "value": null,
     "status": "nao-documentada",
     "source": "",
@@ -2934,6 +4734,78 @@
     "status": "nao-documentada",
     "source": "",
     "why": "Sem base encontrada."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "pessoal": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "<em>Crítica da filosofia do direito de Hegel</em>, introdução",
+    "why": "A religião é o \"ópio do povo\"; não há divino."
+   },
+   "depois": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "<em>A ideologia alemã</em>",
+    "why": "Materialismo."
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "paixoes": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "proximos": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "obedecer": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "<em>Manifesto comunista</em> IV",
+    "why": "Os fins só se alcançam pela derrubada da ordem existente."
+   },
+   "propriedade": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Manifesto comunista</em> II",
+    "why": "Abolição da propriedade burguesa e do direito de herança."
+   },
+   "dependencia": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>O Capital</em> I cap. 6; <em>Trabalho assalariado e capital</em>",
+    "why": "O trabalhador é livre para vender sua força de trabalho e obrigado a vendê-la."
+   },
+   "meios": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>O Capital</em> I, \"A chamada acumulação primitiva\"; <em>Manifesto</em> IV",
+    "why": "A violência é a parteira de toda sociedade velha que traz uma nova no ventre; \"derrubada violenta\"."
+   },
+   "natureza": {
+    "value": 0,
+    "status": "disputada",
+    "source": "<em>Manuscritos de 1844</em>; <em>O Capital</em> III cap. 46",
+    "why": "A natureza é o \"corpo inorgânico\" humanizado pelo trabalho; mas ninguém é dono da terra, só usufrutuário, com o dever de deixá-la melhor às gerações seguintes."
    }
   }
  },
@@ -3043,6 +4915,78 @@
     "why": "Sem base encontrada."
    },
    "dor": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "evidencia": {
+    "value": -1,
+    "status": "explicita",
+    "source": "\"A vontade de crer\" (1896)",
+    "why": "Diante de uma opção viva, forçada e importante que a razão não decide, a natureza passional pode e deve decidir."
+   },
+   "pessoal": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Um universo pluralista</em>; <em>Pragmatismo</em> VIII",
+    "why": "Um Deus finito, que coopera conosco."
+   },
+   "depois": {
+    "value": 0,
+    "status": "explicita",
+    "source": "\"A imortalidade humana\" (1898)",
+    "why": "Defende só que a imortalidade não é impossível."
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "paixoes": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "\"A vontade de crer\"; \"O sentimento de racionalidade\"",
+    "why": "As paixões têm papel legítimo na vida e na crença."
+   },
+   "proximos": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "obedecer": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "propriedade": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "\"O equivalente moral da guerra\" (1910)",
+    "why": "Busca substituir a guerra por outras formas de disciplina e coragem."
+   },
+   "natureza": {
     "value": null,
     "status": "nao-documentada",
     "source": "",
@@ -3160,6 +5104,78 @@
     "status": "nao-documentada",
     "source": "",
     "why": "Sem base encontrada."
+   },
+   "evidencia": {
+    "value": 0.5,
+    "status": "disputada",
+    "source": "<em>O Anticristo</em> 50–52; <em>Genealogia da moral</em> III.24",
+    "why": "\"Fé significa não querer saber o que é verdade\"; mas ele também questiona o valor da verdade."
+   },
+   "pessoal": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "<em>A gaia ciência</em> 125",
+    "why": "\"Deus está morto.\""
+   },
+   "depois": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>O Anticristo</em> 43; <em>Assim falou Zaratustra</em> I",
+    "why": "A imortalidade pessoal é a grande mentira que tira o centro de gravidade da vida."
+   },
+   "formas": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Crepúsculo dos ídolos</em>, \"Como o 'mundo verdadeiro' acabou virando fábula\"",
+    "why": "Não há um mundo verdadeiro por trás do aparente."
+   },
+   "carater": {
+    "value": 0.5,
+    "status": "disputada",
+    "source": "<em>Genealogia da moral</em> I; SEP <a href=\"https://plato.stanford.edu/entries/nietzsche-moral-political/\">nietzsche-moral-political</a>",
+    "why": "Avalia tipos de pessoa e não regras; há quem o leia como ético das virtudes, e quem não."
+   },
+   "paixoes": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Crepúsculo dos ídolos</em>, \"A moral como antinatureza\" 1",
+    "why": "Atacar as paixões pela raiz é atacar a vida pela raiz."
+   },
+   "proximos": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "obedecer": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "propriedade": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "natureza": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
    }
   }
  },
@@ -3269,6 +5285,78 @@
     "why": "Sem base encontrada."
    },
    "dor": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "evidencia": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Ensaios céticos</em> (1928), introdução",
+    "why": "É indesejável acreditar numa proposição quando não há base alguma para supô-la verdadeira."
+   },
+   "pessoal": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "<em>Por que não sou cristão</em> (1927)",
+    "why": "Não há boas razões para crer em Deus."
+   },
+   "depois": {
+    "value": -1,
+    "status": "explicita",
+    "source": "\"Sobrevivemos à morte?\" (1936)",
+    "why": "A memória e o caráter dependem do cérebro."
+   },
+   "formas": {
+    "value": 1,
+    "status": "disputada",
+    "source": "<em>Os problemas da filosofia</em> cap. 9–10",
+    "why": "Os universais existem e não dependem da mente; mais tarde ele mudou de posição."
+   },
+   "carater": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "paixoes": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "proximos": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "obedecer": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "Prisão em 1918 e em 1961",
+    "why": "Foi preso por pacifismo e por desobediência civil contra as armas nucleares."
+   },
+   "propriedade": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>Caminhos para a liberdade</em> (1918)",
+    "why": "Defende um socialismo de guildas."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": -0.5,
+    "status": "disputada",
+    "source": "<em>Princípios de reconstrução social</em> (1916)",
+    "why": "Pacifista na Primeira Guerra, mas apoiou a guerra contra Hitler."
+   },
+   "natureza": {
     "value": null,
     "status": "nao-documentada",
     "source": "",
@@ -3386,6 +5474,78 @@
     "status": "nao-documentada",
     "source": "",
     "why": "Sem base encontrada."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "pessoal": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "<em>O existencialismo é um humanismo</em>",
+    "why": "Ateísmo: não há natureza humana porque não há Deus para concebê-la."
+   },
+   "depois": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "<em>O ser e o nada</em> IV.1",
+    "why": "A morte é o fim das possibilidades, vinda de fora."
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "paixoes": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "proximos": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "obedecer": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "Prefácio a <em>Os condenados da terra</em> (1961)",
+    "why": "Apoio à luta anticolonial contra a ordem legal francesa."
+   },
+   "propriedade": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>Crítica da razão dialética</em>",
+    "why": "Adere ao marxismo como \"filosofia insuperável do nosso tempo\"."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>As mãos sujas</em> (1948); prefácio a <em>Os condenados da terra</em>",
+    "why": "\"Tenho as mãos sujas até os cotovelos\"; a violência anticolonial como resposta à violência colonial."
+   },
+   "natureza": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
    }
   }
  },
@@ -3495,6 +5655,78 @@
     "why": "Sem base encontrada."
    },
    "dor": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "pessoal": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "<em>Memórias de uma moça bem-comportada</em>",
+    "why": "Perdeu a fé na adolescência e não a recuperou."
+   },
+   "depois": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "<em>Uma morte muito suave</em> (1964)",
+    "why": "Trata a morte como fim absoluto."
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "paixoes": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "proximos": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "obedecer": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "\"Manifesto dos 121\" (1960)",
+    "why": "Assinou o apoio à recusa de lutar na Argélia."
+   },
+   "propriedade": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "dependencia": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>O segundo sexo</em> II, \"A mulher independente\"",
+    "why": "A dependência econômica é a base da opressão; só a independência abre caminho para a liberdade."
+   },
+   "meios": {
+    "value": 0.5,
+    "status": "disputada",
+    "source": "<em>Por uma moral da ambiguidade</em> III",
+    "why": "A violência às vezes é inevitável contra a opressão, mas nunca é justificada de antemão."
+   },
+   "natureza": {
     "value": null,
     "status": "nao-documentada",
     "source": "",
@@ -3612,6 +5844,78 @@
     "status": "nao-documentada",
     "source": "",
     "why": "Sem base encontrada."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "pessoal": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "depois": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "paixoes": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "proximos": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "obedecer": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "\"Desobediência civil\" (1970); <em>Eichmann em Jerusalém</em>",
+    "why": "Defende a desobediência civil organizada; em política, obedecer é apoiar."
+   },
+   "propriedade": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>A condição humana</em> §8",
+    "why": "A propriedade privada é um lugar próprio no mundo, distinto da riqueza acumulada."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>Sobre a violência</em> (1970)",
+    "why": "A violência pode ser justificável, nunca legítima, e destrói o poder em vez de criá-lo."
+   },
+   "natureza": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
    }
   }
  },
@@ -3721,6 +6025,78 @@
     "why": "Sem base encontrada."
    },
    "dor": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "pessoal": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "<em>O mito de Sísifo</em>",
+    "why": "O absurdo nasce do silêncio do mundo; recusa o \"salto\" religioso."
+   },
+   "depois": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>O mito de Sísifo</em>",
+    "why": "Recusa a esperança num além."
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "paixoes": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "proximos": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "Entrevista em Estocolmo (1957)",
+    "why": "\"Acredito na justiça, mas defenderei minha mãe antes da justiça.\""
+   },
+   "obedecer": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "propriedade": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>O homem revoltado</em> (1951); <em>Os justos</em> (1949); \"Nem vítimas nem carrascos\" (1946)",
+    "why": "Os fins não justificam o assassinato; na peça, Kaliayev recusa lançar a bomba por causa das crianças."
+   },
+   "natureza": {
     "value": null,
     "status": "nao-documentada",
     "source": "",
@@ -3838,6 +6214,78 @@
     "status": "reconstruida",
     "source": "\"Man's Rights\" (1963)",
     "why": "Só seres racionais têm direitos."
+   },
+   "evidencia": {
+    "value": 1,
+    "status": "explicita",
+    "source": "\"Fé e força\" (1960)",
+    "why": "A fé é a rejeição da razão."
+   },
+   "pessoal": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "\"Fé e força\"",
+    "why": "Ateísmo."
+   },
+   "depois": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "\"A ética objetivista\"",
+    "why": "A vida é o padrão de valor, e ela acaba."
+   },
+   "formas": {
+    "value": 0,
+    "status": "explicita",
+    "source": "<em>Introdução à epistemologia objetivista</em>",
+    "why": "Recusa o realismo e o nominalismo: os conceitos são integrações mentais com base na realidade."
+   },
+   "carater": {
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>A virtude do egoísmo</em>",
+    "why": "Organiza a ética em virtudes: racionalidade, independência, integridade, produtividade."
+   },
+   "paixoes": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "proximos": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "\"A ética das emergências\", <em>A virtude do egoísmo</em>",
+    "why": "Ajudar quem amamos antes de estranhos é coerente com os próprios valores."
+   },
+   "obedecer": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "propriedade": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>A virtude do egoísmo</em>; <em>Capitalismo: o ideal desconhecido</em>",
+    "why": "O direito de propriedade é a condição dos outros direitos."
+   },
+   "dependencia": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "\"Os direitos do homem\", <em>A virtude do egoísmo</em>",
+    "why": "Só a força física viola a liberdade."
+   },
+   "meios": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "natureza": {
+    "value": -1,
+    "status": "explicita",
+    "source": "\"A revolução anti-industrial\" (1971)",
+    "why": "Critica o ambientalismo que põe a natureza acima do ser humano."
    }
   }
  },
@@ -3951,6 +6399,78 @@
     "status": "explicita",
     "source": "TJ §77",
     "why": "Os animais ficam fora da justiça, mas há deveres de compaixão para com eles."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "pessoal": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "depois": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "paixoes": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "proximos": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "obedecer": {
+    "value": 0,
+    "status": "explicita",
+    "source": "<em>Uma teoria da justiça</em> §§53, 55–59",
+    "why": "Numa sociedade quase justa, há dever de cumprir leis injustas dentro de certos limites; além deles, a desobediência civil se justifica."
+   },
+   "propriedade": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Uma teoria da justiça</em> §§12–13, 43",
+    "why": "Os talentos e a sorte não são merecidos; o princípio da diferença e o imposto sobre heranças."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "natureza": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
    }
   }
  },
@@ -4060,6 +6580,78 @@
     "why": "Sem base encontrada."
    },
    "dor": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "pessoal": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "depois": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>História da sexualidade</em> II–III; \"Sobre a genealogia da ética\" (1983)",
+    "why": "A ética como cuidado de si e \"estética da existência\", não como código."
+   },
+   "paixoes": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "proximos": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "obedecer": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "\"O que é a crítica?\" (1978)",
+    "why": "A crítica é a arte de não ser governado tanto, nem desse jeito."
+   },
+   "propriedade": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "natureza": {
     "value": null,
     "status": "nao-documentada",
     "source": "",
@@ -4177,6 +6769,78 @@
     "status": "explicita",
     "source": "<em>Libertação Animal</em> 1",
     "why": "Se um ser sofre, não há justificativa para não levar esse sofrimento em conta."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "pessoal": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "<em>Ética prática</em>",
+    "why": "Ateísmo."
+   },
+   "depois": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": -1,
+    "status": "reconstruida",
+    "source": "<em>Ética prática</em> cap. 1",
+    "why": "O utilitarismo de preferências julga pelas consequências."
+   },
+   "paixoes": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "proximos": {
+    "value": -1,
+    "status": "explicita",
+    "source": "\"Famine, Affluence, and Morality\" (1972)",
+    "why": "A distância não muda o dever de salvar a criança."
+   },
+   "obedecer": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "propriedade": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Ética prática</em> cap. 8",
+    "why": "Quem vive na abundância deve dar até perto do ponto em que daria sofrimento comparável."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "natureza": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>Ética prática</em> cap. 10",
+    "why": "Só seres sencientes têm interesses; a natureza importa pelos seres que sentem e pelas gerações futuras."
    }
   }
  },
@@ -4290,6 +6954,78 @@
     "status": "disputada",
     "source": "<em>Analectos</em> 10.17, 7.27",
     "why": "No incêndio do estábulo perguntou só se alguém se feriu, sem falar dos cavalos; mas pescava com anzol e não com rede."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "pessoal": {
+    "value": 0,
+    "status": "disputada",
+    "source": "<em>Analectos</em> 6.22; 7.23; 11.12",
+    "why": "O Céu \"gerou a virtude\" nele, mas recomenda respeitar os espíritos mantendo distância."
+   },
+   "depois": {
+    "value": 0,
+    "status": "explicita",
+    "source": "<em>Analectos</em> 11.12",
+    "why": "\"Se ainda não sabes da vida, como saber da morte?\""
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Analectos</em> 2.3; 12.1",
+    "why": "Governar pela virtude e pelo ritual, não por leis e castigos; a pessoa exemplar (<em>junzi</em>)."
+   },
+   "paixoes": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>Analectos</em> 3.20",
+    "why": "Elogia a ode que tem \"alegria sem excesso e tristeza sem dano\": moderar, não eliminar."
+   },
+   "proximos": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Analectos</em> 13.18; 1.2",
+    "why": "O pai encobre o filho, o filho encobre o pai, e \"a retidão está nisso\"; a piedade filial é a raiz."
+   },
+   "obedecer": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "propriedade": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>Analectos</em> 16.1; 12.9",
+    "why": "Não preocupa a escassez, mas a distribuição desigual."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Analectos</em> 12.19",
+    "why": "\"Para que matar? Se desejas o bem, o povo será bom.\""
+   },
+   "natureza": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
    }
   }
  },
@@ -4403,6 +7139,78 @@
     "status": "nao-documentada",
     "source": "",
     "why": "Sem base encontrada."
+   },
+   "evidencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "pessoal": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Tao Te Ching</em> 5",
+    "why": "\"O céu e a terra não são benevolentes\": tratam todas as coisas como cães de palha."
+   },
+   "depois": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": -0.5,
+    "status": "disputada",
+    "source": "<em>Tao Te Ching</em> 18–19; 38",
+    "why": "A virtude mais alta não se pensa virtuosa; pede abandonar \"benevolência e retidão\". Critica o moralismo, mas valoriza o sábio."
+   },
+   "paixoes": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Tao Te Ching</em> 19; 46",
+    "why": "Reduzir os desejos; não há mal maior que não saber se contentar."
+   },
+   "proximos": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>Tao Te Ching</em> 5; 49",
+    "why": "O sábio é imparcial e trata como seu o coração do povo."
+   },
+   "obedecer": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>Tao Te Ching</em> 57; 75",
+    "why": "Quanto mais leis e decretos, mais ladrões."
+   },
+   "propriedade": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>Tao Te Ching</em> 77",
+    "why": "O caminho do céu tira de quem tem demais e dá a quem falta."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Tao Te Ching</em> 30–31",
+    "why": "As armas são instrumentos funestos; a vitória se celebra com ritos de luto."
+   },
+   "natureza": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Tao Te Ching</em> 25; 29",
+    "why": "O mundo é um vaso sagrado em que não se deve mexer; quem mexe o estraga."
    }
   }
  },
@@ -4516,6 +7324,78 @@
     "status": "reconstruida",
     "source": "Os cinco preceitos; <em>Metta Sutta</em> (Sn 1.8)",
     "why": "Não matar seres vivos e estender a benevolência a todos os seres."
+   },
+   "evidencia": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Kālāma Sutta</em> (AN 3.65)",
+    "why": "Não aceitar por tradição ou autoridade, mas pelo que se conhece por si; ainda assim, confia no ensinamento."
+   },
+   "pessoal": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>Brahmajāla Sutta</em> (DN 1)",
+    "why": "Os deuses existem, mas também estão no ciclo de renascimentos; Brahmā não é criador."
+   },
+   "depois": {
+    "value": 0.5,
+    "status": "disputada",
+    "source": "SN 12.15; <em>Milindapañha</em>",
+    "why": "Há renascimento, mas sem um eu permanente que passe de uma vida a outra."
+   },
+   "formas": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "carater": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "AN 6.63",
+    "why": "\"A intenção é o carma\": a qualidade moral está na intenção e na mente."
+   },
+   "paixoes": {
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Dhammapada</em> 3–5, 221; SN 56.11",
+    "why": "Extinguir a sede, a raiva e a ilusão é a libertação."
+   },
+   "proximos": {
+    "value": -0.5,
+    "status": "explicita",
+    "source": "<em>Metta Sutta</em> (Sn 1.8)",
+    "why": "Amor ilimitado a todos os seres, como o de uma mãe pelo filho único."
+   },
+   "obedecer": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "propriedade": {
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>Cakkavatti Sīhanāda Sutta</em> (DN 26)",
+    "why": "O rei que não dá aos pobres causa o roubo e a violência."
+   },
+   "dependencia": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "",
+    "why": "Sem base encontrada."
+   },
+   "meios": {
+    "value": -1,
+    "status": "explicita",
+    "source": "<em>Dhammapada</em> 129–130",
+    "why": "Todos temem a violência; não matar nem fazer matar."
+   },
+   "natureza": {
+    "value": 0.5,
+    "status": "explicita",
+    "source": "<em>Vinaya</em>, Pācittiya 11",
+    "why": "Os monges não devem danificar plantas."
    }
   }
  }
