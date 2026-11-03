@@ -244,7 +244,7 @@ export function resultPage(profile: Profile, asked: Set<DimId>): string {
       ${apart && apart.gap >= 0.5 ? gapCard(apart, top.item, true) : ""}
     </ul>
     <div class="res-coverage">
-      <p>Comparamos <strong>${top.compared.length} temas, em ${top.areas} áreas</strong>: só aqueles em que você respondeu e há uma posição documentada de ${top.item.name} (recorte: ${top.item.recorte}). A afinidade é um índice do site, não uma porcentagem da obra. Quanto menos temas comparados, mais ela é puxada para o meio, para que um filósofo com poucas posições documentadas não vença só por ter menos chances de discordar.</p>
+      <p>Comparamos <strong>${top.compared.length} temas, em ${top.areas} áreas</strong>: só aqueles em que você respondeu e há uma posição documentada de ${top.item.name} (recorte: ${top.item.recorte}). A afinidade é um índice do site, não uma porcentagem da obra. O ajuste de cobertura reduz a influência de comparações com poucos temas, mas não elimina as limitações da documentação nem torna a afinidade uma medida científica.</p>
       ${undocumented.length ? `<p class="muted">Sem posição documentada de ${top.item.name}: ${names(undocumented)}.</p>` : ""}
       ${unanswered.length ? `<p class="muted">Ficaram sem resposta ("não sei" ou "não entendi"): ${names(unanswered)}.</p>` : ""}
     </div>
@@ -377,7 +377,7 @@ export function resultPage(profile: Profile, asked: Set<DimId>): string {
     <div class="section-head">
       <span class="eyebrow">Seu perfil completo</span>
       <h2>Onde você está em cada afirmação</h2>
-      <p class="lead">Para cada uma, os filósofos do catálogo que estão mais perto da sua posição.</p>
+      <p class="lead">Para cada uma, os filósofos documentados mais próximos que estão no mesmo sentido da sua resposta.</p>
     </div>
     ${groups
       .map(
