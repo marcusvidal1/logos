@@ -18,6 +18,12 @@ import "../styles/result.css";
       <button class="btn btn-primary" type="button" data-open-length>Fazer o teste <span aria-hidden="true">→</span></button>
     </div>
 
+    <aside class="res-feedback res-continue" id="continue" hidden>
+      <span class="eyebrow">Quer ir mais fundo?</span>
+      <p>O Ensaio continua daqui: suas 30 respostas ficam, e mais 30 perguntas trazem 12 temas novos para separar melhor quem pensa parecido.</p>
+      <a class="btn btn-primary" id="continue-link" href="/teste?modo=ensaio">Continuar no Ensaio <span aria-hidden="true">→</span></a>
+    </aside>
+
     <aside class="res-feedback" id="feedback" hidden>
       <span class="eyebrow">Fase de teste</span>
       <p>Está testando o logos? Mande o link deste resultado para quem te convidou e conte se ele combinou com você.<span id="feedback-unclear"></span></p>
@@ -34,8 +40,8 @@ import "../styles/result.css";
 </Base>
 
 <script>
-  import { UNCLEAR, answerStorageKey, askedDims, decodeAnswers, profileFromAnswers, rankPhilosophers } from "../lib/score";
-  import { modeOfLength } from "../data/questions";
+  import { UNCLEAR, answerStorageKey, askedDims, decodeAnswers, encodeAnswers, profileFromAnswers, rankPhilosophers } from "../lib/score";
+  import { MODES, modeOfLength } from "../data/questions";
   import { SCHOOL_BY_ID } from "../data/schools";
   import { resultPage } from "../lib/render";
 
@@ -58,6 +64,12 @@ import "../styles/result.css";
     // Refazer no mesmo formato
     const mode = modeOfLength((answers as number[]).length);
     if (mode && mode.id !== "dialogo") document.getElementById("redo")!.setAttribute("href", `/teste?modo=${mode.id}`);
+    // O formato seguinte começa com as respostas deste
+    const nextMode = MODES[MODES.findIndex((m) => m.id === mode?.id) + 1];
+    if (mode && nextMode) {
+      document.getElementById("continue-link")!.setAttribute("href", `/teste?modo=${nextMode.id}#${encodeAnswers(answers as number[])}`);
+      document.getElementById("continue")!.hidden = false;
+    }
     document.getElementById("actions")!.hidden = false;
     document.getElementById("feedback")!.hidden = false;
 
@@ -162,6 +174,16 @@ import "../styles/result.css";
     background: var(--surface-2);
     max-width: 720px;
     color: var(--ink-2);
+  }
+
+  .res-continue {
+    justify-items: start;
+    gap: 12px;
+    margin-top: 40px;
+  }
+
+  .res-continue p {
+    margin: 0;
   }
 
   .res-copied {

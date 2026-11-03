@@ -121,7 +121,7 @@ const options = [
 <script>
   import { MODES, MODE_BY_ID, type ModeId } from "../data/questions";
   import { AXES, AXIS_BY_ID, DIM_BY_ID, isAxis } from "../data/axes";
-  import { UNCLEAR, answerStorageKey, encodeAnswers } from "../lib/score";
+  import { UNCLEAR, answerStorageKey, decodeAnswers, encodeAnswers } from "../lib/score";
   import { exampleItem, exampleSide } from "../lib/render";
 
   // Formato pelo endereço (/teste?modo=ensaio); sem ele, o Diálogo
@@ -141,6 +141,17 @@ const options = [
       current = answers.indexOf(-1);
     }
   } catch {}
+  // Vindo do resultado de um formato menor (/teste?modo=ensaio#v=…&r=…): as respostas dele
+  // são o começo deste, e o teste segue da primeira pergunta nova
+  const carried = decodeAnswers(location.hash.slice(1));
+  if (Array.isArray(carried) && carried.length < QUESTIONS.length) {
+    answers = [...carried, ...new Array(QUESTIONS.length - carried.length).fill(-1)];
+    current = carried.length;
+    history.replaceState(null, "", location.pathname + location.search);
+    try {
+      localStorage.setItem(KEY, JSON.stringify(answers));
+    } catch {}
+  }
 
   const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
   const opts = [...document.querySelectorAll<HTMLButtonElement>(".q-opt")];
