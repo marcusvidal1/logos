@@ -4,7 +4,7 @@ O Ensaio é o Diálogo ([perguntas.md](perguntas.md)) mais estas 30 perguntas: 1
 
 **Por que estes temas.** Com as 30 perguntas do Diálogo, alguns filósofos de escolas diferentes concordam em quase tudo (Agostinho e Platão, Burke e Confúcio, Sexto Empírico e Lao-Tsé, Camus e Beauvoir). Os temas novos foram escolhidos por separar esses pares: fé e evidência, que tipo de divino, a morte, números e formas, caráter, emoções, deveres com os próximos, a lei injusta, propriedade, liberdade como não depender de ninguém, meios violentos na política e o valor da natureza.
 
-**Formato de alternativas** (pergunta 33). Em vez da escala de concordância, a pessoa escolhe uma opção; cada uma equivale a um ponto da escala, e a última conta como "não sei".
+**Formato de alternativas** (pergunta 33). A pessoa escolhe entre afirmar a providência, negá-la ou não registrar posição; a última fica fora da conta. As outras perguntas usam a escala de concordância.
 
 ## Tabela-resumo
 
@@ -12,8 +12,8 @@ O Ensaio é o Diálogo ([perguntas.md](perguntas.md)) mais estas 30 perguntas: 1
 |---:|---|---|:-:|---|
 | 31 | `evidencia` | Crer exige evidência | + | afirmação |
 | 32 | `aposta` | Crer exige evidência | − | dilema (histórico: James, 1896) |
-| 33 | `divino-pessoal` | O divino se importa conosco | + | alternativas |
-| 34 | `oracao` | O divino se importa conosco | − | afirmação |
+| 33 | `divino-pessoal` | há providência divina sobre a vida humana | + | alternativas |
+| 34 | `oracao` | há providência divina sobre a vida humana | − | afirmação |
 | 35 | `depois` | Algo continua após a morte | + | afirmação |
 | 36 | `cerebro-para` | Algo continua após a morte | − | afirmação |
 | 37 | `ideias` | Números e formas existem por si | + | dilema (cenário do site) |
@@ -35,7 +35,7 @@ O Ensaio é o Diálogo ([perguntas.md](perguntas.md)) mais estas 30 perguntas: 1
 | 53 | `floresta` | A natureza tem valor por si | + | dilema (cenário do site, inspirado em Routley, 1973) |
 | 54 | `vocacao` | A natureza tem valor por si | − | afirmação |
 | 55 | `acaso` | o passado fixa todas as decisões | − | afirmação |
-| 56 | `mesmo-ganho` | Priorizar quem está pior | − | afirmação |
+| 56 | `mesmo-ganho` | desigualdades devem favorecer os menos favorecidos | − | afirmação |
 | 57 | `corpo-vivo` | a pessoa acompanha a consciência | − | afirmação |
 | 58 | `ferramentas` | teorias descrevem entidades inobserváveis | − | afirmação |
 | 59 | `cada-um` | Gosto se discute | − | afirmação |
@@ -76,33 +76,32 @@ Com estas, todo tema do Ensaio tem duas perguntas, uma em cada sentido.
 
 ### 33. `divino-pessoal` · (+) · alternativas
 
-> **Se existisse algo divino, ele seria mais parecido com…**
-> - alguém que conhece e se importa com cada pessoa (+1)
-> - uma razão ou ordem que atravessa a natureza e cuida do todo (0)
-> - um princípio perfeito que não se ocupa de nós (−1)
-> - não consigo imaginar nada divino (não entra na conta)
+> **Sobre a providência divina na vida humana, minha posição é…**
+> - existe uma providência divina que se ocupa da vida humana (+1)
+> - não existe providência divina sobre a vida humana (−1)
+> - não tenho uma posição formada sobre isso (não entra na conta)
 
-**Entenda.** A pergunta não é se o divino existe (isso é o raio 6), mas como ele seria. Quem é ateu pode responder também: é uma pergunta sobre qual ideia de divino faz mais sentido. A melhor razão para a primeira: um ser perfeito seria também perfeitamente bom, e o bom se importa com os outros. A melhor razão para a terceira: um ser perfeito não precisaria de nada nem mudaria por nossa causa, e se importar com alguém é depender dele. A do meio é a dos estoicos: a providência cuida do todo, e cada um faz parte dele. Nenhuma das três é a de uma religião específica.
+**Entenda.** Providência significa que a vida humana participa de um cuidado ou de uma orientação divina, não apenas que existe alguma realidade divina. A melhor razão para concordar: o divino pode ser entendido como fonte de ordem e cuidado que inclui os seres humanos. A melhor razão para discordar: a ordem natural pode dispensar esse cuidado, mesmo para quem admite deuses ou um princípio divino. Responda pelo que você acredita, não por como um deus hipotético deveria ser. Se não tiver posição, use Não sei. Concordar não exige pensar que todos os acontecimentos são bons ou que todos os pedidos serão atendidos.
 
-**Aprofunde.** Termos: *teísmo*, *panteísmo*, *deísmo*, *providência*.
-- Concordariam (escolheriam a primeira): **Agostinho**: Deus cuida de cada um como se fosse o único (*Confissões* III.11). **Tomás de Aquino**: a providência alcança cada coisa (*Suma Teológica* I, q.22). **Platão**: os deuses cuidam até das coisas pequenas (*Leis* X 899d–905d).
-- Discordariam (escolheriam a terceira): **Espinosa**: Deus não ama nem odeia ninguém (*Ética* V, prop. 17). **Epicuro**: os deuses são felizes e não se ocupam de nós (*Máximas Principais* 1). **Lao-Tsé**: "o céu e a terra não são benevolentes" (*Tao Te Ching* 5).
-- Aristóteles (o primeiro motor pensa só a si mesmo, *Metafísica* XII.9) seria o exemplo clássico da terceira, mas a leitura é disputada e ele não entra.
-- Verbetes: SEP `providence-divine`, `pantheism`.
+**Aprofunde.** Termos: *providência*, *teísmo*, *ordem divina*.
+- Concordariam: **Tomás de Aquino**: a providência abrange também os particulares e os atos humanos (*Suma Teológica* I, q.22, a.2). **Sêneca**: a providência inclui o cuidado com os bons, sem prometer uma vida sem dificuldades (*Sobre a Providência* I–II). **Platão**: as *Leis* X argumentam contra a ideia de que os deuses descuidam dos assuntos humanos.
+- Discordariam: **Epicuro**: os deuses bem-aventurados não governam os assuntos humanos (*Máximas Principais* 1; leitura reconstruída sobre providência). **Espinosa**: rejeita fins divinos moldados a partir dos interesses humanos (*Ética* I, apêndice). **Sartre**: seu existencialismo assume uma posição ateísta (*O Existencialismo é um Humanismo*; consequência reconstruída para a providência).
+- Uma providência entendida como ordem racional pode concordar com esta tese. Ela não recebe uma posição neutra apenas por não representar Deus como uma pessoa humana ampliada. Suspender o juízo não conta como uma posição de meio-termo no dossiê.
+- Verbetes: SEP `providence-divine`, `stoicism`.
 
 ### 34. `oracao` · (−) · afirmação
 
-> **Pedir algo ao divino em oração não faz sentido: se ele existe, não muda de ideia por nossa causa.**
+> **A vida humana transcorre sem o cuidado ou a orientação de qualquer providência divina.**
 
-**Entenda.** É o problema da oração de pedido: se o divino já sabe tudo e quer o melhor, o que um pedido mudaria? A melhor razão para concordar: um ser perfeito não teria vontades que mudam conforme quem pede. A melhor razão para discordar: pedir faz parte de uma relação, e um Deus que se importa pode ter escolhido agir também por meio dos pedidos. Concordar não é ser contra a religião; muita gente religiosa reza para agradecer ou para mudar a si mesma, não para pedir.
+**Entenda.** É o outro sentido da pergunta 33. A melhor razão para concordar: causas naturais e ações humanas podem explicar a vida sem acrescentar uma providência. A melhor razão para discordar: essas mesmas causas podem ser entendidas como parte de uma ordem divina. A pergunta não é se orações mudam a vontade de Deus, nem se uma pessoa religiosa deve fazer pedidos. A crença em providência é compatível, em algumas teorias, com a ideia de que Deus não muda de vontade.
 
-**Exemplos.** A favor: Se o divino já quer o melhor para todos, pedir seria como tentar convencê-lo de que ele estava errado. Contra: Pais que já pensam em dar um presente ainda gostam que o filho peça, e o pedido muda a relação entre eles.
+**Exemplos.** A favor: Entender um acontecimento como resultado de condições naturais e escolhas humanas, sem cuidado divino por trás dele. Contra: Entender essas condições e escolhas como parte do modo pelo qual uma providência atua. O mesmo acontecimento não decide sozinho entre essas interpretações.
 
-**Aprofunde.** Termos: *oração de pedido*, *imutabilidade divina*.
-- Concordariam: **Espinosa**: a ideia de um Deus que age por fins e atende pedidos é um preconceito (*Ética* I, apêndice). **Epicuro**: os deuses não se ocupam de nós (*Carta a Meneceu* 123–124). **Lao-Tsé**: o céu e a terra tratam todas as coisas como cães de palha (*Tao Te Ching* 5).
-- Discordariam: **Agostinho**: as *Confissões* são escritas como uma conversa com Deus, que ouve (*Confissões* I.1). **Kierkegaard**: cada indivíduo está diante de um Deus pessoal (*As Obras do Amor*).
-- Tomás de Aquino é um caso disputado (a oração não muda a vontade de Deus, mas faz parte do que ela dispôs, *Suma Teológica* II-II, q.83, a.2) e não entra como exemplo.
-- Verbetes: SEP `petitionary-prayer`.
+**Aprofunde.** Termos: *providência*, *causas naturais*, *oração de pedido*.
+- Concordariam: **Espinosa**: a natureza não age em vista de fins humanos (*Ética* I, apêndice). **Epicuro**: a bem-aventurança divina não se ocupa de administrar nossa vida (*Máximas Principais* 1; reconstrução). **Sartre**: assume um existencialismo ateu (*O Existencialismo é um Humanismo*; reconstrução).
+- Discordariam: **Tomás de Aquino**: causas naturais e atos humanos não ficam fora da providência (*Suma Teológica* I, q.22, a.2). **Sêneca**: as adversidades não demonstram abandono divino (*Sobre a Providência* I–II). **Platão**: os deuses não descuidam das coisas humanas (*Leis* X).
+- Aquino defende que a oração pode fazer parte das causas previstas pela providência, sem alterar a vontade divina (*Suma Teológica* II-II, q.83, a.2). Isso não é uma indecisão entre providência e ausência de providência.
+- Verbetes: SEP `providence-divine`, `petitionary-prayer`.
 
 ## Depois da morte
 
@@ -397,19 +396,19 @@ Com estas, todo tema do Ensaio tem duas perguntas, uma em cada sentido.
 - Causalidade probabilística não é ausência de causa. As interpretações da mecânica quântica também não dão uma resposta consensual sobre decisões humanas.
 - Verbetes: SEP `determinism-causal`, `causation-probabilistic`.
 
-### 56. `mesmo-ganho` · Tema: priorizar quem está pior · (−) · afirmação
+### 56. `mesmo-ganho` · Tema: desigualdades devem favorecer os menos favorecidos · (−) · afirmação
 
-> **Melhorar a vida de quem já está bem vale tanto quanto melhorar a de quem está mal, se o ganho for do mesmo tamanho.**
+> **Uma organização econômica pode ser justa mesmo quando outra, igualmente compatível com liberdades básicas, oportunidades justas e o futuro das gerações, daria melhores perspectivas aos menos favorecidos.**
 
-**Entenda.** É a pergunta 26 pelo outro lado, sem o véu. Quem concorda conta o bem-estar de todos com o mesmo peso e soma; quem discorda dá prioridade a quem está pior. A melhor razão para concordar: um ganho é um ganho, e não é justo que o bem-estar de alguém conte menos só porque a vida dele já é boa. A melhor razão para discordar: o mesmo ganho faz muito mais diferença na vida de quem está mal, e a justiça começa por quem tem menos. Concordar não quer dizer ser indiferente aos pobres; na prática, quase sempre o mesmo dinheiro rende mais bem-estar para eles.
+**Entenda.** A pergunta nega a prioridade institucional formulada na 26. A melhor razão para concordar: a justiça pode depender de outros critérios, como a história da aquisição de bens ou a utilidade total. A melhor razão para discordar: uma organização não deveria ser escolhida enquanto existir uma alternativa admissível que melhore mais a posição de quem está menos favorecido. Não se comparam ganhos iguais de felicidade entre indivíduos; esse seria outro debate.
 
-**Exemplos.** A favor: Uma hora a mais de vida saudável vale o mesmo para um rico e para um pobre. Contra: Dar um sapato a quem anda descalço parece mais importante do que dar o décimo par a quem já tem nove.
+**Exemplos.** A favor: Defender uma distribuição resultante de aquisições e transferências justas, mesmo que outra favorecesse mais quem tem menos. Contra: Preferir a alternativa que melhora mais as perspectivas do grupo menos favorecido, depois de respeitadas as demais condições de justiça. São comparações hipotéticas, sem presumir que uma política real cumpra essas condições.
 
-**Aprofunde.** Termos: *prioritarismo*, *utilitarismo*, *igualitarismo*.
-- Concordariam: **Henry Sidgwick** (fora do catálogo): o bem de um indivíduo não importa mais que o bem de outro (*Os Métodos da Ética* III.13). **J. J. C. Smart** (fora do catálogo): defende o utilitarismo que soma o bem-estar de todos (*Utilitarianism: For and Against*, 1973).
-- Discordariam: **Rawls**: as desigualdades só são justas se beneficiam os menos favorecidos (*Uma Teoria da Justiça* §13). **Kant**: *Metafísica dos Costumes* 6:326. **Derek Parfit** (fora do catálogo): benefícios importam mais quanto pior estiver a pessoa ("Equality or Priority?", 1991).
-- O catálogo não tem um autor com posição explícita deste lado no dossiê: Bentham é disputado, e Peter Singer, embora utilitarista, prioriza quem está pior na prática.
-- Verbetes: SEP `egalitarianism`.
+**Aprofunde.** Termos: *princípio da diferença*, *justiça distributiva*, *titularidade*.
+- Concordariam: **Ayn Rand**: os direitos de propriedade não dependem de produzir a distribuição mais favorável aos menos favorecidos ("Man’s Rights"; reconstrução para o caso). **Robert Nozick** (fora do catálogo): a história de aquisição, transferência e reparação de injustiças importa para a justiça das posses (*Anarquia, Estado e Utopia*, cap. 7).
+- Discordariam: **Rawls**: o princípio da diferença exige as melhores perspectivas possíveis dos menos favorecidos, dadas as prioridades das liberdades, oportunidades e poupança justa (*Uma Teoria da Justiça*, edição revista, §§13 e 46).
+- Defender socorro aos necessitados ou dar mais bem-estar a quem está pobre não basta para responder a este princípio institucional. Singer não recebe adesão automática a Rawls por defender ajuda aos pobres; criticar igualdade perfeita também não basta para fazer de Hume um opositor deste princípio.
+- Verbetes: SEP `rawls`, `justice-distributive`, `prioritarianism`.
 
 ### 57. `corpo-vivo` · Tema: a pessoa acompanha a consciência · (−) · afirmação
 
@@ -441,35 +440,34 @@ Com estas, todo tema do Ensaio tem duas perguntas, uma em cada sentido.
 
 ### 59. `cada-um` · Tema: gosto se discute · (−) · afirmação
 
-> **Sobre beleza, cada um tem a sua opinião, e nenhuma é melhor que a outra.**
+> **Razões e comparações podem explicar por que alguém acha uma obra bela, mas nunca tornam uma avaliação de beleza mais bem fundamentada que outra.**
 
-**Entenda.** É a pergunta 29 pelo outro lado, sem a cena do cinema. A melhor razão para concordar: a beleza parece estar em quem olha, e quem diz que o próprio gosto é melhor costuma só ter mais prestígio. A melhor razão para discordar: a gente aprende a ver melhor uma obra, e algumas opiniões vêm de quem prestou mais atenção. Concordar não quer dizer que você não tem gosto; quer dizer que não há como mostrar que o seu é melhor.
+**Entenda.** É a negação da pergunta 29. A melhor razão para concordar: explicar como alguém sente uma obra não estabelece que sua experiência deva valer mais. A melhor razão para discordar: uma comparação atenta pode revelar detalhes ignorados ou um preconceito que distorceu uma avaliação. A tese é mais forte que dizer que pessoas têm preferências diferentes ou que beleza envolve sentimento. Não é preciso aceitar uma hierarquia fixa de artistas para discordar dela.
 
-**Exemplos.** A favor: Músicas que uma geração achava barulho viraram clássicos para a seguinte. Contra: Quase ninguém acha que o desenho de uma criança de três anos é tão bom quanto um quadro de Rembrandt.
+**Exemplos.** A favor: Duas pessoas entendem os mesmos aspectos de uma obra e continuam sem considerar uma apreciação superior à outra. Contra: Alguém muda sua avaliação ao perceber um detalhe importante que havia entendido errado. Os exemplos ilustram argumentos, não resolvem o debate por si.
 
-**Aprofunde.** Termos: *subjetivismo estético*, *padrão do gosto*.
-- Concordariam: **Espinosa**: beleza e feiura são modos de imaginar (*Ética* I, apêndice). **Bentham**: o jogo de alfinetes vale tanto quanto a poesia, se der o mesmo prazer (*The Rationale of Reward*). **Nietzsche**: nada é belo em si (*Crepúsculo dos Ídolos*, "Incursões" 19–20). **Lao-Tsé**: quando todos conhecem o belo como belo, já há o feio (*Tao Te Ching* 2).
-- Discordariam: **Hume**: há um padrão do gosto ("Do Padrão do Gosto", 1757). **Kant**: o juízo de gosto pede a concordância de todos (*Crítica do Juízo* §8). **Platão**: o Belo em si é o mesmo para todos (*Banquete* 211b).
-- Verbetes: SEP `aesthetic-judgment`.
+**Aprofunde.** Termos: *razões estéticas*, *padrão do gosto*, *relativismo*.
+- Concordariam (sem atribuição verificada): O argumento sustenta que explicar uma preferência não a torna mais justificada. Não há nesta revisão uma atribuição individual suficientemente verificada desse polo; isso não significa que o argumento não exista.
+- Discordariam: **Hume**: distingue o julgamento qualificado de uma opinião menos preparada ("Do Padrão do Gosto", 1757). **Ayn Rand**: separa a avaliação estética de uma obra da preferência pessoal por ela ("Art and Sense of Life").
+- A crítica de Espinosa à beleza como propriedade independente, o critério de prazer de Bentham, a crítica de Nietzsche ao belo em si e os contrastes de Lao-Tsé não estabelecem, sozinhos, que todas as avaliações se equivalem. As quatro atribuições negativas anteriores foram retiradas.
+- Verbetes: SEP `beauty`, `aesthetic-judgment`.
 
 ### 60. `razao-linguagem` · Tema: sentir dor basta · (−) · afirmação
 
-> **Só seres capazes de pensar e falar merecem consideração moral por si mesmos.**
+> **Para que o sofrimento de um ser importe moralmente por si, é preciso algo além da capacidade dele de sofrer.**
 
-**Entenda.** É a pergunta 30 pelo outro lado. A melhor razão para concordar: a moral é uma relação entre seres que podem dar e pedir razões, prometer e assumir responsabilidade, e um animal não pode fazer nada disso. A melhor razão para discordar: bebês e pessoas com deficiências graves também não falam nem raciocinam, e ninguém acha que o sofrimento deles não conta por si. Concordar não é aprovar a crueldade com animais; os defensores dessa ideia quase sempre a condenam, por outras razões.
+**Entenda.** A pergunta nega que sentir dor seja uma condição suficiente para consideração direta, como proposto na 30. A melhor razão para concordar: uma teoria pode exigir algum outro fundamento para haver dever direto para com um ser. A melhor razão para discordar: a experiência de sofrer já é um mal para quem sofre, sem precisar de outra qualificação. A questão não exige fala, não confunde compreender deveres com merecer proteção e não decide quais direitos caberiam a cada ser.
 
-**Exemplos.** A favor: Só faz sentido cobrar promessas, deveres e desculpas de quem pode entender o que são. Contra: Um bebê recém-nascido não pensa nem fala, e o sofrimento dele importa por si.
+**Exemplos.** A favor: Fundamentar a proibição de crueldade em um dever para com o próprio agente, sem reconhecer no sofrimento animal uma obrigação direta. Contra: Considerar o sofrimento de um animal uma razão moral por ele próprio, mesmo sem capacidade de cumprir deveres.
 
-**Aprofunde.** Termos: *estatuto moral*, *deveres indiretos*, *argumento dos casos marginais*.
-- Concordariam: **Kant**: só há deveres para com seres racionais (*Metafísica dos Costumes* 6:442–443). **Descartes**: os animais não têm linguagem nem pensamento (*Discurso do Método* V). **Tomás de Aquino**: não há deveres diretos para com os animais (*Suma contra os Gentios* III.112).
-- Discordariam: **Bentham**: a questão é se podem sofrer (*Introdução aos Princípios da Moral e da Legislação* 17). **Peter Singer**: *Libertação Animal* 1. **Schopenhauer**: a compaixão se estende aos animais (*Sobre o Fundamento da Moral* §19). **Buda**: amor ilimitado a todos os seres (*Metta Sutta*).
-- Verbetes: SEP `moral-animal`.
-
----
+**Aprofunde.** Termos: *paciente moral*, *agente moral*, *condição suficiente*, *deveres indiretos*.
+- Concordariam: **Kant**: apresenta a obrigação contra a crueldade animal como dever para consigo (*Metafísica dos Costumes* 6:443; reconstrução). **Tomás de Aquino**: explica as proibições de crueldade animal por seus efeitos sobre os humanos ou por razões simbólicas (*Suma contra os Gentios* III.112, §§12–13; aplicação reconstruída ao critério da pergunta).
+- Discordariam: **Bentham**: a capacidade de sofrer é o critério relevante (*Introdução aos Princípios da Moral e da Legislação* XVII). **Peter Singer**: os interesses de quem sofre devem ser considerados ("All Animals Are Equal"). **Rousseau**: a sensibilidade dos animais fundamenta obrigações para com eles (*Discurso sobre a Desigualdade*, prefácio).
+- Dizer que animais não falam, não fazem contratos ou não têm os mesmos direitos humanos não basta para concluir que seu sofrimento carece de relevância moral direta. Rawls reconhece deveres de compaixão mesmo fora do âmbito de sua teoria da justiça (*Uma Teoria da Justiça* §77).
+- Verbetes: SEP `moral-animal`, `grounds-moral-status`.
 
 ## Limitações conhecidas
 
-- **Passagens e verbetes.** A revisão de seis temas e suas fontes está registrada em [revisao-2026-11-03.md](../docs/revisao-2026-11-03.md). Ela não certifica as passagens das demais perguntas.
+- **Passagens e verbetes.** Ver a [primeira revisão de seis temas](../docs/revisao-2026-11-03.md) e a [segunda revisão de quatro temas](../docs/revisao-quatro-temas-2026-11-03.md), com passagens consultadas e limites. Esses registros não certificam todas as atribuições do catálogo.
 - **Exemplos.** Os exemplos hipotéticos dos seis temas revistos não são apresentados como fatos históricos. Os casos das outras perguntas ainda exigem conferência própria.
-- **Fora do catálogo.** Clifford, Pascal, Schiller, Mozi, Thoreau, Nozick, Pettit, Routley, Sidgwick, Smart, Parfit, Olson, Williams e Mach não passaram pela revisão dos dossiês.
-- **Pergunta 56.** Nenhum filósofo do catálogo tem posição explícita do lado de quem concorda; só autores de fora.
+- **Fora do catálogo.** Exemplos externos não entram na pontuação. A consulta ao trecho de Nozick está registrada na segunda revisão; os demais exemplos externos ainda exigem conferência individual nas passagens em que são usados.

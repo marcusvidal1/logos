@@ -181,10 +181,10 @@ export const THEMES: Theme[] = [
   },
   {
     id: "pior",
-    name: "Priorizar quem está pior",
+    name: "Desigualdades devem favorecer os menos favorecidos",
     area: "A08",
     question: "O que é uma distribuição justa?",
-    description: "Se uma sociedade justa protege primeiro quem está na pior situação.",
+    description: "Se a estrutura econômica deve oferecer as melhores perspectivas possíveis aos menos favorecidos, respeitando liberdades, oportunidades justas e gerações futuras. Não é uma comparação de ganhos individuais de felicidade.",
   },
   {
     id: "copia",
@@ -205,14 +205,14 @@ export const THEMES: Theme[] = [
     name: "Gosto se discute",
     area: "A10",
     question: "Beleza tem razões?",
-    description: "Se, numa discussão sobre beleza, uma pessoa pode ter razões melhores do que a outra.",
+    description: "Se razões e comparações podem fundamentar melhor uma avaliação de beleza. Isso não exige demonstrar beleza por conceitos nem negar sua relação com o sentimento.",
   },
   {
     id: "dor",
     name: "Sentir dor basta para contar moralmente",
     area: "A12",
     question: "O que faz um ser merecer consideração?",
-    description: "Se a capacidade de sofrer basta para que o sofrimento de um ser importe por si mesmo.",
+    description: "Se poder sofrer já dá uma razão moral direta para evitar um dano. Ser considerado moralmente não exige compreender deveres nem receber os mesmos direitos de todos os outros seres.",
   },
   // Só o Ensaio pergunta
   {
@@ -224,10 +224,10 @@ export const THEMES: Theme[] = [
   },
   {
     id: "pessoal",
-    name: "O divino se importa conosco",
+    name: "Há providência divina sobre a vida humana",
     area: "A09",
-    question: "Que tipo de divino faria sentido?",
-    description: "Se, havendo algo divino, ele conhece e cuida de cada pessoa, ou se seria um princípio que não se ocupa de nós.",
+    question: "Existe cuidado ou orientação divina na vida humana?",
+    description: "Se existe uma providência divina que inclui a vida humana. É uma posição efetiva, não a descrição de um deus hipotético; não exige pensar que orações mudam a vontade divina.",
   },
   {
     id: "depois",

@@ -125,9 +125,9 @@ export function askedDims(answers: Answers): Set<DimId> {
 
 // Respostas viajam na URL como uma sequência de dígitos (0–6), uma por pergunta.
 // A versão evita ler um link do teste antigo com o significado das perguntas novas.
-// A revisão de seis temas mudou o sentido de respostas do Diálogo e do Ensaio.
+// As revisões de conteúdo mudaram o sentido de respostas do Diálogo e do Ensaio.
 // O tamanho da sequência continua indicando o formato, dentro da mesma versão.
-export const VERSION = "3";
+export const VERSION = "4";
 
 export function answerStorageKey(mode: string): string {
   return `logos-respostas-v${VERSION}${mode === "dialogo" ? "" : `-${mode}`}`;

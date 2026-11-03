@@ -12,11 +12,15 @@ try {
   const { PHILOSOPHER_BY_ID } = await server.ssrLoadModule("/src/data/philosophers.ts");
   const R = await server.ssrLoadModule("/src/lib/render.ts");
 
-  assert.equal(S.decodeAnswers(`v=2&r=${"3".repeat(30)}`), "antigo");
+  for (const oldVersion of ["2", "3"]) assert.equal(S.decodeAnswers(`v=${oldVersion}&r=${"3".repeat(30)}`), "antigo");
   assert.notEqual(S.answerStorageKey("dialogo"), S.answerStorageKey("ensaio"));
   assert.ok(S.answerStorageKey("dialogo").includes(`v${S.VERSION}`));
 
   for (const mode of MODES) {
+    const mixed = mode.questions.map((q, i) => q.options ? q.options[i % q.options.length].value : i % 7);
+    assert.deepEqual(S.decodeAnswers(S.encodeAnswers(mixed)), mixed);
+    const neutral = mode.questions.map((q) => q.options && !q.options.some((o) => o.value === 3) ? 0 : 3);
+    assert.deepEqual(S.decodeAnswers(S.encodeAnswers(neutral)), neutral);
     for (const skip of [0, S.UNCLEAR]) {
       const answers = mode.questions.map(() => skip);
       assert.deepEqual(S.decodeAnswers(S.encodeAnswers(answers)), answers);
@@ -39,11 +43,22 @@ try {
     }
   }
 
-  const altIndex = QUESTIONS.findIndex((q) => q.options);
-  for (const v of [2, 4]) {
-    const answers = QUESTIONS.map(() => 3);
-    answers[altIndex] = v;
-    assert.equal(S.decodeAnswers(S.encodeAnswers(answers)), null, "alternativa que a interface não oferece");
+  for (const [i, q] of QUESTIONS.entries()) if (q.options) {
+    for (const v of [1, 2, 3, 4, 5].filter((v) => !q.options.some((o) => o.value === v))) {
+      const answers = QUESTIONS.map((q) => q.options?.[0].value ?? 3);
+      answers[i] = v;
+      assert.equal(S.decodeAnswers(S.encodeAnswers(answers)), null, "alternativa que a interface não oferece");
+    }
+  }
+  // Não deixar um lado vazio nem transformar o argumento anônimo em um autor.
+  for (const q of QUESTIONS) for (const side of q.sides) {
+    const html = R.exampleSide(side);
+    assert.ok(html.length > 10);
+    if (!side.people.length) {
+      assert.ok(side.explanation);
+      assert.ok(html.includes(side.explanation));
+      assert.ok(!html.includes('class="avatar"'));
+    }
   }
   assert.equal(S.decodeAnswers(`v=${S.VERSION}&r=${"3".repeat(31)}`), null);
 

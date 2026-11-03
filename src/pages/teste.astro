@@ -111,7 +111,7 @@ const options = [
   import { MODES, MODE_BY_ID, type ModeId } from "../data/questions";
   import { AXES, AXIS_BY_ID, DIM_BY_ID, isAxis } from "../data/axes";
   import { UNCLEAR, answerStorageKey, encodeAnswers } from "../lib/score";
-  import { exampleItem } from "../lib/render";
+  import { exampleSide } from "../lib/render";
 
   // Formato pelo endereço (/teste?modo=ensaio); sem ele, o Diálogo
   const mode = MODE_BY_ID[new URLSearchParams(location.search).get("modo") as ModeId] ?? MODES[0];
@@ -186,9 +186,9 @@ const options = [
     $("q-terms").innerHTML = q.terms;
     const [agree, disagree] = [q.sides.find((s) => s.agree)!, q.sides.find((s) => !s.agree)!];
     $("q-agree-label").textContent = agree.label;
-    $("q-agree").innerHTML = agree.people.map(exampleItem).join("");
+    $("q-agree").innerHTML = exampleSide(agree);
     $("q-disagree-label").textContent = disagree.label;
-    $("q-disagree").innerHTML = disagree.people.map(exampleItem).join("");
+    $("q-disagree").innerHTML = exampleSide(disagree);
     const notes = $("q-notes");
     notes.hidden = !q.notes.length;
     notes.innerHTML = q.notes.map((n) => `<li>${n}</li>`).join("");

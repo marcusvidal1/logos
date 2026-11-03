@@ -42,7 +42,7 @@ Texto das perguntas do teste, com as três camadas que o site mostra (situação
 | 23 | `transformar` | 12 · As instituições precisam mudar | + | afirmação |
 | 24 | `tradicao` | 12 · As instituições precisam mudar | − | afirmação |
 | 25 | `genes` | Tema · o passado fixa todas as decisões | + | afirmação |
-| 26 | `veu` | Tema · Priorizar quem está pior | + | dilema (histórico: Rawls, 1971) |
+| 26 | `veu` | Tema · desigualdades devem favorecer os menos favorecidos | + | dilema (histórico: Rawls, 1971) |
 | 27 | `teletransporte` | Tema · a pessoa acompanha a consciência | + | dilema (adaptado de Locke, *Ensaio* II.27.15) |
 | 28 | `eletrons` | Tema · teorias descrevem entidades inobserváveis | + | afirmação |
 | 29 | `beleza` | Tema · Gosto se discute | + | dilema (cenário do site) |
@@ -407,17 +407,18 @@ Os temas fora da rosa têm uma pergunta cada, por isso não há como equilibrar 
 - Ter uma causa não é o mesmo que ser determinado: há também teorias de causalidade probabilística. A pergunta não usa a física quântica como prova de liberdade.
 - Verbetes: SEP `determinism-causal`, `compatibilism`, `causation-probabilistic`.
 
-### 26. `veu` · Tema: priorizar quem está pior · (+) · dilema histórico
+### 26. `veu` · Tema: desigualdades devem favorecer os menos favorecidos · (+) · dilema histórico
 
-**Situação.** Imagine que você vai nascer de novo, mas não sabe em que país, família, classe ou corpo. Antes disso, pode escolher as regras da sociedade.
-> **Eu escolheria uma sociedade que protegesse primeiro quem está na pior situação.**
+**Situação.** Imagine escolher as regras econômicas da sociedade sem saber em que posição social você vai viver. As alternativas respeitam as mesmas liberdades básicas, oferecem oportunidades realmente justas e preservam recursos para as gerações futuras.
+> **Eu escolheria as regras que dão as melhores perspectivas a quem fica na posição menos favorecida, mesmo que outra opção produza mais riqueza no total.**
 
-**Entenda.** É o "véu da ignorância" de John Rawls (*Uma Teoria da Justiça*, 1971): sem saber quem você será, escolheria regras justas para qualquer posição. A melhor razão para concordar: ninguém escolhe onde nasce, então ninguém merece começar em desvantagem. A melhor razão para discordar: o que importa é se cada um adquiriu o que tem de forma justa, e não o desenho final da distribuição; além disso, quem escolhe sob o véu pode preferir arriscar. Concordar não quer dizer ser contra o mercado; Rawls aceita desigualdades que melhorem a vida dos mais pobres.
+**Entenda.** O cenário adapta a posição original de Rawls. O recorte é o princípio da diferença: comparar instituições pelas perspectivas dos menos favorecidos, depois de respeitar liberdades, oportunidades e a poupança justa entre gerações. A melhor razão para concordar: o benefício coletivo não deveria deixar para trás quem recebe menos da cooperação social. A melhor razão para discordar: direitos de propriedade ou outros critérios de justiça podem importar mais que maximizar essa posição. A pergunta não é sobre dar a mesma quantia de dinheiro a duas pessoas nem sobre somar ganhos individuais de felicidade.
 
-**Aprofunde.** Termos: *posição original*, *princípio da diferença*, *prioritarismo*.
-- Concordariam: **Rawls**: as desigualdades só são justas se beneficiam os menos favorecidos (*Uma Teoria da Justiça* §13). **Kant**: o Estado pode cobrar impostos para sustentar quem não consegue se manter (*Metafísica dos Costumes* 6:326). **Confúcio**: o problema não é a escassez, mas a distribuição desigual (*Analectos* 16.1).
-- Discordariam: **Ayn Rand**: ninguém tem direito ao fruto do trabalho de outro ("Man's Rights", 1963). **Hume**: a igualdade perfeita de posses é impraticável e destrutiva (*Investigação sobre os Princípios da Moral* III.2). **Burke**: o governo não deve socorrer os pobres intervindo no mercado (*Pensamentos e Detalhes sobre a Escassez*, 1795).
-- Verbetes: SEP `original-position`, `justice-distributive`.
+**Aprofunde.** Termos: *posição original*, *princípio da diferença*, *bens primários sociais*.
+- Concordariam: **Rawls**: respeitadas as prioridades de sua teoria, desigualdades devem favorecer o máximo possível os menos favorecidos (*Uma Teoria da Justiça*, edição revista, §§13 e 46).
+- Discordariam: **Ayn Rand**: os direitos individuais e de propriedade não dependem de realizar um padrão distributivo ("Man’s Rights"; aplicação reconstruída a este cenário). **Robert Nozick** (fora do catálogo): uma distribuição deve ser examinada pela aquisição, transferência e reparação de injustiças, não apenas pelo resultado distributivo (*Anarquia, Estado e Utopia*, cap. 7).
+- Ajudar quem está pobre não basta para aderir ao princípio da diferença. Ele também não é o prioritarismo de bem-estar, que dá mais peso moral a benefícios de quem está pior. A pergunta isola uma parte da teoria de Rawls e não funciona como um teste completo dela.
+- Verbetes: SEP `rawls`, `original-position`, `prioritarianism`.
 
 ### 27. `teletransporte` · Tema: a pessoa acompanha a consciência · (+) · dilema histórico
 
@@ -450,29 +451,29 @@ Os temas fora da rosa têm uma pergunta cada, por isso não há como equilibrar 
 
 ### 29. `beleza` · Tema: gosto se discute · (+) · dilema (cenário do site)
 
-**Situação.** Duas amigas saem do cinema. Uma acha o filme uma obra-prima; a outra, uma bobagem bonita. Elas discutem até a pizza esfriar.
-> **Numa discussão sobre se uma obra é bela, uma pessoa pode ter razões melhores do que a outra.**
+**Situação.** Duas amigas discordam sobre a beleza de um filme. Uma delas mostra detalhes da composição, compara cenas e explica como eles mudaram sua apreciação da obra.
+> **Essas razões podem tornar uma avaliação de beleza mais bem fundamentada que a outra.**
 
-**Entenda.** O cenário é do site. A pergunta não é se todos devem concordar, mas se há algo a acertar. A melhor razão para concordar: a gente aprende a ver melhor uma obra, e algumas críticas nos fazem perceber o que não tínhamos notado. A melhor razão para discordar: a beleza parece estar em quem olha, e "melhor" aqui pode ser só o gosto de quem tem mais prestígio. Concordar não quer dizer que exista uma única resposta certa para cada obra, nem que você tenha de gostar do que os críticos gostam.
+**Entenda.** O cenário é do site. A melhor razão para concordar: observar melhor, comparar e reconhecer um preconceito pode melhorar uma avaliação. A melhor razão para discordar: esses argumentos podem explicar uma preferência sem torná-la superior à experiência da outra pessoa. A questão não exige uma prova matemática da beleza nem que todos gostem das mesmas obras. Também não decide se a beleza existe independentemente de qualquer observador: Hume parte do sentimento e ainda assim defende um padrão do gosto.
 
-**Aprofunde.** Termos: *juízo estético*, *objetivismo* e *subjetivismo estético*.
-- Concordariam: **Hume**: há um padrão do gosto, fixado pelo veredito de críticos qualificados ("Do Padrão do Gosto", 1757). **Kant**: o juízo de gosto pede a concordância de todos, embora não se prove por conceitos (*Crítica do Juízo* §§7–8). **Platão**: o Belo em si é o mesmo para todos (*Banquete* 210e–211b).
-- Discordariam: **Espinosa**: beleza e feiura são modos de imaginar, relativos a quem vê (*Ética* I, apêndice). **Bentham**: o jogo de alfinetes vale tanto quanto a poesia, se der o mesmo prazer (*The Rationale of Reward*, 1825). **Nietzsche**: nada é belo em si; o homem projeta a própria imagem nas coisas (*Crepúsculo dos Ídolos*, "Incursões" 19–20).
-- Verbetes: SEP `aesthetic-judgment`.
+**Aprofunde.** Termos: *juízo estético*, *padrão do gosto*, *razões estéticas*.
+- Concordariam: **Hume**: prática, comparação, delicadeza e menor influência de preconceitos qualificam o julgamento ("Do Padrão do Gosto", 1757). **Ayn Rand**: distingue a avaliação dos meios artísticos da preferência pessoal por uma obra ("Art and Sense of Life", *O Manifesto Romântico*).
+- Discordariam (sem atribuição verificada): O contra-argumento é que razões explicam preferências, mas não estabelecem uma avaliação melhor. Não se atribui essa conclusão a um autor apenas porque ele considera a beleza dependente do observador.
+- Kant admite discussão sobre o gosto, mas rejeita provas conceituais que obriguem alguém a achar uma obra bela (*Crítica do Juízo* §§33 e 56). Sua aproximação ao polo positivo é reconstruída, não uma defesa de demonstrações da beleza.
+- Verbetes: SEP `beauty`, `aesthetic-judgment`.
 
 ### 30. `animais` · Tema: sentir dor basta · (+) · dilema (cenário do site)
 
-**Situação.** Suponha que um polvo sente dor, mas não fala, não faz planos para o futuro e não entende promessas.
-> **Só o fato de poder sofrer já basta para que o sofrimento dele importe moralmente por si mesmo.**
+**Situação.** Imagine um animal capaz de sentir dor, mas incapaz de compreender deveres morais ou de ser responsabilizado por suas ações.
+> **A capacidade de sofrer já dá uma razão moral para evitar feri-lo, pelo sofrimento dele próprio.**
 
-**Entenda.** O cenário é do site; em 2021, um relatório para o governo britânico (coordenado por Jonathan Birch) concluiu que há boas evidências de que polvos sentem dor. A pergunta é o que faz um ser merecer consideração: sentir, pensar, ter planos, fazer parte das nossas relações? A melhor razão para concordar: a dor é ruim para quem a sente, seja quem for. A melhor razão para discordar: a moral nasce entre seres que podem ter razões e assumir compromissos, e os deveres para com animais seriam, no fundo, deveres de não sermos cruéis. Discordar não é aprovar a crueldade: Kant e Tomás de Aquino condenam maltratar animais, só que por outras razões. Concordar também não quer dizer que um polvo valha o mesmo que uma pessoa.
+**Entenda.** O cenário é hipotético: a capacidade de sofrer é uma premissa, não uma conclusão sobre a mente de uma espécie. A melhor razão para concordar: a dor é ruim para quem a sente, mesmo que esse ser não possa assumir compromissos. A melhor razão para discordar: a capacidade de sofrer pode não ser suficiente para fundamentar, por si, uma obrigação moral direta. Discordar não exige aprovar a crueldade; uma teoria pode condená-la por deveres para com outras pessoas ou com o próprio agente. Concordar também não exige direitos idênticos para humanos e animais nem uma proibição absoluta de todo dano.
 
-**Aprofunde.** Termos: *senciência*, *estatuto moral*, *deveres indiretos*.
-- Concordariam: **Bentham**: a questão não é se podem raciocinar, mas se podem sofrer (*Introdução aos Princípios da Moral e da Legislação* 17). **Peter Singer**: se um ser sofre, não há justificativa para ignorar esse sofrimento (*Libertação Animal* 1). **Schopenhauer**: a compaixão se estende aos animais (*Sobre o Fundamento da Moral* §19).
-- Discordariam: **Kant**: só há deveres para com seres racionais; a crueldade com animais é errada por embrutecer quem a pratica (*Metafísica dos Costumes* 6:442–443). **Tomás de Aquino**: não há deveres diretos para com os animais (*Suma contra os Gentios* III.112). **Espinosa**: os animais sentem, mas podemos usá-los como quisermos (*Ética* IV, prop. 37, escólio 1).
-- Verbetes: SEP `moral-animal`.
-
----
+**Aprofunde.** Termos: *senciência*, *paciente moral*, *agente moral*, *deveres diretos e indiretos*.
+- Concordariam: **Bentham**: destaca a capacidade de sofrer, em vez da fala ou do raciocínio (*Introdução aos Princípios da Moral e da Legislação* XVII, nota sobre animais). **Peter Singer**: o sofrimento fundamenta interesses que não podem ser ignorados pela espécie ("All Animals Are Equal"). **Rousseau**: a sensibilidade fundamenta obrigações para com os animais (*Discurso sobre a Desigualdade*, prefácio).
+- Discordariam: **Kant**: a obrigação de evitar crueldade com animais é apresentada como um dever para consigo (*Metafísica dos Costumes* 6:443; aproximação reconstruída ao critério da pergunta). **Tomás de Aquino**: explica as proibições de crueldade animal por seus efeitos sobre os humanos ou por razões simbólicas (*Suma contra os Gentios* III.112, §§12–13; aplicação reconstruída ao critério da pergunta).
+- Ser paciente moral, isto é, ter um bem ou sofrimento que deve ser considerado, não exige ser agente moral responsável. Também não é sinônimo de ter todos os direitos de uma pessoa.
+- Verbetes: SEP `moral-animal`, `grounds-moral-status`.
 
 ## Limitações conhecidas
 

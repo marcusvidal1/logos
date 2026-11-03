@@ -10,6 +10,8 @@ const problems = [];
 // Raio n (1–12) e temas fora da rosa (os 6 do Diálogo e os 12 que o Ensaio acrescenta)
 const RAIOS = ["fisico", "livre", "razao", "verdade", "certeza", "divino", "moral", "resultado", "prazer", "individuo", "sentido", "mudanca"];
 const TEMAS = {
+  "desigualdades devem favorecer os menos favorecidos": "pior",
+  "há providência divina sobre a vida humana": "pessoal",
   "o passado fixa todas as decisões": "causa",
   "a pessoa acompanha a consciência": "copia",
   "teorias descrevem entidades inobserváveis": "eletrons",
@@ -212,7 +214,14 @@ for (const block of perguntasMd.split(/\n### /).slice(1)) {
   for (const line of (deep?.[2] ?? "").trim().split("\n")) {
     const item = line.replace(/^- /, "");
     const side = item.match(/^(Concordariam|Discordariam)( \([^)]+\))?: (.+)$/);
-    if (side) q.sides.push({ label: side[1] + (side[2] ?? ""), agree: side[1] === "Concordariam", people: people(side[3]) });
+    if (side) {
+      const examples = people(side[3]);
+      if (!examples.length && !side[2]?.includes("sem atribuição verificada"))
+        problems.push(`pergunta ${id}: lado sem autores precisa declarar a ausência de atribuição verificada`);
+      q.sides.push({ label: side[1] + (side[2] ?? ""), agree: side[1] === "Concordariam", people: examples,
+        ...(!examples.length ? { explanation: inline(side[3]) } : {}),
+      });
+    }
     else if (item.startsWith("Verbetes: ")) q.refs = refs(item.slice("Verbetes: ".length));
     else q.notes.push(refs(item));
   }

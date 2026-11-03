@@ -3,7 +3,7 @@
 import { AXES, THEMES, DIM_BY_ID, type Dimension, type DimId } from "../data/axes";
 import { PHILOSOPHERS, PHILOSOPHER_BY_ID, type Philosopher, type Status } from "../data/philosophers";
 import { SCHOOL_BY_ID } from "../data/schools";
-import type { Example } from "../data/questions";
+import type { Example, Question } from "../data/questions";
 import { compare, nearTies, opposite, rankPhilosophers, rankSchools, stanceLabel, type Match, type Profile } from "./score";
 
 export function initials(name: string): string {
@@ -74,6 +74,12 @@ export function exampleItem(ex: Example): string {
     ${avatar(name, 34)}
     <div><strong>${name}</strong>${p ? "" : ` <span class="muted">fora do catálogo</span>`}<p>${ex.note.charAt(0).toUpperCase() + ex.note.slice(1)}</p></div>
   </li>`;
+}
+
+// Um contra-argumento não exige inventar um filósofo que o defenda.
+// A explicação vem do Markdown de conteúdo, já escapada pelo gerador.
+export function exampleSide(side: Question["sides"][number]): string {
+  return side.people.length ? side.people.map(exampleItem).join("") : `<li>${side.explanation ?? "Sem atribuição individual verificada neste lado."}</li>`;
 }
 
 // Rosa das 12 afirmações. O círculo tracejado é o equilíbrio: para fora, concorda com

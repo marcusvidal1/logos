@@ -32,7 +32,7 @@ export interface Question {
   // Só nas alternativas: cada opção já traz a resposta equivalente (5, 3, 1 ou 0)
   options: { label: string; value: number }[] | null;
   terms: string;
-  sides: { label: string; agree: boolean; people: Example[] }[];
+  sides: { label: string; agree: boolean; people: Example[]; explanation?: string }[];
   notes: string[];
   refs: string;
 }

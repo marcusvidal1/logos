@@ -20,7 +20,7 @@ A pessoa escolhe o Diálogo (30 perguntas) ou o Ensaio (60) e responde, entre af
 - o oposto: quem mais discorda de você nos temas comparados;
 - o perfil completo, numa rosa com 12 afirmações e mais 6 temas (18 no Ensaio).
 
-Cada posição de filósofo tem fonte e um estado (explícita, reconstruída ou disputada). Quando não há base nos textos, o tema fica sem posição em vez de ser preenchido por suposição. A [metodologia](docs/metodologia.md) explica o cálculo. A [revisão de seis temas em 03/11/2026](docs/revisao-2026-11-03.md) registra fontes consultadas, atribuições retiradas e limitações ainda abertas; as referências restantes continuam em revisão.
+Cada posição de filósofo tem fonte e um estado (explícita, reconstruída ou disputada). Quando não há base nos textos, o tema fica sem posição em vez de ser preenchido por suposição. A [metodologia](docs/metodologia.md) explica o cálculo. A [primeira revisão](docs/revisao-2026-11-03.md) e a [segunda revisão](docs/revisao-quatro-temas-2026-11-03.md), de 03/11/2026, registram fontes consultadas, atribuições retiradas e limitações ainda abertas; as referências restantes continuam em revisão.
 
 ## Inspiração
 
