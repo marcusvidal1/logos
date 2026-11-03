@@ -66,14 +66,25 @@ const options = [
       </div>
 
       <details class="q-understand" id="q-understand">
-        <summary><span aria-hidden="true">¹</span> Entenda: quem concordaria e quem discordaria</summary>
+        <summary><span aria-hidden="true">¹</span> Entenda: ideias e possíveis afinidades</summary>
         <div class="q-understand-body">
+          <p class="q-context">Os grupos com “talvez” são aproximações do projeto, baseadas em textos dos pensadores. Não são respostas dadas por eles a esta pergunta.</p>
+          <div class="q-sides" id="q-documented" hidden>
+            <div id="q-documented-agree-group" hidden>
+              <h2>Quem concordaria</h2>
+              <ul id="q-documented-agree"></ul>
+            </div>
+            <div id="q-documented-disagree-group" hidden>
+              <h2>Quem não concordaria</h2>
+              <ul id="q-documented-disagree"></ul>
+            </div>
+          </div>
           <div class="q-sides">
-            <div>
+            <div id="q-agree-group">
               <h2 id="q-agree-label"></h2>
               <ul id="q-agree"></ul>
             </div>
-            <div>
+            <div id="q-disagree-group">
               <h2 id="q-disagree-label"></h2>
               <ul id="q-disagree"></ul>
             </div>
@@ -111,7 +122,7 @@ const options = [
   import { MODES, MODE_BY_ID, type ModeId } from "../data/questions";
   import { AXES, AXIS_BY_ID, DIM_BY_ID, isAxis } from "../data/axes";
   import { UNCLEAR, answerStorageKey, encodeAnswers } from "../lib/score";
-  import { exampleSide } from "../lib/render";
+  import { exampleItem, exampleSide } from "../lib/render";
 
   // Formato pelo endereço (/teste?modo=ensaio); sem ele, o Diálogo
   const mode = MODE_BY_ID[new URLSearchParams(location.search).get("modo") as ModeId] ?? MODES[0];
@@ -185,6 +196,14 @@ const options = [
     $("q-con").innerHTML = q.examples?.con ?? "";
     $("q-terms").innerHTML = q.terms;
     const [agree, disagree] = [q.sides.find((s) => s.agree)!, q.sides.find((s) => !s.agree)!];
+    $("q-documented").hidden = !q.documentedSides.length;
+    for (const [agrees, suffix] of [[true, "agree"], [false, "disagree"]] as const) {
+      const side = q.documentedSides.find((s) => s.agree === agrees);
+      $(`q-documented-${suffix}-group`).hidden = !side;
+      $(`q-documented-${suffix}`).innerHTML = side?.people.map(exampleItem).join("") ?? "";
+    }
+    $("q-agree-group").hidden = !agree.people.length && !agree.explanation;
+    $("q-disagree-group").hidden = !disagree.people.length && !disagree.explanation;
     $("q-agree-label").textContent = agree.label;
     $("q-agree").innerHTML = exampleSide(agree);
     $("q-disagree-label").textContent = disagree.label;
@@ -605,6 +624,11 @@ const options = [
   .q-sides {
     display: grid;
     gap: 20px;
+  }
+
+  .q-sides[hidden],
+  .q-sides > [hidden] {
+    display: none;
   }
 
   @media (min-width: 680px) {

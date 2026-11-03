@@ -3,7 +3,7 @@
 import { AXES, THEMES, DIM_BY_ID, type Dimension, type DimId } from "../data/axes";
 import { PHILOSOPHERS, PHILOSOPHER_BY_ID, type Philosopher, type Status } from "../data/philosophers";
 import { SCHOOL_BY_ID } from "../data/schools";
-import type { Example, Question } from "../data/questions";
+import type { Example, DocumentedExample, Question } from "../data/questions";
 import { compare, nearTies, opposite, rankPhilosophers, rankSchools, stanceLabel, type Match, type Profile } from "./score";
 
 export function initials(name: string): string {
@@ -66,13 +66,16 @@ export function closestOnAxis(dim: Dimension, value: number | null, profile: Pro
     .slice(0, n);
 }
 
-export function exampleItem(ex: Example): string {
+const escapeText = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+export function exampleItem(ex: Example | DocumentedExample): string {
   const p = ex.id ? PHILOSOPHER_BY_ID[ex.id] : undefined;
   const name = p?.name ?? ex.name;
+  const source = "evidence" in ex ? `<p><a href="${escapeText(ex.evidence.url)}" target="_blank" rel="noopener noreferrer">${escapeText(ex.evidence.title)} · ${escapeText(ex.evidence.locator)}</a></p>` : "";
   return `
   <li class="example">
     ${avatar(name, 34)}
-    <div><strong>${name}</strong>${p ? "" : ` <span class="muted">fora do catálogo</span>`}<p>${ex.note.charAt(0).toUpperCase() + ex.note.slice(1)}</p></div>
+    <div><strong>${name}</strong>${p ? "" : ` <span class="muted">fora do catálogo</span>`}<p>${ex.note.charAt(0).toUpperCase() + ex.note.slice(1)}</p>${source}</div>
   </li>`;
 }
 

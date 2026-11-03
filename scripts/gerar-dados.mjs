@@ -168,6 +168,9 @@ function people(body) {
 }
 
 const questions = [];
+// Uma manifestação sobre a ideia específica exige referência e contexto próprios.
+// Ela não determina automaticamente a posição geral do autor na dimensão.
+const manifestations = JSON.parse(read("conteudo/manifestacoes.json"));
 for (const block of perguntasMd.split(/\n### /).slice(1)) {
   const head = block.match(/^\d+\. `([^`]+)`/);
   if (!head) continue;
@@ -208,6 +211,7 @@ for (const block of perguntasMd.split(/\n### /).slice(1)) {
     options: options.length ? options : null,
     terms: inline((deep?.[1] ?? "").replace(/^Termos?: /, "")),
     sides: [],
+    documentedSides: [],
     notes: [],
     refs: "",
   };
@@ -218,7 +222,7 @@ for (const block of perguntasMd.split(/\n### /).slice(1)) {
       const examples = people(side[3]);
       if (!examples.length && !side[2]?.includes("sem atribuição verificada"))
         problems.push(`pergunta ${id}: lado sem autores precisa declarar a ausência de atribuição verificada`);
-      q.sides.push({ label: side[1] + (side[2] ?? ""), agree: side[1] === "Concordariam", people: examples,
+      q.sides.push({ label: side[1] === "Concordariam" ? "Quem (talvez) concordaria" : "Quem (talvez) não concordaria", agree: side[1] === "Concordariam", people: examples,
         ...(!examples.length ? { explanation: inline(side[3]) } : {}),
       });
     }
@@ -226,8 +230,28 @@ for (const block of perguntasMd.split(/\n### /).slice(1)) {
     else q.notes.push(refs(item));
   }
   if (q.sides.length !== 2) problems.push(`pergunta ${id}: ${q.sides.length} lados em vez de 2`);
+  const documented = manifestations[id] ?? [];
+  const names = new Set();
+  for (const p of documented) {
+    const key = p.id ?? p.name;
+    if (names.has(key)) problems.push(`pergunta ${id}: manifestação repetida de ${key}`);
+    names.add(key);
+    if (p.id && !catalog.some((a) => a.id === p.id)) problems.push(`pergunta ${id}: autor documental desconhecido: ${p.id}`);
+    if (typeof p.agree !== "boolean" || !["proponente", "defensor", "critico"].includes(p.role)) problems.push(`pergunta ${id}: manifestação sem lado ou papel válido`);
+    if (![p.name, p.note, p.evidence?.title, p.evidence?.locator].every((v) => typeof v === "string" && v.trim())) problems.push(`pergunta ${id}: manifestação sem nome, contexto ou localização da fonte`);
+    try {
+      if (new URL(p.evidence.url).protocol !== "https:") throw new Error();
+    } catch { problems.push(`pergunta ${id}: manifestação sem URL HTTPS válida`); }
+  }
+  for (const agree of [true, false]) {
+    const entries = documented.filter((p) => p.agree === agree);
+    if (entries.length) q.documentedSides.push({ agree, people: entries.map(({ agree: _, ...p }) => ({ ...p, note: inline(p.note) })) });
+  }
+  // A pessoa aparece uma vez: a manifestação documentada tem seu próprio grupo.
+  for (const side of q.sides) side.people = side.people.filter((p) => !names.has(p.id ?? p.name));
   questions.push({ n: meta.n, q });
 }
+for (const id of Object.keys(manifestations)) if (!summary.has(id)) problems.push(`manifestação sem pergunta: ${id}`);
 questions.sort((a, b) => a.n - b.n);
 if (questions.length !== summary.size) problems.push(`${questions.length} perguntas lidas, ${summary.size} na tabela`);
 

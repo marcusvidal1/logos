@@ -42,8 +42,8 @@ const BASE: Base[] = [
     origin: "Atenas",
     school: "platonismo",
     idea: "Uma vida sem exame não vale a pena ser vivida.",
-    bio: "Não escreveu nada: andava por Atenas fazendo perguntas até as pessoas perceberem que não sabiam o que achavam saber. Foi condenado à morte por isso.",
-    book: { title: "Apologia de Sócrates", year: "pouco depois de 399 a.C.", note: "Escrita por Platão: a defesa de Sócrates no julgamento que o condenou." },
+    bio: "Não deixou escritos. Nos relatos de Platão e Xenofonte, questionava quem julgava saber. Foi condenado à morte em Atenas, sob acusações de impiedade e de corromper os jovens; distinguir o Sócrates histórico do personagem dos diálogos exige cuidado.",
+    book: { title: "Apologia de Sócrates", year: "séc. IV a.C.", note: "Platão apresenta a defesa de Sócrates no julgamento de 399 a.C.; não é uma transcrição nem um livro escrito por Sócrates." },
   },
   {
     id: "platao",
@@ -82,7 +82,7 @@ const BASE: Base[] = [
     origin: "Sinope",
     school: "cinismo",
     idea: "Saia da frente do meu sol.",
-    bio: "Dormia num grande jarro de barro (o famoso \"barril\"), andava de dia com uma lanterna acesa dizendo que procurava um ser humano e zombava de todas as convenções. Para ele, a medida da vida boa era a natureza, não o costume.",
+    bio: "Relatos posteriores o apresentam vivendo num grande jarro de barro e procurando um ser humano com uma lanterna acesa. Essas histórias, em que vida e lenda se misturam, ilustram sua defesa da simplicidade e da natureza contra as convenções.",
     book: { title: "Vidas e Doutrinas dos Filósofos Ilustres", year: "séc. III d.C.", note: "De Diógenes Laércio. Nada de Diógenes sobreviveu; suas histórias estão aqui." },
     // Os cínicos deixavam de lado a lógica e a física (Diógenes Laércio VI.103)
   },
@@ -93,8 +93,8 @@ const BASE: Base[] = [
     origin: "Império Romano",
     school: "ceticismo",
     idea: "Suspender o juízo traz a tranquilidade.",
-    bio: "Médico e principal fonte do ceticismo pirrônico. Para cada argumento, mostrava um argumento oposto de mesmo peso, até que a única saída razoável fosse não afirmar nada.",
-    book: { title: "Hipotiposes Pirrônicas", year: "c. 200", note: "O manual do ceticismo antigo: os modos de duvidar de qualquer afirmação." },
+    bio: "Médico e uma das principais fontes do ceticismo pirrônico. Contrapõe argumentos e aparências para chegar à suspensão do juízo e à tranquilidade, mantendo a investigação em vez de afirmar que conhecer é impossível.",
+    book: { title: "Hipotiposes Pirrônicas", year: "séc. II–III (datação incerta)", note: "Uma exposição do ceticismo pirrônico e de seus modos de suspender o juízo." },
   },
   {
     id: "seneca",
@@ -113,8 +113,8 @@ const BASE: Base[] = [
     origin: "Roma",
     school: "estoicismo",
     idea: "O universo é mudança; a vida é opinião.",
-    bio: "Imperador romano que escrevia, à noite e em campanha militar, notas para si mesmo sobre dever, impermanência e autocontrole. Ao que tudo indica, não eram para publicação.",
-    book: { title: "Meditações", year: "c. 170–180", note: "O diário de um imperador estoico. Um dos livros de filosofia mais lidos até hoje." },
+    bio: "Imperador romano que escreveu notas para si mesmo sobre dever, mudança e autocontrole. Ao menos parte delas foi escrita durante suas campanhas militares; o texto tem o caráter de um exercício pessoal de filosofia estoica.",
+    book: { title: "Meditações", year: "c. 170–180", note: "Anotações e exercícios de um imperador que buscava praticar a filosofia estoica." },
   },
   {
     id: "agostinho",
@@ -123,7 +123,7 @@ const BASE: Base[] = [
     origin: "Tagaste (Argélia)",
     school: "filosofia-crista",
     idea: "Nosso coração vive inquieto até descansar em Deus.",
-    bio: "Bispo de Hipona que uniu o neoplatonismo ao cristianismo. Pensou o tempo, a memória, o mal e a vontade, e escreveu a primeira grande autobiografia do Ocidente.",
+    bio: "Bispo de Hipona que reelaborou ideias neoplatônicas no pensamento cristão. Pensou o tempo, a memória, o mal e a vontade. Suas Confissões influenciaram profundamente a tradição autobiográfica.",
     book: { title: "Confissões", year: "c. 400", note: "Uma autobiografia em forma de oração, da juventude inquieta à conversão." },
   },
   {
@@ -134,7 +134,7 @@ const BASE: Base[] = [
     school: "filosofia-crista",
     idea: "A graça não destrói a natureza, mas a aperfeiçoa.",
     bio: "Frade dominicano que uniu Aristóteles ao cristianismo. Defendia que fé e razão não se contradizem e propôs cinco vias para demonstrar a existência de Deus.",
-    book: { title: "Suma Teológica", year: "1265–1274", note: "A obra que organiza toda a teologia cristã em perguntas, objeções e respostas." },
+    book: { title: "Suma Teológica", year: "década de 1260–1273", note: "Uma síntese da teologia cristã em perguntas, objeções e respostas. Aquino deixou a obra inacabada." },
   },
   {
     id: "maquiavel",
@@ -142,7 +142,7 @@ const BASE: Base[] = [
     dates: "1469–1527",
     origin: "Florença",
     school: "realismo-politico",
-    idea: "É mais seguro ser temido do que amado.",
+    idea: "Se não for possível ser amado e temido, é mais seguro ser temido — evitando o ódio.",
     bio: "Diplomata florentino que separou a política da moral cristã. Descreveu o poder como ele funciona de fato, não como deveria funcionar.",
     book: { title: "O Príncipe", year: "1513", note: "Escrito em 1513 e dedicado a Lourenço de Médici; só foi publicado em 1532." },
   },
@@ -302,7 +302,7 @@ const BASE: Base[] = [
     dates: "1842–1910",
     origin: "Nova York",
     school: "pragmatismo",
-    idea: "O verdadeiro é apenas o que é vantajoso no nosso modo de pensar.",
+    idea: "A verdade se prova na experiência, considerando suas consequências no conjunto e a longo prazo.",
     bio: "Psicólogo e filósofo, um dos criadores do pragmatismo. Avaliava ideias pelas diferenças práticas que fazem e defendeu o direito de crer quando as provas não decidem.",
     book: { title: "Pragmatismo", year: "1907", note: "Palestras que apresentam o método pragmático para resolver disputas filosóficas." },
   },
@@ -343,7 +343,7 @@ const BASE: Base[] = [
     origin: "Paris",
     school: "existencialismo",
     idea: "Ninguém nasce mulher: torna-se mulher.",
-    bio: "Filósofa e romancista que aplicou o existencialismo à condição feminina. Mostrou como a sociedade transforma diferenças em destino e abriu caminho para o feminismo moderno.",
+    bio: "Filósofa e romancista com contribuições próprias ao existencialismo, à ética e ao feminismo. Investigou como condições sociais e históricas limitam a liberdade das mulheres e apresentam essas limitações como destino natural.",
     book: { title: "O Segundo Sexo", year: "1949", note: "A análise de como a mulher foi construída como o outro do homem." },
   },
   {
@@ -410,7 +410,7 @@ const BASE: Base[] = [
   {
     id: "confucio",
     name: "Confúcio",
-    dates: "551–479 a.C.",
+    dates: "551–479 a.C. (tradição)",
     origin: "Lu (China)",
     school: "confucionismo",
     idea: "Não faça aos outros o que não quer que façam a você.",
@@ -425,7 +425,7 @@ const BASE: Base[] = [
     school: "taoismo",
     idea: "O Tao que pode ser dito não é o Tao eterno.",
     bio: "Figura meio lendária a quem se atribui o fundamento do taoísmo. Ensinou a agir sem forçar, a seguir o fluxo da natureza e a desconfiar das ambições humanas.",
-    book: { title: "Tao Te Ching", year: "séc. IV–III a.C.", note: "81 poemas curtos sobre o caminho, a simplicidade e a força do que é suave." },
+    book: { title: "Tao Te Ching", year: "séc. IV–III a.C. (formação do texto)", note: "Na versão recebida, 81 capítulos sobre o caminho, a simplicidade e a força do que é suave. A autoria e a formação do texto são discutidas." },
   },
   {
     id: "buda",
@@ -434,7 +434,7 @@ const BASE: Base[] = [
     origin: "Lumbini (Nepal)",
     school: "budismo",
     idea: "A sede, o desejo que se agarra, é a origem do sofrimento.",
-    bio: "Segundo a tradição, Sidarta Gautama deixou uma vida de príncipe para entender o sofrimento. Ensinou que nada é permanente, que não há um eu fixo e que a mente pode se libertar.",
+    bio: "Segundo a tradição, Sidarta Gautama deixou uma vida privilegiada para buscar a libertação do sofrimento. Os ensinamentos transmitidos em seu nome tratam da impermanência das coisas condicionadas, do não eu e do caminho para a libertação.",
     book: { title: "Dhammapada", year: "séc. III a.C.", note: "Versos curtos que reúnem os ensinamentos éticos do Buda." },
   },
 ];

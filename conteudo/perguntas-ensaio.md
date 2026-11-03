@@ -252,7 +252,7 @@ Com estas, todo tema do Ensaio tem duas perguntas, uma em cada sentido.
 **Aprofunde.** Termos: *obrigação política*, *desobediência civil*, *direito de resistência*.
 - Concordariam: **Kant**: não há direito de resistência ao soberano (*Metafísica dos Costumes* 6:318–323). **Hobbes**: o soberano não comete injustiça contra os súditos (*Leviatã* 18). **Montaigne**: as leis mantêm o crédito não por serem justas, mas por serem leis (*Ensaios* III.13).
 - Discordariam: **Locke**: o povo tem direito de resistir ao governo que viola a confiança recebida (*Segundo Tratado* XIX). **Tomás de Aquino**: leis injustas não obrigam em consciência (*Suma Teológica* I-II, q.96, a.4). **Agostinho**: "uma lei injusta não parece ser lei" (*Do Livre-Arbítrio* I.5). **Henry David Thoreau** (fora do catálogo): "Desobediência Civil" (1849).
-- Sócrates, que é o personagem do caso, não entra como exemplo: na *Apologia* ele diz que não obedeceria a uma ordem de parar de filosofar, e a tensão entre os dois diálogos é disputada.
+- A manifestação do Sócrates apresentado por Platão aparece separadamente, com a passagem do *Críton*. Na *Apologia* ele diz que não obedeceria a uma ordem de parar de filosofar: o caso não prova uma obrigação irrestrita de obedecer a toda lei injusta. A relação entre os dois diálogos é disputada.
 - Verbetes: SEP `political-obligation`, `civil-disobedience`.
 
 ### 46. `desobedecer` · (−) · afirmação

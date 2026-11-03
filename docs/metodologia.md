@@ -18,6 +18,10 @@ A versão atual do questionário é a **4**, após a [segunda revisão em 03/11/
 
 ## As posições dos filósofos
 
+Nas explicações das perguntas, **Quem (talvez) concordaria** e **Quem (talvez) não concordaria** identificam aproximações do projeto a partir de textos dos pensadores. Uma aproximação pode ter boa base sem ser uma resposta literal a um cenário novo.
+
+Os grupos **Quem concordaria** e **Quem não concordaria**, quando presentes, aparecem antes e registram uma manifestação sobre a ideia específica, com obra, localização e link. O contexto informa se é uma posição de determinada época, uma adaptação ou a fala de um personagem. Criar um experimento mental não implica aceitar toda conclusão formulada a partir dele; discordar de uma escola não equivale a ter publicado uma resposta a esse argumento. Os registros estão em [`conteudo/manifestacoes.json`](../conteudo/manifestacoes.json).
+
 Cada um dos 40 filósofos tem um dossiê em [`conteudo/dossies.md`](../conteudo/dossies.md), com uma posição de −1 a +1 em cada afirmação e tema, a fonte e o estado da atribuição:
 
 - **explícita**: o filósofo afirma ou nega a tese numa passagem localizável;

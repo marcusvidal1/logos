@@ -69,13 +69,13 @@ Os temas fora da rosa têm uma pergunta cada, por isso não há como equilibrar 
 
 ### 2. `mente` · (−) · dilema histórico
 
-**Situação.** Uma cientista passou a vida num quarto preto e branco estudando tudo o que a física sabe sobre cores. Um dia ela sai e vê o vermelho pela primeira vez.
+**Situação.** Imagine uma cientista que passou a vida num quarto preto e branco e dispõe de toda a informação física sobre a visão das cores, não apenas da ciência de sua época. Um dia ela sai e vê o vermelho pela primeira vez.
 > **Ao ver o vermelho, ela aprende algo novo, que nenhuma ciência física poderia ter ensinado.**
 
 **Entenda.** É o "quarto de Mary", experimento mental de Frank Jackson (1982). Se ela aprende algo, a experiência consciente seria mais do que fatos físicos. A melhor razão para concordar: parece óbvio que ver o vermelho traz uma novidade. A melhor razão para discordar: talvez ela só ganhe uma nova *habilidade* (reconhecer, imaginar), ou talvez, sabendo mesmo *toda* a física, já soubesse como é. Concordar não obriga você a acreditar em almas; obriga só a duvidar de que a física diga tudo.
 
 **Aprofunde.** Termos: *argumento do conhecimento*, *qualia*.
-- Concordariam: **Frank Jackson** (fora do catálogo): criou o caso para mostrar isso ("Epiphenomenal Qualia", 1982), mas mudou de ideia em 1998 ("Postscript on Qualia"). **Descartes**: a mente é outra substância (*Meditações* VI). **Schopenhauer**: a experiência interna revela o que a explicação causal não alcança (MVR I §18).
+- Concordariam: **Frank Jackson** (fora do catálogo): defendeu essa conclusão em "Epiphenomenal Qualia" (1982), mas posteriormente passou a rejeitar o argumento contra o fisicalismo. **Descartes**: a mente é outra substância (*Meditações* VI). **Schopenhauer**: a experiência interna revela o que a explicação causal não alcança (MVR I §18).
 - Discordariam: **Hobbes**: sensações são movimentos no corpo (*Leviatã* 1). **Daniel Dennett** (fora do catálogo): sabendo toda a física, Mary não se surpreenderia (*Consciousness Explained*, 1991). **David Lewis** (fora do catálogo): ela ganha uma habilidade, não um fato ("What Experience Teaches", 1988).
 - Verbetes: SEP `qualia-knowledge`; IEP `know-arg`.
 

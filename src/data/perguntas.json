@@ -17,7 +17,7 @@
   "terms": "<em>fisicalismo</em> (ou materialismo) contra <em>dualismo</em> e <em>idealismo</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -38,7 +38,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -59,6 +59,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/physicalism/\">physicalism</a>, SEP <a href=\"https://plato.stanford.edu/entries/dualism/\">dualism</a>."
  },
@@ -69,7 +70,7 @@
   "dir": -1,
   "kind": "dilema",
   "origin": "dilema (histórico: Jackson, 1982)",
-  "scene": "Uma cientista passou a vida num quarto preto e branco estudando tudo o que a física sabe sobre cores. Um dia ela sai e vê o vermelho pela primeira vez.",
+  "scene": "Imagine uma cientista que passou a vida num quarto preto e branco e dispõe de toda a informação física sobre a visão das cores, não apenas da ciência de sua época. Um dia ela sai e vê o vermelho pela primeira vez.",
   "text": "Ao ver o vermelho, ela aprende algo novo, que nenhuma ciência física poderia ter ensinado.",
   "understand": "É o \"quarto de Mary\", experimento mental de Frank Jackson (1982). Se ela aprende algo, a experiência consciente seria mais do que fatos físicos. A melhor razão para concordar: parece óbvio que ver o vermelho traz uma novidade. A melhor razão para discordar: talvez ela só ganhe uma nova <em>habilidade</em> (reconhecer, imaginar), ou talvez, sabendo mesmo <em>toda</em> a física, já soubesse como é. Concordar não obriga você a acreditar em almas; obriga só a duvidar de que a física diga tudo.",
   "examples": null,
@@ -77,13 +78,9 @@
   "terms": "<em>argumento do conhecimento</em>, <em>qualia</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
-     {
-      "name": "Frank Jackson",
-      "note": "criou o caso para mostrar isso (\"Epiphenomenal Qualia\", 1982), mas mudou de ideia em 1998 (\"Postscript on Qualia\")."
-     },
      {
       "name": "Descartes",
       "id": "descartes",
@@ -97,7 +94,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -112,6 +109,23 @@
      {
       "name": "David Lewis",
       "note": "ela ganha uma habilidade, não um fato (\"What Experience Teaches\", 1988)."
+     }
+    ]
+   }
+  ],
+  "documentedSides": [
+   {
+    "agree": true,
+    "people": [
+     {
+      "name": "Frank Jackson",
+      "role": "proponente",
+      "note": "Em 1982, argumentou que Mary aprende algo que não estava em toda a informação física disponível. Esta é sua posição naquele artigo; posteriormente abandonou a conclusão contra o fisicalismo.",
+      "evidence": {
+       "title": "Epiphenomenal Qualia (1982)",
+       "locator": "seção I, p. 130",
+       "url": "https://opessoa.fflch.usp.br/sites/opessoa.fflch.usp.br/files/Epiphenomenal-Qualia.pdf#page=5"
+      }
      }
     ]
    }
@@ -137,7 +151,7 @@
   "terms": "<em>compatibilismo</em>, <em>libertarismo</em> (sobre o livre-arbítrio, não o político), <em>possibilidades alternativas</em>, <em>determinismo radical</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -158,7 +172,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -179,6 +193,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [
    "Para ir além: se o tempo voltasse e tudo fosse igual, você poderia ter escolhido diferente? Libertaristas dizem que sim; compatibilistas, em geral, que não, e que isso não tira a liberdade. SEP <a href=\"https://plato.stanford.edu/entries/alternative-possibilities/\">alternative-possibilities</a>."
   ],
@@ -199,7 +214,7 @@
   "terms": "<em>epifenomenismo da vontade</em>, <em>experimentos de Libet</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -220,7 +235,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -241,6 +256,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/freewill/\">freewill</a>, SEP <a href=\"https://plato.stanford.edu/entries/compatibilism/\">compatibilism</a>. Leitura crítica: Alfred Mele, <em>Free: Why Science Hasn't Disproved Free Will</em> (2014)."
  },
@@ -262,7 +278,7 @@
   "terms": "<em>conhecimento a priori</em>, <em>racionalismo</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -283,7 +299,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -303,6 +319,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/apriori/\">apriori</a>, SEP <a href=\"https://plato.stanford.edu/entries/rationalism-empiricism/\">rationalism-empiricism</a>."
  },
@@ -324,7 +341,7 @@
   "terms": "<em>empirismo</em>, <em>inatismo</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -345,7 +362,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -366,6 +383,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/innateness-history/\">innateness-history</a>, SEP <a href=\"https://plato.stanford.edu/entries/rationalism-empiricism/\">rationalism-empiricism</a>."
  },
@@ -387,7 +405,7 @@
   "terms": "<em>realismo</em>, <em>teoria da correspondência</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -408,7 +426,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -427,6 +445,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/truth/\">truth</a>, SEP <a href=\"https://plato.stanford.edu/entries/truth-correspondence/\">truth-correspondence</a>."
  },
@@ -448,7 +467,7 @@
   "terms": "<em>construtivismo social</em>, <em>genealogia</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -467,7 +486,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -487,6 +506,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/truth/\">truth</a>, SEP <a href=\"https://plato.stanford.edu/entries/foucault/\">foucault</a>."
  },
@@ -508,7 +528,7 @@
   "terms": "<em>fundacionismo</em>, <em>ceticismo</em>, <em>falibilismo</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -529,7 +549,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -550,6 +570,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/skepticism/\">skepticism</a>, SEP <a href=\"https://plato.stanford.edu/entries/skepticism-ancient/\">skepticism-ancient</a>."
  },
@@ -568,7 +589,7 @@
   "terms": "<em>argumento do sonho</em>, <em>ceticismo radical</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -587,7 +608,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -608,6 +629,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/skepticism/\">skepticism</a>, SEP <a href=\"https://plato.stanford.edu/entries/descartes-epistemology/\">descartes-epistemology</a>."
  },
@@ -629,7 +651,7 @@
   "terms": "<em>argumento cosmológico</em>, <em>primeiro motor</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -650,7 +672,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -671,6 +693,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/cosmological-argument/\">cosmological-argument</a>."
  },
@@ -692,7 +715,7 @@
   "terms": "<em>problema do mal</em>, <em>teodiceia</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -712,7 +735,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -732,6 +755,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/evil/\">evil</a>."
  },
@@ -753,7 +777,7 @@
   "terms": "<em>realismo moral</em>, <em>universalismo</em>, <em>relativismo</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -774,7 +798,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -794,6 +818,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/moral-relativism/\">moral-relativism</a>, SEP <a href=\"https://plato.stanford.edu/entries/natural-law-ethics/\">natural-law-ethics</a>."
  },
@@ -815,7 +840,7 @@
   "terms": "<em>antirrealismo moral</em>, <em>construtivismo</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -835,7 +860,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -856,6 +881,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/moral-anti-realism/\">moral-anti-realism</a>, SEP <a href=\"https://plato.stanford.edu/entries/moral-relativism/\">moral-relativism</a>."
  },
@@ -874,7 +900,7 @@
   "terms": "<em>consequencialismo</em>, <em>deontologia</em>, <em>doutrina do duplo efeito</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -894,7 +920,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -908,6 +934,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/doing-allowing/\">doing-allowing</a>, SEP <a href=\"https://plato.stanford.edu/entries/double-effect/\">double-effect</a>, SEP <a href=\"https://plato.stanford.edu/entries/consequentialism/\">consequentialism</a>."
  },
@@ -926,7 +953,7 @@
   "terms": "<em>deontologia</em>, <em>imperativo categórico</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -947,7 +974,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -967,6 +994,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/kant-moral/\">kant-moral</a>, SEP <a href=\"https://plato.stanford.edu/entries/lying-definition/\">lying-definition</a>."
  },
@@ -988,7 +1016,7 @@
   "terms": "<em>hedonismo</em>, <em>eudaimonia</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -1009,7 +1037,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -1030,6 +1058,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/hedonism/\">hedonism</a>, SEP <a href=\"https://plato.stanford.edu/entries/well-being/\">well-being</a>."
  },
@@ -1048,7 +1077,7 @@
   "terms": "<em>máquina de experiências</em>, <em>hedonismo</em>, <em>viés do status quo</em>.",
   "sides": [
    {
-    "label": "Concordariam (recusariam)",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -1068,7 +1097,7 @@
     ]
    },
    {
-    "label": "Discordariam (entrariam)",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -1087,6 +1116,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/hedonism/\">hedonism</a>; IEP <a href=\"https://iep.utm.edu/experience-machine/\">experience-machine</a>."
  },
@@ -1108,7 +1138,7 @@
   "terms": "<em>princípio do dano</em>, <em>paternalismo</em>, <em>liberalismo</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -1129,7 +1159,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -1150,6 +1180,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/liberalism/\">liberalism</a>, SEP <a href=\"https://plato.stanford.edu/entries/mill-moral-political/\">mill-moral-political</a>."
  },
@@ -1171,7 +1202,7 @@
   "terms": "<em>comunitarismo</em>, <em>individualismo</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -1192,7 +1223,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -1213,6 +1244,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/communitarianism/\">communitarianism</a>."
  },
@@ -1234,7 +1266,7 @@
   "terms": "<em>existencialismo</em>, <em>subjetivismo sobre o sentido da vida</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -1255,7 +1287,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -1276,6 +1308,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/life-meaning/\">life-meaning</a>, SEP <a href=\"https://plato.stanford.edu/entries/existentialism/\">existentialism</a>."
  },
@@ -1297,7 +1330,7 @@
   "terms": "<em>teleologia</em>, <em>essencialismo</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -1318,7 +1351,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -1339,6 +1372,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/life-meaning/\">life-meaning</a>, SEP <a href=\"https://plato.stanford.edu/entries/aristotle-ethics/\">aristotle-ethics</a>."
  },
@@ -1360,7 +1394,7 @@
   "terms": "<em>teoria crítica</em>, <em>reformismo</em>, <em>quietismo</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -1381,7 +1415,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -1402,6 +1436,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/conservatism/\">conservatism</a>, SEP <a href=\"https://plato.stanford.edu/entries/critical-theory/\">critical-theory</a>."
  },
@@ -1423,7 +1458,7 @@
   "terms": "<em>conservadorismo</em>, <em>cerca de Chesterton</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -1444,7 +1479,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -1465,6 +1500,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/conservatism/\">conservatism</a>, SEP <a href=\"https://plato.stanford.edu/entries/burke/\">burke</a>."
  },
@@ -1486,7 +1522,7 @@
   "terms": "<em>determinismo</em>, <em>compatibilismo</em>, <em>indeterminismo</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -1507,7 +1543,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -1523,6 +1559,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [
    "Ter uma causa não é o mesmo que ser determinado: há também teorias de causalidade probabilística. A pergunta não usa a física quântica como prova de liberdade."
   ],
@@ -1543,7 +1580,7 @@
   "terms": "<em>posição original</em>, <em>princípio da diferença</em>, <em>bens primários sociais</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -1554,7 +1591,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -1569,6 +1606,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [
    "Ajudar quem está pobre não basta para aderir ao princípio da diferença. Ele também não é o prioritarismo de bem-estar, que dá mais peso moral a benefícios de quem está pior. A pergunta isola uma parte da teoria de Rawls e não funciona como um teste completo dela."
   ],
@@ -1589,23 +1627,35 @@
   "terms": "<em>identidade pessoal</em>, <em>continuidade da consciência</em>, <em>animalismo</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Locke",
-      "id": "locke",
-      "note": "no caso do príncipe e do sapateiro, a identidade da pessoa acompanha a consciência da vida passada (<em>Ensaio</em> II.27.15)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
       "name": "Eric Olson",
       "note": "se somos animais humanos, a continuidade psicológica não basta para transferir o animal para outro corpo (\"An Argument for Animalism\", 2003; reconstrução para este cenário)."
+     }
+    ]
+   }
+  ],
+  "documentedSides": [
+   {
+    "agree": true,
+    "people": [
+     {
+      "id": "locke",
+      "name": "Locke",
+      "role": "proponente",
+      "note": "No príncipe e o sapateiro, distingue a mesma pessoa do mesmo organismo humano: a pessoa acompanha a consciência da vida anterior. A pergunta adapta esse caso, sem criar uma cópia adicional.",
+      "evidence": {
+       "title": "Ensaio sobre o Entendimento Humano",
+       "locator": "II.27.15",
+       "url": "https://www.gutenberg.org/files/10615/10615-h/10615-h.htm"
+      }
      }
     ]
    }
@@ -1634,7 +1684,7 @@
   "terms": "<em>realismo científico</em>, <em>entidades inobserváveis</em>, <em>empirismo construtivo</em>.",
   "sides": [
    {
-    "label": "Concordariam (aproximações históricas)",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -1650,7 +1700,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -1660,6 +1710,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [
    "Epicuro e Descartes não escreveram sobre elétrons nem responderam ao debate contemporâneo nesses termos. A aproximação é limitada e está marcada como reconstruída. Chamar teorias de instrumentos, como James faz, também não basta para atribuir negação das entidades que elas descrevem.",
    "A cobertura deste tema no catálogo é pequena; ele não oferece uma comparação com todos os filósofos."
@@ -1681,7 +1732,7 @@
   "terms": "<em>juízo estético</em>, <em>padrão do gosto</em>, <em>razões estéticas</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -1697,12 +1748,13 @@
     ]
    },
    {
-    "label": "Discordariam (sem atribuição verificada)",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [],
     "explanation": "O contra-argumento é que razões explicam preferências, mas não estabelecem uma avaliação melhor. Não se atribui essa conclusão a um autor apenas porque ele considera a beleza dependente do observador."
    }
   ],
+  "documentedSides": [],
   "notes": [
    "Kant admite discussão sobre o gosto, mas rejeita provas conceituais que obriguem alguém a achar uma obra bela (<em>Crítica do Juízo</em> §§33 e 56). Sua aproximação ao polo positivo é reconstruída, não uma defesa de demonstrações da beleza."
   ],
@@ -1723,7 +1775,7 @@
   "terms": "<em>senciência</em>, <em>paciente moral</em>, <em>agente moral</em>, <em>deveres diretos e indiretos</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -1744,7 +1796,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -1760,6 +1812,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [
    "Ser paciente moral, isto é, ter um bem ou sofrimento que deve ser considerado, não exige ser agente moral responsável. Também não é sinônimo de ter todos os direitos de uma pessoa."
   ],
@@ -1783,7 +1836,7 @@
   "terms": "<em>ética da crença</em>, <em>evidencialismo</em>, <em>fideísmo</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -1808,7 +1861,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -1829,6 +1882,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/ethics-belief/\">ethics-belief</a>."
  },
@@ -1847,7 +1901,7 @@
   "terms": "<em>a vontade de crer</em>, <em>aposta de Pascal</em>, <em>opção genuína</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -1867,7 +1921,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -1887,6 +1941,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/james/\">james</a>, SEP <a href=\"https://plato.stanford.edu/entries/pascal-wager/\">pascal-wager</a>, SEP <a href=\"https://plato.stanford.edu/entries/ethics-belief/\">ethics-belief</a>."
  },
@@ -1918,7 +1973,7 @@
   "terms": "<em>providência</em>, <em>teísmo</em>, <em>ordem divina</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -1939,7 +1994,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -1960,6 +2015,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [
    "Uma providência entendida como ordem racional pode concordar com esta tese. Ela não recebe uma posição neutra apenas por não representar Deus como uma pessoa humana ampliada. Suspender o juízo não conta como uma posição de meio-termo no dossiê."
   ],
@@ -1983,7 +2039,7 @@
   "terms": "<em>providência</em>, <em>causas naturais</em>, <em>oração de pedido</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -2004,7 +2060,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -2025,6 +2081,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [
    "Aquino defende que a oração pode fazer parte das causas previstas pela providência, sem alterar a vontade divina (<em>Suma Teológica</em> II-II, q.83, a.2). Isso não é uma indecisão entre providência e ausência de providência."
   ],
@@ -2048,7 +2105,7 @@
   "terms": "<em>imortalidade da alma</em>, <em>ressurreição</em>, <em>renascimento</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -2074,7 +2131,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -2095,6 +2152,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/death/\">death</a>, SEP <a href=\"https://plato.stanford.edu/entries/epicurus/\">epicurus</a>."
  },
@@ -2116,7 +2174,7 @@
   "terms": "<em>mortalismo</em>, <em>fisicalismo</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -2142,7 +2200,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -2163,6 +2221,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/death/\">death</a>."
  },
@@ -2181,7 +2240,7 @@
   "terms": "<em>platonismo</em>, <em>objetos abstratos</em>, <em>nominalismo</em>, <em>conceitualismo</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -2202,7 +2261,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -2223,6 +2282,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/platonism/\">platonism</a>, SEP <a href=\"https://plato.stanford.edu/entries/abstract-objects/\">abstract-objects</a>."
  },
@@ -2244,7 +2304,7 @@
   "terms": "<em>nominalismo</em>, <em>universais</em>, <em>realismo</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -2270,7 +2330,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -2291,6 +2351,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/nominalism-metaphysics/\">nominalism-metaphysics</a>, SEP <a href=\"https://plato.stanford.edu/entries/properties/\">properties</a>."
  },
@@ -2312,7 +2373,7 @@
   "terms": "<em>ética das virtudes</em>, <em>sabedoria prática</em> (<em>phronesis</em>), <em>junzi</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -2338,7 +2399,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -2359,6 +2420,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/ethics-virtue/\">ethics-virtue</a>."
  },
@@ -2377,7 +2439,7 @@
   "terms": "<em>agir por dever</em>, <em>inclinação</em>, <em>virtude</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -2388,7 +2450,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -2413,6 +2475,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/kant-moral/\">kant-moral</a>, SEP <a href=\"https://plato.stanford.edu/entries/ethics-virtue/\">ethics-virtue</a>."
  },
@@ -2431,14 +2494,9 @@
   "terms": "<em>ira</em>, <em>apatheia</em>, <em>moderação da raiva</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
-     {
-      "name": "Sêneca",
-      "id": "seneca",
-      "note": "o homem bom protege o pai por dever, sem precisar da ira (<em>Da Ira</em> I.12)."
-     },
      {
       "name": "Buda",
       "id": "buda",
@@ -2447,7 +2505,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -2459,6 +2517,24 @@
       "name": "Tomás de Aquino",
       "id": "aquino",
       "note": "a ira dirigida pela razão contra o vício pode ser boa (<em>Suma Teológica</em> II-II, q.158, a.1)."
+     }
+    ]
+   }
+  ],
+  "documentedSides": [
+   {
+    "agree": true,
+    "people": [
+     {
+      "id": "seneca",
+      "name": "Sêneca",
+      "role": "defensor",
+      "note": "Responde expressamente ao caso do pai atacado: o homem bom o protege por dever, sem precisar agir com ira. A cena do site adapta a objeção que ele examina.",
+      "evidence": {
+       "title": "Da Ira",
+       "locator": "I.12; tradução inglesa de Aubrey Stewart (1889)",
+       "url": "https://en.wikisource.org/wiki/Of_Anger/Book_I#XII."
+      }
      }
     ]
    }
@@ -2486,7 +2562,7 @@
   "terms": "<em>ira justa</em>, <em>moderação</em>, <em>apatheia</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -2502,7 +2578,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -2518,6 +2594,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [
    "Valorizar paixões, entusiasmo ou compaixão em geral não decide este debate específico sobre a raiva."
   ],
@@ -2538,7 +2615,7 @@
   "terms": "<em>obrigações especiais</em>, <em>piedade filial</em>, <em>imparcialidade</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -2564,7 +2641,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -2584,6 +2661,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/confucius/\">confucius</a>, SEP <a href=\"https://plato.stanford.edu/entries/impartiality/\">impartiality</a>."
  },
@@ -2602,7 +2680,7 @@
   "terms": "<em>imparcialidade</em>, <em>altruísmo eficaz</em>, <em>obrigações especiais</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -2628,7 +2706,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -2654,6 +2732,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/impartiality/\">impartiality</a>."
  },
@@ -2672,7 +2751,7 @@
   "terms": "<em>obrigação política</em>, <em>desobediência civil</em>, <em>direito de resistência</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -2693,7 +2772,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -2718,8 +2797,26 @@
     ]
    }
   ],
+  "documentedSides": [
+   {
+    "agree": true,
+    "people": [
+     {
+      "id": "socrates",
+      "name": "Sócrates",
+      "role": "defensor",
+      "note": "O Sócrates apresentado por Platão recusa a fuga e aceita o argumento das Leis. Isso documenta a posição do personagem neste diálogo, sem resolver a relação com a Apologia nem provar uma defesa irrestrita de toda lei injusta pelo Sócrates histórico.",
+      "evidence": {
+       "title": "Platão, Críton",
+       "locator": "50a–54d; tradução inglesa de Benjamin Jowett",
+       "url": "https://classics.mit.edu/Plato/crito.html"
+      }
+     }
+    ]
+   }
+  ],
   "notes": [
-   "Sócrates, que é o personagem do caso, não entra como exemplo: na <em>Apologia</em> ele diz que não obedeceria a uma ordem de parar de filosofar, e a tensão entre os dois diálogos é disputada."
+   "A manifestação do Sócrates apresentado por Platão aparece separadamente, com a passagem do <em>Críton</em>. Na <em>Apologia</em> ele diz que não obedeceria a uma ordem de parar de filosofar: o caso não prova uma obrigação irrestrita de obedecer a toda lei injusta. A relação entre os dois diálogos é disputada."
   ],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/political-obligation/\">political-obligation</a>, SEP <a href=\"https://plato.stanford.edu/entries/civil-disobedience/\">civil-disobedience</a>."
  },
@@ -2741,7 +2838,7 @@
   "terms": "<em>desobediência civil</em>, <em>lei natural</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -2772,7 +2869,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -2793,6 +2890,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/civil-disobedience/\">civil-disobedience</a>."
  },
@@ -2814,7 +2912,7 @@
   "terms": "<em>teoria da titularidade</em>, <em>redistribuição</em>, <em>princípio da diferença</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -2839,7 +2937,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -2865,6 +2963,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/property/\">property</a>, SEP <a href=\"https://plato.stanford.edu/entries/justice-distributive/\">justice-distributive</a>."
  },
@@ -2883,7 +2982,7 @@
   "terms": "<em>imposto sobre herança</em>, <em>igualdade de oportunidades</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -2909,7 +3008,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -2930,6 +3029,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/property/\">property</a>, SEP <a href=\"https://plato.stanford.edu/entries/equal-opportunity/\">equal-opportunity</a>."
  },
@@ -2951,7 +3051,7 @@
   "terms": "<em>liberdade negativa</em>, <em>liberdade como não dominação</em>, <em>republicanismo</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -2977,7 +3077,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -2998,6 +3098,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/liberty-positive-negative/\">liberty-positive-negative</a>, SEP <a href=\"https://plato.stanford.edu/entries/republicanism/\">republicanism</a>."
  },
@@ -3016,7 +3117,7 @@
   "terms": "<em>não dominação</em>, <em>liberdade negativa</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -3032,7 +3133,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -3057,6 +3158,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/republicanism/\">republicanism</a>."
  },
@@ -3075,7 +3177,7 @@
   "terms": "<em>restrições morais</em>, <em>consequencialismo</em>, <em>fins e meios</em>.",
   "sides": [
    {
-    "label": "Concordariam (reconstrução)",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -3086,7 +3188,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -3107,6 +3209,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [
    "Não se atribui uma resposta a Marx a partir da metáfora da violência como parteira da história, a Maquiavel a partir de qualquer defesa de crueldade, nem a Sartre a partir da fala de uma personagem. Esses textos não bastam para responder ao caso."
   ],
@@ -3130,7 +3233,7 @@
   "terms": "<em>restrições morais</em>, <em>consequencialismo</em>, <em>intenção e previsão</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -3151,7 +3254,7 @@
     ]
    },
    {
-    "label": "Discordariam (reconstrução)",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -3162,6 +3265,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [
    "Condenar a mentira ou preferir a clemência não basta para registrar uma resposta sobre este limite específico."
   ],
@@ -3182,7 +3286,7 @@
   "terms": "<em>valor intrínseco</em>, <em>senciência</em>, <em>ética ambiental</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -3197,7 +3301,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -3213,6 +3317,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [
    "Discordar desta razão não significa aprovar desmatamento: razões ligadas ao sofrimento, ao futuro e aos próprios deveres do agente continuam relevantes fora da condição imaginada."
   ],
@@ -3236,7 +3341,7 @@
   "terms": "<em>valor instrumental</em>, <em>valor intrínseco</em>, <em>senciocentrismo</em>.",
   "sides": [
    {
-    "label": "Concordariam (aproximações reconstruídas)",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -3252,7 +3357,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -3267,6 +3372,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [
    "Transformar a natureza para cultivar ou curar não responde sozinho à pergunta sobre o valor dela. Uma regra monástica contra danificar plantas também não basta, sem contexto, para atribuir uma teoria ambiental ao Buda."
   ],
@@ -3290,7 +3396,7 @@
   "terms": "<em>indeterminismo</em>, <em>determinismo</em>, <em>previsibilidade</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -3306,7 +3412,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -3327,6 +3433,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [
    "Causalidade probabilística não é ausência de causa. As interpretações da mecânica quântica também não dão uma resposta consensual sobre decisões humanas."
   ],
@@ -3350,7 +3457,7 @@
   "terms": "<em>princípio da diferença</em>, <em>justiça distributiva</em>, <em>titularidade</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -3365,7 +3472,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -3376,6 +3483,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [
    "Defender socorro aos necessitados ou dar mais bem-estar a quem está pobre não basta para responder a este princípio institucional. Singer não recebe adesão automática a Rawls por defender ajuda aos pobres; criticar igualdade perfeita também não basta para fazer de Hume um opositor deste princípio."
   ],
@@ -3399,7 +3507,7 @@
   "terms": "<em>identidade pessoal</em>, <em>consciência</em>, <em>animalismo</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -3409,7 +3517,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -3420,6 +3528,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [
    "Continuidade da consciência não é apenas semelhança de lembranças. O caso não autoriza concluir que duas cópias simultâneas seriam a mesma pessoa, nem que uma pessoa com amnésia necessariamente deixaria de existir."
   ],
@@ -3443,7 +3552,7 @@
   "terms": "<em>empirismo construtivo</em>, <em>adequação empírica</em>, <em>realismo científico</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -3453,7 +3562,7 @@
     ]
    },
    {
-    "label": "Discordariam (aproximações históricas)",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -3469,6 +3578,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [
    "O debate é sobre a crença exigida ao aceitar uma teoria. Empirismo construtivo e instrumentalismo não são sinônimos."
   ],
@@ -3492,13 +3602,13 @@
   "terms": "<em>razões estéticas</em>, <em>padrão do gosto</em>, <em>relativismo</em>.",
   "sides": [
    {
-    "label": "Concordariam (sem atribuição verificada)",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [],
     "explanation": "O argumento sustenta que explicar uma preferência não a torna mais justificada. Não há nesta revisão uma atribuição individual suficientemente verificada desse polo; isso não significa que o argumento não exista."
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -3514,6 +3624,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [
    "A crítica de Espinosa à beleza como propriedade independente, o critério de prazer de Bentham, a crítica de Nietzsche ao belo em si e os contrastes de Lao-Tsé não estabelecem, sozinhos, que todas as avaliações se equivalem. As quatro atribuições negativas anteriores foram retiradas."
   ],
@@ -3537,7 +3648,7 @@
   "terms": "<em>paciente moral</em>, <em>agente moral</em>, <em>condição suficiente</em>, <em>deveres indiretos</em>.",
   "sides": [
    {
-    "label": "Concordariam",
+    "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
@@ -3553,7 +3664,7 @@
     ]
    },
    {
-    "label": "Discordariam",
+    "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
@@ -3574,6 +3685,7 @@
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [
    "Dizer que animais não falam, não fazem contratos ou não têm os mesmos direitos humanos não basta para concluir que seu sofrimento carece de relevância moral direta. Rawls reconhece deveres de compaixão mesmo fora do âmbito de sua teoria da justiça (<em>Uma Teoria da Justiça</em> §77)."
   ],

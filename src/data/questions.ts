@@ -12,6 +12,11 @@ export interface Example {
   note: string;
 }
 
+export interface DocumentedExample extends Example {
+  role: "proponente" | "defensor" | "critico";
+  evidence: { title: string; locator: string; url: string };
+}
+
 export type ModeId = "dialogo" | "ensaio";
 
 export interface Question {
@@ -33,6 +38,7 @@ export interface Question {
   options: { label: string; value: number }[] | null;
   terms: string;
   sides: { label: string; agree: boolean; people: Example[]; explanation?: string }[];
+  documentedSides: { agree: boolean; people: DocumentedExample[] }[];
   notes: string[];
   refs: string;
 }
