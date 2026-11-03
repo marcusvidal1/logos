@@ -174,10 +174,10 @@ export const AXES: Axis[] = [
 export const THEMES: Theme[] = [
   {
     id: "causa",
-    name: "Tudo tem uma causa",
+    name: "O passado fixa todas as decisões",
     area: "A02",
     question: "Suas decisões foram fixadas por causas anteriores?",
-    description: "O determinismo: se todo evento, inclusive a escolha, tem causas anteriores que o fixam. Junto com a afirmação sobre a liberdade, mostra se você é compatibilista.",
+    description: "Se condições anteriores e leis exatamente iguais fixariam a mesma decisão. Ter causas não basta para ser determinado; o debate sobre a liberdade é separado.",
   },
   {
     id: "pior",
@@ -188,17 +188,17 @@ export const THEMES: Theme[] = [
   },
   {
     id: "copia",
-    name: "A cópia do teletransporte seria você",
+    name: "A pessoa acompanha a consciência",
     area: "A02",
     question: "O que faz você continuar sendo você?",
-    description: "Se a pessoa sobrevive quando a memória e o caráter continuam, mesmo sem o mesmo corpo.",
+    description: "Se a mesma consciência da vida passada manteria a pessoa em outro corpo, numa hipótese sem duplicação. Não resolve o caso de cópias simultâneas.",
   },
   {
     id: "eletrons",
-    name: "Elétrons existem de verdade",
+    name: "Teorias descrevem entidades inobserváveis",
     area: "A05",
     question: "As teorias científicas descrevem o que existe?",
-    description: "O realismo científico: se as entidades que não vemos, mas que as melhores teorias descrevem, existem de fato.",
+    description: "Se aceitar uma teoria científica envolve acreditar em suas principais entidades inobserváveis, ou se basta confiar em sua adequação ao que observamos.",
   },
   {
     id: "gosto",
@@ -252,10 +252,10 @@ export const THEMES: Theme[] = [
   },
   {
     id: "paixoes",
-    name: "Emoções fortes devem ser eliminadas",
+    name: "A raiva deve ser superada",
     area: "A11",
-    question: "O que fazer com as paixões?",
-    description: "Se o sábio deve extirpar as paixões, como os estoicos, ou só moderá-las, como Aristóteles.",
+    question: "É melhor superar a raiva ou senti-la na medida certa?",
+    description: "Se o ideal é agir com firmeza sem raiva, ou se uma raiva proporcional pode ser boa. Não pergunta pela eliminação de todos os sentimentos.",
   },
   {
     id: "proximos",
@@ -287,17 +287,17 @@ export const THEMES: Theme[] = [
   },
   {
     id: "meios",
-    name: "Grandes fins justificam meios violentos",
+    name: "Fins políticos podem justificar matar inocentes",
     area: "A07",
-    question: "Os fins justificam os meios?",
-    description: "Se, na política, violência e engano podem ser justificados pelo que conseguem.",
+    question: "Há um limite mesmo para salvar mais vidas?",
+    description: "Se matar deliberadamente uma pessoa inocente como instrumento político pode ser justificado por um bem maior. Não trata de toda resistência violenta ou de dano acidental.",
   },
   {
     id: "natureza",
     name: "A natureza tem valor por si",
     area: "A12",
     question: "A natureza importa por si mesma?",
-    description: "Se a natureza tem valor próprio, ou se importa só pelo que dá às pessoas e aos seres que sentem.",
+    description: "Se plantas e ecossistemas importam por si mesmos, além dos benefícios a humanos e outros seres sencientes. Não confunde valor próprio com proteção de habitats por causa dos animais.",
   },
 ];
 

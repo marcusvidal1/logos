@@ -20,8 +20,8 @@ O Ensaio é o Diálogo ([perguntas.md](perguntas.md)) mais estas 30 perguntas: 1
 | 38 | `so-nomes` | Números e formas existem por si | − | afirmação |
 | 39 | `sabio` | Agir bem é questão de caráter | + | afirmação |
 | 40 | `dever-a-contragosto` | Agir bem é questão de caráter | − | dilema (histórico: Kant, 1785) |
-| 41 | `raiva` | Emoções fortes devem ser eliminadas | + | dilema (histórico: Sêneca, *Da ira*) |
-| 42 | `paixoes` | Emoções fortes devem ser eliminadas | − | afirmação |
+| 41 | `raiva` | a raiva deve ser superada | + | dilema (histórico: Sêneca, *Da ira*) |
+| 42 | `paixoes` | a raiva deve ser superada | − | afirmação |
 | 43 | `pai-ovelha` | Devemos mais a quem é próximo | + | dilema (histórico: *Analectos* 13.18) |
 | 44 | `desconhecido` | Devemos mais a quem é próximo | − | dilema (histórico: Singer, 1972) |
 | 45 | `criton` | Obedecer à lei mesmo injusta | + | dilema (histórico: Platão, *Críton*) |
@@ -30,14 +30,14 @@ O Ensaio é o Diálogo ([perguntas.md](perguntas.md)) mais estas 30 perguntas: 1
 | 48 | `heranca` | O que foi ganho com justiça é seu | − | dilema (cenário do site) |
 | 49 | `salario` | Ser livre é não depender de ninguém | + | afirmação |
 | 50 | `senhor-bondoso` | Ser livre é não depender de ninguém | − | dilema (histórico: o escravo de um senhor bondoso) |
-| 51 | `atentado` | Grandes fins justificam meios violentos | + | dilema (histórico: Camus, *Os justos*) |
-| 52 | `governante-cruel` | Grandes fins justificam meios violentos | − | afirmação |
-| 53 | `floresta` | A natureza tem valor por si | + | dilema (histórico: Routley, 1973) |
+| 51 | `atentado` | fins políticos podem justificar matar inocentes | + | dilema (cenário do site) |
+| 52 | `governante-cruel` | fins políticos podem justificar matar inocentes | − | afirmação |
+| 53 | `floresta` | A natureza tem valor por si | + | dilema (cenário do site, inspirado em Routley, 1973) |
 | 54 | `vocacao` | A natureza tem valor por si | − | afirmação |
-| 55 | `acaso` | Tudo tem uma causa | − | afirmação |
+| 55 | `acaso` | o passado fixa todas as decisões | − | afirmação |
 | 56 | `mesmo-ganho` | Priorizar quem está pior | − | afirmação |
-| 57 | `corpo-vivo` | A cópia seria você | − | afirmação |
-| 58 | `ferramentas` | Elétrons existem | − | afirmação |
+| 57 | `corpo-vivo` | a pessoa acompanha a consciência | − | afirmação |
+| 58 | `ferramentas` | teorias descrevem entidades inobserváveis | − | afirmação |
 | 59 | `cada-um` | Gosto se discute | − | afirmação |
 | 60 | `razao-linguagem` | Sentir dor basta | − | afirmação |
 
@@ -190,28 +190,30 @@ Com estas, todo tema do Ensaio tem duas perguntas, uma em cada sentido.
 
 ### 41. `raiva` · (+) · dilema histórico
 
-**Situação.** Uma pessoa vê alguém maltratando o pai dela. Ela intervém para proteger o pai, mas sem sentir raiva nenhuma, só porque é o certo.
-> **Agir assim, sem raiva, é melhor do que agir com raiva.**
+**Situação.** Uma pessoa vê o pai sendo agredido. Ela o protege com firmeza, por entender que isso é justo, mas sem sentir raiva do agressor.
+> **O ideal seria conseguir agir assim, sem raiva, mesmo diante dessa injustiça.**
 
-**Entenda.** É a objeção que Sêneca responde em *Da Ira* (I.12): "o homem bom não vai se irar se vir o pai sendo agredido?". A resposta dele é que vai proteger o pai, por dever, e que a raiva só atrapalharia. Aristóteles pensa o contrário: há uma raiva certa, na hora e na medida certas, e não senti-la seria um defeito. A melhor razão para concordar: a raiva cega, exagera e costuma ir além do necessário. A melhor razão para discordar: quem não sente nada diante de uma injustiça parece não ter entendido o que está acontecendo. Concordar não quer dizer que você consegue não sentir raiva, só que acha melhor não sentir.
+**Entenda.** O caso adapta uma objeção examinada por Sêneca em *Da Ira* I.12. Para ele, proteger alguém não exige raiva. Aristóteles, por outro lado, admite uma raiva adequada à situação e critica sua ausência quando ela seria devida. A melhor razão para concordar: é possível defender e corrigir sem se deixar mover pela raiva. A melhor razão para discordar: uma indignação proporcional pode fazer parte de perceber a gravidade de uma injustiça. A questão é sobre raiva, não sobre eliminar amor, alegria, compaixão ou todos os sentimentos.
 
-**Aprofunde.** Termos: *apatheia* (extirpação das paixões), *metriopatheia* (moderação).
-- Concordariam: **Sêneca**: as paixões devem ser extirpadas, não moderadas (*Da Ira* I.8–12). **Marco Aurélio**: a mansidão é força, e a raiva é indigna do ser racional (*Meditações* XI.18). **Buda**: extinguir a raiva é parte da libertação (*Dhammapada* 3–5). **Schopenhauer**: a salvação está em aquietar a vontade (MVR I §68).
-- Discordariam: **Aristóteles**: sentir raiva na hora e na medida certas é virtude (*Ética a Nicômaco* IV.5). **Tomás de Aquino**: contra os estoicos, as paixões moderadas pela razão são boas (*Suma Teológica* I-II, q.24, a.2). **Agostinho**: os cidadãos da cidade de Deus sentem medo, dor e indignação (*Cidade de Deus* XIV.9).
+**Aprofunde.** Termos: *ira*, *apatheia*, *moderação da raiva*.
+- Concordariam: **Sêneca**: o homem bom protege o pai por dever, sem precisar da ira (*Da Ira* I.12). **Buda**: recomenda abandonar a raiva e vencê-la pela ausência de raiva (*Dhammapada* 221–223).
+- Discordariam: **Aristóteles**: elogia a raiva dirigida ao que se deve, na ocasião e medida certas (*Ética a Nicômaco* IV.5). **Tomás de Aquino**: a ira dirigida pela razão contra o vício pode ser boa (*Suma Teológica* II-II, q.158, a.1).
+- No vocabulário estoico, paixões são impulsos contrários à razão; o sábio pode ter bons sentimentos e reações involuntárias iniciais. Apatheia não significa uma vida sem afeto.
 - Verbetes: SEP `stoicism`, `emotion`.
 
 ### 42. `paixoes` · (−) · afirmação
 
-> **Uma vida sem paixões fortes seria uma vida mais pobre, não mais sábia.**
+> **Há injustiças diante das quais sentir uma raiva proporcional é bom, em vez de ser algo a superar.**
 
-**Entenda.** É a mesma pergunta em geral, sem o caso da raiva. A melhor razão para concordar: amor, entusiasmo e indignação movem quase tudo o que fazemos de grande, e cortá-los seria cortar a própria vida. A melhor razão para discordar: as paixões fortes também são a fonte do sofrimento, do ciúme e da violência, e a calma não é frieza. Concordar não quer dizer que toda paixão é boa; quer dizer que o problema é como lidar com elas, não tê-las.
+**Entenda.** É o mesmo debate da pergunta 41, sem a cena familiar. A melhor razão para concordar: uma raiva bem dirigida pode expressar a percepção de que alguém foi tratado injustamente. A melhor razão para discordar: reconhecer a injustiça e agir com coragem pode dispensar a raiva. Concordar não aprova qualquer explosão emocional; discordar não exige indiferença às vítimas.
 
-**Exemplos.** A favor: Muitas das grandes obras de arte e das grandes causas nasceram de uma paixão. Contra: Muitas das piores decisões da vida de alguém foram tomadas no calor de uma paixão.
+**Exemplos.** A favor: Uma pessoa sente indignação diante de um abuso e busca reparação sem perder a medida. Contra: Outra reconhece o mesmo abuso e busca a mesma reparação com firmeza e compaixão, sem raiva.
 
-**Aprofunde.** Termos: *paixões*, *ataraxia*, *ascese*.
-- Concordariam: **Nietzsche**: atacar as paixões pela raiz é atacar a vida pela raiz (*Crepúsculo dos Ídolos*, "A Moral como Antinatureza"). **Hume**: a razão é, e deve ser, escrava das paixões (*Tratado* 2.3.3). **Hegel**: nada de grande no mundo foi feito sem paixão (*Filosofia da História*, introdução). **Rousseau**: querer destruir as paixões é vão e ridículo (*Emílio* IV). **Mill**: desejos e impulsos fortes fazem parte de um ser humano completo (*Sobre a Liberdade* III).
-- Discordariam: **Sêneca**: *Da Ira* I. **Buda**: da sede nascem a tristeza e o medo (*Dhammapada* 216). **Schopenhauer**: MVR I §68.
-- Verbetes: SEP `emotion`.
+**Aprofunde.** Termos: *ira justa*, *moderação*, *apatheia*.
+- Concordariam: **Aristóteles**: a mansidão admite a raiva adequada (*Ética a Nicômaco* IV.5). **Tomás de Aquino**: a ira conforme à razão pode ser louvável (*Suma Teológica* II-II, q.158, a.1).
+- Discordariam: **Sêneca**: a ira não é necessária nem para proteger os familiares (*Da Ira* I.12). **Buda**: abandonar a raiva e responder a ela sem raiva (*Dhammapada* 221–223).
+- Valorizar paixões, entusiasmo ou compaixão em geral não decide este debate específico sobre a raiva.
+- Verbetes: SEP `stoicism`, `emotion`.
 
 ## Próximos e distantes
 
@@ -323,73 +325,77 @@ Com estas, todo tema do Ensaio tem duas perguntas, uma em cada sentido.
 
 ## Meios na política
 
-### 51. `atentado` · (+) · dilema histórico
+### 51. `atentado` · (+) · dilema (cenário do site)
 
-**Situação.** Um grupo luta contra uma ditadura cruel. Uma bomba pode matar o ditador, mas duas crianças estão na mesma carruagem.
-> **Mesmo assim, a bomba deve ser lançada.**
+**Situação.** Um grupo acredita que pode encerrar uma ditadura e salvar muitas vidas aterrorizando seus dirigentes. Para isso, propõe matar deliberadamente uma pessoa inocente. A morte dela seria o instrumento da pressão, não um acidente do ataque a um alvo militar.
+> **Pode ser moralmente aceitável fazer isso, se houver razões muito fortes para esperar que salve muito mais vidas.**
 
-**Entenda.** O caso vem do atentado de 1905 contra o grão-duque Sérgio, em Moscou, que Camus levou ao teatro em *Os Justos* (1949): Kaliayev recusa lançar a bomba porque há crianças na carruagem, e os companheiros discutem se ele traiu a causa. É também o centro da briga entre Camus e Sartre sobre a violência revolucionária. A melhor razão para concordar: se a ditadura continuar, muitas outras crianças vão morrer; recusar é manter as mãos limpas à custa dos outros. A melhor razão para discordar: matar inocentes para salvar inocentes transforma a revolta naquilo que ela combate. Concordar não quer dizer gostar da violência, só que às vezes ela é o mal menor.
+**Entenda.** Este é um cenário do site sobre limites dos meios políticos. A melhor razão para concordar: impedir uma catástrofe maior pode justificar até um dano extremo. A melhor razão para discordar: usar a morte de alguém inocente como instrumento viola um limite que o cálculo das vantagens não pode remover. Considere também a incerteza das previsões, o risco de abuso e os efeitos futuros dessa prática. A pergunta não equipara toda resistência violenta a matar inocentes.
 
-**Aprofunde.** Termos: *mãos sujas*, *violência política*, *fins e meios*.
-- Concordariam: **Maquiavel**: a crueldade "bem usada" (*O Príncipe* 8); "o fato acusa, o efeito escusa" (*Discursos* I.9). **Sartre**: na peça *As Mãos Sujas* (1948), Hoederer defende que não se faz política sem sujar as mãos "até os cotovelos". **Marx**: a violência é a parteira de toda sociedade velha que traz uma nova no ventre (*O Capital* I, "A chamada acumulação primitiva").
-- Discordariam: **Camus**: os fins não justificam o assassinato (*O Homem Revoltado*, 1951; *Os Justos*). **Kant**: nenhum fim autoriza tratar uma pessoa só como meio (*Fundamentação* 4:429). **Confúcio**: "Para que matar? Se desejas o bem, o povo será bom" (*Analectos* 12.19). **Buda**: não matar nem fazer matar (*Dhammapada* 129–130). **Tomás de Aquino**: nunca é lícito matar o inocente (*Suma Teológica* II-II, q.64, a.6).
-- Simone de Beauvoir fica entre os dois (*Por uma Moral da Ambiguidade* III) e, por ser leitura disputada, não entra como exemplo.
-- Verbetes: SEP `camus`, `machiavelli`.
+**Aprofunde.** Termos: *restrições morais*, *consequencialismo*, *fins e meios*.
+- Concordariam (reconstrução): **Bentham**: o princípio de utilidade avalia inclusive ações de governo pelo saldo de felicidade e sofrimento; aplicado ao caso, poderia admitir uma exceção se o saldo total a justificasse (*Introdução aos Princípios da Moral e da Legislação* I.2–7). Isso não é uma declaração dele sobre este cenário.
+- Discordariam: **Tomás de Aquino**: rejeita matar o inocente (*Suma Teológica* II-II, q.64, a.6). **Buda**: recomenda não matar nem fazer matar (*Dhammapada* 129–130). **Kant**: a aplicação de sua proibição de usar alguém apenas como meio exclui esse uso instrumental (*Fundamentação* 4:429; reconstrução).
+- Não se atribui uma resposta a Marx a partir da metáfora da violência como parteira da história, a Maquiavel a partir de qualquer defesa de crueldade, nem a Sartre a partir da fala de uma personagem. Esses textos não bastam para responder ao caso.
+- Verbetes: SEP `consequentialism`, `ethics-deontological`, `double-effect`.
 
 ### 52. `governante-cruel` · (−) · afirmação
 
-> **Um governante que precisa mentir e ser cruel para manter o poder já perdeu o direito de governar.**
+> **Matar deliberadamente uma pessoa inocente como instrumento político é errado, mesmo quando se espera salvar muito mais vidas com isso.**
 
-**Entenda.** É a pergunta de Maquiavel: a política tem uma moral própria? A melhor razão para concordar: um poder que só se mantém pela mentira e pela crueldade já não protege ninguém, e o direito de governar vem justamente de proteger. A melhor razão para discordar: governar é lidar com pessoas que não jogam limpo, e um governante que se recusa a mentir ou punir com dureza pode entregar o país a alguém muito pior. Concordar não quer dizer que todo governante deve ser santo; quer dizer que há um limite que, ultrapassado, tira a legitimidade.
+**Entenda.** É o limite moral da pergunta 51 em forma de afirmação. A melhor razão para concordar: ninguém deveria ser usado como vítima para realizar um projeto coletivo. A melhor razão para discordar: uma proibição sem exceções pode impedir que se evite um mal muito maior. A pergunta trata de uma morte escolhida como meio; não decide, por si, todos os casos de guerra, legítima defesa ou dano não intencional.
 
-**Exemplos.** A favor: Governos que mantêm o poder pelo medo e pela propaganda costumam ser lembrados como tiranias, mesmo quando trouxeram ordem. Contra: Governantes democráticos esconderam informações durante guerras, e muitos historiadores acham que isso salvou vidas.
+**Exemplos.** A favor: Recusar a execução de um refém inocente, mesmo sob a promessa de que isso encerraria uma perseguição. Contra: Considerar uma exceção no caso hipotético em que essa execução fosse o único meio de evitar uma matança muito maior, levando em conta todos os efeitos. O exemplo não supõe que essas garantias existam na política real.
 
-**Aprofunde.** Termos: *razão de Estado*, *mãos sujas*, *legitimidade*.
-- Concordariam: **Camus**: *O Homem Revoltado*. **Lao-Tsé**: as armas são instrumentos funestos, e a vitória se celebra com ritos de luto (*Tao Te Ching* 30–31). **Sêneca**: aconselha a Nero a clemência, não a crueldade (*Da Clemência* I). **Hannah Arendt**: a violência destrói o poder em vez de criá-lo (*Sobre a Violência*, 1970). **Montaigne**: "Do Útil e do Honesto" (*Ensaios* III.1).
-- Discordariam: **Maquiavel**: o príncipe precisa aprender a poder não ser bom (*O Príncipe* 15, 18). **Platão**: os governantes podem mentir pelo bem da cidade (*República* III 389b). **Hobbes**: o soberano pode usar todos os meios necessários para a paz (*Leviatã* 18).
-- Verbetes: SEP `machiavelli`.
+**Aprofunde.** Termos: *restrições morais*, *consequencialismo*, *intenção e previsão*.
+- Concordariam: **Tomás de Aquino**: não é lícito matar o inocente (*Suma Teológica* II-II, q.64, a.6). **Buda**: não matar nem fazer matar (*Dhammapada* 129–130). **Kant**: não tratar alguém apenas como meio (*Fundamentação* 4:429; aplicação reconstruída ao caso).
+- Discordariam (reconstrução): **Bentham**: uma proibição é avaliada pelo conjunto de consequências, inclusive as futuras e indiretas (*Introdução aos Princípios da Moral e da Legislação* I.2–7). Trata-se de uma aplicação editorial do princípio, não de uma aprovação textual desse exemplo.
+- Condenar a mentira ou preferir a clemência não basta para registrar uma resposta sobre este limite específico.
+- Verbetes: SEP `consequentialism`, `ethics-deontological`, `double-effect`.
 
 ## Natureza
 
-### 53. `floresta` · (+) · dilema histórico
+### 53. `floresta` · (+) · dilema (cenário do site, inspirado em Routley)
 
-**Situação.** Uma floresta fica num lugar isolado. Ninguém vai visitá-la, usá-la ou saber dela, e destruí-la não prejudicaria pessoa alguma.
-> **Mesmo assim, destruí-la seria errado.**
+**Situação.** Imagine, só para separar as razões morais, uma floresta cuja destruição não causasse sofrimento nem prejuízo a nenhum ser capaz de sentir, humano ou não, agora ou no futuro.
+> **Ainda haveria uma razão moral para preservá-la pelo valor da própria floresta.**
 
-**Entenda.** A ideia vem do argumento do "último homem", de Richard Routley (1973): se o último ser humano da Terra destruísse tudo o que é vivo antes de morrer, faria algo errado? Se a resposta for sim, a natureza teria valor por si, e não só pelo que nos dá. A melhor razão para concordar: a intuição de que há algo errado em destruir sem razão continua, mesmo sem ninguém prejudicado. A melhor razão para discordar: "valor" é sempre valor para alguém, e uma floresta que ninguém vai ver nem usar só importa pelos seres que vivem nela. Discordar não é ser contra a preservação: quase todas as razões para preservar a natureza também valem para quem discorda.
+**Entenda.** O cenário se inspira no argumento do último homem de Richard Routley (1973), mas acrescenta uma condição para separar o valor da floresta dos interesses dos animais. A melhor razão para concordar: seres vivos e ecossistemas podem importar por si, mesmo sem alguém que se beneficie deles. A melhor razão para discordar: o valor moral pode depender das experiências ou dos interesses de seres capazes de sentir. O caso é uma abstração; numa floresta real, destruir habitats costuma afetar muitos desses seres.
 
-**Aprofunde.** Termos: *valor intrínseco*, *antropocentrismo*, *ecocentrismo*.
-- Concordariam: **Lao-Tsé**: o mundo é um vaso sagrado em que não se deve mexer (*Tao Te Ching* 29). **Rousseau**: tudo é bom ao sair das mãos do Autor das coisas (*Emílio* I). **Montaigne**: devemos benevolência às outras criaturas, "até às árvores e plantas" (*Ensaios* II.11). **Richard Routley** (fora do catálogo): "Is There a Need for a New, an Environmental, Ethic?" (1973).
-- Discordariam: **Descartes**: tornar-nos "senhores e possuidores da natureza" (*Discurso do Método* VI). **Tomás de Aquino**: plantas e animais existem para o uso humano (*Suma contra os Gentios* III.112). **Kant**: destruir o belo na natureza viola um dever para consigo, não para com ela (*Metafísica dos Costumes* 6:443). **Peter Singer**: a natureza importa pelos seres que sentem (*Ética Prática* 10).
+**Aprofunde.** Termos: *valor intrínseco*, *senciência*, *ética ambiental*.
+- Concordariam: **Richard Routley** (fora do catálogo): o argumento do último homem questiona uma ética que só reconhece valor a partir dos interesses humanos ("Is There a Need for a New, an Environmental, Ethic?", 1973). **Montaigne**: estende o respeito até a árvores e plantas (*Ensaios* II.11; aproximação reconstruída, não uma teoria de ecossistemas).
+- Discordariam: **Peter Singer**: a defesa ambiental considera os interesses de humanos e outros seres sencientes; não atribui, nessa abordagem, interesses próprios a árvores e ecossistemas (*Ética Prática*, 2ª ed., cap. 10; reconstrução para o cenário). **Kant**: a razão para não destruir a beleza natural é apresentada como um dever para consigo, não como um dever devido à floresta (*Metafísica dos Costumes* 6:443; reconstrução).
+- Discordar desta razão não significa aprovar desmatamento: razões ligadas ao sofrimento, ao futuro e aos próprios deveres do agente continuam relevantes fora da condição imaginada.
 - Verbetes: SEP `ethics-environmental`.
 
 ### 54. `vocacao` · (−) · afirmação
 
-> **Transformar a natureza para o bem das pessoas é parte do que nos faz humanos.**
+> **A natureza só tem importância moral pelo que sua preservação significa para seres capazes de sentir ou ter interesses, e não por um valor próprio de plantas e ecossistemas.**
 
-**Entenda.** É a pergunta pelo outro lado. A melhor razão para concordar: cultivar, construir e curar é o que permitiu à humanidade viver mais e melhor, e não há vergonha nisso. A melhor razão para discordar: a ideia de que a natureza existe para nós é justamente o que nos levou a destruí-la, e talvez o humano seja também saber deixar as coisas como estão. Concordar não quer dizer aprovar toda destruição; quem concorda pode querer transformar com cuidado.
+**Entenda.** É o mesmo debate da pergunta 53. Seres capazes de sentir incluem os animais, não apenas as pessoas. A melhor razão para concordar: uma perda importa porque prejudica alguém ou alguma experiência, e não é claro o que seria o interesse de uma floresta como um todo. A melhor razão para discordar: reduzir tudo a benefícios para quem sente pode deixar de fora o valor de outras formas de vida. Concordar pode sustentar uma proteção ambiental extensa por seus efeitos sobre seres presentes e futuros.
 
-**Exemplos.** A favor: A agricultura, a medicina e as cidades nasceram de transformar a natureza. Contra: Muitas culturas tratam rios, montanhas e florestas como algo a respeitar, e não a usar.
+**Exemplos.** A favor: Defender um rio por ser essencial à vida e ao bem-estar de pessoas e animais. Contra: Defender que o próprio rio e o ecossistema merecem respeito, além de todos esses benefícios.
 
-**Aprofunde.** Termos: *antropocentrismo*, *domínio da natureza*.
-- Concordariam: **Descartes**: *Discurso do Método* VI. **Locke**: a terra deixada sem cultivo é desperdício (*Segundo Tratado* V.37). **Aristóteles**: os animais existem para o ser humano (*Política* I.8). **Ayn Rand**: "A Revolução Anti-Industrial" (1971). **Espinosa**: podemos usar os animais como convier (*Ética* IV, prop. 37, escólio 1).
-- Discordariam: **Lao-Tsé**: *Tao Te Ching* 29. **Rousseau**: tudo degenera nas mãos do homem (*Emílio* I). **Buda**: os monges não devem danificar plantas (*Vinaya*, Pācittiya 11).
+**Aprofunde.** Termos: *valor instrumental*, *valor intrínseco*, *senciocentrismo*.
+- Concordariam (aproximações reconstruídas): **Peter Singer**: a consideração de interesses se estende aos animais sencientes; os argumentos sobre o ambiente não tornam ecossistemas sujeitos de experiências (*Ética Prática*, 2ª ed., cap. 10). **Kant**: o dever contra a destruição da beleza natural é indireto, um dever para consigo (*Metafísica dos Costumes* 6:443).
+- Discordariam: **Montaigne**: recomenda respeito e benevolência também a árvores e plantas (*Ensaios* II.11; reconstrução limitada). **Richard Routley** (fora do catálogo): propõe rever os limites da ética ambiental (1973).
+- Transformar a natureza para cultivar ou curar não responde sozinho à pergunta sobre o valor dela. Uma regra monástica contra danificar plantas também não basta, sem contexto, para atribuir uma teoria ambiental ao Buda.
 - Verbetes: SEP `ethics-environmental`.
 
 ## Segunda pergunta dos temas que já existem
 
-### 55. `acaso` · Tema: tudo tem uma causa · (−) · afirmação
+### 55. `acaso` · Tema: o passado fixa todas as decisões · (−) · afirmação
 
-> **Algumas coisas acontecem sem causa nenhuma, por puro acaso.**
+> **Mesmo se todas as condições anteriores e as leis da natureza fossem exatamente iguais, mais de uma decisão ainda seria possível.**
 
-**Entenda.** É a pergunta 25 pelo outro lado. A melhor razão para concordar: na leitura mais comum da física quântica, alguns eventos, como o momento em que um átomo se desintegra, não são fixados por nada. A melhor razão para discordar: quando dizemos que algo foi "acaso", em geral só não conhecemos as causas, como no lançamento de um dado. Concordar não quer dizer que as suas escolhas são aleatórias; um acaso no átomo não torna ninguém mais livre.
+**Entenda.** É a negação do determinismo sobre decisões, formulado na pergunta 25. A melhor razão para concordar: o futuro pode conter alternativas que não foram fechadas pelo passado. A melhor razão para discordar: o que parece aberto pode ser apenas desconhecimento das condições que fixam a escolha. Ter causas não implica ser inevitável, e imprevisibilidade não prova indeterminismo. Discordar não obriga a negar a liberdade: essa é outra discussão.
 
-**Exemplos.** A favor: Não há como prever quando um átomo de urânio vai se desintegrar, nem em princípio. Contra: O resultado de um dado parece acaso, mas é fixado pela força do lançamento, pelo ar e pela mesa.
+**Exemplos.** A favor: Imagine voltar ao instante anterior a uma escolha, com tudo exatamente igual, e ainda haver duas decisões possíveis. Contra: Imagine que só uma decisão seja possível nesse mesmo estado, embora ninguém tenha informação suficiente para prevê-la. São hipóteses, não resultados de uma experiência.
 
-**Aprofunde.** Termos: *indeterminismo*, *acaso*, *determinismo*.
-- Concordariam: **Epicuro**: o desvio dos átomos rompe a cadeia da necessidade (Lucrécio II.216–293). **William James**: o universo tem possibilidades reais em aberto ("O Dilema do Determinismo", 1884). **Kierkegaard**: o que vem a existir vem por liberdade, não por necessidade (*Migalhas Filosóficas*).
-- Discordariam: **Espinosa**: nada na natureza é contingente (*Ética* I, prop. 29). **Hume**: o acaso é só a nossa ignorância das causas (*Investigação sobre o Entendimento Humano* VI). **Schopenhauer**: toda ação segue necessariamente do caráter e dos motivos (*Sobre a Liberdade da Vontade*).
-- Verbetes: SEP `chance-randomness`, `determinism-causal`.
+**Aprofunde.** Termos: *indeterminismo*, *determinismo*, *previsibilidade*.
+- Concordariam: **William James**: usa a escolha entre dois caminhos para defender alternativas reais ("O Dilema do Determinismo"). **Epicuro**: distingue o que depende de nós da necessidade e do acaso (*Carta a Meneceu* 133–134).
+- Discordariam: **Espinosa**: nada é contingente (*Ética* I, prop. 29). **Hume**: regularidade entre motivos e ações (*Investigação* VIII). **Mill**: a conduta segue do caráter e dos motivos (*Sistema de Lógica* VI.2).
+- Causalidade probabilística não é ausência de causa. As interpretações da mecânica quântica também não dão uma resposta consensual sobre decisões humanas.
+- Verbetes: SEP `determinism-causal`, `causation-probabilistic`.
 
 ### 56. `mesmo-ganho` · Tema: priorizar quem está pior · (−) · afirmação
 
@@ -405,31 +411,33 @@ Com estas, todo tema do Ensaio tem duas perguntas, uma em cada sentido.
 - O catálogo não tem um autor com posição explícita deste lado no dossiê: Bentham é disputado, e Peter Singer, embora utilitarista, prioriza quem está pior na prática.
 - Verbetes: SEP `egalitarianism`.
 
-### 57. `corpo-vivo` · Tema: a cópia seria você · (−) · afirmação
+### 57. `corpo-vivo` · Tema: a pessoa acompanha a consciência · (−) · afirmação
 
-> **O que faz você ser você é o seu corpo vivo, não as suas memórias.**
+> **Se minha consciência passasse por inteiro para outro corpo, sem deixar uma segunda cópia, a pessoa que acordasse ali não seria eu.**
 
-**Entenda.** É a pergunta 27 pelo outro lado. Quem concorda acha que somos organismos: um animal humano que nasceu, cresce e um dia morre, mesmo que perca a memória. Quem discorda acha que somos a nossa vida mental: memórias, caráter, continuidade. A melhor razão para concordar: você já foi um bebê que não lembrava de nada e pode um dia ter amnésia, e continua sendo você. A melhor razão para discordar: se o seu cérebro fosse transplantado para outro corpo, parece que você iria junto com ele. Concordar não quer dizer que as memórias não importam, só que não são elas que fazem você ser você.
+**Entenda.** É o cenário da pergunta 27 com a conclusão contrária. A melhor razão para concordar: o organismo original não se transferiria junto com a vida consciente. A melhor razão para discordar: a continuidade da consciência de sua própria vida poderia ser o que mantém a pessoa, ainda que não mantenha o mesmo organismo. Rejeitar a transferência não obriga a adotar o animalismo: há outras teorias de identidade pessoal.
 
-**Exemplos.** A favor: Uma pessoa com Alzheimer avançado perdeu as memórias, e a família continua dizendo que é ela. Contra: Se suas memórias e seu caráter fossem passados inteiros para outro corpo, quem acordasse ali diria ser você.
+**Exemplos.** A favor: Para quem se entende como um organismo humano, outro corpo continuaria sendo outro animal, mesmo com essa vida mental. Contra: No exemplo de Locke, a consciência da vida do príncipe em outro corpo mantém a mesma pessoa, distinguida do mesmo homem.
 
-**Aprofunde.** Termos: *animalismo*, *critério psicológico*.
-- Concordariam: **Eric Olson** (fora do catálogo): somos organismos humanos (*The Human Animal*, 1997). **Bernard Williams** (fora do catálogo): o corpo importa para a identidade ("The Self and the Future", 1970).
-- Discordariam: **Locke**: a pessoa vai até onde vai a consciência (*Ensaio* II.27). **Derek Parfit** (fora do catálogo): o que importa é a continuidade psicológica (*Reasons and Persons*, 1984).
+**Aprofunde.** Termos: *identidade pessoal*, *consciência*, *animalismo*.
+- Concordariam: **Eric Olson** (fora do catálogo): a continuidade psicológica não transfere o animal humano ("An Argument for Animalism", 2003; reconstrução para o cenário).
+- Discordariam: **Locke**: o caso do príncipe e do sapateiro distingue a identidade da pessoa da identidade do organismo (*Ensaio* II.27.15).
+- Continuidade da consciência não é apenas semelhança de lembranças. O caso não autoriza concluir que duas cópias simultâneas seriam a mesma pessoa, nem que uma pessoa com amnésia necessariamente deixaria de existir.
 - Verbetes: SEP `identity-personal`.
 
-### 58. `ferramentas` · Tema: elétrons existem · (−) · afirmação
+### 58. `ferramentas` · Tema: teorias descrevem entidades inobserváveis · (−) · afirmação
 
-> **As teorias científicas são ferramentas para prever o que vai acontecer, não retratos de como o mundo é.**
+> **Para aceitar uma teoria científica, basta confiar em sua descrição do que observamos, sem precisar acreditar na existência de suas principais entidades inobserváveis.**
 
-**Entenda.** É a pergunta 28 pelo outro lado, em geral, e não só sobre elétrons. A melhor razão para concordar: o que se testa numa teoria são as previsões, e teorias muito diferentes já previram bem as mesmas coisas. A melhor razão para discordar: se as teorias não descrevessem nada, o sucesso delas seria uma coincidência inexplicável. Concordar não é desconfiar da ciência: quem concorda confia nela para prever e construir.
+**Entenda.** É a pergunta 28 pelo outro lado: qual compromisso acompanha aceitar uma teoria? A melhor razão para concordar: as previsões podem justificar seu uso sem resolver o que há além do observável. A melhor razão para discordar: acreditar nas entidades de uma teoria bem sustentada pode ser a melhor explicação de seu sucesso. Concordar deixa em aberto a existência dessas entidades; não afirma que elas não existem nem que a ciência é inútil.
 
-**Exemplos.** A favor: A física de Newton continua sendo usada para lançar satélites, embora não seja mais considerada a descrição correta da gravidade. Contra: Os átomos já foram tratados como um modelo útil e depois foram observados com microscópios.
+**Exemplos.** A favor: Usar uma teoria confiável e suspender o juízo sobre uma entidade inobservável que ela postula. Contra: Considerar que seu sucesso explicativo também é evidência em favor da existência dessa entidade. As duas atitudes podem respeitar as mesmas observações.
 
-**Aprofunde.** Termos: *instrumentalismo*, *realismo científico*.
-- Concordariam: **William James**: as teorias são instrumentos, não cópias da realidade (*Pragmatismo* II). **Ernst Mach** (fora do catálogo): a ciência descreve de modo econômico as relações entre o que se observa (*A Mecânica*, 1883).
-- Discordariam: **Epicuro**: os átomos são invisíveis, mas reais (*Carta a Heródoto* 38–39). **Descartes**: explica tudo por partículas pequenas demais para serem vistas (*Princípios* IV.201). **Russell**: defende a existência das entidades da física.
-- Verbetes: SEP `scientific-realism`.
+**Aprofunde.** Termos: *empirismo construtivo*, *adequação empírica*, *realismo científico*.
+- Concordariam: **Bas van Fraassen** (fora do catálogo): aceitar uma teoria não exige crer que toda ela seja verdadeira; a crença exigida se limita à adequação empírica (*The Scientific Image*, 1980; prefácio à edição grega).
+- Discordariam (aproximações históricas): **Epicuro**: afirma corpos elementares e vazio, além do que se percebe (*Carta a Heródoto* 38–41). **Descartes**: defende partículas imperceptíveis e distingue graus de certeza em sua explicação (*Princípios* IV.201–206). Ambos entram como reconstruções limitadas, não como respostas literais ao empirismo contemporâneo.
+- O debate é sobre a crença exigida ao aceitar uma teoria. Empirismo construtivo e instrumentalismo não são sinônimos.
+- Verbetes: SEP `scientific-realism`, `constructive-empiricism`.
 
 ### 59. `cada-um` · Tema: gosto se discute · (−) · afirmação
 
@@ -461,7 +469,7 @@ Com estas, todo tema do Ensaio tem duas perguntas, uma em cada sentido.
 
 ## Limitações conhecidas
 
-- **Passagens e verbetes.** As localizações seguem os dossiês e ainda não foram conferidas numa edição; os nomes de verbetes do SEP também precisam ser conferidos antes de virar link no site.
-- **Exemplos das afirmações.** Os casos de Rosa Parks (46), da física de Newton (58), dos átomos (58) e do jogador de Nozick (47) são conhecimento comum, sem fonte própria.
+- **Passagens e verbetes.** A revisão de seis temas e suas fontes está registrada em [revisao-2026-11-03.md](../docs/revisao-2026-11-03.md). Ela não certifica as passagens das demais perguntas.
+- **Exemplos.** Os exemplos hipotéticos dos seis temas revistos não são apresentados como fatos históricos. Os casos das outras perguntas ainda exigem conferência própria.
 - **Fora do catálogo.** Clifford, Pascal, Schiller, Mozi, Thoreau, Nozick, Pettit, Routley, Sidgwick, Smart, Parfit, Olson, Williams e Mach não passaram pela revisão dos dossiês.
 - **Pergunta 56.** Nenhum filósofo do catálogo tem posição explícita do lado de quem concorda; só autores de fora.

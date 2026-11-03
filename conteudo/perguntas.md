@@ -5,7 +5,7 @@ Texto das perguntas do teste, com as três camadas que o site mostra (situação
 ## Como cada pergunta está montada
 
 - **Sentido.** (+) quer dizer que concordar reforça a afirmação do raio (ou o polo +1 do tema); (−) quer dizer que concordar a enfraquece. Em cada raio há um item de cada sentido, para equilibrar quem tende a concordar com tudo.
-- **Respostas previstas:** Concordo totalmente, Concordo, Depende, Discordo, Discordo totalmente e Não sei. Nenhuma pergunta depende de uma opção "Não entendi".
+- **Respostas previstas:** Concordo totalmente, Concordo, Depende, Discordo, Discordo totalmente e os botões Não sei e Não entendi a pergunta. Os dois ficam fora da conta.
 - **O que a pessoa vê:** o enunciado e, só nos dilemas, a *Situação* (a cena sem a qual o dilema não existe, descrita sem tomar partido). Afirmações não têm texto acima do enunciado: um exemplo ali funcionava como argumento a favor e facilitava concordar.
 - **Três camadas no texto:** *Entenda* (o que está em jogo, a melhor razão de cada lado e o que a resposta não diz sobre a pessoa), *Exemplos* nas afirmações (um a favor e um contra) e *Aprofunde* (termo técnico, filósofos de cada lado e verbete).
 - **Na página do teste:** ao abrir "Entenda", a pessoa vê primeiro quem concordaria e quem discordaria; a explicação completa (Entenda, exemplos, termos e verbetes) fica em "Aprofunde", logo abaixo.
@@ -41,10 +41,10 @@ Texto das perguntas do teste, com as três camadas que o site mostra (situação
 | 22 | `proposito` | 11 · O sentido da vida é criado por nós | − | afirmação |
 | 23 | `transformar` | 12 · As instituições precisam mudar | + | afirmação |
 | 24 | `tradicao` | 12 · As instituições precisam mudar | − | afirmação |
-| 25 | `genes` | Tema · Tudo tem uma causa | + | afirmação |
+| 25 | `genes` | Tema · o passado fixa todas as decisões | + | afirmação |
 | 26 | `veu` | Tema · Priorizar quem está pior | + | dilema (histórico: Rawls, 1971) |
-| 27 | `teletransporte` | Tema · A cópia seria você | + | dilema (histórico: Parfit, 1984) |
-| 28 | `eletrons` | Tema · Elétrons existem | + | afirmação |
+| 27 | `teletransporte` | Tema · a pessoa acompanha a consciência | + | dilema (adaptado de Locke, *Ensaio* II.27.15) |
+| 28 | `eletrons` | Tema · teorias descrevem entidades inobserváveis | + | afirmação |
 | 29 | `beleza` | Tema · Gosto se discute | + | dilema (cenário do site) |
 | 30 | `animais` | Tema · Sentir dor basta | + | dilema (cenário do site) |
 
@@ -393,18 +393,19 @@ Os temas fora da rosa têm uma pergunta cada, por isso não há como equilibrar 
 
 ## Temas fora da rosa
 
-### 25. `genes` · Tema: tudo tem uma causa · (+) · afirmação
+### 25. `genes` · Tema: o passado fixa todas as decisões · (+) · afirmação
 
-> **Cada decisão que eu tomo é resultado de causas anteriores que eu não escolhi.**
+> **Se todas as condições anteriores e as leis da natureza fossem exatamente as mesmas, eu necessariamente tomaria a mesma decisão.**
 
-**Entenda.** Esta é a pergunta do determinismo, separada da pergunta sobre a liberdade (raio 2). O item antigo falava em "genes, criação e circunstâncias"; a nova versão diz "causas anteriores", que é a tese em debate. A melhor razão para concordar: tudo o mais na natureza tem causas, e não há por que a mente ser exceção. A melhor razão para discordar: escolher parece justamente começar algo novo, que nada antes fixou. Concordar **não** quer dizer achar que você não é livre: quem concorda aqui e também com a pergunta 3 (ou discorda da 4) está perto do compatibilismo, a posição de Hobbes, Hume e Mill.
+**Entenda.** O determinismo diz que o passado e as leis fixam uma única continuação possível. Ter motivos ou sofrer influências não basta para defender essa tese: a questão é se, mantidas todas as condições, outra decisão seria possível. A melhor razão para concordar: decisões também fazem parte da natureza e seguem das condições em que acontecem. A melhor razão para discordar: deliberar pode envolver possibilidades que o passado não fecha. Concordar não resolve a questão da liberdade: compatibilistas defendem que uma decisão determinada ainda pode ser livre.
 
-**Exemplos.** A favor: Você não escolheu seus pais, seu cérebro, a época em que nasceu nem as coisas que viveu na infância. Contra: Na leitura mais comum da física quântica, alguns eventos não são fixados por nada que veio antes.
+**Exemplos.** A favor: Imagine repetir uma escolha com o mesmo caráter, os mesmos motivos e absolutamente as mesmas condições; quem concorda espera necessariamente a mesma escolha. Contra: Quem discorda considera possível uma escolha diferente mesmo nessa repetição exata. São hipóteses filosóficas, não experimentos já realizados.
 
 **Aprofunde.** Termos: *determinismo*, *compatibilismo*, *indeterminismo*.
-- Concordariam: **Espinosa**: nada na natureza é contingente (*Ética* I, prop. 29). **Hume**: as ações seguem dos motivos como os efeitos das causas (*Investigação* VIII). **Schopenhauer**: toda ação segue necessariamente do caráter e dos motivos (*Sobre a Liberdade da Vontade* 3).
-- Discordariam: **William James**: o universo tem possibilidades reais em aberto ("O Dilema do Determinismo", 1884). **Kierkegaard**: tudo o que vem a existir vem por liberdade, não por necessidade (*Migalhas Filosóficas*, Interlúdio). **Epicuro**: o desvio dos átomos rompe a cadeia da necessidade (*Carta a Meneceu* 133–134; Lucrécio II.251–293).
-- Verbetes: SEP `freewill`, `compatibilism`.
+- Concordariam: **Espinosa**: nada na natureza é contingente (*Ética* I, prop. 29). **Hume**: a necessidade das ações é entendida pela regularidade da relação entre motivos e condutas (*Investigação* VIII). **Mill**: caráter e motivos inteiramente conhecidos permitiriam inferir a conduta (*Sistema de Lógica* VI.2).
+- Discordariam: **William James**: defende possibilidades alternativas reais, inclusive no caso de escolher um caminho ("O Dilema do Determinismo"). **Epicuro**: distingue necessidade, acaso e o que depende de nós (*Carta a Meneceu* 133–134).
+- Ter uma causa não é o mesmo que ser determinado: há também teorias de causalidade probabilística. A pergunta não usa a física quântica como prova de liberdade.
+- Verbetes: SEP `determinism-causal`, `compatibilism`, `causation-probabilistic`.
 
 ### 26. `veu` · Tema: priorizar quem está pior · (+) · dilema histórico
 
@@ -418,31 +419,34 @@ Os temas fora da rosa têm uma pergunta cada, por isso não há como equilibrar 
 - Discordariam: **Ayn Rand**: ninguém tem direito ao fruto do trabalho de outro ("Man's Rights", 1963). **Hume**: a igualdade perfeita de posses é impraticável e destrutiva (*Investigação sobre os Princípios da Moral* III.2). **Burke**: o governo não deve socorrer os pobres intervindo no mercado (*Pensamentos e Detalhes sobre a Escassez*, 1795).
 - Verbetes: SEP `original-position`, `justice-distributive`.
 
-### 27. `teletransporte` · Tema: a cópia seria você · (+) · dilema histórico
+### 27. `teletransporte` · Tema: a pessoa acompanha a consciência · (+) · dilema histórico
 
-**Situação.** Um teletransportador escaneia seu corpo na Terra, destrói o original e monta em Marte uma cópia exata, com as mesmas memórias e a mesma personalidade.
-> **Quem sai em Marte sou eu, e não uma cópia que tomou o meu lugar.**
+**Situação.** Imagine que sua consciência, com a experiência de ser você e a lembrança de sua vida, passasse por inteiro para outro corpo. Não se criaria uma segunda cópia: sua vida consciente continuaria apenas nesse outro corpo.
+> **A pessoa que acordasse no outro corpo continuaria sendo eu.**
 
-**Entenda.** O caso é de Derek Parfit (*Reasons and Persons*, 1984, cap. 10). A pergunta é o que precisa continuar para você continuar sendo você: o mesmo corpo, ou as mesmas memórias, o mesmo caráter e a mesma continuidade mental. A melhor razão para concordar: tudo o que importa em você chega a Marte, e nada distingue a pessoa de lá de você numa manhã comum. A melhor razão para discordar: se a máquina não destruísse o original, haveria duas pessoas, e você não estaria nas duas; então a cópia é outra pessoa. A resposta não diz se você usaria a máquina: dá para achar que a cópia seria você e ainda ter medo de entrar.
+**Entenda.** O cenário adapta o príncipe e o sapateiro de Locke (*Ensaio* II.27.15). Ele distingue ser a mesma pessoa de ser o mesmo organismo humano. A melhor razão para concordar: a pessoa reconheceria como suas as experiências e ações anteriores. A melhor razão para discordar: o organismo que viveu sua vida não acompanharia essa mudança. A pergunta pede uma hipótese sobre identidade, não uma opinião sobre a possibilidade técnica dessa transferência.
 
-**Aprofunde.** Termos: *identidade pessoal*, *continuidade psicológica*, *animalismo*.
-- Concordariam: **Locke**: a pessoa vai até onde vai a consciência, e não o corpo (o príncipe e o sapateiro, *Ensaio* II.27.15; reconstruído). **Derek Parfit** (fora do catálogo): o que importa é a continuidade psicológica, não a identidade (*Reasons and Persons*, 1984, cap. 10–12). **Sydney Shoemaker** (fora do catálogo): defende o critério psicológico em *Personal Identity* (com Richard Swinburne, 1984).
-- Discordariam: **Bernard Williams** (fora do catálogo): imaginar-se no lugar de quem vai ser "copiado" mostra que o corpo importa ("The Self and the Future", 1970). **Eric Olson** (fora do catálogo): somos organismos humanos, e um organismo novo não é o mesmo animal (*The Human Animal*, 1997).
-- Os dossiês só têm posição reconstruída para Locke; Hume e o Buda são lidos às vezes como precursores de Parfit, mas a leitura é disputada.
+**Aprofunde.** Termos: *identidade pessoal*, *continuidade da consciência*, *animalismo*.
+- Concordariam: **Locke**: no caso do príncipe e do sapateiro, a identidade da pessoa acompanha a consciência da vida passada (*Ensaio* II.27.15).
+- Discordariam: **Eric Olson** (fora do catálogo): se somos animais humanos, a continuidade psicológica não basta para transferir o animal para outro corpo ("An Argument for Animalism", 2003; reconstrução para este cenário).
+- Não é o caso de fabricar uma cópia idêntica. Cópias e ramificações trazem problemas adicionais; a tese de Parfit de que a identidade não é o que mais importa não equivale a dizer que toda cópia é a mesma pessoa. Hume e o Buda não recebem aqui uma resposta deduzida da crítica ao eu permanente.
+- A cobertura do catálogo neste tema é pequena: há posição registrada apenas para Locke. Os demais ficam fora da comparação neste tema.
 - Verbetes: SEP `identity-personal`.
 
-### 28. `eletrons` · Tema: elétrons existem · (+) · afirmação
+### 28. `eletrons` · Tema: teorias descrevem entidades inobserváveis · (+) · afirmação
 
-> **Os elétrons existem de verdade, e não são só um modelo útil para prever o que vemos.**
+> **Aceitar uma boa teoria científica envolve acreditar que suas principais entidades inobserváveis existem.**
 
-**Entenda.** É o debate do realismo científico. A melhor razão para concordar: se as melhores teorias acertam tanto, seria um milagre que falassem de coisas inexistentes. A melhor razão para discordar: a história da ciência está cheia de entidades que pareciam reais e foram abandonadas, como o éter, e uma teoria pode funcionar sem descrever o mundo como ele é. Discordar não é negar a ciência: quem discorda confia nas previsões e duvida só que a teoria descreva o que não se vê.
+**Entenda.** O debate é sobre a crença que acompanha aceitar uma teoria, além de confiar nas previsões. A melhor razão para concordar: entidades que explicam muitos resultados e sustentam previsões bem-sucedidas parecem mais do que instrumentos de cálculo. A melhor razão para discordar: acertar previsões não exige assumir que a teoria descreva corretamente tudo o que há por trás delas. Discordar não exige negar a existência dessas entidades; pode significar suspender o juízo sobre elas. Concordar não exige tratar cada detalhe da teoria como uma verdade definitiva.
 
-**Exemplos.** A favor: Ninguém jamais viu um elétron, mas a teoria que fala deles faz funcionar o celular em que você talvez esteja lendo isto. Contra: A ciência já teve teorias que funcionavam bem e falavam de coisas que não existiam, como o éter, que a física abandonou no começo do século XX.
+**Exemplos.** A favor: Imagine uma teoria que explica observações muito diferentes pela existência de uma entidade que não podemos observar diretamente. Seu sucesso pode ser uma razão para acreditar nela. Contra: Duas teorias podem acertar as mesmas observações e, ainda assim, discordar sobre o que existe por trás delas; as previsões, sozinhas, não escolheriam entre as duas. São exemplos hipotéticos do debate.
 
-**Aprofunde.** Termos: *realismo científico*, *instrumentalismo*, *empirismo construtivo*.
-- Concordariam: **Epicuro**: os átomos são invisíveis, mas reais, inferidos a partir do que se vê (*Carta a Heródoto* 38–39). **Descartes**: explica tudo por partículas pequenas demais para serem vistas (*Princípios* IV.201). **Hilary Putnam** (fora do catálogo): o realismo é a única filosofia que não torna o sucesso da ciência um milagre (*Mathematics, Matter and Method*, 1975).
-- Discordariam: **William James**: as teorias são instrumentos, não cópias da realidade (*Pragmatismo* II). **Pierre Duhem** (fora do catálogo): a teoria física resume e classifica leis, não explica a realidade (*A Teoria Física*, 1906). **Bas van Fraassen** (fora do catálogo): basta que a teoria seja adequada ao que se observa (*The Scientific Image*, 1980).
-- Verbetes: SEP `scientific-realism`.
+**Aprofunde.** Termos: *realismo científico*, *entidades inobserváveis*, *empirismo construtivo*.
+- Concordariam (aproximações históricas): **Epicuro**: infere corpos elementares e vazio a partir do que é observado (*Carta a Heródoto* 38–41; reconstrução para este debate). **Descartes**: aceita partículas imperceptíveis, mas distingue a certeza dos princípios da certeza sobre mecanismos particulares (*Princípios* IV.201–206; reconstrução).
+- Discordariam: **Bas van Fraassen** (fora do catálogo): aceitar uma teoria exige acreditar em sua adequação empírica, sem exigir crença em todas as entidades inobserváveis (*The Scientific Image*, 1980; prefácio à edição grega).
+- Epicuro e Descartes não escreveram sobre elétrons nem responderam ao debate contemporâneo nesses termos. A aproximação é limitada e está marcada como reconstruída. Chamar teorias de instrumentos, como James faz, também não basta para atribuir negação das entidades que elas descrevem.
+- A cobertura deste tema no catálogo é pequena; ele não oferece uma comparação com todos os filósofos.
+- Verbetes: SEP `scientific-realism`, `constructive-empiricism`.
 
 ### 29. `beleza` · Tema: gosto se discute · (+) · dilema (cenário do site)
 

@@ -53,7 +53,12 @@ export function axisRow(dim: Dimension, value: number | null): string {
 // Filósofos mais próximos de uma posição num único tema
 export function closestOnAxis(dim: Dimension, value: number | null, profile: Profile, n = 3): Philosopher[] {
   if (value === null) return [];
-  return PHILOSOPHERS.filter((p) => p.position[dim.id] !== null)
+  return PHILOSOPHERS.filter((p) => {
+    const position = p.position[dim.id];
+    // Com pouca cobertura, o autor mais próximo ainda pode estar no extremo
+    // oposto. Não o apresente como alguém "do seu lado".
+    return position !== null && (value === 0 ? position === 0 : position * value > 0);
+  })
     .sort((a, b) => {
       const d = Math.abs(a.position[dim.id]! - value) - Math.abs(b.position[dim.id]! - value);
       return d !== 0 ? d : compare(profile, b.position).match - compare(profile, a.position).match;

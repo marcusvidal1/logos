@@ -10,6 +10,11 @@ const problems = [];
 // Raio n (1–12) e temas fora da rosa (os 6 do Diálogo e os 12 que o Ensaio acrescenta)
 const RAIOS = ["fisico", "livre", "razao", "verdade", "certeza", "divino", "moral", "resultado", "prazer", "individuo", "sentido", "mudanca"];
 const TEMAS = {
+  "o passado fixa todas as decisões": "causa",
+  "a pessoa acompanha a consciência": "copia",
+  "teorias descrevem entidades inobserváveis": "eletrons",
+  "a raiva deve ser superada": "paixoes",
+  "fins políticos podem justificar matar inocentes": "meios",
   "tudo tem uma causa": "causa",
   "priorizar quem está pior": "pior",
   "a cópia do teletransporte seria você": "copia",

@@ -15,7 +15,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "dados": "node scripts/gerar-dados.mjs"
+    "dados": "node scripts/gerar-dados.mjs",
+    "test": "node scripts/verificar-modelo.mjs"
   },
   "dependencies": {
     "@fontsource/poppins": "^5.2.0",

@@ -18,10 +18,10 @@ Posição de cada um dos 40 filósofos nas 12 afirmações da rosa e nos 18 tema
 
 | Tema | +1 quer dizer |
 |---|---|
-| Tudo tem uma causa | todo evento, inclusive a escolha, tem causas anteriores que o fixam (determinismo) |
+| o passado fixa todas as decisões | sob condições anteriores e leis exatamente iguais, a mesma decisão é necessária (determinismo sobre decisões) |
 | Priorizar quem está pior | a distribuição justa dá prioridade a quem está em pior situação |
-| A cópia do teletransporte seria você | a pessoa sobrevive se a continuidade psicológica for mantida, mesmo sem o mesmo corpo |
-| Elétrons existem | as entidades inobserváveis das melhores teorias existem de fato (realismo científico) |
+| a pessoa acompanha a consciência | a mesma consciência da vida passada mantém a pessoa em outro corpo, num cenário sem duplicação |
+| teorias descrevem entidades inobserváveis | aceitar uma boa teoria envolve acreditar em suas principais entidades inobserváveis (aproximação ao realismo científico) |
 | Gosto se discute | juízos sobre beleza podem ter razões melhores ou piores |
 | Sentir dor basta para contar moralmente | a capacidade de sofrer é suficiente para um ser merecer consideração por si mesmo |
 | Crer exige evidência (Ensaio) | acreditar além do que a evidência sustenta é um erro, mesmo na religião |
@@ -29,15 +29,15 @@ Posição de cada um dos 40 filósofos nas 12 afirmações da rosa e nos 18 tema
 | Algo continua após a morte (Ensaio) | a pessoa, ou algo dela, sobrevive à morte do corpo |
 | Números e formas existem por si (Ensaio) | universais e objetos matemáticos existem independentemente das coisas e da mente (−1: são só nomes; quem os põe nas coisas, como Aristóteles, fica no meio) |
 | Agir bem é questão de caráter (Ensaio) | a avaliação moral começa pelo caráter e pela sabedoria prática, não por regras ou resultados |
-| Emoções fortes devem ser eliminadas (Ensaio) | as paixões devem ser extirpadas, não só moderadas |
+| a raiva deve ser superada (Ensaio) | o ideal é superar a raiva, mesmo quando se reconhece e combate uma injustiça; não eliminar todos os sentimentos |
 | Devemos mais a quem é próximo (Ensaio) | família, amigos e concidadãos têm prioridade moral sobre desconhecidos |
 | Obedecer à lei mesmo injusta (Ensaio) | a obrigação de obedecer vale mesmo diante de leis injustas |
 | O que foi ganho com justiça é seu (Ensaio) | o que foi adquirido sem fraude nem dano não pode ser redistribuído sem injustiça |
 | Ser livre é não depender de ninguém (Ensaio) | liberdade exige não estar sujeito à vontade arbitrária de outro, mesmo que ele não interfira (−1: liberdade é só ausência de interferência) |
-| Grandes fins justificam meios violentos (Ensaio) | na política, violência e engano podem ser justificados pelo que conseguem |
-| A natureza tem valor por si (Ensaio) | a natureza importa por si mesma, não só pelo que dá às pessoas |
+| fins políticos podem justificar matar inocentes (Ensaio) | matar deliberadamente uma pessoa inocente como instrumento político pode ser justificado por um bem maior; não trata de toda violência ou de dano acidental |
+| A natureza tem valor por si (Ensaio) | plantas e ecossistemas podem importar por si mesmos, além dos benefícios a humanos e outros seres sencientes |
 
-**Liberdade e determinismo são independentes.** A afirmação 2 pergunta se as escolhas são livres; o tema "tudo tem uma causa" pergunta pelo determinismo. Compatibilistas (Hobbes, Locke, Hume, os estoicos, Mill) concordam com os dois.
+**Liberdade e determinismo são independentes.** A afirmação 2 pergunta se as escolhas são livres; o tema "o passado fixa todas as decisões" pergunta pelo determinismo. Concordar com o determinismo não obriga a negar a liberdade. As atribuições de cada tema dependem das passagens registradas, não apenas do rótulo da escola.
 
 **Abreviações de obras e verbetes:** SEP = Stanford Encyclopedia of Philosophy (`plato.stanford.edu/entries/<verbete>/`); IEP = Internet Encyclopedia of Philosophy; DL = Diógenes Laércio; *ST* = *Suma Teológica*; *EN* = *Ética a Nicômaco*; PH = *Hipotiposes Pirrônicas*; MVR = *O Mundo como Vontade e Representação*. Localizações de obras vêm do conhecimento padrão das obras e dos verbetes; nenhuma leitura integral é alegada, e passagens usadas como citação no site precisam ser conferidas numa edição identificada.
 
@@ -47,50 +47,50 @@ Filósofos com dossiê: **40 de 40**.
 
 | Filósofo | Afirmações com posição (de 12) | Temas com posição (de 18) | Disputadas | Recorte |
 |---|---:|---:|---:|---|
-| [Sócrates](#socrates) | 11 | 5 | 5 | o Sócrates da *Apologia* e do *Críton* (Platão) |
-| [Platão](#platao) | 12 | 11 | 2 | os diálogos médios e tardios (*República*, *Fédon*, *Leis*) |
-| [Aristóteles](#aristoteles) | 12 | 13 | 5 | *Ética a Nicômaco*, *Política* e *Metafísica* |
-| [Epicuro](#epicuro) | 12 | 12 | 0 | as cartas e as *Máximas Principais*, com Lucrécio como fonte auxiliar |
-| [Diógenes](#diogenes) | 6 | 6 | 1 | as anedotas reunidas por Diógenes Laércio |
-| [Sexto Empírico](#sexto) | 8 | 6 | 2 | as *Hipotiposes Pirrônicas* |
-| [Sêneca](#seneca) | 12 | 10 | 3 | *Cartas a Lucílio* e diálogos morais |
-| [Marco Aurélio](#marco-aurelio) | 10 | 7 | 2 | as *Meditações* |
-| [Santo Agostinho](#agostinho) | 11 | 13 | 2 | *Confissões*, *Sobre o Livre-Arbítrio*, *A Cidade de Deus* |
-| [Tomás de Aquino](#aquino) | 12 | 15 | 0 | a *Suma Teológica* |
-| [Maquiavel](#maquiavel) | 8 | 5 | 3 | *O Príncipe* e os *Discursos* |
-| [Montaigne](#montaigne) | 9 | 6 | 4 | os *Ensaios* (edição de 1595) |
-| [Thomas Hobbes](#hobbes) | 12 | 11 | 5 | o *Leviatã* (1651) |
-| [René Descartes](#descartes) | 10 | 11 | 2 | *Discurso do Método*, *Meditações* e cartas |
-| [Baruch Espinosa](#espinosa) | 12 | 12 | 8 | a *Ética* e o *Tratado Teológico-Político* |
-| [John Locke](#locke) | 12 | 13 | 3 | o *Ensaio sobre o Entendimento Humano* e o *Segundo Tratado* |
-| [David Hume](#hume) | 9 | 13 | 3 | *Tratado*, *Investigações* e *Ensaios* |
-| [Jean-Jacques Rousseau](#rousseau) | 9 | 10 | 2 | os *Discursos*, o *Contrato Social* e o *Emílio* |
-| [Immanuel Kant](#kant) | 12 | 16 | 2 | as três *Críticas*, a *Fundamentação* e a *Metafísica dos Costumes* |
-| [Edmund Burke](#burke) | 8 | 8 | 1 | as *Reflexões sobre a Revolução na França* (1790) |
+| [Sócrates](#socrates) | 11 | 4 | 5 | o Sócrates da *Apologia* e do *Críton* (Platão) |
+| [Platão](#platao) | 12 | 9 | 1 | os diálogos médios e tardios (*República*, *Fédon*, *Leis*) |
+| [Aristóteles](#aristoteles) | 12 | 11 | 4 | *Ética a Nicômaco*, *Política* e *Metafísica* |
+| [Epicuro](#epicuro) | 12 | 11 | 0 | as cartas e as *Máximas Principais*, com Lucrécio como fonte auxiliar |
+| [Diógenes](#diogenes) | 6 | 5 | 1 | as anedotas reunidas por Diógenes Laércio |
+| [Sexto Empírico](#sexto) | 8 | 4 | 2 | as *Hipotiposes Pirrônicas* |
+| [Sêneca](#seneca) | 12 | 8 | 3 | *Cartas a Lucílio* e diálogos morais |
+| [Marco Aurélio](#marco-aurelio) | 10 | 5 | 2 | as *Meditações* |
+| [Santo Agostinho](#agostinho) | 11 | 10 | 1 | *Confissões*, *Sobre o Livre-Arbítrio*, *A Cidade de Deus* |
+| [Tomás de Aquino](#aquino) | 12 | 14 | 0 | a *Suma Teológica* |
+| [Maquiavel](#maquiavel) | 8 | 3 | 3 | *O Príncipe* e os *Discursos* |
+| [Montaigne](#montaigne) | 9 | 4 | 4 | os *Ensaios* (edição de 1595) |
+| [Thomas Hobbes](#hobbes) | 12 | 8 | 5 | o *Leviatã* (1651) |
+| [René Descartes](#descartes) | 10 | 8 | 1 | *Discurso do Método*, *Meditações* e cartas |
+| [Baruch Espinosa](#espinosa) | 12 | 10 | 8 | a *Ética* e o *Tratado Teológico-Político* |
+| [John Locke](#locke) | 12 | 11 | 2 | o *Ensaio sobre o Entendimento Humano* e o *Segundo Tratado* |
+| [David Hume](#hume) | 9 | 11 | 2 | *Tratado*, *Investigações* e *Ensaios* |
+| [Jean-Jacques Rousseau](#rousseau) | 9 | 8 | 2 | os *Discursos*, o *Contrato Social* e o *Emílio* |
+| [Immanuel Kant](#kant) | 12 | 14 | 2 | as três *Críticas*, a *Fundamentação* e a *Metafísica dos Costumes* |
+| [Edmund Burke](#burke) | 8 | 7 | 1 | as *Reflexões sobre a Revolução na França* (1790) |
 | [Jeremy Bentham](#bentham) | 8 | 10 | 2 | a *Introdução aos Princípios da Moral e da Legislação* e os escritos de reforma |
-| [G. W. F. Hegel](#hegel) | 11 | 10 | 6 | a *Fenomenologia do Espírito* e a *Filosofia do Direito* |
-| [Arthur Schopenhauer](#schopenhauer) | 9 | 11 | 2 | *O Mundo como Vontade e Representação* e os ensaios de 1839–1840 |
-| [John Stuart Mill](#mill) | 12 | 13 | 3 | *Sistema de Lógica*, *Sobre a Liberdade* e *Utilitarismo* |
-| [Søren Kierkegaard](#kierkegaard) | 10 | 6 | 3 | as obras pseudônimas de 1843–1849 |
-| [Karl Marx](#marx) | 8 | 9 | 5 | da *Ideologia Alemã* (1846) ao *Capital* |
-| [William James](#james) | 9 | 7 | 1 | dos *Princípios de Psicologia* (1890) ao *Pragmatismo* (1907) |
-| [Friedrich Nietzsche](#nietzsche) | 11 | 9 | 6 | as obras de *A Gaia Ciência* (1882) ao *Crepúsculo dos Ídolos* (1889) |
-| [Bertrand Russell](#russell) | 9 | 9 | 4 | de *Os Problemas da Filosofia* (1912) a *A Análise da Mente* (1921), com textos populares |
-| [Jean-Paul Sartre](#sartre) | 8 | 7 | 1 | *O Ser e o Nada* (1943) e *O Existencialismo é um Humanismo* (1946) |
-| [Simone de Beauvoir](#beauvoir) | 7 | 7 | 2 | *Por uma Moral da Ambiguidade* (1947) e *O Segundo Sexo* (1949) |
-| [Hannah Arendt](#arendt) | 7 | 6 | 1 | *A Condição Humana* (1958), *Sobre a Revolução* (1963) e ensaios |
-| [Albert Camus](#camus) | 9 | 4 | 0 | *O Mito de Sísifo* (1942) e *O Homem Revoltado* (1951) |
-| [Ayn Rand](#rand) | 11 | 12 | 1 | *A Revolta de Atlas* (1957) e os ensaios dos anos 1960 |
+| [G. W. F. Hegel](#hegel) | 11 | 7 | 5 | a *Fenomenologia do Espírito* e a *Filosofia do Direito* |
+| [Arthur Schopenhauer](#schopenhauer) | 9 | 9 | 2 | *O Mundo como Vontade e Representação* e os ensaios de 1839–1840 |
+| [John Stuart Mill](#mill) | 12 | 11 | 2 | *Sistema de Lógica*, *Sobre a Liberdade* e *Utilitarismo* |
+| [Søren Kierkegaard](#kierkegaard) | 10 | 4 | 3 | as obras pseudônimas de 1843–1849 |
+| [Karl Marx](#marx) | 8 | 6 | 3 | da *Ideologia Alemã* (1846) ao *Capital* |
+| [William James](#james) | 9 | 4 | 1 | dos *Princípios de Psicologia* (1890) ao *Pragmatismo* (1907) |
+| [Friedrich Nietzsche](#nietzsche) | 11 | 7 | 5 | as obras de *A Gaia Ciência* (1882) ao *Crepúsculo dos Ídolos* (1889) |
+| [Bertrand Russell](#russell) | 9 | 7 | 3 | de *Os Problemas da Filosofia* (1912) a *A Análise da Mente* (1921), com textos populares |
+| [Jean-Paul Sartre](#sartre) | 8 | 5 | 1 | *O Ser e o Nada* (1943) e *O Existencialismo é um Humanismo* (1946) |
+| [Simone de Beauvoir](#beauvoir) | 7 | 5 | 1 | *Por uma Moral da Ambiguidade* (1947) e *O Segundo Sexo* (1949) |
+| [Hannah Arendt](#arendt) | 7 | 4 | 1 | *A Condição Humana* (1958), *Sobre a Revolução* (1963) e ensaios |
+| [Albert Camus](#camus) | 9 | 3 | 0 | *O Mito de Sísifo* (1942) e *O Homem Revoltado* (1951) |
+| [Ayn Rand](#rand) | 11 | 11 | 1 | *A Revolta de Atlas* (1957) e os ensaios dos anos 1960 |
 | [John Rawls](#rawls) | 6 | 4 | 1 | *Uma Teoria da Justiça* (1971) e *O Liberalismo Político* (1993) |
 | [Michel Foucault](#foucault) | 6 | 2 | 3 | de *Vigiar e Punir* (1975) às entrevistas de 1983–84 |
 | [Peter Singer](#singer) | 8 | 7 | 4 | de *Libertação Animal* (1975) a *The Point of View of the Universe* (2014) |
-| [Confúcio](#confucio) | 8 | 10 | 2 | os *Analectos* |
-| [Lao-Tsé](#laotse) | 7 | 10 | 5 | o *Tao Te Ching* |
-| [Buda](#buda) | 8 | 12 | 4 | os discursos do cânone páli |
+| [Confúcio](#confucio) | 8 | 8 | 2 | os *Analectos* |
+| [Lao-Tsé](#laotse) | 7 | 7 | 5 | o *Tao Te Ching* |
+| [Buda](#buda) | 8 | 9 | 2 | os discursos do cânone páli |
 
-**Abaixo de 6 afirmações** (pelo critério da pesquisa, não disputariam o destaque geral; ficam com afinidade por área): John Rawls (4), Michel Foucault (5), Peter Singer (5).
+**Elegibilidade.** O código compara apenas dimensões respondidas e com posição numérica, exigindo pelo menos 6 dimensões em 3 áreas. Os números acima são cobertura documental, não certificação de toda a obra.
 
-**No limite (exatamente 6):** Diógenes, Edmund Burke, Hannah Arendt. Qualquer posição que vire "não documentada" numa revisão os tira do destaque geral. A pesquisa também pede que as 6 dimensões cubram 3 áreas; isso será conferido quando a pontuação for implementada.
+Revisão de seis temas em 03/11/2026: [escopo e fontes](../docs/revisao-2026-11-03.md). Posições retiradas conservam a referência anteriormente usada para explicar por que ela não basta; ela não sustenta uma posição numérica.
 
 ---
 
@@ -115,10 +115,10 @@ Sócrates não escreveu nada. Tudo vem de Platão (e de Xenofonte), e o SEP cham
 | 10. O indivíduo vem antes do grupo | 0 | disputada | *Apologia* 29d; *Críton* 50a–54d | Desobedece à assembleia para continuar filosofando, mas aceita a pena para não violar as leis da cidade. |
 | 11. O sentido da vida é criado por nós | -0,5 | reconstruída | *Apologia* 30a, 38a | O exame de si é uma tarefa dada pelo deus, não um projeto inventado. |
 | 12. As instituições precisam mudar | 0 | disputada | *Apologia* 30e; *Críton* 50a–54d | É o "moscardo" que incomoda a cidade, mas defende a autoridade das leis. |
-| Tema: tudo tem uma causa | — | não documentada | — | Sem base encontrada. |
+| Tema: o passado fixa todas as decisões | — | não documentada | — | Sem base encontrada. |
 | Tema: priorizar quem está pior | — | não documentada | — | Sem base encontrada. |
-| Tema: a cópia do teletransporte seria você | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
-| Tema: elétrons existem (realismo científico) | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: a pessoa acompanha a consciência | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: teorias descrevem entidades inobserváveis | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | — | não documentada | — | Sem base encontrada. |
 | Tema: crer exige evidência | — | não documentada | — | Sem base encontrada. |
@@ -126,15 +126,15 @@ Sócrates não escreveu nada. Tudo vem de Platão (e de Xenofonte), e o SEP cham
 | Tema: algo continua após a morte | 0 | explícita | *Apologia* 40c–41c | A morte é um sono sem sonhos ou uma mudança de lugar; ele não decide. |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | +0,5 | reconstruída | *Apologia* 29d–30b; *Laques*, *Eutífron* | Procura o que as virtudes são e exorta a cuidar da alma; não oferece regras de conduta. |
-| Tema: emoções fortes devem ser eliminadas | — | não documentada | — | Sem base encontrada. |
+| Tema: a raiva deve ser superada | — | não documentada | — | Sem base encontrada. |
 | Tema: devemos mais a quem é próximo | — | não documentada | — | Sem base encontrada. |
 | Tema: obedecer à lei mesmo injusta | +0,5 | disputada | *Críton* 50a–54d; *Apologia* 29c–d | No *Críton* recusa fugir de uma condenação injusta; na *Apologia* diz que não obedeceria a uma ordem de parar de filosofar. A tensão é um debate clássico. |
 | Tema: o que foi ganho com justiça é seu | — | não documentada | — | Sem base encontrada. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | -1 | reconstruída | *Críton* 49a–d | Nunca se deve cometer injustiça nem retribuir o mal com o mal. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | Críton 49a–d | O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
-Cobertura: **11 de 12** afirmações e 5 de 18 temas.
+Cobertura: **11 de 12** afirmações e 4 de 18 temas.
 
 ---
 
@@ -157,10 +157,10 @@ Cobertura: **11 de 12** afirmações e 5 de 18 temas.
 | 10. O indivíduo vem antes do grupo | -1 | explícita | *República* IV 420b | A cidade deve buscar a felicidade do todo, não de um grupo ou indivíduo. |
 | 11. O sentido da vida é criado por nós | -1 | reconstruída | *República* VII; *Banquete* 210a–212a | O fim da vida é contemplar o Bem e o Belo, que não inventamos. |
 | 12. As instituições precisam mudar | 0 | disputada | *República* V–VII; *Leis* VII 797a–798d | A *República* propõe uma cidade radicalmente nova; as *Leis* condenam inovações. Popper lê Platão como inimigo da mudança. |
-| Tema: tudo tem uma causa | — | não documentada | — | Sem base encontrada. |
+| Tema: o passado fixa todas as decisões | — | não documentada | — | Sem base encontrada. |
 | Tema: priorizar quem está pior | +0,5 | reconstruída | *Leis* V 744e | Limita a riqueza máxima a quatro vezes a mínima para evitar a discórdia. |
-| Tema: a cópia do teletransporte seria você | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
-| Tema: elétrons existem (realismo científico) | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: a pessoa acompanha a consciência | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: teorias descrevem entidades inobserváveis | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
 | Tema: gosto se discute | +1 | explícita | *Banquete* 210e–211b | O Belo em si é eterno e o mesmo para todos. |
 | Tema: sentir dor basta para contar moralmente | — | não documentada | — | Sem base encontrada. |
 | Tema: crer exige evidência | — | não documentada | — | Distingue opinião e conhecimento, mas aceita mitos e a nobre mentira para quem não filosofa; sem posição segura. |
@@ -168,15 +168,15 @@ Cobertura: **11 de 12** afirmações e 5 de 18 temas.
 | Tema: algo continua após a morte | +1 | explícita | *Fédon* 105c–107a; *República* X 614b–621d | A alma é imortal; o mito de Er descreve o destino dela. |
 | Tema: números e formas existem por si | +1 | explícita | *República* VI 509d–511e; *Fédon* 74a–75d | O igual em si e as Formas existem à parte das coisas sensíveis, que só participam delas. |
 | Tema: agir bem é questão de caráter | +1 | reconstruída | *República* IV 443c–e | A justiça é uma ordem da alma, não um conjunto de atos externos. |
-| Tema: emoções fortes devem ser eliminadas | 0 | disputada | *Fédon* 64d–67a; *República* IV 441e–442b | O *Fédon* pede a purificação dos prazeres do corpo; a *República* põe a razão no comando das outras partes da alma, com o ânimo como aliado. |
+| Tema: a raiva deve ser superada | — | não documentada | Fédon 64d–67a; República IV 441e–442b | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | -0,5 | explícita | *República* V 457c–464d | Os guardiões não têm família própria, para que todos se tratem como parentes. |
 | Tema: obedecer à lei mesmo injusta | +0,5 | reconstruída | *Leis* IV 715c–d; *Críton* | Os governantes devem ser servidores das leis; o *Críton* dá a voz às leis da cidade. |
 | Tema: o que foi ganho com justiça é seu | -1 | explícita | *República* III 416d–417b; *Leis* V 744d–745a | Os guardiões não têm propriedade; nas *Leis*, a riqueza máxima é limitada a quatro vezes o lote mínimo. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | +0,5 | reconstruída | *República* III 389b, 414b–c; *Político* 293c–e | O governante pode mentir pelo bem da cidade (a "nobre mentira"), e o verdadeiro político pode matar ou exilar para curá-la. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | República III 389b, 414b–c; Político 293c–e | O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
-Cobertura: **12 de 12** afirmações e 11 de 18 temas.
+Cobertura: **12 de 12** afirmações e 9 de 18 temas.
 
 ---
 
@@ -199,10 +199,10 @@ Cobertura: **12 de 12** afirmações e 11 de 18 temas.
 | 10. O indivíduo vem antes do grupo | -1 | explícita | *Política* I.2, 1253a19 | A cidade vem antes do indivíduo, como o todo vem antes da parte. |
 | 11. O sentido da vida é criado por nós | -1 | explícita | *EN* I.7 | O ser humano tem uma função própria (*ergon*), a atividade racional. |
 | 12. As instituições precisam mudar | -0,5 | explícita | *Política* II.8, 1269a | Mudar leis com facilidade enfraquece o hábito de obedecer; só vale para ganhos grandes. |
-| Tema: tudo tem uma causa | -0,5 | disputada | *Metafísica* VI.3; *Da Interpretação* 9 | Há acaso e futuros contingentes; os intérpretes divergem sobre até onde isso vai. |
+| Tema: o passado fixa todas as decisões | — | não documentada | Metafísica VI.3; Da Interpretação 9 | A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica. |
 | Tema: priorizar quem está pior | 0 | disputada | *Política* II.5 | Defende a propriedade privada com uso comum; critica o comunismo de Platão. |
-| Tema: a cópia do teletransporte seria você | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
-| Tema: elétrons existem (realismo científico) | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: a pessoa acompanha a consciência | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: teorias descrevem entidades inobserváveis | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
 | Tema: gosto se discute | +0,5 | reconstruída | *Poética* 6–14 | Há critérios para uma boa tragédia (unidade, enredo, catarse). |
 | Tema: sentir dor basta para contar moralmente | -1 | reconstruída | *Política* I.8, 1256b | Os animais existem em vista dos seres humanos. |
 | Tema: crer exige evidência | — | não documentada | — | A *EN* I.3 pede a precisão própria de cada assunto, mas isso não responde à pergunta. |
@@ -210,15 +210,15 @@ Cobertura: **12 de 12** afirmações e 11 de 18 temas.
 | Tema: algo continua após a morte | -0,5 | disputada | *Da alma* II.1 413a; III.5 430a | A alma é a forma do corpo e não se separa dele; só o intelecto agente seria imortal, e sem memória. |
 | Tema: números e formas existem por si | -0,5 | explícita | *Metafísica* I.9; VII.13; XIII.3 | Critica as Formas separadas: os universais existem nas coisas, e os objetos matemáticos são abstraídos delas. Não é nominalista, por isso não fica em −1. |
 | Tema: agir bem é questão de caráter | +1 | explícita | *EN* II.1–6 | A virtude é uma disposição formada pelo hábito, e a mediania é definida pelo homem prudente. |
-| Tema: emoções fortes devem ser eliminadas | -1 | explícita | *EN* II.6 1106b; IV.5 1125b–1126a | Sentir raiva, medo ou prazer na hora e na medida certas é próprio da virtude; não sentir raiva quando se deve é um defeito. |
+| Tema: a raiva deve ser superada | -1 | explícita | *Ética a Nicômaco* IV.5, 1125b–1126a | Elogia sentir raiva com as pessoas, na ocasião e na medida certas; a ausência de raiva devida também é um defeito. |
 | Tema: devemos mais a quem é próximo | +1 | explícita | *EN* VIII.9–12; IX.2 1165a | Os deveres variam com a relação: aos pais, aos amigos e aos concidadãos devemos coisas diferentes. |
 | Tema: obedecer à lei mesmo injusta | — | não documentada | — | Sem base encontrada. |
 | Tema: o que foi ganho com justiça é seu | +0,5 | explícita | *Política* II.5 1263a; II.7 | Defende a propriedade privada com uso comum, contra Platão, e critica igualar as propriedades. |
 | Tema: ser livre é não depender de ninguém | +0,5 | reconstruída | *Retórica* I.9 1367a; *Política* III.5 | É sinal do homem livre não viver às ordens de outro; mas ele aceita a escravidão natural, por isso não chega a +1. |
-| Tema: grandes fins justificam meios violentos | — | não documentada | — | Sem base encontrada. |
-| Tema: a natureza tem valor por si | -1 | explícita | *Política* I.8 1256b | As plantas existem para os animais, e os animais para o ser humano. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | — | Sem base encontrada. |
+| Tema: a natureza tem valor por si | — | não documentada | Política I.8 1256b | O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica. |
 
-Cobertura: **12 de 12** afirmações e 13 de 18 temas.
+Cobertura: **12 de 12** afirmações e 11 de 18 temas.
 
 ---
 
@@ -241,10 +241,10 @@ Cobertura: **12 de 12** afirmações e 13 de 18 temas.
 | 10. O indivíduo vem antes do grupo | +0,5 | reconstruída | fr. 551 Usener; KD 7, 14 | Aconselha "viver escondido", longe da política; a segurança vem dos amigos. |
 | 11. O sentido da vida é criado por nós | 0 | reconstruída | *Carta a Meneceu* 127–128 | Não há propósito no cosmos, mas há um fim natural para o ser humano: o prazer como ausência de dor. |
 | 12. As instituições precisam mudar | -0,5 | reconstruída | fr. 551 Usener; KD 14 | Recomenda se afastar da política, não reformá-la. |
-| Tema: tudo tem uma causa | -1 | explícita | *Carta a Meneceu* 133–134; Lucrécio II.251–293 | Rejeita a necessidade universal: o desvio dos átomos não tem causa anterior. |
+| Tema: o passado fixa todas as decisões | -1 | reconstruída | *Carta a Meneceu* 133–134 | Distingue necessidade, acaso e o que depende de nós, recusando um destino que governe tudo. A resposta ao contrafactual moderno de condições idênticas é uma reconstrução, não uma tese de que decisões são eventos sem causa. |
 | Tema: priorizar quem está pior | — | não documentada | — | Sem base encontrada. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | +1 | explícita | *Carta a Heródoto* 38–39 | Afirma átomos invisíveis como reais, inferidos a partir do que se vê. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | +0,5 | reconstruída | *Carta a Heródoto* 38–41 | Infere corpos elementares e vazio a partir dos fenômenos. É aproximação histórica à crença em entidades inobserváveis, não uma posição sobre elétrons ou uma adesão à ciência contemporânea. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | -0,5 | explícita | KD 32 | Com os animais que não podem fazer pactos não há justiça nem injustiça. |
 | Tema: crer exige evidência | +0,5 | reconstruída | *Carta a Heródoto* 38, 50–52 | O critério é o que os sentidos atestam; o que não é evidente se julga pelo que é. Mas aceita várias explicações quando a evidência não decide. |
@@ -252,15 +252,15 @@ Cobertura: **12 de 12** afirmações e 13 de 18 temas.
 | Tema: algo continua após a morte | -1 | explícita | *Carta a Meneceu* 124–125; *Máximas* 2 | A morte não é nada para nós: quando ela está, nós não estamos. |
 | Tema: números e formas existem por si | -1 | reconstruída | *Carta a Heródoto* 39–40 | Só existem átomos e vazio. |
 | Tema: agir bem é questão de caráter | -0,5 | reconstruída | *Carta a Meneceu* 132 | As virtudes são inseparáveis da vida agradável, mas valem como meio para o prazer. |
-| Tema: emoções fortes devem ser eliminadas | +0,5 | reconstruída | *Carta a Meneceu* 127–128; *Máximas* 29 | O fim é a ausência de perturbação, cortando os desejos vãos; o sábio ainda sente dor. |
+| Tema: a raiva deve ser superada | — | não documentada | Carta a Meneceu 127–128; Máximas 29 | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | +0,5 | reconstruída | *Máximas* 27–28; *Sentenças Vaticanas* 23 | A amizade é o maior bem da vida sábia. |
 | Tema: obedecer à lei mesmo injusta | 0 | reconstruída | *Máximas* 31–38 | A justiça é um pacto de não causar dano; uma lei que deixou de ser útil deixa de ser justa, mas o sábio não viola pactos, porque nunca terá certeza de escapar. |
 | Tema: o que foi ganho com justiça é seu | — | não documentada | — | Sem base encontrada. |
 | Tema: ser livre é não depender de ninguém | +0,5 | reconstruída | *Sentenças Vaticanas* 77; *Carta a Meneceu* 130 | O maior fruto da autossuficiência é a liberdade. É liberdade pessoal, não política. |
-| Tema: grandes fins justificam meios violentos | — | não documentada | — | Sem base encontrada. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | — | Sem base encontrada. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
-Cobertura: **12 de 12** afirmações e 12 de 18 temas.
+Cobertura: **12 de 12** afirmações e 11 de 18 temas.
 
 ---
 
@@ -285,10 +285,10 @@ Nada escrito por Diógenes sobreviveu. Segundo DL VI.103, os cínicos deixavam d
 | 10. O indivíduo vem antes do grupo | +1 | explícita | DL VI.63 | "Sou cidadão do mundo": rejeita os deveres da cidade natal. |
 | 11. O sentido da vida é criado por nós | -0,5 | reconstruída | IEP `cynics` | Viver segundo a natureza é a medida, não um propósito inventado. |
 | 12. As instituições precisam mudar | +1 | reconstruída | DL VI.20, 71 | "Falsificar a moeda": desfazer as convenções sociais. |
-| Tema: tudo tem uma causa | — | não documentada | — | Sem base encontrada. |
+| Tema: o passado fixa todas as decisões | — | não documentada | — | Sem base encontrada. |
 | Tema: priorizar quem está pior | — | não documentada | — | Sem base encontrada. |
-| Tema: a cópia do teletransporte seria você | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
-| Tema: elétrons existem (realismo científico) | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: a pessoa acompanha a consciência | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: teorias descrevem entidades inobserváveis | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | — | não documentada | — | Sem base encontrada. |
 | Tema: crer exige evidência | — | não documentada | — | Sem base encontrada. |
@@ -296,15 +296,15 @@ Nada escrito por Diógenes sobreviveu. Segundo DL VI.103, os cínicos deixavam d
 | Tema: algo continua após a morte | — | não documentada | — | Sem base encontrada. |
 | Tema: números e formas existem por si | -1 | explícita | DL VI.53 | A Platão: "vejo a mesa, mas não a 'mesidade'". |
 | Tema: agir bem é questão de caráter | +0,5 | reconstruída | DL VI.70–71 | O treino (*askēsis*) do corpo e da alma é o caminho da virtude. |
-| Tema: emoções fortes devem ser eliminadas | +0,5 | reconstruída | DL VI.70–71 | O treino serve para tornar a pessoa indiferente ao prazer e à dor. |
+| Tema: a raiva deve ser superada | — | não documentada | DL VI.70–71 | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | -0,5 | reconstruída | DL VI.63 | Dizia-se "cidadão do mundo". |
 | Tema: obedecer à lei mesmo injusta | -1 | reconstruída | DL VI.20–21, 71 | "Falsificar a moeda": recusar as convenções da cidade em nome da natureza. |
 | Tema: o que foi ganho com justiça é seu | — | não documentada | — | Sem base encontrada. |
 | Tema: ser livre é não depender de ninguém | +1 | reconstruída | DL VI.38, 74–75 | Pede a Alexandre que saia do seu sol; vendido como escravo, manda vendê-lo a quem precise de um senhor. |
-| Tema: grandes fins justificam meios violentos | — | não documentada | — | Sem base encontrada. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | — | Sem base encontrada. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
-Cobertura: **6 de 12** afirmações e 6 de 18 temas.
+Cobertura: **6 de 12** afirmações e 5 de 18 temas.
 
 ---
 
@@ -329,10 +329,10 @@ Para o pirrônico, opor argumentos de mesmo peso e suspender o juízo é a posi�
 | 10. O indivíduo vem antes do grupo | — | não documentada | — | Sem base encontrada. |
 | 11. O sentido da vida é criado por nós | — | não documentada | — | Sem base encontrada. |
 | 12. As instituições precisam mudar | -0,5 | explícita | PH I.23–24 | Segue as leis e os costumes do lugar, sem opinião. |
-| Tema: tudo tem uma causa | 0 | explícita | PH III.13–29 | Suspende o juízo sobre a existência de causas. |
+| Tema: o passado fixa todas as decisões | — | não documentada | PH III.13–29 | A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica. |
 | Tema: priorizar quem está pior | — | não documentada | — | Sem base encontrada. |
-| Tema: a cópia do teletransporte seria você | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
-| Tema: elétrons existem (realismo científico) | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: a pessoa acompanha a consciência | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: teorias descrevem entidades inobserváveis | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | — | não documentada | — | Sem base encontrada. |
 | Tema: crer exige evidência | +0,5 | reconstruída | PH I.13 | Não dá assentimento ao que não é evidente; só às aparências. Não afirma que crer seja um erro, porque isso seria outro dogma. |
@@ -340,15 +340,15 @@ Para o pirrônico, opor argumentos de mesmo peso e suspender o juízo é a posi�
 | Tema: algo continua após a morte | — | não documentada | — | Sem base encontrada. |
 | Tema: números e formas existem por si | 0 | reconstruída | PH II.219–227 | Suspende o juízo sobre gêneros e espécies. |
 | Tema: agir bem é questão de caráter | — | não documentada | — | Sem base encontrada. |
-| Tema: emoções fortes devem ser eliminadas | -0,5 | explícita | PH I.25–30 | O cético busca imperturbabilidade nas opiniões e moderação (*metriopatheia*) nos afetos inevitáveis, como a fome e a dor. |
+| Tema: a raiva deve ser superada | — | não documentada | PH I.25–30 | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | — | não documentada | — | Sem base encontrada. |
 | Tema: obedecer à lei mesmo injusta | +0,5 | reconstruída | PH I.17, 23–24 | Segue as leis e os costumes do lugar como guia da vida, sem afirmar que são justos. |
 | Tema: o que foi ganho com justiça é seu | — | não documentada | — | Sem base encontrada. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | — | não documentada | — | Sem base encontrada. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | — | Sem base encontrada. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
-Cobertura: **8 de 12** afirmações e 6 de 18 temas.
+Cobertura: **8 de 12** afirmações e 4 de 18 temas.
 
 ---
 
@@ -371,10 +371,10 @@ Cobertura: **8 de 12** afirmações e 6 de 18 temas.
 | 10. O indivíduo vem antes do grupo | -0,5 | reconstruída | *Sobre o Ócio* 4 | Pertencemos à cidade natal e à comunidade de todos os seres racionais. |
 | 11. O sentido da vida é criado por nós | -1 | explícita | *Cartas* 41.8–9 | O bem próprio do ser humano é a razão perfeita, viver segundo a natureza. |
 | 12. As instituições precisam mudar | -0,5 | reconstruída | *Sobre a Clemência*; *Sobre o Ócio* | Aconselha o príncipe a governar bem, sem propor mudar as instituições. |
-| Tema: tudo tem uma causa | +1 | explícita | *Cartas* 107.11; *Sobre a Providência* 5.8 | O destino conduz tudo por uma cadeia de causas. |
+| Tema: o passado fixa todas as decisões | +1 | reconstruída | *Sobre a Providência* 5.8 | A cadeia do destino ordena todos os acontecimentos públicos e privados segundo uma lei duradoura. A aplicação à hipótese moderna de repetir uma decisão sob condições idênticas é uma reconstrução da necessidade estoica, não simples inferência de que tudo tem alguma causa. |
 | Tema: priorizar quem está pior | — | não documentada | — | Sem base encontrada. |
-| Tema: a cópia do teletransporte seria você | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
-| Tema: elétrons existem (realismo científico) | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: a pessoa acompanha a consciência | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: teorias descrevem entidades inobserváveis | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | -0,5 | disputada | *Cartas* 108.17–22; *Sobre a Ira* I.3 | Foi vegetariano na juventude por argumentos pitagóricos, mas segue a tese estoica de que os animais não têm razão. |
 | Tema: crer exige evidência | — | não documentada | — | Sem base encontrada. |
@@ -382,15 +382,15 @@ Cobertura: **8 de 12** afirmações e 6 de 18 temas.
 | Tema: algo continua após a morte | 0 | disputada | *Cartas* 24, 65, 102; *Consolação a Márcia* 19, 25–26 | Ora diz que a morte é extinção ou passagem, ora descreve a alma subindo. |
 | Tema: números e formas existem por si | -0,5 | reconstruída | *Cartas* 58, 65; SEP `stoicism` | Expõe as ideias de Platão, mas, para os estoicos, só os corpos existem e os universais são conceitos. |
 | Tema: agir bem é questão de caráter | +1 | explícita | *Cartas* 94–95 | Preceitos não bastam sem as doutrinas e a disposição do sábio. |
-| Tema: emoções fortes devem ser eliminadas | +1 | explícita | *Da ira* I.8–12; *Cartas* 116 | As paixões devem ser extirpadas, não moderadas; o homem bom protege o pai por dever, sem raiva. |
+| Tema: a raiva deve ser superada | +1 | explícita | *Da Ira* I.8–12 | Rejeita a utilidade da ira: o homem bom pode proteger o pai por dever sem sentir raiva. Não se atribui a eliminação de todos os sentimentos. |
 | Tema: devemos mais a quem é próximo | -0,5 | reconstruída | *Do ócio* IV; *Cartas* 95.52 | Somos membros de um grande corpo; há duas repúblicas, e a maior é a do mundo. |
 | Tema: obedecer à lei mesmo injusta | — | não documentada | — | Sem base encontrada. |
 | Tema: o que foi ganho com justiça é seu | — | não documentada | — | Sem base encontrada. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | -0,5 | reconstruída | *Da clemência* I | Aconselha a Nero clemência, e não crueldade, como base do poder. |
-| Tema: a natureza tem valor por si | -0,5 | reconstruída | Cícero, *Da natureza dos deuses* II.154–162 | Para os estoicos, o mundo foi feito para deuses e homens. É doutrina da escola, não uma passagem dele. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | Da clemência I | O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica. |
+| Tema: a natureza tem valor por si | — | não documentada | Cícero, Da natureza dos deuses II.154–162 | O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica. |
 
-Cobertura: **12 de 12** afirmações e 10 de 18 temas.
+Cobertura: **12 de 12** afirmações e 8 de 18 temas.
 
 ---
 
@@ -413,10 +413,10 @@ Cobertura: **12 de 12** afirmações e 10 de 18 temas.
 | 10. O indivíduo vem antes do grupo | -1 | explícita | *Meditações* 6.54 | O que não é bom para a colmeia não é bom para a abelha. |
 | 11. O sentido da vida é criado por nós | -1 | explícita | *Meditações* 5.1 | Levanta-se "para fazer o trabalho de um ser humano": a função já está dada. |
 | 12. As instituições precisam mudar | -0,5 | explícita | *Meditações* 9.29 | Não espere a República de Platão; contente-se com um pequeno progresso. |
-| Tema: tudo tem uma causa | +1 | explícita | *Meditações* 10.5 | Tudo o que acontece a você foi preparado desde a eternidade. |
+| Tema: o passado fixa todas as decisões | — | não documentada | Meditações 10.5 | A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica. |
 | Tema: priorizar quem está pior | — | não documentada | — | Sem base encontrada. |
-| Tema: a cópia do teletransporte seria você | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
-| Tema: elétrons existem (realismo científico) | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: a pessoa acompanha a consciência | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: teorias descrevem entidades inobserváveis | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | -0,5 | explícita | *Meditações* 6.23 | Trate com generosidade os animais, que não têm razão, como quem tem razão trata quem não tem. |
 | Tema: crer exige evidência | — | não documentada | — | Sem base encontrada. |
@@ -424,15 +424,15 @@ Cobertura: **12 de 12** afirmações e 10 de 18 temas.
 | Tema: algo continua após a morte | 0 | explícita | *Meditações* IV.21; VII.32 | A morte é dispersão ou mudança; não decide. |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | +1 | reconstruída | *Meditações* VI.30; XI.18 | Exorta a si mesmo a ser simples, bom, justo e piedoso, a exemplo de Antonino. |
-| Tema: emoções fortes devem ser eliminadas | +1 | reconstruída | *Meditações* XI.18; VII.24 | A raiva é indigna do ser racional; mansidão é força. |
+| Tema: a raiva deve ser superada | — | não documentada | Meditações XI.18; VII.24 | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | -0,5 | reconstruída | *Meditações* VI.44; IV.4 | "Como Antonino, minha cidade é Roma; como homem, o mundo." |
 | Tema: obedecer à lei mesmo injusta | — | não documentada | — | Sem base encontrada. |
 | Tema: o que foi ganho com justiça é seu | — | não documentada | — | Sem base encontrada. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | A liberdade de que fala é interior; não responde à pergunta política. |
-| Tema: grandes fins justificam meios violentos | — | não documentada | — | Sem base encontrada. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | — | Sem base encontrada. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
-Cobertura: **10 de 12** afirmações e 7 de 18 temas.
+Cobertura: **10 de 12** afirmações e 5 de 18 temas.
 
 ---
 
@@ -455,10 +455,10 @@ Cobertura: **10 de 12** afirmações e 7 de 18 temas.
 | 10. O indivíduo vem antes do grupo | — | não documentada | — | Sem base encontrada. |
 | 11. O sentido da vida é criado por nós | -1 | explícita | *Confissões* I.1 | Fomos feitos para Deus: o sentido é dado. |
 | 12. As instituições precisam mudar | -0,5 | explícita | *A Cidade de Deus* XIX.17 | A cidade de Deus obedece às leis da cidade terrena enquanto elas não impedem a religião. |
-| Tema: tudo tem uma causa | — | não documentada | — | Sem base encontrada. |
+| Tema: o passado fixa todas as decisões | — | não documentada | — | Sem base encontrada. |
 | Tema: priorizar quem está pior | — | não documentada | — | Sem base encontrada. |
-| Tema: a cópia do teletransporte seria você | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
-| Tema: elétrons existem (realismo científico) | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: a pessoa acompanha a consciência | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: teorias descrevem entidades inobserváveis | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
 | Tema: gosto se discute | +1 | explícita | *Sobre a Verdadeira Religião* 32.59 | A beleza é unidade, número e ordem: tem medida objetiva. |
 | Tema: sentir dor basta para contar moralmente | -1 | explícita | *A Cidade de Deus* I.20 | Não há comunidade de direitos com os animais. |
 | Tema: crer exige evidência | -0,5 | explícita | *Sermão* 43.9; *Da utilidade de crer* | "Crê para compreender": crer pela autoridade vem antes de entender, e é razoável. |
@@ -466,15 +466,15 @@ Cobertura: **10 de 12** afirmações e 7 de 18 temas.
 | Tema: algo continua após a morte | +1 | explícita | *Cidade de Deus* XIII; XXII | Alma imortal e ressurreição do corpo. |
 | Tema: números e formas existem por si | +1 | explícita | *Oitenta e três questões* q.46 | As ideias são formas eternas e imutáveis na mente de Deus. |
 | Tema: agir bem é questão de caráter | +0,5 | reconstruída | *Tratado sobre a 1ª carta de João* 7.8 | "Ama e faz o que quiseres": a ordem do amor vem antes das regras. |
-| Tema: emoções fortes devem ser eliminadas | -1 | explícita | *Cidade de Deus* XIV.9 | Critica a apatia estoica: os cidadãos da cidade de Deus sentem medo, desejo, dor e alegria. |
+| Tema: a raiva deve ser superada | — | não documentada | Cidade de Deus XIV.9 | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | +0,5 | explícita | *Da doutrina cristã* I.28.29 | Todos devem ser amados igualmente, mas, como não se pode ajudar a todos, cuida-se primeiro de quem a circunstância aproximou. |
 | Tema: obedecer à lei mesmo injusta | -0,5 | explícita | *Do livre-arbítrio* I.5.11; *Cidade de Deus* XIX.17 | "Uma lei injusta não parece ser lei"; mas pede obediência à paz terrena. |
 | Tema: o que foi ganho com justiça é seu | -0,5 | reconstruída | *Tratados sobre João* 6.25–26 | A propriedade existe por direito humano, dado pelos imperadores, não por natureza. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | -0,5 | reconstruída | *Contra Fausto* XXII.74–75; *Contra a mentira* | Admite a guerra justa, mas nunca fazer o mal para obter um bem, nem mentir. |
-| Tema: a natureza tem valor por si | +0,5 | disputada | *Cidade de Deus* XII.4; I.20 | Todas as naturezas são boas pelo que são, não pela conveniência humana; mas o "não matarás" não vale para animais e plantas. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | Contra Fausto XXII.74–75; Contra a mentira | O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica. |
+| Tema: a natureza tem valor por si | — | não documentada | Cidade de Deus XII.4; I.20 | O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica. |
 
-Cobertura: **11 de 12** afirmações e 13 de 18 temas.
+Cobertura: **11 de 12** afirmações e 10 de 18 temas.
 
 ---
 
@@ -497,10 +497,10 @@ Cobertura: **11 de 12** afirmações e 13 de 18 temas.
 | 10. O indivíduo vem antes do grupo | -0,5 | explícita | *ST* I-II, q.90, a.2 | A lei se ordena ao bem comum. |
 | 11. O sentido da vida é criado por nós | -1 | explícita | *ST* I-II, q.1–3 | O fim último do ser humano é Deus. |
 | 12. As instituições precisam mudar | -0,5 | explícita | *ST* I-II, q.97, a.2 | A lei humana não deve ser mudada sem um ganho grande, porque o costume dá força à lei. |
-| Tema: tudo tem uma causa | -0,5 | explícita | *ST* I, q.22, a.4; q.115, a.6 | A providência não impõe necessidade a tudo: há causas contingentes. |
+| Tema: o passado fixa todas as decisões | -0,5 | reconstruída | *ST* I, q.115, a.4; I, q.83, a.1 | A influência dos corpos celestes não determina a vontade; o juízo racional permite escolhas não fixadas pelo instinto. É aproximação ao debate moderno, sem negar a providência. |
 | Tema: priorizar quem está pior | +0,5 | explícita | *ST* II-II, q.66, a.7 | Em necessidade urgente, os bens se tornam comuns. |
-| Tema: a cópia do teletransporte seria você | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
-| Tema: elétrons existem (realismo científico) | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: a pessoa acompanha a consciência | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: teorias descrevem entidades inobserváveis | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
 | Tema: gosto se discute | +0,5 | explícita | *ST* I, q.5, a.4, ad 1; q.39, a.8 | O belo tem condições objetivas: integridade, proporção e clareza. |
 | Tema: sentir dor basta para contar moralmente | -1 | explícita | *Suma contra os Gentios* III.112 | Não há deveres diretos para com os animais; a crueldade importa porque pode endurecer contra os homens. |
 | Tema: crer exige evidência | -0,5 | explícita | *ST* II-II q.1 a.4; q.2 a.1, a.9 | A fé assente ao que não se vê, movida pela vontade e pela graça; há motivos de credibilidade, mas não evidência da coisa crida. |
@@ -508,15 +508,15 @@ Cobertura: **11 de 12** afirmações e 13 de 18 temas.
 | Tema: algo continua após a morte | +1 | explícita | *ST* I q.75 a.6; *Suma contra os gentios* IV.79 | A alma é incorruptível, e o corpo ressuscita. |
 | Tema: números e formas existem por si | +0,5 | reconstruída | *ST* I q.15; q.85 a.1 | Os universais existem nas coisas e como ideias em Deus; o intelecto humano os abstrai. |
 | Tema: agir bem é questão de caráter | +0,5 | explícita | *ST* I-II q.55–67; q.94 | Grande teoria das virtudes, mas também da lei natural. |
-| Tema: emoções fortes devem ser eliminadas | -1 | explícita | *ST* I-II q.24 a.2; q.59 a.2 | Contra os estoicos: as paixões moderadas pela razão são boas. |
+| Tema: a raiva deve ser superada | -1 | explícita | *ST* II-II, q.158, a.1 | A ira dirigida pela razão contra o vício pode ser boa e louvável; não se condena toda ira. |
 | Tema: devemos mais a quem é próximo | +1 | explícita | *ST* II-II q.26 a.6–8; q.31 a.3 | A ordem da caridade manda amar mais e ajudar primeiro os mais próximos. |
 | Tema: obedecer à lei mesmo injusta | -0,5 | explícita | *ST* I-II q.96 a.4 | Leis injustas não obrigam em consciência, salvo para evitar escândalo ou desordem. |
 | Tema: o que foi ganho com justiça é seu | -0,5 | explícita | *ST* II-II q.66 a.2, a.7 | A posse privada é lícita, mas o uso deve ser comum; na necessidade extrema, tomar o alheio não é furto. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | -0,5 | explícita | *ST* II-II q.40; q.64 a.6 | Há guerra justa, mas nunca é lícito matar o inocente. |
-| Tema: a natureza tem valor por si | -1 | explícita | *Suma contra os gentios* III.112; *ST* II-II q.64 a.1 | Plantas e animais existem para o uso humano. |
+| Tema: fins políticos podem justificar matar inocentes | -1 | explícita | *ST* II-II, q.64, a.6 | Rejeita matar o inocente. A pergunta trata de morte deliberadamente escolhida como meio; não confunde isso com dano acidental ou com a discussão do duplo efeito. |
+| Tema: a natureza tem valor por si | — | não documentada | Suma contra os gentios III.112; ST II-II q.64 a.1 | O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica. |
 
-Cobertura: **12 de 12** afirmações e 15 de 18 temas.
+Cobertura: **12 de 12** afirmações e 14 de 18 temas.
 
 ---
 
@@ -539,10 +539,10 @@ Cobertura: **12 de 12** afirmações e 15 de 18 temas.
 | 10. O indivíduo vem antes do grupo | -0,5 | explícita | *Discursos* II.2 | Não é o bem particular, mas o bem comum que faz as cidades grandes. |
 | 11. O sentido da vida é criado por nós | — | não documentada | — | Sem base encontrada. |
 | 12. As instituições precisam mudar | 0 | disputada | *O Príncipe* 6; *Discursos* III.1 | Admira os fundadores de novas ordens, mas a renovação que defende é uma volta aos princípios originais. |
-| Tema: tudo tem uma causa | -0,5 | reconstruída | *O Príncipe* 25 | Rejeita a opinião de que "as coisas do mundo" são tão governadas pela fortuna e por Deus que a prudência não pode corrigi-las: a fortuna é árbitra de metade das nossas ações e deixa a outra metade a nós. Fala de fortuna, não de causas no sentido moderno; por isso reconstruída e só -0,5. |
+| Tema: o passado fixa todas as decisões | — | não documentada | O Príncipe 25 | A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica. |
 | Tema: priorizar quem está pior | — | não documentada | — | Sem base encontrada. |
-| Tema: a cópia do teletransporte seria você | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
-| Tema: elétrons existem (realismo científico) | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: a pessoa acompanha a consciência | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: teorias descrevem entidades inobserváveis | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | — | não documentada | — | Sem base encontrada. |
 | Tema: crer exige evidência | — | não documentada | — | Sem base encontrada. |
@@ -550,15 +550,15 @@ Cobertura: **12 de 12** afirmações e 15 de 18 temas.
 | Tema: algo continua após a morte | — | não documentada | — | Sem base encontrada. |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | -0,5 | reconstruída | *O Príncipe* 15 | O príncipe precisa aprender a poder não ser bom; a *virtù* política não é a virtude moral. |
-| Tema: emoções fortes devem ser eliminadas | — | não documentada | — | Sem base encontrada. |
+| Tema: a raiva deve ser superada | — | não documentada | — | Sem base encontrada. |
 | Tema: devemos mais a quem é próximo | — | não documentada | — | Sem base encontrada. |
 | Tema: obedecer à lei mesmo injusta | — | não documentada | — | Sem base encontrada. |
 | Tema: o que foi ganho com justiça é seu | 0 | disputada | *O Príncipe* 17; *Discursos* I.37 | Manda o príncipe não tocar nos bens dos súditos, mas elogia as repúblicas que mantêm o público rico e os cidadãos pobres. |
 | Tema: ser livre é não depender de ninguém | +0,5 | reconstruída | *Discursos* I.16; II.2; SEP `republicanism` | A liberdade das cidades é não viver sob a vontade de outro; a leitura republicana de Skinner e Pettit parte dele. |
-| Tema: grandes fins justificam meios violentos | +1 | explícita | *O Príncipe* 8, 15, 18; *Discursos* I.9 | A crueldade "bem usada"; "o fato acusa, o efeito escusa". |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | O Príncipe 8, 15, 18; Discursos I.9 | O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
-Cobertura: **8 de 12** afirmações e 5 de 18 temas.
+Cobertura: **8 de 12** afirmações e 3 de 18 temas.
 
 ---
 
@@ -581,10 +581,10 @@ Cobertura: **8 de 12** afirmações e 5 de 18 temas.
 | 10. O indivíduo vem antes do grupo | +0,5 | explícita | *Ensaios* I.39; III.10 | Empreste-se aos outros, mas só se dê a si mesmo. |
 | 11. O sentido da vida é criado por nós | — | não documentada | — | Sem base encontrada. |
 | 12. As instituições precisam mudar | -1 | explícita | *Ensaios* I.23 | Desaconselha mudar as leis recebidas: o mal da mudança costuma ser maior que o ganho. |
-| Tema: tudo tem uma causa | — | não documentada | — | Sem base encontrada. |
+| Tema: o passado fixa todas as decisões | — | não documentada | — | Sem base encontrada. |
 | Tema: priorizar quem está pior | — | não documentada | — | Sem base encontrada. |
-| Tema: a cópia do teletransporte seria você | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
-| Tema: elétrons existem (realismo científico) | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: a pessoa acompanha a consciência | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: teorias descrevem entidades inobserváveis | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | +0,5 | explícita | *Ensaios* II.11, II.12 | Diz sentir compaixão pelos animais e condena a crueldade contra eles. |
 | Tema: crer exige evidência | 0 | disputada | *Ensaios* II.12; III.11 | Na "Apologia de Raymond Sebond", a fé vem da graça, não da razão (fideísmo); em "Dos coxos", pede prova antes de condenar feiticeiras: "é dar um preço alto às próprias conjecturas queimar um homem vivo por elas". |
@@ -592,15 +592,15 @@ Cobertura: **8 de 12** afirmações e 5 de 18 temas.
 | Tema: algo continua após a morte | — | não documentada | — | Sem base encontrada. |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | — | não documentada | — | Sem base encontrada. |
-| Tema: emoções fortes devem ser eliminadas | -0,5 | reconstruída | *Ensaios* III.10; III.13 | Recomenda poupar a vontade e moderar, não arrancar, as paixões. |
+| Tema: a raiva deve ser superada | — | não documentada | Ensaios III.10; III.13 | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | — | não documentada | — | Sem base encontrada. |
 | Tema: obedecer à lei mesmo injusta | +1 | explícita | *Ensaios* I.23; III.13 | "As leis mantêm o crédito não por serem justas, mas por serem leis"; desconfia de toda inovação. |
 | Tema: o que foi ganho com justiça é seu | — | não documentada | — | Sem base encontrada. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | -0,5 | explícita | *Ensaios* III.1 | "Do útil e do honesto": reconhece que o Estado às vezes precisa de ações vis, mas recusa fazê-las. |
-| Tema: a natureza tem valor por si | +0,5 | explícita | *Ensaios* II.11; II.12 | Devemos justiça aos homens e benevolência às outras criaturas, "até às árvores e plantas"; critica a presunção humana sobre os animais. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | Ensaios III.1 | O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica. |
+| Tema: a natureza tem valor por si | +0,5 | reconstruída | *Ensaios* II.11, final | Estende um dever de humanidade e respeito a árvores e plantas. Aproximação limitada ao valor para além dos seres sencientes; não lhe atribui uma teoria moderna do valor dos ecossistemas. |
 
-Cobertura: **9 de 12** afirmações e 6 de 18 temas.
+Cobertura: **9 de 12** afirmações e 4 de 18 temas.
 
 ---
 
@@ -623,10 +623,10 @@ Cobertura: **9 de 12** afirmações e 6 de 18 temas.
 | 10. O indivíduo vem antes do grupo | 0 | disputada | *Leviatã* 13, 17–18 | Parte de indivíduos iguais e isolados, mas conclui por um soberano absoluto. |
 | 11. O sentido da vida é criado por nós | +0,5 | explícita | *Leviatã* 11 | Não existe um fim último nem um bem supremo. |
 | 12. As instituições precisam mudar | -1 | explícita | *Leviatã* 29–30 | A rebelião e as doutrinas que enfraquecem o soberano são a doença do Estado. |
-| Tema: tudo tem uma causa | +1 | explícita | *Of Liberty and Necessity* | Toda ação tem causas necessárias. |
+| Tema: o passado fixa todas as decisões | — | não documentada | Of Liberty and Necessity | A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica. |
 | Tema: priorizar quem está pior | +0,5 | explícita | *Leviatã* 30 | Quem não pode se sustentar não deve ficar à caridade privada: o Estado deve provê-lo. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | -0,5 | reconstruída | *Leviatã* 14 | Não é possível fazer pactos com animais, e sem pacto não há justiça. |
 | Tema: crer exige evidência | — | não documentada | — | Sem base encontrada. |
@@ -634,15 +634,15 @@ Cobertura: **9 de 12** afirmações e 6 de 18 temas.
 | Tema: algo continua após a morte | +0,5 | disputada | *Leviatã* 38, 44 | Nega a imortalidade natural da alma, mas aceita a ressurreição (mortalismo cristão); há quem leia isso como prudência. |
 | Tema: números e formas existem por si | -1 | explícita | *Leviatã* 4 | Não há nada universal além dos nomes. |
 | Tema: agir bem é questão de caráter | -0,5 | reconstruída | *Leviatã* 15 | As virtudes morais são as leis de natureza, meios para a paz. |
-| Tema: emoções fortes devem ser eliminadas | -1 | reconstruída | *Leviatã* 6, 11 | As paixões movem toda ação; a felicidade é um contínuo desejo, não a quietude. |
+| Tema: a raiva deve ser superada | — | não documentada | Leviatã 6, 11 | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | — | não documentada | — | Sem base encontrada. |
 | Tema: obedecer à lei mesmo injusta | +1 | explícita | *Leviatã* 18, 21 | O soberano não comete injustiça contra os súditos; a exceção é a própria preservação. |
 | Tema: o que foi ganho com justiça é seu | -1 | explícita | *Leviatã* 24, 29 | A propriedade existe pelo soberano, e o súdito não a tem contra ele. |
 | Tema: ser livre é não depender de ninguém | -1 | explícita | *Leviatã* 21 | Liberdade é ausência de impedimentos externos; o cidadão de Luca não é mais livre que o de Constantinopla por isso. |
-| Tema: grandes fins justificam meios violentos | +0,5 | reconstruída | *Leviatã* 18 | O soberano pode usar todos os meios necessários para a paz. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | Leviatã 18 | O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
-Cobertura: **12 de 12** afirmações e 11 de 18 temas.
+Cobertura: **12 de 12** afirmações e 8 de 18 temas.
 
 ---
 
@@ -665,10 +665,10 @@ Cobertura: **12 de 12** afirmações e 11 de 18 temas.
 | 10. O indivíduo vem antes do grupo | — | não documentada | — | Sem base encontrada. |
 | 11. O sentido da vida é criado por nós | — | não documentada | — | Sem base encontrada. |
 | 12. As instituições precisam mudar | -1 | explícita | *Discurso* II, III | Obedecer às leis e aos costumes do país; não pretende reformar o Estado. |
-| Tema: tudo tem uma causa | 0 | disputada | *Princípios* II.37; I.40–41 | A natureza é mecânica, mas a vontade é livre; ele diz não saber conciliar isso com a providência. |
+| Tema: o passado fixa todas as decisões | — | não documentada | Princípios II.37; I.40–41 | A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica. |
 | Tema: priorizar quem está pior | — | não documentada | — | Sem base encontrada. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | +1 | explícita | *Princípios* IV.201 | Explica tudo por partículas pequenas demais para serem vistas. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | +0,5 | reconstruída | *Princípios da Filosofia* IV.201–206 | Afirma partículas imperceptíveis, mas distingue certeza moral e certeza metafísica e admite mecanismos particulares alternativos. A aproximação ao realismo contemporâneo é limitada; não é uma tese sobre elétrons. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | -1 | explícita | *Discurso* V; carta a Newcastle, 23/11/1646 | Os animais são autômatos, sem pensamento. |
 | Tema: crer exige evidência | +0,5 | explícita | *Meditações* IV | O erro vem de julgar além do que se percebe clara e distintamente; mas ele exclui as verdades da fé (*Discurso* III). |
@@ -676,15 +676,15 @@ Cobertura: **12 de 12** afirmações e 11 de 18 temas.
 | Tema: algo continua após a morte | +0,5 | explícita | Sinopse das *Meditações* | A distinção entre mente e corpo basta para esperar a imortalidade, embora não a demonstre. |
 | Tema: números e formas existem por si | +1 | explícita | *Meditações* V | O triângulo tem uma natureza verdadeira e imutável, que não depende da minha mente, exista ou não um triângulo no mundo. |
 | Tema: agir bem é questão de caráter | +0,5 | explícita | *As paixões da alma* 153, 161; *Discurso* III | A generosidade é "a chave de todas as outras virtudes" (art. 161); a moral provisória é feita de máximas de conduta. |
-| Tema: emoções fortes devem ser eliminadas | -1 | explícita | *As paixões da alma* 211–212 | As paixões são boas por natureza; só se evita o mau uso e o excesso. |
+| Tema: a raiva deve ser superada | — | não documentada | As paixões da alma 211–212 | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | — | não documentada | — | Sem base encontrada. |
 | Tema: obedecer à lei mesmo injusta | +0,5 | explícita | *Discurso* III | A primeira máxima é obedecer às leis e aos costumes do país. |
 | Tema: o que foi ganho com justiça é seu | — | não documentada | — | Sem base encontrada. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | — | não documentada | — | Sem base encontrada. |
-| Tema: a natureza tem valor por si | -1 | explícita | *Discurso* VI | Tornar-nos "senhores e possuidores da natureza". |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | — | Sem base encontrada. |
+| Tema: a natureza tem valor por si | — | não documentada | Discurso VI | O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica. |
 
-Cobertura: **10 de 12** afirmações e 11 de 18 temas.
+Cobertura: **10 de 12** afirmações e 8 de 18 temas.
 
 ---
 
@@ -707,10 +707,10 @@ Cobertura: **10 de 12** afirmações e 11 de 18 temas.
 | 10. O indivíduo vem antes do grupo | 0 | reconstruída | TTP 16, 20; *Ética* IV, prop. 37 | O fim do Estado é a liberdade, e o homem livre busca para os outros o bem que busca para si. |
 | 11. O sentido da vida é criado por nós | +0,5 | explícita | *Ética* I, apêndice | A natureza não age em vista de fins; as causas finais são invenção humana. |
 | 12. As instituições precisam mudar | 0 | disputada | TTP 16, 18, 20 | Defende liberdade de pensamento e democracia, mas avisa que derrubar governos raramente acaba com a tirania. |
-| Tema: tudo tem uma causa | +1 | explícita | *Ética* I, prop. 29 | Nada na natureza é contingente; tudo é determinado. |
+| Tema: o passado fixa todas as decisões | +1 | explícita | *Ética* I, prop. 29 | Nada na natureza é contingente: os acontecimentos são determinados pela necessidade da natureza divina. |
 | Tema: priorizar quem está pior | — | não documentada | — | Sem base encontrada. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não documentada | — | Sem base encontrada. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | — | Sem base encontrada. |
 | Tema: gosto se discute | -0,5 | explícita | *Ética* I, apêndice | Beleza e feiura são modos de imaginar, relativos à nossa constituição. |
 | Tema: sentir dor basta para contar moralmente | -1 | explícita | *Ética* IV, prop. 37, escólio 1 | Podemos usar os animais como quisermos; não há laço moral com eles. |
 | Tema: crer exige evidência | 0 | disputada | *Tratado teológico-político* XIV–XV | Para a filosofia, só ideias adequadas; mas a fé pede apenas obediência e piedade, não verdade, e ele a deixa livre. |
@@ -718,15 +718,15 @@ Cobertura: **10 de 12** afirmações e 11 de 18 temas.
 | Tema: algo continua após a morte | 0 | disputada | *Ética* V prop. 21, 23 | Algo da mente é eterno, mas sem memória nem imaginação; os intérpretes divergem sobre o que sobra da pessoa. |
 | Tema: números e formas existem por si | 0 | disputada | *Ética* II prop. 40 esc. 1; *Tratado da emenda do intelecto* 95–96 | Universais como "homem" e "cavalo" nascem de imagens confusas, mas as essências (como a do círculo) são eternas em Deus. |
 | Tema: agir bem é questão de caráter | +0,5 | reconstruída | *Ética* IV prop. 18 esc.; prop. 67–73 | A ética descreve o "homem livre", guiado pela razão, mais do que regras. |
-| Tema: emoções fortes devem ser eliminadas | +0,5 | explícita | *Ética* V prop. 3 | Um afeto que é paixão deixa de sê-lo quando formamos dele uma ideia clara; não se eliminam os afetos, transformam-se. |
+| Tema: a raiva deve ser superada | — | não documentada | Ética V prop. 3 | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | — | não documentada | — | Sem base encontrada. |
 | Tema: obedecer à lei mesmo injusta | +0,5 | explícita | *Tratado teológico-político* XX | Agir conforme as leis do soberano, com liberdade de pensar e de dizer o que pensa. |
 | Tema: o que foi ganho com justiça é seu | — | não documentada | — | Sem base encontrada. |
 | Tema: ser livre é não depender de ninguém | +0,5 | explícita | *Tratado político* II.9–11 | Distingue quem está "sob o próprio direito" de quem está "sob o direito de outro". |
-| Tema: grandes fins justificam meios violentos | — | não documentada | — | Sem base encontrada. |
-| Tema: a natureza tem valor por si | -1 | explícita | *Ética* IV prop. 37 esc. 1 | A proibição de matar animais vem de superstição; podemos usá-los como convier. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | — | Sem base encontrada. |
+| Tema: a natureza tem valor por si | — | não documentada | Ética IV prop. 37 esc. 1 | O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica. |
 
-Cobertura: **12 de 12** afirmações e 12 de 18 temas.
+Cobertura: **12 de 12** afirmações e 10 de 18 temas.
 
 ---
 
@@ -749,10 +749,10 @@ Cobertura: **12 de 12** afirmações e 12 de 18 temas.
 | 10. O indivíduo vem antes do grupo | +1 | explícita | *Segundo Tratado* §§4, 95 | Os homens são por natureza livres e iguais; o governo vem do consentimento deles. |
 | 11. O sentido da vida é criado por nós | -0,5 | reconstruída | *Segundo Tratado* §6 | Somos obra de Deus e feitos para durar enquanto Ele quiser. |
 | 12. As instituições precisam mudar | +0,5 | explícita | *Segundo Tratado* §§222–243 | O povo tem direito de resistir e de mudar um governo que trai a confiança. |
-| Tema: tudo tem uma causa | — | não documentada | — | Sem base encontrada. |
+| Tema: o passado fixa todas as decisões | — | não documentada | — | Sem base encontrada. |
 | Tema: priorizar quem está pior | 0 | disputada | *Segundo Tratado* §27; *Primeiro Tratado* §42 | Defende a propriedade pelo trabalho, mas o necessitado tem direito ao excedente alheio. |
-| Tema: a cópia do teletransporte seria você | +0,5 | reconstruída | *Ensaio* II.27.9–16 | A pessoa vai até onde vai a consciência (o príncipe e o sapateiro); o corpo não decide. |
-| Tema: elétrons existem (realismo científico) | 0 | disputada | *Ensaio* IV.3.25–26 | Aceita corpúsculos invisíveis, mas acha que suas essências reais nos são inacessíveis. |
+| Tema: a pessoa acompanha a consciência | +1 | explícita | *Ensaio sobre o Entendimento Humano* II.27.15 | No exemplo do príncipe e do sapateiro, a consciência da vida passada acompanha a mesma pessoa em outro corpo. Isso não resolve o caso de cópias simultâneas nem endossa qualquer teletransportador. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | Ensaio IV.3.25–26 | A fonte anteriormente usada não basta para uma posição neste recorte: falar de instrumentos, limitar o conhecimento das essências ou defender uma forma particular de realismo exige distinguir crença, conhecimento e aceitação de teorias. Atribuição suspensa até pesquisa específica. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | -0,5 | explícita | *Alguns Pensamentos sobre a Educação* §116 | A crueldade com animais é má porque endurece as crianças contra os homens. |
 | Tema: crer exige evidência | +1 | explícita | *Ensaio* IV.19.1; IV.18 | O amor à verdade é não receber nenhuma proposição com mais segurança do que as provas permitem; mesmo a revelação é julgada pela razão. |
@@ -760,15 +760,15 @@ Cobertura: **12 de 12** afirmações e 12 de 18 temas.
 | Tema: algo continua após a morte | +1 | explícita | *Ensaio* II.27.26; IV.18.7 | Ressurreição e juízo, onde a pessoa responde pelo que fez. |
 | Tema: números e formas existem por si | -1 | explícita | *Ensaio* III.3.11 | Gerais e universais são criaturas do entendimento. |
 | Tema: agir bem é questão de caráter | 0 | disputada | *Ensaio* II.28; *Alguns pensamentos sobre a educação* §§33, 135 | A moral é obediência a uma lei; mas, na educação, a virtude formada pelo hábito vem em primeiro lugar. |
-| Tema: emoções fortes devem ser eliminadas | — | não documentada | — | Sem base encontrada. |
+| Tema: a raiva deve ser superada | — | não documentada | — | Sem base encontrada. |
 | Tema: devemos mais a quem é próximo | — | não documentada | — | Sem base encontrada. |
 | Tema: obedecer à lei mesmo injusta | -1 | explícita | *Segundo tratado* XIX | O povo tem direito de resistir ao governo que viola a confiança recebida. |
 | Tema: o que foi ganho com justiça é seu | +0,5 | explícita | *Segundo tratado* V; XI.138–140 | A propriedade nasce do trabalho, e impostos só com o consentimento da maioria; mas há a ressalva de deixar "o bastante e tão bom" aos outros. |
 | Tema: ser livre é não depender de ninguém | +0,5 | explícita | *Segundo tratado* IV.22; VI.57 | Liberdade é não estar sujeito à vontade inconstante, incerta e arbitrária de outro homem. |
-| Tema: grandes fins justificam meios violentos | — | não documentada | — | Sem base encontrada. |
-| Tema: a natureza tem valor por si | -1 | explícita | *Segundo tratado* V.37, 42 | A terra deixada sem cultivo é desperdício; o trabalho é que dá valor a quase tudo. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | — | Sem base encontrada. |
+| Tema: a natureza tem valor por si | — | não documentada | Segundo tratado V.37, 42 | O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica. |
 
-Cobertura: **12 de 12** afirmações e 13 de 18 temas.
+Cobertura: **12 de 12** afirmações e 11 de 18 temas.
 
 ---
 
@@ -791,10 +791,10 @@ Cobertura: **12 de 12** afirmações e 13 de 18 temas.
 | 10. O indivíduo vem antes do grupo | — | não documentada | — | Sem base encontrada. |
 | 11. O sentido da vida é criado por nós | — | não documentada | — | Sem base encontrada. |
 | 12. As instituições precisam mudar | -0,5 | explícita | "Ideia de uma República Perfeita" (1777) | Um governo estabelecido tem uma vantagem infinita, mas o ensaio desenha uma reforma. |
-| Tema: tudo tem uma causa | +1 | explícita | *Investigação* VIII; *Tratado* 2.3.1–2 | Doutrina da necessidade: as ações seguem dos motivos como os efeitos das causas. |
+| Tema: o passado fixa todas as decisões | +1 | reconstruída | *Investigação sobre o Entendimento Humano* VIII.1 | Defende a necessidade das ações pela uniformidade da relação entre motivos, caráter e condutas. A tradução para a hipótese de repetição exata é uma reconstrução; não lhe atribui uma necessidade metafísica além de sua análise da causalidade. |
 | Tema: priorizar quem está pior | -0,5 | explícita | *Investigação sobre os Princípios da Moral* III.2 | A igualdade perfeita de posses é impraticável e destrutiva. |
-| Tema: a cópia do teletransporte seria você | +0,5 | disputada | *Tratado* 1.4.6; Parfit, *Reasons and Persons*, ap. J | A identidade pessoal é uma "ficção"; Parfit lê Hume como precursor da sua visão, mas a projeção é discutível. |
-| Tema: elétrons existem (realismo científico) | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | Tratado 1.4.6; Parfit, Reasons and Persons, ap. J | A crítica a um eu permanente não determina a resposta à transferência da consciência nem à identidade de uma cópia. Atribuição anterior retirada; falta base específica para este cenário. |
+| Tema: teorias descrevem entidades inobserváveis | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
 | Tema: gosto se discute | +0,5 | explícita | "Do Padrão do Gosto" (1757) | Há um padrão do gosto, fixado pelo veredito de críticos qualificados. |
 | Tema: sentir dor basta para contar moralmente | — | não documentada | — | Sem base encontrada. |
 | Tema: crer exige evidência | +1 | explícita | *Investigação sobre o entendimento* X | O sábio proporciona sua crença à evidência. |
@@ -802,15 +802,15 @@ Cobertura: **12 de 12** afirmações e 13 de 18 temas.
 | Tema: algo continua após a morte | -1 | explícita | "Da imortalidade da alma" (1777) | Os argumentos pela imortalidade não se sustentam. |
 | Tema: números e formas existem por si | -1 | explícita | *Tratado* 1.1.7 | Toda ideia abstrata é uma ideia particular usada de modo geral. |
 | Tema: agir bem é questão de caráter | +1 | explícita | *Tratado* 3.2.1; 3.3.1 | As ações só têm mérito como sinais do caráter; a virtude é uma qualidade da mente aprovada por quem a observa. |
-| Tema: emoções fortes devem ser eliminadas | -1 | explícita | *Tratado* 2.3.3 | A razão é, e deve ser, escrava das paixões. |
+| Tema: a raiva deve ser superada | — | não documentada | Tratado 2.3.3 | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | +0,5 | explícita | *Tratado* 3.2.2; 3.3.3 | A generosidade humana é limitada e começa pelos próximos; a moral corrige isso, mas parte daí. |
 | Tema: obedecer à lei mesmo injusta | +0,5 | explícita | *Tratado* 3.2.10; "Do contrato original" | Resistir só em casos extremos de tirania. |
 | Tema: o que foi ganho com justiça é seu | +0,5 | explícita | *Investigação sobre os princípios da moral* III | A igualdade perfeita de bens é impraticável e destruiria a indústria; a estabilidade da posse é base da justiça. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | — | não documentada | — | Sem base encontrada. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | — | Sem base encontrada. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
-Cobertura: **9 de 12** afirmações e 13 de 18 temas.
+Cobertura: **9 de 12** afirmações e 11 de 18 temas.
 
 ---
 
@@ -833,10 +833,10 @@ Cobertura: **9 de 12** afirmações e 13 de 18 temas.
 | 10. O indivíduo vem antes do grupo | -1 | explícita | *Contrato Social* I.6–7 | Cada um se entrega inteiramente à comunidade; quem recusar a vontade geral será forçado a ser livre. |
 | 11. O sentido da vida é criado por nós | — | não documentada | — | Sem base encontrada. |
 | 12. As instituições precisam mudar | +0,5 | disputada | *Contrato Social* II.8; *Discurso sobre a Desigualdade* | A crítica às instituições é radical, mas ele mesmo acha que povos já formados raramente suportam reformas profundas. |
-| Tema: tudo tem uma causa | — | não documentada | — | Sem base encontrada. |
+| Tema: o passado fixa todas as decisões | — | não documentada | — | Sem base encontrada. |
 | Tema: priorizar quem está pior | +0,5 | explícita | *Contrato Social* II.11 | A legislação deve sempre tender a manter a igualdade. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não documentada | — | Sem base encontrada. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | — | Sem base encontrada. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | +0,5 | explícita | *Discurso sobre a Desigualdade*, prefácio | Os animais são sensíveis e por isso participam do direito natural: não devem ser maltratados sem necessidade. |
 | Tema: crer exige evidência | -0,5 | explícita | *Emílio* IV ("Profissão de fé do vigário saboiano") | O sentimento interior guia onde a razão não decide. |
@@ -844,15 +844,15 @@ Cobertura: **9 de 12** afirmações e 13 de 18 temas.
 | Tema: algo continua após a morte | +0,5 | explícita | *Emílio* IV | O vigário espera a imortalidade da alma, sem a demonstrar. |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | — | não documentada | — | Sem base encontrada. |
-| Tema: emoções fortes devem ser eliminadas | -1 | explícita | *Emílio* IV | As paixões são os principais instrumentos da nossa conservação; querer destruí-las é vão e ridículo. |
+| Tema: a raiva deve ser superada | — | não documentada | Emílio IV | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | +0,5 | explícita | *Emílio* I | Desconfiar dos cosmopolitas que buscam nos livros os deveres que desdenham em casa. |
 | Tema: obedecer à lei mesmo injusta | — | não documentada | — | Uma lei da vontade geral não pode ser injusta por definição (*Contrato* II.6), o que não responde à pergunta. |
 | Tema: o que foi ganho com justiça é seu | -1 | explícita | *Discurso sobre a desigualdade* II; *Contrato social* I.9 | "O primeiro que, tendo cercado um terreno, disse 'isto é meu'…"; o Estado é senhor dos bens dos membros. |
 | Tema: ser livre é não depender de ninguém | +1 | explícita | *Contrato social* II.11; *Emílio* II | Nenhum cidadão tão rico que possa comprar outro, nem tão pobre que precise se vender; a dependência dos homens é a que corrompe. |
-| Tema: grandes fins justificam meios violentos | — | não documentada | — | Sem base encontrada. |
-| Tema: a natureza tem valor por si | +0,5 | explícita | *Emílio* I | "Tudo é bom ao sair das mãos do Autor das coisas; tudo degenera nas mãos do homem." |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | — | Sem base encontrada. |
+| Tema: a natureza tem valor por si | — | não documentada | Emílio I | O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica. |
 
-Cobertura: **9 de 12** afirmações e 10 de 18 temas.
+Cobertura: **9 de 12** afirmações e 8 de 18 temas.
 
 ---
 
@@ -875,10 +875,10 @@ Cobertura: **9 de 12** afirmações e 10 de 18 temas.
 | 10. O indivíduo vem antes do grupo | +0,5 | reconstruída | *Fundamentação* 4:434–436 | Cada pessoa tem dignidade e é fim em si mesma; o direito protege a liberdade de cada um. |
 | 11. O sentido da vida é criado por nós | -0,5 | reconstruída | CRPr 5:110–113 | O sumo bem é um fim necessário que a razão nos dá, não um sentido escolhido. |
 | 12. As instituições precisam mudar | 0 | disputada | MC 6:320; *O Conflito das Faculdades* (1798) | Nega o direito de revolução, mas vê na Revolução Francesa um sinal de progresso moral. |
-| Tema: tudo tem uma causa | +1 | explícita | CRP A189/B232 | No mundo dos fenômenos, tudo o que acontece tem uma causa (a Segunda Analogia). |
+| Tema: o passado fixa todas as decisões | — | não documentada | CRP A189/B232 | A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica. |
 | Tema: priorizar quem está pior | +0,5 | explícita | MC 6:326 | O Estado pode cobrar impostos para sustentar quem não consegue se manter. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não documentada | — | Sem base encontrada. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | — | Sem base encontrada. |
 | Tema: gosto se discute | +0,5 | explícita | CJ §§7–8, 33 | O juízo de gosto exige concordância de todos, mas não se prova por conceitos. |
 | Tema: sentir dor basta para contar moralmente | -1 | explícita | MC 6:442–443 | Só há deveres para com seres racionais; a crueldade com animais é errada por embrutecer quem a pratica. |
 | Tema: crer exige evidência | -0,5 | reconstruída | *Crítica da razão pura* B xxx; *Crítica da razão prática* 5:122–132 | "Tive de suprimir o saber para dar lugar à fé": crer em Deus e na imortalidade se justifica pela razão prática, não por evidência. |
@@ -886,15 +886,15 @@ Cobertura: **9 de 12** afirmações e 10 de 18 temas.
 | Tema: algo continua após a morte | +0,5 | explícita | *Crítica da razão prática* 5:122 | A imortalidade é um postulado, não um conhecimento. |
 | Tema: números e formas existem por si | 0 | reconstruída | *Crítica da razão pura* A713/B741 | Os objetos da matemática são construídos na intuição pura: nem coisas em si, nem só nomes. |
 | Tema: agir bem é questão de caráter | -1 | explícita | *Fundamentação* 4:393, 4:398 | Só a boa vontade é boa sem restrição; o mérito está em agir por dever, mesmo sem inclinação. |
-| Tema: emoções fortes devem ser eliminadas | +0,5 | explícita | *Metafísica dos costumes* 6:407–409; *Antropologia* §§73–74 | Defende a "apatia moral" e trata as paixões como doenças da mente; mas há um dever de cultivar a simpatia (6:456). |
+| Tema: a raiva deve ser superada | — | não documentada | Metafísica dos costumes 6:407–409; Antropologia §§73–74 | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | 0 | explícita | *Metafísica dos costumes* 6:451–452 | Os deveres de amor podem ter graus conforme a proximidade, mas a lei moral é a mesma para todos. |
 | Tema: obedecer à lei mesmo injusta | +1 | explícita | *Metafísica dos costumes* 6:318–323; "Teoria e prática" 8:299 | Não há direito de resistência ao soberano. |
 | Tema: o que foi ganho com justiça é seu | -0,5 | explícita | *Metafísica dos costumes* 6:326 | O Estado pode tributar os ricos para sustentar quem não consegue se manter. |
 | Tema: ser livre é não depender de ninguém | +1 | explícita | *Metafísica dos costumes* 6:237; 6:314 | O direito inato é a independência em relação ao arbítrio coercitivo de outro. |
-| Tema: grandes fins justificam meios violentos | -1 | explícita | *À paz perpétua* 8:346–347; *Fundamentação* 4:429 | Nenhum fim autoriza tratar uma pessoa só como meio; mesmo na guerra há atos proibidos. |
-| Tema: a natureza tem valor por si | -0,5 | explícita | *Metafísica dos costumes* 6:443 | Destruir o que é belo na natureza viola um dever para consigo mesmo, não para com ela. |
+| Tema: fins políticos podem justificar matar inocentes | -1 | reconstruída | *Fundamentação da Metafísica dos Costumes* 4:429 | Usar deliberadamente a morte de uma pessoa inocente como instrumento político a trata apenas como meio. É aplicação da fórmula da humanidade ao cenário do site. |
+| Tema: a natureza tem valor por si | -0,5 | reconstruída | *Metafísica dos Costumes* 6:443, §17 | Condena destruir a beleza natural por um dever para consigo e pelo efeito sobre a disposição moral. Aproximação limitada ao polo de deveres indiretos; não autoriza a destruição nem equivale à ética de Singer. |
 
-Cobertura: **12 de 12** afirmações e 16 de 18 temas.
+Cobertura: **12 de 12** afirmações e 14 de 18 temas.
 
 ---
 
@@ -917,10 +917,10 @@ Cobertura: **12 de 12** afirmações e 16 de 18 temas.
 | 10. O indivíduo vem antes do grupo | -1 | explícita | *Reflexões* | A sociedade é uma parceria entre mortos, vivos e quem vai nascer; o afeto começa no "pequeno pelotão". |
 | 11. O sentido da vida é criado por nós | -0,5 | reconstruída | *Reflexões* | Cada sociedade é uma cláusula do "grande contrato primitivo da sociedade eterna", que liga o visível ao invisível segundo uma ordem que não escolhemos. Ele não discute o sentido da vida diretamente; por isso -0,5. |
 | 12. As instituições precisam mudar | -1 | explícita | *Reflexões* | Defende a reforma gradual e a preservação da herança contra a ruptura revolucionária. |
-| Tema: tudo tem uma causa | — | não documentada | — | Sem base encontrada. |
+| Tema: o passado fixa todas as decisões | — | não documentada | — | Sem base encontrada. |
 | Tema: priorizar quem está pior | -0,5 | explícita | *Pensamentos e Detalhes sobre a Escassez* (1795) | O governo não deve socorrer os pobres com intervenções no mercado. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não documentada | — | Sem base encontrada. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | — | Sem base encontrada. |
 | Tema: gosto se discute | +0,5 | explícita | *Investigação sobre o Sublime e o Belo*, introdução | Os princípios do gosto são os mesmos em todos os seres humanos. |
 | Tema: sentir dor basta para contar moralmente | — | não documentada | — | Sem base encontrada. |
 | Tema: crer exige evidência | -0,5 | explícita | *Reflexões* | Defende o "preconceito justo": em vez de descartá-lo por não ter razões explícitas, guardá-lo, porque ele faz da virtude um hábito. |
@@ -928,15 +928,15 @@ Cobertura: **12 de 12** afirmações e 16 de 18 temas.
 | Tema: algo continua após a morte | — | não documentada | — | Sem base encontrada. |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | +0,5 | reconstruída | *Reflexões* | A prudência vale mais que princípios abstratos. |
-| Tema: emoções fortes devem ser eliminadas | — | não documentada | — | Sem base encontrada. |
+| Tema: a raiva deve ser superada | — | não documentada | — | Sem base encontrada. |
 | Tema: devemos mais a quem é próximo | +1 | explícita | *Reflexões* | Amar o "pequeno pelotão" a que pertencemos é o primeiro princípio dos afetos públicos. |
 | Tema: obedecer à lei mesmo injusta | +0,5 | reconstruída | *Reflexões* | A Revolução de 1688 só se justificou por uma "necessidade grave e imperiosa". |
 | Tema: o que foi ganho com justiça é seu | +1 | explícita | *Reflexões*; "Pensamentos e detalhes sobre a escassez" (1795) | Condena o confisco dos bens da Igreja; defende a herança e o mercado livre de cereais. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | -0,5 | reconstruída | *Reflexões* | Condena a violência revolucionária, embora defenda a guerra contra a França revolucionária. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | Reflexões | O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
-Cobertura: **8 de 12** afirmações e 8 de 18 temas.
+Cobertura: **8 de 12** afirmações e 7 de 18 temas.
 
 ---
 
@@ -959,10 +959,10 @@ Cobertura: **8 de 12** afirmações e 8 de 18 temas.
 | 10. O indivíduo vem antes do grupo | +0,5 | explícita | IPML I.4 | A comunidade é um corpo fictício; o interesse dela é só a soma dos interesses dos seus membros. |
 | 11. O sentido da vida é criado por nós | — | não documentada | — | Sem base encontrada. |
 | 12. As instituições precisam mudar | +1 | explícita | *Plan of Parliamentary Reform* (1817) | Propõe reformas radicais do Parlamento, do direito e das prisões. |
-| Tema: tudo tem uma causa | — | não documentada | — | Sem base encontrada. |
+| Tema: o passado fixa todas as decisões | — | não documentada | — | Sem base encontrada. |
 | Tema: priorizar quem está pior | 0 | disputada | *Princípios do Código Civil* | A igualdade aumenta a felicidade total, mas cede quando conflita com a segurança da propriedade. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não documentada | — | Sem base encontrada. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | — | Sem base encontrada. |
 | Tema: gosto se discute | -0,5 | explícita | *The Rationale of Reward* (1825) | Preconceito à parte, o jogo de alfinetes vale tanto quanto a poesia, se der o mesmo prazer. |
 | Tema: sentir dor basta para contar moralmente | +1 | explícita | IPML 17 | A questão não é se podem raciocinar ou falar, mas se podem sofrer. |
 | Tema: crer exige evidência | — | não documentada | — | Escreveu contra a religião natural, mas sem a tese da ética da crença. |
@@ -970,12 +970,12 @@ Cobertura: **8 de 12** afirmações e 8 de 18 temas.
 | Tema: algo continua após a morte | — | não documentada | — | Sem base encontrada. |
 | Tema: números e formas existem por si | -1 | explícita | *Fragmento sobre a ontologia* | Distingue entidades reais das "fictícias", que só existem na linguagem. |
 | Tema: agir bem é questão de caráter | -1 | explícita | *Introdução aos princípios* X | Nenhum motivo é bom ou mau em si; só as consequências contam. |
-| Tema: emoções fortes devem ser eliminadas | — | não documentada | — | Sem base encontrada. |
+| Tema: a raiva deve ser superada | — | não documentada | — | Sem base encontrada. |
 | Tema: devemos mais a quem é próximo | -1 | reconstruída | Mill, *Utilitarismo* V | "Cada um conta como um, ninguém como mais de um", fórmula que Mill atribui a ele. |
 | Tema: obedecer à lei mesmo injusta | +0,5 | explícita | *Fragmento sobre o governo*, prefácio; IV.21 | "Obedecer pontualmente, censurar livremente"; resistir só quando o dano da obediência superar o da resistência. |
 | Tema: o que foi ganho com justiça é seu | +0,5 | explícita | *Princípios do código civil* I | A segurança da propriedade vem antes da igualdade, embora a igualdade aumente a utilidade. |
 | Tema: ser livre é não depender de ninguém | -1 | reconstruída | SEP `liberty-positive-negative`; Pettit, *Republicanism* | É uma das origens da ideia de liberdade como simples ausência de coerção. |
-| Tema: grandes fins justificam meios violentos | +0,5 | reconstruída | *Introdução aos princípios* I; manuscritos sobre a tortura (1804) | Só as consequências contam; chegou a admitir a tortura em casos extremos. |
+| Tema: fins políticos podem justificar matar inocentes | +0,5 | reconstruída | *Introdução aos Princípios da Moral e da Legislação* I.2–7 | O princípio de utilidade avalia todas as ações, inclusive as de governo, pelo saldo de felicidade e sofrimento. Uma exceção ao limite contra matar inocentes é uma aplicação editorial possível, condicionada a todas as consequências, não uma aprovação textual do cenário. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
 Cobertura: **8 de 12** afirmações e 10 de 18 temas.
@@ -1001,10 +1001,10 @@ Cobertura: **8 de 12** afirmações e 10 de 18 temas.
 | 10. O indivíduo vem antes do grupo | -1 | explícita | *Filosofia do Direito* §258 | O Estado é a efetividade da ideia ética; o dever mais alto do indivíduo é ser membro dele. |
 | 11. O sentido da vida é criado por nós | -1 | reconstruída | *Filosofia da História*, introdução | A história é o progresso da consciência da liberdade; o sentido está na razão que a conduz. |
 | 12. As instituições precisam mudar | -0,5 | explícita | *Filosofia do Direito*, prefácio | A filosofia chega sempre tarde demais para dizer como o mundo deve ser. |
-| Tema: tudo tem uma causa | — | não documentada | — | Sem base encontrada. |
+| Tema: o passado fixa todas as decisões | — | não documentada | — | Sem base encontrada. |
 | Tema: priorizar quem está pior | — | não documentada | — | Sem base encontrada. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não documentada | — | Sem base encontrada. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | — | Sem base encontrada. |
 | Tema: gosto se discute | +0,5 | reconstruída | *Cursos de Estética*, introdução | A arte é a aparição sensível da Ideia; há critérios para julgá-la. |
 | Tema: sentir dor basta para contar moralmente | -1 | reconstruída | *Filosofia do Direito* §§44, 47 | Os animais não têm direito sobre a própria vida; podem ser propriedade. |
 | Tema: crer exige evidência | — | não documentada | — | Sem base encontrada. |
@@ -1012,15 +1012,15 @@ Cobertura: **8 de 12** afirmações e 10 de 18 temas.
 | Tema: algo continua após a morte | — | não documentada | — | Sem base encontrada. |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | +0,5 | reconstruída | *Filosofia do direito* §§135, 150 | Critica o formalismo do dever kantiano; a virtude é a retidão dentro da vida ética da comunidade. |
-| Tema: emoções fortes devem ser eliminadas | -1 | explícita | *Filosofia da história*, introdução | Nada de grande no mundo foi feito sem paixão. |
+| Tema: a raiva deve ser superada | — | não documentada | Filosofia da história, introdução | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | +0,5 | explícita | *Filosofia do direito* §§158–181 | A família é o primeiro momento da vida ética. |
 | Tema: obedecer à lei mesmo injusta | +0,5 | reconstruída | *Filosofia do direito* §§257–268 | O Estado é a efetivação da liberdade; não há um direito de resistência. |
 | Tema: o que foi ganho com justiça é seu | +0,5 | explícita | *Filosofia do direito* §§41–49; 241–245 | A propriedade é a existência exterior da liberdade; mas a pobreza é um problema que a sociedade civil não resolve sozinha. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | +0,5 | disputada | *Filosofia da história*, introdução | Os indivíduos históricos pisam "flores inocentes" a caminho; é descrição ou aprovação, conforme o intérprete. |
-| Tema: a natureza tem valor por si | -0,5 | explícita | *Filosofia do direito* §44 | A vontade tem o direito de se apropriar de toda coisa. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | Filosofia da história, introdução | O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica. |
+| Tema: a natureza tem valor por si | — | não documentada | Filosofia do direito §44 | O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica. |
 
-Cobertura: **11 de 12** afirmações e 10 de 18 temas.
+Cobertura: **11 de 12** afirmações e 7 de 18 temas.
 
 ---
 
@@ -1043,10 +1043,10 @@ Cobertura: **11 de 12** afirmações e 10 de 18 temas.
 | 10. O indivíduo vem antes do grupo | +0,5 | reconstruída | *Aforismos para a Sabedoria de Vida* V | Só se é livre na solidão; a sociedade exige renúncia. |
 | 11. O sentido da vida é criado por nós | — | não documentada | — | Sem base encontrada. |
 | 12. As instituições precisam mudar | -0,5 | reconstruída | SEP `schopenhauer` | Vê o Estado como mal necessário para conter o egoísmo; foi hostil à revolução de 1848. |
-| Tema: tudo tem uma causa | +1 | explícita | *Sobre a Liberdade da Vontade*, cap. 3 | Toda ação segue necessariamente do caráter e dos motivos. |
+| Tema: o passado fixa todas as decisões | +1 | explícita | *Parerga e Paralipomena*, ensaios sobre a liberdade e o fatalismo; *Sobre a Liberdade da Vontade* 3 | Mantidos o caráter e as circunstâncias, a pessoa não pode agir de outro modo. Texto consultado: tradução de T. Bailey Saunders, *On Human Nature*, seção “Free-Will and Fatalism”. |
 | Tema: priorizar quem está pior | — | não documentada | — | Sem base encontrada. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não documentada | — | Sem base encontrada. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | — | Sem base encontrada. |
 | Tema: gosto se discute | +0,5 | explícita | MVR I, livro III | A contemplação estética capta as Ideias, e a arte se mede por isso. |
 | Tema: sentir dor basta para contar moralmente | +1 | explícita | *Sobre o Fundamento da Moral* §19 | A compaixão se estende aos animais; maltratá-los é cruel e errado. |
 | Tema: crer exige evidência | — | não documentada | — | Sem base encontrada. |
@@ -1054,15 +1054,15 @@ Cobertura: **11 de 12** afirmações e 10 de 18 temas.
 | Tema: algo continua após a morte | -0,5 | disputada | MVR I §54; II cap. 41 | O indivíduo acaba; a vontade, que é o em-si, não. Há quem leia isso como uma forma de continuidade. |
 | Tema: números e formas existem por si | +0,5 | explícita | MVR I §30–32 | As Ideias, no sentido de Platão, são o objeto da arte. |
 | Tema: agir bem é questão de caráter | +0,5 | reconstruída | *Sobre o fundamento da moral* §§16–19; MVR I §55 | A moral nasce da compaixão, não de regras; o caráter não muda. |
-| Tema: emoções fortes devem ser eliminadas | +1 | explícita | MVR I §68 | A salvação está em negar a vontade, pela ascese. |
+| Tema: a raiva deve ser superada | — | não documentada | MVR I §68 | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | -0,5 | reconstruída | *Sobre o fundamento da moral* §§16–19 | A compaixão alcança todo ser que sofre, sem distinção. |
 | Tema: obedecer à lei mesmo injusta | — | não documentada | — | Sem base encontrada. |
 | Tema: o que foi ganho com justiça é seu | +0,5 | explícita | MVR I §62 | A propriedade fundada no trabalho é legítima. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | — | não documentada | — | Sem base encontrada. |
-| Tema: a natureza tem valor por si | +0,5 | reconstruída | MVR II; *Sobre o fundamento da moral* §19 | A mesma vontade se manifesta em todos os seres; condena a crueldade com animais. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | — | Sem base encontrada. |
+| Tema: a natureza tem valor por si | — | não documentada | MVR II; Sobre o fundamento da moral §19 | O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica. |
 
-Cobertura: **9 de 12** afirmações e 11 de 18 temas.
+Cobertura: **9 de 12** afirmações e 9 de 18 temas.
 
 ---
 
@@ -1085,10 +1085,10 @@ Cobertura: **9 de 12** afirmações e 11 de 18 temas.
 | 10. O indivíduo vem antes do grupo | +1 | explícita | *Sobre a Liberdade* 1 | Sobre si mesmo, o indivíduo é soberano. |
 | 11. O sentido da vida é criado por nós | +0,5 | reconstruída | *Sobre a Liberdade* 3 | Quem deixa o mundo escolher seu plano de vida só precisa da faculdade de imitação. |
 | 12. As instituições precisam mudar | +0,5 | explícita | *A Sujeição das Mulheres* (1869) | Defende mudanças profundas nas leis sobre as mulheres. |
-| Tema: tudo tem uma causa | +1 | explícita | *Sistema de Lógica* VI.2 | Doutrina da necessidade: as ações seguem dos motivos e do caráter. |
+| Tema: o passado fixa todas as decisões | +1 | explícita | *Sistema de Lógica* VI.2, §§1–3 | Dados o caráter e todos os motivos, a conduta poderia ser inferida sem erro. Isso não elimina a formação do caráter nem equivale a fatalismo. |
 | Tema: priorizar quem está pior | +0,5 | reconstruída | *Princípios de Economia Política* II.2 | Defende limitar as heranças; no fim da vida simpatizava com reformas socialistas. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não documentada | — | Sem base encontrada. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | — | Sem base encontrada. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | +1 | explícita | *Utilitarismo* 2; "Whewell on Moral Philosophy" (1852) | A felicidade de toda a criação senciente conta. |
 | Tema: crer exige evidência | +0,5 | explícita | "Teísmo" (1874), parte V | Avalia a religião pela evidência e conclui pelo ceticismo, mas admite a esperança. |
@@ -1096,15 +1096,15 @@ Cobertura: **9 de 12** afirmações e 11 de 18 temas.
 | Tema: algo continua após a morte | 0 | explícita | "Teísmo" | Não há evidência a favor nem contra; a esperança é permitida. |
 | Tema: números e formas existem por si | -1 | explícita | *Sistema de lógica* II.5–6 | As verdades da matemática são generalizações da experiência. |
 | Tema: agir bem é questão de caráter | -0,5 | explícita | *Utilitarismo* II | O motivo não muda a moralidade do ato, embora mude o mérito de quem age. |
-| Tema: emoções fortes devem ser eliminadas | -1 | explícita | *Sobre a liberdade* III | Desejos e impulsos fortes são parte de um ser humano completo. |
+| Tema: a raiva deve ser superada | — | não documentada | Sobre a liberdade III | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | -0,5 | explícita | *Utilitarismo* II | O utilitarismo pede imparcialidade de espectador desinteressado e benevolente. |
 | Tema: obedecer à lei mesmo injusta | — | não documentada | — | Sem base encontrada. |
 | Tema: o que foi ganho com justiça é seu | -0,5 | explícita | *Princípios de economia política* II.2 §4 | Propõe limitar o quanto cada um pode receber por herança. |
 | Tema: ser livre é não depender de ninguém | +0,5 | explícita | *A sujeição das mulheres* II | A esposa sob um marido bom continua sujeita: a bondade dele não muda a condição de dependência. |
-| Tema: grandes fins justificam meios violentos | — | não documentada | — | Sem base encontrada. |
-| Tema: a natureza tem valor por si | 0 | disputada | "Natureza"; *Princípios* IV.6 | Diz que a natureza não é modelo moral, mas lamenta um mundo sem lugares selvagens. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | — | Sem base encontrada. |
+| Tema: a natureza tem valor por si | — | não documentada | "Natureza"; Princípios IV.6 | O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica. |
 
-Cobertura: **12 de 12** afirmações e 13 de 18 temas.
+Cobertura: **12 de 12** afirmações e 11 de 18 temas.
 
 ---
 
@@ -1129,10 +1129,10 @@ As obras são de pseudônimos que nem sempre falam por Kierkegaard (SEP). As pos
 | 10. O indivíduo vem antes do grupo | +1 | explícita | *O Ponto de Vista da Minha Obra*, "Aquele Indivíduo" | A multidão é a inverdade; a verdade está no indivíduo. |
 | 11. O sentido da vida é criado por nós | 0 | disputada | *A Doença para a Morte* | O eu é uma tarefa a assumir, mas diante de Deus. |
 | 12. As instituições precisam mudar | — | não documentada | — | Sem base encontrada. |
-| Tema: tudo tem uma causa | -1 | explícita | *Migalhas Filosóficas*, Interlúdio | Tudo o que vem a existir vem por liberdade, não por necessidade. |
+| Tema: o passado fixa todas as decisões | — | não documentada | Migalhas Filosóficas, Interlúdio | A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica. |
 | Tema: priorizar quem está pior | — | não documentada | — | Sem base encontrada. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não documentada | — | Sem base encontrada. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | — | Sem base encontrada. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | — | não documentada | — | Sem base encontrada. |
 | Tema: crer exige evidência | -1 | explícita | *Pós-escrito conclusivo* | A fé é a incerteza objetiva apropriada com a paixão mais interior. |
@@ -1140,15 +1140,15 @@ As obras são de pseudônimos que nem sempre falam por Kierkegaard (SEP). As pos
 | Tema: algo continua após a morte | +1 | reconstruída | *Discursos cristãos*; *As obras do amor* | A imortalidade como juízo sobre o indivíduo. |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | — | não documentada | — | Sem base encontrada. |
-| Tema: emoções fortes devem ser eliminadas | -1 | explícita | *Temor e tremor*; *Pós-escrito* | A fé é a paixão mais alta; falta paixão à época, não razão. |
+| Tema: a raiva deve ser superada | — | não documentada | Temor e tremor; Pós-escrito | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | -0,5 | explícita | *As obras do amor* II | O "próximo" é todo ser humano; o amor preferencial é amor de si. |
 | Tema: obedecer à lei mesmo injusta | — | não documentada | — | Sem base encontrada. |
 | Tema: o que foi ganho com justiça é seu | — | não documentada | — | Sem base encontrada. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | — | não documentada | — | Sem base encontrada. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | — | Sem base encontrada. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
-Cobertura: **10 de 12** afirmações e 6 de 18 temas.
+Cobertura: **10 de 12** afirmações e 4 de 18 temas.
 
 ---
 
@@ -1171,10 +1171,10 @@ Cobertura: **10 de 12** afirmações e 6 de 18 temas.
 | 10. O indivíduo vem antes do grupo | -1 | explícita | *Teses sobre Feuerbach* VI | A essência humana é o conjunto das relações sociais. |
 | 11. O sentido da vida é criado por nós | — | não documentada | — | Sem base encontrada. |
 | 12. As instituições precisam mudar | +1 | explícita | *Teses sobre Feuerbach* XI | O que importa é transformar o mundo. |
-| Tema: tudo tem uma causa | +0,5 | disputada | *Contribuição à Crítica da Economia Política*, prefácio (1859) | As condições materiais determinam a consciência, mas o grau de determinismo da teoria é disputado. |
+| Tema: o passado fixa todas as decisões | — | não documentada | Contribuição à Crítica da Economia Política, prefácio (1859) | A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica. |
 | Tema: priorizar quem está pior | +0,5 | disputada | *Crítica do Programa de Gotha* | "A cada um segundo suas necessidades", mas critica quem põe a distribuição no centro. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não documentada | — | Sem base encontrada. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | — | Sem base encontrada. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | — | não documentada | — | Sem base encontrada. |
 | Tema: crer exige evidência | — | não documentada | — | Sem base encontrada. |
@@ -1182,15 +1182,15 @@ Cobertura: **10 de 12** afirmações e 6 de 18 temas.
 | Tema: algo continua após a morte | -1 | reconstruída | *A ideologia alemã* | Materialismo. |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | — | não documentada | — | Sem base encontrada. |
-| Tema: emoções fortes devem ser eliminadas | — | não documentada | — | Sem base encontrada. |
+| Tema: a raiva deve ser superada | — | não documentada | — | Sem base encontrada. |
 | Tema: devemos mais a quem é próximo | — | não documentada | — | Sem base encontrada. |
 | Tema: obedecer à lei mesmo injusta | -1 | reconstruída | *Manifesto comunista* IV | Os fins só se alcançam pela derrubada da ordem existente. |
 | Tema: o que foi ganho com justiça é seu | -1 | explícita | *Manifesto comunista* II | Abolição da propriedade burguesa e do direito de herança. |
 | Tema: ser livre é não depender de ninguém | +1 | explícita | *O Capital* I cap. 6; *Trabalho assalariado e capital* | O trabalhador é livre para vender sua força de trabalho e obrigado a vendê-la. |
-| Tema: grandes fins justificam meios violentos | +1 | explícita | *O Capital* I, "A chamada acumulação primitiva"; *Manifesto* IV | A violência é a parteira de toda sociedade velha que traz uma nova no ventre; "derrubada violenta". |
-| Tema: a natureza tem valor por si | 0 | disputada | *Manuscritos de 1844*; *O Capital* III cap. 46 | A natureza é o "corpo inorgânico" humanizado pelo trabalho; mas ninguém é dono da terra, só usufrutuário, com o dever de deixá-la melhor às gerações seguintes. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | O Capital I, "A chamada acumulação primitiva"; Manifesto IV | O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica. |
+| Tema: a natureza tem valor por si | — | não documentada | Manuscritos de 1844; O Capital III cap. 46 | O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica. |
 
-Cobertura: **8 de 12** afirmações e 9 de 18 temas.
+Cobertura: **8 de 12** afirmações e 6 de 18 temas.
 
 ---
 
@@ -1213,10 +1213,10 @@ Cobertura: **8 de 12** afirmações e 9 de 18 temas.
 | 10. O indivíduo vem antes do grupo | — | não documentada | — | Sem base encontrada. |
 | 11. O sentido da vida é criado por nós | +0,5 | explícita | "A Vida Vale a Pena?" (1895) | Crer que a vida vale a pena ajuda a criar esse fato. |
 | 12. As instituições precisam mudar | — | não documentada | — | Sem base encontrada. |
-| Tema: tudo tem uma causa | -1 | explícita | "O Dilema do Determinismo" | O universo tem possibilidades reais em aberto. |
+| Tema: o passado fixa todas as decisões | -1 | explícita | “O Dilema do Determinismo” (1884), exemplo dos caminhos Divinity Avenue e Oxford Street | Defende alternativas reais que o restante do mundo não fixa em uma única possibilidade. |
 | Tema: priorizar quem está pior | — | não documentada | — | Sem base encontrada. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | -0,5 | explícita | *Pragmatismo* II | As teorias são instrumentos, não cópias da realidade. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | Pragmatismo II | A fonte anteriormente usada não basta para uma posição neste recorte: falar de instrumentos, limitar o conhecimento das essências ou defender uma forma particular de realismo exige distinguir crença, conhecimento e aceitação de teorias. Atribuição suspensa até pesquisa específica. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | — | não documentada | — | Sem base encontrada. |
 | Tema: crer exige evidência | -1 | explícita | "A vontade de crer" (1896) | Diante de uma opção viva, forçada e importante que a razão não decide, a natureza passional pode e deve decidir. |
@@ -1224,15 +1224,15 @@ Cobertura: **8 de 12** afirmações e 9 de 18 temas.
 | Tema: algo continua após a morte | 0 | explícita | "A imortalidade humana" (1898) | Defende só que a imortalidade não é impossível. |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | — | não documentada | — | Sem base encontrada. |
-| Tema: emoções fortes devem ser eliminadas | -0,5 | reconstruída | "A vontade de crer"; "O sentimento de racionalidade" | As paixões têm papel legítimo na vida e na crença. |
+| Tema: a raiva deve ser superada | — | não documentada | "A vontade de crer"; "O sentimento de racionalidade" | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | — | não documentada | — | Sem base encontrada. |
 | Tema: obedecer à lei mesmo injusta | — | não documentada | — | Sem base encontrada. |
 | Tema: o que foi ganho com justiça é seu | — | não documentada | — | Sem base encontrada. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | -0,5 | reconstruída | "O equivalente moral da guerra" (1910) | Busca substituir a guerra por outras formas de disciplina e coragem. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | "O equivalente moral da guerra" (1910) | O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
-Cobertura: **9 de 12** afirmações e 7 de 18 temas.
+Cobertura: **9 de 12** afirmações e 4 de 18 temas.
 
 ---
 
@@ -1255,10 +1255,10 @@ Cobertura: **9 de 12** afirmações e 7 de 18 temas.
 | 10. O indivíduo vem antes do grupo | +1 | reconstruída | ABM 199, 212 | Critica a moral de rebanho e valoriza o indivíduo excepcional. |
 | 11. O sentido da vida é criado por nós | +1 | explícita | *Zaratustra* I, "Das mil e uma metas"; *A Gaia Ciência* §335 | Os valores são criados; queremos ser os que dão leis a si mesmos. |
 | 12. As instituições precisam mudar | +0,5 | disputada | *Ecce Homo*; SEP `nietzsche-moral-political` | Quer a transvaloração de todos os valores, mas despreza socialistas, democratas e revolucionários. |
-| Tema: tudo tem uma causa | +0,5 | disputada | ABM 21 | Nega a vontade livre, mas chama a própria ideia de causa e efeito de ficção útil. |
+| Tema: o passado fixa todas as decisões | — | não documentada | ABM 21 | A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica. |
 | Tema: priorizar quem está pior | -0,5 | reconstruída | *Zaratustra* II, "Das tarântulas" | Ataca os pregadores da igualdade. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não documentada | — | Sem base encontrada. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | — | Sem base encontrada. |
 | Tema: gosto se discute | -0,5 | explícita | *Crepúsculo*, "Incursões" 19–20 | Nada é belo em si: o homem projeta a própria imagem nas coisas. |
 | Tema: sentir dor basta para contar moralmente | — | não documentada | — | Sem base encontrada. |
 | Tema: crer exige evidência | +0,5 | disputada | *O Anticristo* 50–52; *Genealogia da moral* III.24 | "Fé significa não querer saber o que é verdade"; mas ele também questiona o valor da verdade. |
@@ -1266,15 +1266,15 @@ Cobertura: **9 de 12** afirmações e 7 de 18 temas.
 | Tema: algo continua após a morte | -1 | explícita | *O Anticristo* 43; *Assim falou Zaratustra* I | A imortalidade pessoal é a grande mentira que tira o centro de gravidade da vida. |
 | Tema: números e formas existem por si | -1 | explícita | *Crepúsculo dos ídolos*, "Como o 'mundo verdadeiro' acabou virando fábula" | Não há um mundo verdadeiro por trás do aparente. |
 | Tema: agir bem é questão de caráter | +0,5 | disputada | *Genealogia da moral* I; SEP `nietzsche-moral-political` | Avalia tipos de pessoa e não regras; há quem o leia como ético das virtudes, e quem não. |
-| Tema: emoções fortes devem ser eliminadas | -1 | explícita | *Crepúsculo dos ídolos*, "A moral como antinatureza" 1 | Atacar as paixões pela raiz é atacar a vida pela raiz. |
+| Tema: a raiva deve ser superada | — | não documentada | Crepúsculo dos ídolos, "A moral como antinatureza" 1 | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | — | não documentada | — | Sem base encontrada. |
 | Tema: obedecer à lei mesmo injusta | — | não documentada | — | Sem base encontrada. |
 | Tema: o que foi ganho com justiça é seu | — | não documentada | — | Sem base encontrada. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | — | não documentada | — | Sem base encontrada. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | — | Sem base encontrada. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
-Cobertura: **11 de 12** afirmações e 9 de 18 temas.
+Cobertura: **11 de 12** afirmações e 7 de 18 temas.
 
 ---
 
@@ -1299,10 +1299,10 @@ Russell mudou de posição várias vezes, sobretudo em ética (SEP `russell-mora
 | 10. O indivíduo vem antes do grupo | — | não documentada | — | Sem base encontrada. |
 | 11. O sentido da vida é criado por nós | +1 | explícita | "A Free Man's Worship" (1903) | O universo é indiferente; cabe a nós construir os nossos ideais. |
 | 12. As instituições precisam mudar | +0,5 | explícita | *Roads to Freedom* (1918) | Defende reformas profundas rumo a um socialismo de guildas. |
-| Tema: tudo tem uma causa | — | não documentada | — | Sem base encontrada. |
+| Tema: o passado fixa todas as decisões | — | não documentada | — | Sem base encontrada. |
 | Tema: priorizar quem está pior | +0,5 | reconstruída | *Roads to Freedom* (1918) | Defende que todos tenham o necessário garantido. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | +0,5 | reconstruída | *The Analysis of Matter* (1927) | A física conhece a estrutura do mundo, não a natureza intrínseca (realismo estrutural). |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | The Analysis of Matter (1927) | A fonte anteriormente usada não basta para uma posição neste recorte: falar de instrumentos, limitar o conhecimento das essências ou defender uma forma particular de realismo exige distinguir crença, conhecimento e aceitação de teorias. Atribuição suspensa até pesquisa específica. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | — | não documentada | — | Sem base encontrada. |
 | Tema: crer exige evidência | +1 | explícita | *Ensaios céticos* (1928), introdução | É indesejável acreditar numa proposição quando não há base alguma para supô-la verdadeira. |
@@ -1310,15 +1310,15 @@ Russell mudou de posição várias vezes, sobretudo em ética (SEP `russell-mora
 | Tema: algo continua após a morte | -1 | explícita | "Sobrevivemos à morte?" (1936) | A memória e o caráter dependem do cérebro. |
 | Tema: números e formas existem por si | +1 | disputada | *Os problemas da filosofia* cap. 9–10 | Os universais existem e não dependem da mente; mais tarde ele mudou de posição. |
 | Tema: agir bem é questão de caráter | — | não documentada | — | Sem base encontrada. |
-| Tema: emoções fortes devem ser eliminadas | — | não documentada | — | Sem base encontrada. |
+| Tema: a raiva deve ser superada | — | não documentada | — | Sem base encontrada. |
 | Tema: devemos mais a quem é próximo | — | não documentada | — | Sem base encontrada. |
 | Tema: obedecer à lei mesmo injusta | -0,5 | explícita | Prisão em 1918 e em 1961 | Foi preso por pacifismo e por desobediência civil contra as armas nucleares. |
 | Tema: o que foi ganho com justiça é seu | -0,5 | reconstruída | *Caminhos para a liberdade* (1918) | Defende um socialismo de guildas. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | -0,5 | disputada | *Princípios de reconstrução social* (1916) | Pacifista na Primeira Guerra, mas apoiou a guerra contra Hitler. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | Princípios de reconstrução social (1916) | O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
-Cobertura: **9 de 12** afirmações e 9 de 18 temas.
+Cobertura: **9 de 12** afirmações e 7 de 18 temas.
 
 ---
 
@@ -1341,10 +1341,10 @@ Cobertura: **9 de 12** afirmações e 9 de 18 temas.
 | 10. O indivíduo vem antes do grupo | -0,5 | disputada | EH; *Crítica da Razão Dialética* | Ao escolher para mim escolho para todos; depois se aproxima do marxismo e do coletivo. |
 | 11. O sentido da vida é criado por nós | +1 | explícita | EH | A existência precede a essência. |
 | 12. As instituições precisam mudar | +1 | explícita | *Crítica da Razão Dialética*; SEP `sartre` | Defende o engajamento político e a revolução. |
-| Tema: tudo tem uma causa | -1 | reconstruída | *O Ser e o Nada* IV.1 | A liberdade não é efeito de causas; os motivos só têm peso pela escolha. |
+| Tema: o passado fixa todas as decisões | — | não documentada | O Ser e o Nada IV.1 | A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica. |
 | Tema: priorizar quem está pior | +0,5 | reconstruída | *Crítica da Razão Dialética* | A escassez e a exploração devem ser superadas. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não documentada | — | Sem base encontrada. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | — | Sem base encontrada. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | — | não documentada | — | Sem base encontrada. |
 | Tema: crer exige evidência | — | não documentada | — | Sem base encontrada. |
@@ -1352,15 +1352,15 @@ Cobertura: **9 de 12** afirmações e 9 de 18 temas.
 | Tema: algo continua após a morte | -1 | reconstruída | *O ser e o nada* IV.1 | A morte é o fim das possibilidades, vinda de fora. |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | — | não documentada | — | Sem base encontrada. |
-| Tema: emoções fortes devem ser eliminadas | — | não documentada | — | Sem base encontrada. |
+| Tema: a raiva deve ser superada | — | não documentada | — | Sem base encontrada. |
 | Tema: devemos mais a quem é próximo | — | não documentada | — | Sem base encontrada. |
 | Tema: obedecer à lei mesmo injusta | -1 | reconstruída | Prefácio a *Os condenados da terra* (1961) | Apoio à luta anticolonial contra a ordem legal francesa. |
 | Tema: o que foi ganho com justiça é seu | -0,5 | reconstruída | *Crítica da razão dialética* | Adere ao marxismo como "filosofia insuperável do nosso tempo". |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | +1 | explícita | *As mãos sujas* (1948); prefácio a *Os condenados da terra* | Na peça, Hoederer diz ter as mãos sujas "até os cotovelos" e defende que a política exige isso; a violência anticolonial como resposta à violência colonial. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | As mãos sujas (1948); prefácio a Os condenados da terra | O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
-Cobertura: **8 de 12** afirmações e 7 de 18 temas.
+Cobertura: **8 de 12** afirmações e 5 de 18 temas.
 
 ---
 
@@ -1383,10 +1383,10 @@ Cobertura: **8 de 12** afirmações e 7 de 18 temas.
 | 10. O indivíduo vem antes do grupo | -0,5 | reconstruída | MA I | Querer-se livre é querer os outros livres: a liberdade de cada um depende da dos outros. |
 | 11. O sentido da vida é criado por nós | +1 | explícita | MA I; *O Segundo Sexo* II | A existência não tem sentido dado; cabe a nós criá-lo. |
 | 12. As instituições precisam mudar | +1 | explícita | *O Segundo Sexo*, conclusão | A condição das mulheres exige mudar as instituições. |
-| Tema: tudo tem uma causa | -0,5 | reconstruída | *O Segundo Sexo* I, "Os dados da biologia"; MA I | Os fatos da biologia não fixam um destino: "ninguém nasce mulher, torna-se". O alvo é o determinismo biológico e social, não a causalidade em geral; por isso -0,5. |
+| Tema: o passado fixa todas as decisões | — | não documentada | O Segundo Sexo I, "Os dados da biologia"; MA I | A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica. |
 | Tema: priorizar quem está pior | +0,5 | reconstruída | MA III | Querer a própria liberdade obriga a querer a dos oprimidos e a tomar o lado deles contra o opressor. Ela fala de opressão, não de distribuição de bens; por isso +0,5. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não documentada | — | Sem base encontrada. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | — | Sem base encontrada. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | — | não documentada | — | Sem base encontrada. |
 | Tema: crer exige evidência | — | não documentada | — | Sem base encontrada. |
@@ -1394,15 +1394,15 @@ Cobertura: **8 de 12** afirmações e 7 de 18 temas.
 | Tema: algo continua após a morte | -1 | reconstruída | *Uma morte muito suave* (1964) | Trata a morte como fim absoluto. |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | — | não documentada | — | Sem base encontrada. |
-| Tema: emoções fortes devem ser eliminadas | — | não documentada | — | Sem base encontrada. |
+| Tema: a raiva deve ser superada | — | não documentada | — | Sem base encontrada. |
 | Tema: devemos mais a quem é próximo | — | não documentada | — | Sem base encontrada. |
 | Tema: obedecer à lei mesmo injusta | -0,5 | explícita | "Manifesto dos 121" (1960) | Assinou o apoio à recusa de lutar na Argélia. |
 | Tema: o que foi ganho com justiça é seu | — | não documentada | — | Sem base encontrada. |
 | Tema: ser livre é não depender de ninguém | +1 | explícita | *O segundo sexo* II, "A mulher independente" | A dependência econômica é a base da opressão; só a independência abre caminho para a liberdade. |
-| Tema: grandes fins justificam meios violentos | +0,5 | disputada | *Por uma moral da ambiguidade* III | A violência às vezes é inevitável contra a opressão, mas nunca é justificada de antemão. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | Por uma moral da ambiguidade III | O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
-Cobertura: **7 de 12** afirmações e 7 de 18 temas.
+Cobertura: **7 de 12** afirmações e 5 de 18 temas.
 
 ---
 
@@ -1425,10 +1425,10 @@ Cobertura: **7 de 12** afirmações e 7 de 18 temas.
 | 10. O indivíduo vem antes do grupo | -0,5 | reconstruída | *A Condição Humana* V | A liberdade é pública e depende da pluralidade, da ação em conjunto. |
 | 11. O sentido da vida é criado por nós | +0,5 | reconstruída | *A Condição Humana* V | O sentido de uma vida não é dado pela natureza: aparece pela ação entre os outros e pela história que se conta dela depois. Não é uma tese sobre o sentido da vida em geral; por isso +0,5. |
 | 12. As instituições precisam mudar | 0 | disputada | *Sobre a Revolução*; "O que é Autoridade?" | Elogia a fundação de novas repúblicas, mas lamenta a perda da tradição e critica a revolução social. |
-| Tema: tudo tem uma causa | -0,5 | reconstruída | "O que é a Liberdade?" (1961); *A Condição Humana* V | Agir é começar algo novo, que interrompe os processos automáticos como um "milagre"; a natalidade traz o imprevisível. Ela fala da ação, não da causalidade física; por isso -0,5. |
+| Tema: o passado fixa todas as decisões | — | não documentada | "O que é a Liberdade?" (1961); A Condição Humana V | A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica. |
 | Tema: priorizar quem está pior | -0,5 | explícita | *Sobre a Revolução* 2 | Pôr a pobreza no centro da política arruinou a Revolução Francesa. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não documentada | — | Sem base encontrada. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | — | Sem base encontrada. |
 | Tema: gosto se discute | +0,5 | explícita | "A Crise na Cultura" (1961); *Lições sobre a Filosofia Política de Kant* | O juízo de gosto não se prova, mas se discute: busca o acordo dos outros e se apoia numa mentalidade alargada, como o juízo político. |
 | Tema: sentir dor basta para contar moralmente | — | não documentada | — | Sem base encontrada. |
 | Tema: crer exige evidência | — | não documentada | — | Sem base encontrada. |
@@ -1436,15 +1436,15 @@ Cobertura: **7 de 12** afirmações e 7 de 18 temas.
 | Tema: algo continua após a morte | — | não documentada | — | Sem base encontrada. |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | — | não documentada | — | Sem base encontrada. |
-| Tema: emoções fortes devem ser eliminadas | — | não documentada | — | Sem base encontrada. |
+| Tema: a raiva deve ser superada | — | não documentada | — | Sem base encontrada. |
 | Tema: devemos mais a quem é próximo | — | não documentada | — | Sem base encontrada. |
 | Tema: obedecer à lei mesmo injusta | -0,5 | explícita | "Desobediência civil" (1970); *Eichmann em Jerusalém* | Defende a desobediência civil organizada; em política, obedecer é apoiar. |
 | Tema: o que foi ganho com justiça é seu | +0,5 | reconstruída | *A condição humana* §8 | A propriedade privada é um lugar próprio no mundo, distinto da riqueza acumulada. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | -0,5 | explícita | *Sobre a violência* (1970) | A violência pode ser justificável, nunca legítima, e destrói o poder em vez de criá-lo. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | Sobre a violência (1970) | O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
-Cobertura: **7 de 12** afirmações e 6 de 18 temas.
+Cobertura: **7 de 12** afirmações e 4 de 18 temas.
 
 ---
 
@@ -1467,10 +1467,10 @@ Cobertura: **7 de 12** afirmações e 6 de 18 temas.
 | 10. O indivíduo vem antes do grupo | -0,5 | explícita | *O Homem Revoltado* I | "Eu me revolto, logo nós existimos". |
 | 11. O sentido da vida é criado por nós | +1 | explícita | *O Mito de Sísifo* | O mundo não responde; é preciso viver sem apelo e imaginar Sísifo feliz. |
 | 12. As instituições precisam mudar | 0 | explícita | *O Homem Revoltado* V | Defende a revolta e a reforma contra a revolução que justifica o assassinato. |
-| Tema: tudo tem uma causa | — | não documentada | — | Sem base encontrada. |
+| Tema: o passado fixa todas as decisões | — | não documentada | — | Sem base encontrada. |
 | Tema: priorizar quem está pior | — | não documentada | — | Sem base encontrada. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não documentada | — | Sem base encontrada. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | — | Sem base encontrada. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | — | não documentada | — | Sem base encontrada. |
 | Tema: crer exige evidência | — | não documentada | — | Sem base encontrada. |
@@ -1478,15 +1478,15 @@ Cobertura: **7 de 12** afirmações e 6 de 18 temas.
 | Tema: algo continua após a morte | -1 | explícita | *O mito de Sísifo* | Recusa a esperança num além. |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | — | não documentada | — | Sem base encontrada. |
-| Tema: emoções fortes devem ser eliminadas | — | não documentada | — | Sem base encontrada. |
+| Tema: a raiva deve ser superada | — | não documentada | — | Sem base encontrada. |
 | Tema: devemos mais a quem é próximo | +0,5 | explícita | Entrevista em Estocolmo (1957) | "Acredito na justiça, mas defenderei minha mãe antes da justiça." |
 | Tema: obedecer à lei mesmo injusta | — | não documentada | — | Sem base encontrada. |
 | Tema: o que foi ganho com justiça é seu | — | não documentada | — | Sem base encontrada. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | -1 | explícita | *O homem revoltado* (1951); *Os justos* (1949); "Nem vítimas nem carrascos" (1946) | Os fins não justificam o assassinato; na peça, Kaliayev recusa lançar a bomba por causa das crianças. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | O homem revoltado (1951); Os justos (1949); "Nem vítimas nem carrascos" (1946) | O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
-Cobertura: **9 de 12** afirmações e 4 de 18 temas.
+Cobertura: **9 de 12** afirmações e 3 de 18 temas.
 
 ---
 
@@ -1509,10 +1509,10 @@ Cobertura: **9 de 12** afirmações e 4 de 18 temas.
 | 10. O indivíduo vem antes do grupo | +1 | explícita | *A Virtude do Egoísmo*; *Capitalismo: o Ideal Desconhecido* (1966) | A menor minoria da Terra é o indivíduo. |
 | 11. O sentido da vida é criado por nós | 0 | disputada | "A Ética Objetivista" (1964) | Cada um escolhe os próprios valores, mas eles precisam se medir por um padrão objetivo. |
 | 12. As instituições precisam mudar | +0,5 | explícita | *Capitalismo: o Ideal Desconhecido* (1966) | Diz-se "radical pelo capitalismo": quer mudar a economia mista existente. |
-| Tema: tudo tem uma causa | — | não documentada | — | Sem base encontrada. |
+| Tema: o passado fixa todas as decisões | — | não documentada | — | Sem base encontrada. |
 | Tema: priorizar quem está pior | -1 | explícita | "Man's Rights" (1963) | Ninguém tem direito ao fruto do trabalho de outra pessoa. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não documentada | — | Sem base encontrada. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | — | Sem base encontrada. |
 | Tema: gosto se discute | +1 | explícita | *O Manifesto Romântico* (1969) | Os juízos estéticos podem ser objetivos. |
 | Tema: sentir dor basta para contar moralmente | -1 | reconstruída | "Man's Rights" (1963) | Só seres racionais têm direitos. |
 | Tema: crer exige evidência | +1 | explícita | "Fé e força" (1960) | A fé é a rejeição da razão. |
@@ -1520,15 +1520,15 @@ Cobertura: **9 de 12** afirmações e 4 de 18 temas.
 | Tema: algo continua após a morte | -1 | reconstruída | "A ética objetivista" | A vida é o padrão de valor, e ela acaba. |
 | Tema: números e formas existem por si | 0 | explícita | *Introdução à epistemologia objetivista* | Recusa o realismo e o nominalismo: os conceitos são integrações mentais com base na realidade. |
 | Tema: agir bem é questão de caráter | +0,5 | reconstruída | *A virtude do egoísmo* | Organiza a ética em virtudes: racionalidade, independência, integridade, produtividade. |
-| Tema: emoções fortes devem ser eliminadas | — | não documentada | — | Sem base encontrada. |
+| Tema: a raiva deve ser superada | — | não documentada | — | Sem base encontrada. |
 | Tema: devemos mais a quem é próximo | +0,5 | explícita | "A ética das emergências", *A virtude do egoísmo* | Ajudar quem amamos antes de estranhos é coerente com os próprios valores. |
 | Tema: obedecer à lei mesmo injusta | — | não documentada | — | Sem base encontrada. |
 | Tema: o que foi ganho com justiça é seu | +1 | explícita | *A virtude do egoísmo*; *Capitalismo: o ideal desconhecido* | O direito de propriedade é a condição dos outros direitos. |
 | Tema: ser livre é não depender de ninguém | -1 | reconstruída | "Os direitos do homem", *A virtude do egoísmo* | Só a força física viola a liberdade. |
-| Tema: grandes fins justificam meios violentos | — | não documentada | — | Sem base encontrada. |
-| Tema: a natureza tem valor por si | -1 | explícita | "A revolução anti-industrial" (1971) | Critica o ambientalismo que põe a natureza acima do ser humano. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | — | Sem base encontrada. |
+| Tema: a natureza tem valor por si | — | não documentada | "A revolução anti-industrial" (1971) | O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica. |
 
-Cobertura: **11 de 12** afirmações e 12 de 18 temas.
+Cobertura: **11 de 12** afirmações e 11 de 18 temas.
 
 ---
 
@@ -1553,10 +1553,10 @@ O "liberalismo político" de Rawls se abstém de propósito de teses metafísica
 | 10. O indivíduo vem antes do grupo | +0,5 | explícita | TJ §1 | Cada pessoa tem uma inviolabilidade que nem o bem-estar da sociedade pode anular. |
 | 11. O sentido da vida é criado por nós | +0,5 | reconstruída | TJ §§63–64 | O bem de cada pessoa é definido pelo plano de vida que ela escolheria com deliberação racional, não por um propósito dado. Não é uma tese existencialista sobre criar sentido; por isso só +0,5. |
 | 12. As instituições precisam mudar | +0,5 | reconstruída | TJ §§55–59 | Defende reformas e a desobediência civil dentro de uma sociedade quase justa. |
-| Tema: tudo tem uma causa | — | não documentada | — | Sem base encontrada. |
+| Tema: o passado fixa todas as decisões | — | não documentada | — | Sem base encontrada. |
 | Tema: priorizar quem está pior | +1 | explícita | TJ §13 | As desigualdades só são justas se beneficiam os menos favorecidos. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não documentada | — | Sem base encontrada. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | — | Sem base encontrada. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | -0,5 | explícita | TJ §77 | Os animais ficam fora da justiça, mas há deveres de compaixão para com eles. |
 | Tema: crer exige evidência | — | não documentada | — | Sem base encontrada. |
@@ -1564,12 +1564,12 @@ O "liberalismo político" de Rawls se abstém de propósito de teses metafísica
 | Tema: algo continua após a morte | — | não documentada | — | Sem base encontrada. |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | — | não documentada | — | Sem base encontrada. |
-| Tema: emoções fortes devem ser eliminadas | — | não documentada | — | Sem base encontrada. |
+| Tema: a raiva deve ser superada | — | não documentada | — | Sem base encontrada. |
 | Tema: devemos mais a quem é próximo | — | não documentada | — | Sem base encontrada. |
 | Tema: obedecer à lei mesmo injusta | 0 | explícita | *Uma teoria da justiça* §§53, 55–59 | Numa sociedade quase justa, há dever de cumprir leis injustas dentro de certos limites; além deles, a desobediência civil se justifica. |
 | Tema: o que foi ganho com justiça é seu | -1 | explícita | *Uma teoria da justiça* §§12–13, 43 | Os talentos e a sorte não são merecidos; o princípio da diferença e o imposto sobre heranças. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | — | não documentada | — | Sem base encontrada. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | — | Sem base encontrada. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
 Cobertura: **6 de 12** afirmações e 4 de 18 temas.
@@ -1595,10 +1595,10 @@ Cobertura: **6 de 12** afirmações e 4 de 18 temas.
 | 10. O indivíduo vem antes do grupo | — | não documentada | — | Sem base encontrada. |
 | 11. O sentido da vida é criado por nós | +1 | explícita | "Sobre a Genealogia da Ética" (1983) | Se o eu não é dado, devemos criar a nós mesmos como obra de arte. |
 | 12. As instituições precisam mudar | +1 | reconstruída | "Verdade e Poder" (1977); Grupo de Informação sobre as Prisões | O problema político é mudar o regime de produção da verdade; atuou pela mudança das prisões. |
-| Tema: tudo tem uma causa | — | não documentada | — | Sem base encontrada. |
+| Tema: o passado fixa todas as decisões | — | não documentada | — | Sem base encontrada. |
 | Tema: priorizar quem está pior | — | não documentada | — | Sem base encontrada. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não documentada | — | Sem base encontrada. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | — | Sem base encontrada. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | — | não documentada | — | Sem base encontrada. |
 | Tema: crer exige evidência | — | não documentada | — | Sem base encontrada. |
@@ -1606,12 +1606,12 @@ Cobertura: **6 de 12** afirmações e 4 de 18 temas.
 | Tema: algo continua após a morte | — | não documentada | — | Sem base encontrada. |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | +0,5 | explícita | *História da sexualidade* II–III; "Sobre a genealogia da ética" (1983) | A ética como cuidado de si e "estética da existência", não como código. |
-| Tema: emoções fortes devem ser eliminadas | — | não documentada | — | Sem base encontrada. |
+| Tema: a raiva deve ser superada | — | não documentada | — | Sem base encontrada. |
 | Tema: devemos mais a quem é próximo | — | não documentada | — | Sem base encontrada. |
 | Tema: obedecer à lei mesmo injusta | -0,5 | explícita | "O que é a crítica?" (1978) | A crítica é a arte de não ser governado tanto, nem desse jeito. |
 | Tema: o que foi ganho com justiça é seu | — | não documentada | — | Sem base encontrada. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | — | não documentada | — | Sem base encontrada. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | — | Sem base encontrada. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
 Cobertura: **6 de 12** afirmações e 2 de 18 temas.
@@ -1639,10 +1639,10 @@ Singer mudou de posição em metaética: até os anos 2000 era utilitarista de p
 | 10. O indivíduo vem antes do grupo | -0,5 | reconstruída | *Ética Prática* 2 | O princípio de igual consideração de interesses soma os interesses de todos os afetados; um indivíduo pode ceder quando a soma do bem é maior. Ele não discute o tema nesses termos; por isso -0,5. |
 | 11. O sentido da vida é criado por nós | — | não documentada | — | Sem base encontrada. |
 | 12. As instituições precisam mudar | +1 | explícita | "Famine, Affluence, and Morality" (1972); *Libertação Animal* | Pede mudanças profundas no consumo, na doação e no tratamento dos animais. |
-| Tema: tudo tem uma causa | — | não documentada | — | Sem base encontrada. |
+| Tema: o passado fixa todas as decisões | — | não documentada | — | Sem base encontrada. |
 | Tema: priorizar quem está pior | +1 | explícita | "Famine, Affluence, and Morality" (1972) | Se podemos evitar algo muito ruim sem sacrificar nada comparável, devemos fazê-lo. |
-| Tema: a cópia do teletransporte seria você | — | não documentada | — | Sem base encontrada. |
-| Tema: elétrons existem (realismo científico) | — | não documentada | — | Sem base encontrada. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | — | Sem base encontrada. |
+| Tema: teorias descrevem entidades inobserváveis | — | não documentada | — | Sem base encontrada. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | +1 | explícita | *Libertação Animal* 1 | Se um ser sofre, não há justificativa para não levar esse sofrimento em conta. |
 | Tema: crer exige evidência | — | não documentada | — | Sem base encontrada. |
@@ -1650,13 +1650,13 @@ Singer mudou de posição em metaética: até os anos 2000 era utilitarista de p
 | Tema: algo continua após a morte | — | não documentada | — | Sem base encontrada. |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | -1 | reconstruída | *Ética prática* cap. 1 | O utilitarismo de preferências julga pelas consequências. |
-| Tema: emoções fortes devem ser eliminadas | — | não documentada | — | Sem base encontrada. |
+| Tema: a raiva deve ser superada | — | não documentada | — | Sem base encontrada. |
 | Tema: devemos mais a quem é próximo | -1 | explícita | "Famine, Affluence, and Morality" (1972) | A distância não muda o dever de salvar a criança. |
 | Tema: obedecer à lei mesmo injusta | — | não documentada | — | Sem base encontrada. |
 | Tema: o que foi ganho com justiça é seu | -1 | explícita | *Ética prática* cap. 8 | Quem vive na abundância deve dar até perto do ponto em que daria sofrimento comparável. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | — | não documentada | — | Sem base encontrada. |
-| Tema: a natureza tem valor por si | -0,5 | explícita | *Ética prática* cap. 10 | Só seres sencientes têm interesses; a natureza importa pelos seres que sentem e pelas gerações futuras. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | — | Sem base encontrada. |
+| Tema: a natureza tem valor por si | -0,5 | reconstruída | *Ética Prática*, 2ª ed. (1993), cap. 10; SEP `ethics-environmental`, seção 4 | Considera interesses de humanos e outros seres sencientes; a leitura adotada não atribui interesses próprios a árvores e ecossistemas. Reconstrução para o cenário, apoiada no verbete; não implica indiferença ambiental. A íntegra da edição não foi conferida nesta revisão. |
 
 Cobertura: **8 de 12** afirmações e 7 de 18 temas.
 
@@ -1683,10 +1683,10 @@ Os *Analectos* foram compilados por discípulos ao longo de gerações (SEP). V�
 | 10. O indivíduo vem antes do grupo | -1 | explícita | *Analectos* 12.11; 1.2 | Cada um se define pelo seu papel; a piedade filial é a raiz. |
 | 11. O sentido da vida é criado por nós | -0,5 | reconstruída | *Analectos* 2.4 | Aos cinquenta, conheceu o mandato do Céu. |
 | 12. As instituições precisam mudar | -1 | explícita | *Analectos* 7.1 | Transmito, não invento: confio nos antigos. |
-| Tema: tudo tem uma causa | — | não documentada | — | Sem base encontrada. |
+| Tema: o passado fixa todas as decisões | — | não documentada | — | Sem base encontrada. |
 | Tema: priorizar quem está pior | +0,5 | explícita | *Analectos* 16.1 | Não se preocupa com a escassez, mas com a distribuição desigual. |
-| Tema: a cópia do teletransporte seria você | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
-| Tema: elétrons existem (realismo científico) | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: a pessoa acompanha a consciência | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: teorias descrevem entidades inobserváveis | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
 | Tema: gosto se discute | +0,5 | explícita | *Analectos* 3.25 | A música Shao é perfeitamente bela e boa: há padrão de juízo. |
 | Tema: sentir dor basta para contar moralmente | -0,5 | disputada | *Analectos* 10.17, 7.27 | No incêndio do estábulo perguntou só se alguém se feriu, sem falar dos cavalos; mas pescava com anzol e não com rede. |
 | Tema: crer exige evidência | — | não documentada | — | Sem base encontrada. |
@@ -1694,15 +1694,15 @@ Os *Analectos* foram compilados por discípulos ao longo de gerações (SEP). V�
 | Tema: algo continua após a morte | 0 | explícita | *Analectos* 11.12 | "Se ainda não sabes da vida, como saber da morte?" |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | +1 | explícita | *Analectos* 2.3; 12.1 | Governar pela virtude e pelo ritual, não por leis e castigos; a pessoa exemplar (*junzi*). |
-| Tema: emoções fortes devem ser eliminadas | -0,5 | explícita | *Analectos* 3.20 | Elogia a ode que tem "alegria sem excesso e tristeza sem dano": moderar, não eliminar. |
+| Tema: a raiva deve ser superada | — | não documentada | Analectos 3.20 | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | +1 | explícita | *Analectos* 13.18; 1.2 | O pai encobre o filho, o filho encobre o pai, e "a retidão está nisso"; a piedade filial é a raiz. |
 | Tema: obedecer à lei mesmo injusta | — | não documentada | — | Sem base encontrada. |
 | Tema: o que foi ganho com justiça é seu | -0,5 | explícita | *Analectos* 16.1; 12.9 | Não preocupa a escassez, mas a distribuição desigual. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | -1 | explícita | *Analectos* 12.19 | "Para que matar? Se desejas o bem, o povo será bom." |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | Analectos 12.19 | O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica. |
 | Tema: a natureza tem valor por si | — | não documentada | — | Sem base encontrada. |
 
-Cobertura: **8 de 12** afirmações e 10 de 18 temas.
+Cobertura: **8 de 12** afirmações e 8 de 18 temas.
 
 ---
 
@@ -1727,10 +1727,10 @@ A autoria é tradicional e o texto se formou ao longo de um período (SEP `laozi
 | 10. O indivíduo vem antes do grupo | — | não documentada | — | Sem base encontrada. |
 | 11. O sentido da vida é criado por nós | -0,5 | reconstruída | *Tao Te Ching* 25 | O ser humano segue a terra, a terra o céu, o céu o Tao. |
 | 12. As instituições precisam mudar | 0 | disputada | *Tao Te Ching* 17, 57, 80 | Quer menos leis e governo, e a volta a comunidades simples, mais do que reformas. |
-| Tema: tudo tem uma causa | — | não documentada | — | Sem base encontrada. |
+| Tema: o passado fixa todas as decisões | — | não documentada | — | Sem base encontrada. |
 | Tema: priorizar quem está pior | +0,5 | explícita | *Tao Te Ching* 77 | O caminho do céu tira de quem tem demais e dá a quem tem de menos. |
-| Tema: a cópia do teletransporte seria você | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
-| Tema: elétrons existem (realismo científico) | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: a pessoa acompanha a consciência | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: teorias descrevem entidades inobserváveis | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
 | Tema: gosto se discute | -0,5 | reconstruída | *Tao Te Ching* 2, 12 | Quando todos reconhecem o belo como belo, surge o feio: beleza e feiura se definem uma pela outra. As cinco cores cegam o olho. O texto não fala de discutir o gosto; por isso só -0,5. |
 | Tema: sentir dor basta para contar moralmente | — | não documentada | — | Sem base encontrada. |
 | Tema: crer exige evidência | — | não documentada | — | Sem base encontrada. |
@@ -1738,15 +1738,15 @@ A autoria é tradicional e o texto se formou ao longo de um período (SEP `laozi
 | Tema: algo continua após a morte | — | não documentada | — | Sem base encontrada. |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | -0,5 | disputada | *Tao Te Ching* 18–19; 38 | A virtude mais alta não se pensa virtuosa; pede abandonar "benevolência e retidão". Critica o moralismo, mas valoriza o sábio. |
-| Tema: emoções fortes devem ser eliminadas | +0,5 | explícita | *Tao Te Ching* 19; 46 | Reduzir os desejos; não há mal maior que não saber se contentar. |
+| Tema: a raiva deve ser superada | — | não documentada | Tao Te Ching 19; 46 | O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica. |
 | Tema: devemos mais a quem é próximo | -0,5 | reconstruída | *Tao Te Ching* 5; 49 | O sábio é imparcial e trata como seu o coração do povo. |
 | Tema: obedecer à lei mesmo injusta | -0,5 | explícita | *Tao Te Ching* 57; 75 | Quanto mais leis e decretos, mais ladrões. |
 | Tema: o que foi ganho com justiça é seu | -0,5 | explícita | *Tao Te Ching* 77 | O caminho do céu tira de quem tem demais e dá a quem falta. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | -1 | explícita | *Tao Te Ching* 30–31 | As armas são instrumentos funestos; a vitória se celebra com ritos de luto. |
-| Tema: a natureza tem valor por si | +1 | explícita | *Tao Te Ching* 25; 29 | O mundo é um vaso sagrado em que não se deve mexer; quem mexe o estraga. |
+| Tema: fins políticos podem justificar matar inocentes | — | não documentada | Tao Te Ching 30–31 | O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica. |
+| Tema: a natureza tem valor por si | — | não documentada | Tao Te Ching 25; 29 | O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica. |
 
-Cobertura: **7 de 12** afirmações e 10 de 18 temas.
+Cobertura: **7 de 12** afirmações e 7 de 18 temas.
 
 ---
 
@@ -1771,10 +1771,10 @@ O cânone foi fixado séculos depois da morte do Buda; atribuímos as teses aos 
 | 10. O indivíduo vem antes do grupo | — | não documentada | — | Sem base encontrada. |
 | 11. O sentido da vida é criado por nós | -0,5 | reconstruída | SN 56.11 | Há um caminho a seguir para o fim do sofrimento; não se inventa o fim. |
 | 12. As instituições precisam mudar | — | não documentada | — | Sem base encontrada. |
-| Tema: tudo tem uma causa | +0,5 | disputada | SN 12 (originação dependente) | "Isto existindo, aquilo vem a ser": tudo surge por condições, mas não é um determinismo estrito. |
+| Tema: o passado fixa todas as decisões | — | não documentada | SN 12 (originação dependente) | A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica. |
 | Tema: priorizar quem está pior | — | não documentada | — | Sem base encontrada. |
-| Tema: a cópia do teletransporte seria você | +0,5 | disputada | SN 22.59; Parfit, *Reasons and Persons*, ap. J | Não há um eu fixo; Parfit lê o Buda como precursor da sua visão de identidade. |
-| Tema: elétrons existem (realismo científico) | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
+| Tema: a pessoa acompanha a consciência | — | não documentada | SN 22.59; Parfit, Reasons and Persons, ap. J | A crítica a um eu permanente não determina a resposta à transferência da consciência nem à identidade de uma cópia. Atribuição anterior retirada; falta base específica para este cenário. |
+| Tema: teorias descrevem entidades inobserváveis | — | não aplicável | — | Debate com conceitos modernos que não se projetam sobre o autor. |
 | Tema: gosto se discute | — | não documentada | — | Sem base encontrada. |
 | Tema: sentir dor basta para contar moralmente | +1 | reconstruída | Os cinco preceitos; *Metta Sutta* (Sn 1.8) | Não matar seres vivos e estender a benevolência a todos os seres. |
 | Tema: crer exige evidência | +0,5 | explícita | *Kālāma Sutta* (AN 3.65) | Não aceitar por tradição ou autoridade, mas pelo que se conhece por si; ainda assim, confia no ensinamento. |
@@ -1782,13 +1782,13 @@ O cânone foi fixado séculos depois da morte do Buda; atribuímos as teses aos 
 | Tema: algo continua após a morte | +0,5 | disputada | SN 12.15; *Milindapañha* | Há renascimento, mas sem um eu permanente que passe de uma vida a outra. |
 | Tema: números e formas existem por si | — | não documentada | — | Sem base encontrada. |
 | Tema: agir bem é questão de caráter | +0,5 | explícita | AN 6.63 | "A intenção é o carma": a qualidade moral está na intenção e na mente. |
-| Tema: emoções fortes devem ser eliminadas | +1 | explícita | *Dhammapada* 3–5, 221; SN 56.11 | Extinguir a sede, a raiva e a ilusão é a libertação. |
+| Tema: a raiva deve ser superada | +1 | explícita | *Dhammapada* 221–223 | Recomenda abandonar a raiva e vencê-la por sua ausência. Isso não significa eliminar compaixão ou todos os afetos. |
 | Tema: devemos mais a quem é próximo | -0,5 | explícita | *Metta Sutta* (Sn 1.8) | Amor ilimitado a todos os seres, como o de uma mãe pelo filho único. |
 | Tema: obedecer à lei mesmo injusta | — | não documentada | — | Sem base encontrada. |
 | Tema: o que foi ganho com justiça é seu | -0,5 | reconstruída | *Cakkavatti Sīhanāda Sutta* (DN 26) | O rei que não dá aos pobres causa o roubo e a violência. |
 | Tema: ser livre é não depender de ninguém | — | não documentada | — | Sem base encontrada. |
-| Tema: grandes fins justificam meios violentos | -1 | explícita | *Dhammapada* 129–130 | Todos temem a violência; não matar nem fazer matar. |
-| Tema: a natureza tem valor por si | +0,5 | explícita | *Vinaya*, Pācittiya 11 | Os monges não devem danificar plantas. |
+| Tema: fins políticos podem justificar matar inocentes | -1 | explícita | *Dhammapada* 129–130 | Recomenda não matar nem fazer matar, considerando o temor da violência e o apreço pela vida dos outros. |
+| Tema: a natureza tem valor por si | — | não documentada | Vinaya, Pācittiya 11 | O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica. |
 
-Cobertura: **8 de 12** afirmações e 12 de 18 temas.
+Cobertura: **8 de 12** afirmações e 9 de 18 temas.
 

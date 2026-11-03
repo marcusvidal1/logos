@@ -7,12 +7,14 @@ Como o logos transforma respostas num resultado. O código está em [`src/lib/sc
 Há dois formatos: o **Diálogo**, com 30 perguntas, e o **Ensaio**, que repete as 30 e acrescenta outras 30. A pessoa responde cada uma numa escala de concordância (concordo totalmente, concordo, depende, discordo, discordo totalmente) ou marca "não sei" ou "não entendi a pergunta". Essas duas ficam fora da conta. As perguntas medem:
 
 - **12 afirmações**, que formam a rosa do resultado: tudo é físico; nossas escolhas são livres; existe uma realidade divina; dá para saber coisas só pensando; a verdade não depende de nós; é possível ter certeza; há certo e errado para todos; o que importa é o resultado; prazer é o centro da vida boa; o indivíduo vem antes do grupo; as instituições precisam mudar; o sentido da vida é criado por nós.
-- **6 temas fora da rosa**: tudo tem uma causa; priorizar quem está pior; a cópia do teletransporte seria você; elétrons existem; gosto se discute; sentir dor basta para contar moralmente.
-- **12 temas que só o Ensaio pergunta**: crer exige evidência; o divino se importa conosco; algo continua após a morte; números e formas existem por si; agir bem é questão de caráter; emoções fortes devem ser eliminadas; devemos mais a quem é próximo; obedecer à lei mesmo injusta; o que foi ganho com justiça é seu; ser livre é não depender de ninguém; grandes fins justificam meios violentos; a natureza tem valor por si. Foram escolhidos por separar filósofos que, nas 30 perguntas do Diálogo, concordam em quase tudo.
+- **6 temas fora da rosa**: o passado fixa todas as decisões; priorizar quem está pior; a pessoa acompanha a consciência; teorias descrevem entidades inobserváveis; gosto se discute; sentir dor basta para contar moralmente.
+- **12 temas que só o Ensaio pergunta**: crer exige evidência; o divino se importa conosco; algo continua após a morte; números e formas existem por si; agir bem é questão de caráter; a raiva deve ser superada; devemos mais a quem é próximo; obedecer à lei mesmo injusta; o que foi ganho com justiça é seu; ser livre é não depender de ninguém; fins políticos podem justificar matar inocentes; a natureza tem valor por si. A escolha busca explorar diferenças entre autores; sua capacidade de distingui-los ainda não foi validada com participantes.
 
 Cada afirmação tem duas perguntas, uma a favor e outra contra, para equilibrar quem tende a concordar com tudo. No Diálogo, cada tema fora da rosa tem uma; no Ensaio, todos têm duas, uma em cada sentido. Uma pergunta do Ensaio (a 33) é de alternativas: cada opção equivale a um ponto da escala. O texto das perguntas está em [`conteudo/perguntas.md`](../conteudo/perguntas.md) e [`conteudo/perguntas-ensaio.md`](../conteudo/perguntas-ensaio.md).
 
 O link do resultado guarda as respostas como uma sequência de dígitos, uma por pergunta; o tamanho dela (30 ou 60) diz o formato. O resultado do Diálogo só mostra os temas do Diálogo.
+
+A versão atual do questionário é a **3**, após a [revisão de seis temas em 03/11/2026](revisao-2026-11-03.md). Links de versões anteriores pedem que a pessoa refaça o teste; suas respostas não são reinterpretadas com os novos enunciados. Esta versão distingue questionários, mas ainda não fixa uma cópia imutável dos dossiês: revisões posteriores de posições podem alterar a afinidade de um mesmo link.
 
 ## As posições dos filósofos
 
@@ -42,14 +44,14 @@ Cada um dos 40 filósofos tem um dossiê em [`conteudo/dossies.md`](../conteudo/
 
    Cada área comparada pesa o mesmo, dividida entre os seus temas, para que uma área com mais perguntas não domine só pela quantidade. A A04 (lógica, linguagem e método) ainda não tem perguntas.
 4. **Afinidade bruta**: `100 × (1 − distância média)`.
-5. **Ajuste pela cobertura**: `afinidade = (n × bruta + 3 × 66,7) / (n + 3)`, com `n` = temas comparados. Funciona como a nota de um produto com poucas avaliações: com poucos temas, o valor é puxado para 66,7, que é a afinidade média entre respostas ao acaso (a distância média entre dois pontos sorteados de −1 a +1 é 2/3). Sem isso, filósofos com poucas posições documentadas venciam mais do que deviam, só por terem menos chances de discordar.
+5. **Ajuste pela cobertura**: `afinidade = (n × bruta + 3 × 66,7) / (n + 3)`, com `n` = temas comparados. Com poucos temas, o valor é mais puxado para 66,7. Esse valor vem de um modelo idealizado em que dois pontos são sorteados de maneira uniforme e contínua entre −1 e +1; não é a média garantida de respostas discretas contra os dossiês fixos do site. Tanto o ajuste de 3 temas quanto sua utilidade para este catálogo são escolhas heurísticas, sem calibração empírica. Ele não elimina o favorecimento de autores com posições centrais ou pouca cobertura.
 
 A afinidade é um índice do site, não uma porcentagem da obra de ninguém.
 
 ## O resultado
 
 - **Destaque**: o filósofo com maior afinidade entre os que têm pelo menos **6 temas comparados em 3 áreas**.
-- **Empate**: quando outros filósofos têm a mesma afinidade arredondada do primeiro, todos aparecem no topo, um por vez.
+- **Empate**: o topo mostra até três filósofos elegíveis com a mesma afinidade arredondada, um por vez.
 - **Oposto**: o filósofo elegível com menor afinidade. Falta de documentação nunca conta como oposição.
 - **Escola**: vem da relação documentada do filósofo do destaque com uma tradição, não de uma média.
 
@@ -64,6 +66,6 @@ A afinidade é um índice do site, não uma porcentagem da obra de ninguém.
 ## Limitações
 
 - O teste não é um estudo científico. É uma forma de explorar ideias.
-- As localizações nas obras vêm do conhecimento padrão dos textos e de verbetes como os da Stanford Encyclopedia of Philosophy. Passagens usadas como citação precisam ser conferidas numa edição identificada.
-- Alguns filósofos têm poucas posições documentadas (Diógenes e Foucault, com 6 temas; Rawls, com 8), por falta de textos sobre o tema ou por escolha do próprio autor.
+- Há posições ainda não conferidas passagem por passagem. A [revisão de seis temas](revisao-2026-11-03.md) distingue os textos consultados, as aproximações interpretativas e as atribuições retiradas; não certifica o restante do catálogo.
+- A cobertura varia por autor, tema e formato; os totais atuais estão nos [dossiês](../conteudo/dossies.md). Identidade pessoal e realismo científico têm cobertura especialmente pequena. Não se infere oposição de uma posição ausente e não se preenchem números para equilibrar escolas.
 - Com respostas no meio da escala, o resultado tende a cair em autores moderados, como Sexto Empírico e Lao-Tsé.

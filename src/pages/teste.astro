@@ -110,14 +110,14 @@ const options = [
 <script>
   import { MODES, MODE_BY_ID, type ModeId } from "../data/questions";
   import { AXES, AXIS_BY_ID, DIM_BY_ID, isAxis } from "../data/axes";
-  import { UNCLEAR, encodeAnswers } from "../lib/score";
+  import { UNCLEAR, answerStorageKey, encodeAnswers } from "../lib/score";
   import { exampleItem } from "../lib/render";
 
   // Formato pelo endereço (/teste?modo=ensaio); sem ele, o Diálogo
   const mode = MODE_BY_ID[new URLSearchParams(location.search).get("modo") as ModeId] ?? MODES[0];
   const QUESTIONS = mode.questions;
   // A versão no nome evita retomar respostas dadas às perguntas antigas; cada formato guarda as suas
-  const KEY = mode.id === "dialogo" ? "logos-respostas-v2" : `logos-respostas-v2-${mode.id}`;
+  const KEY = answerStorageKey(mode.id);
   // -1 = ainda não respondida; 0 = não sei; 1..5 = resposta; UNCLEAR = não entendeu
   let answers: number[] = new Array(QUESTIONS.length).fill(-1);
   let current = 0;

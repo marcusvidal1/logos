@@ -20,7 +20,7 @@ A pessoa escolhe o Diálogo (30 perguntas) ou o Ensaio (60) e responde, entre af
 - o oposto: quem mais discorda de você nos temas comparados;
 - o perfil completo, numa rosa com 12 afirmações e mais 6 temas (18 no Ensaio).
 
-Cada posição de filósofo tem fonte e um estado (explícita, reconstruída ou disputada). Quando não há base nos textos, o tema fica sem posição em vez de ser preenchido por suposição. A [metodologia](docs/metodologia.md) explica o cálculo.
+Cada posição de filósofo tem fonte e um estado (explícita, reconstruída ou disputada). Quando não há base nos textos, o tema fica sem posição em vez de ser preenchido por suposição. A [metodologia](docs/metodologia.md) explica o cálculo. A [revisão de seis temas em 03/11/2026](docs/revisao-2026-11-03.md) registra fontes consultadas, atribuições retiradas e limitações ainda abertas; as referências restantes continuam em revisão.
 
 ## Inspiração
 
@@ -43,6 +43,7 @@ O site abre em `http://localhost:4321`.
 | `npm run build` | gera o site estático em `dist/` |
 | `npm run preview` | serve o `dist/` para conferir o build |
 | `npm run dados` | gera os dados do site a partir de `conteudo/` e confere a consistência |
+| `npm test` | verifica modos, links, orientação das respostas e comparação com posições ausentes |
 
 ## Estrutura
 

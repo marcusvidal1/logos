@@ -36,12 +36,12 @@ export function profileFromAnswers(answers: Answers): Profile {
 export const MIN_DIMS = 6;
 export const MIN_AREAS = 3;
 // Ajuste pela cobertura: como a nota de um produto
-// com poucas avaliações, a afinidade é puxada para o valor esperado ao acaso, como se
+// com poucas avaliações, a afinidade é puxada para uma referência heurística, como se
 // houvesse mais PRIOR_DIMS temas neutros na conta. Quem tem muitos temas quase não muda;
-// quem tem poucos deixa de vencer só por ter menos chances de discordar.
+// isso reduz o efeito da cobertura pequena, sem eliminá-lo.
 export const PRIOR_DIMS = 3;
-// Afinidade média entre respostas ao acaso: a distância média entre dois pontos
-// sorteados em -1..+1 é 2/3, ou seja, d = 1/3 e afinidade de 66,7.
+// Modelo idealizado: distância média entre dois pontos uniformes contínuos em
+// -1..+1 é 2/3. Não é a média garantida das respostas discretas contra este catálogo.
 export const PRIOR_MATCH = 100 * (2 / 3);
 // Empate só quando a afinidade mostrada (arredondada) é a mesma
 const shown = (m: Match<Philosopher>) => Math.round(m.match);
@@ -125,9 +125,13 @@ export function askedDims(answers: Answers): Set<DimId> {
 
 // Respostas viajam na URL como uma sequência de dígitos (0–6), uma por pergunta.
 // A versão evita ler um link do teste antigo com o significado das perguntas novas.
-// O Ensaio só acrescenta perguntas ao fim, então fica na mesma versão: o tamanho
-// da sequência diz o formato.
-export const VERSION = "2";
+// A revisão de seis temas mudou o sentido de respostas do Diálogo e do Ensaio.
+// O tamanho da sequência continua indicando o formato, dentro da mesma versão.
+export const VERSION = "3";
+
+export function answerStorageKey(mode: string): string {
+  return `logos-respostas-v${VERSION}${mode === "dialogo" ? "" : `-${mode}`}`;
+}
 
 export function encodeAnswers(answers: Answers): string {
   return `v=${VERSION}&r=${answers.map((v) => String(v || 0)).join("")}`;
@@ -138,5 +142,8 @@ export function decodeAnswers(hash: string): Answers | "antigo" | null {
   const code = params.get("r") ?? "";
   if (params.get("v") !== VERSION) return code ? "antigo" : null;
   if (!new RegExp(`^[0-${UNCLEAR}]+$`).test(code) || !modeOfLength(code.length)) return null;
-  return code.split("").map(Number);
+  const answers = code.split("").map(Number);
+  // Uma pergunta de alternativas não aceita pontos da escala que não oferece.
+  if (answers.some((v, i) => QUESTIONS[i].options && ![0, UNCLEAR, ...QUESTIONS[i].options!.map((o) => o.value)].includes(v))) return null;
+  return answers;
 }
