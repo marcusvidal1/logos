@@ -5,7 +5,7 @@ Texto das perguntas do teste, com as três camadas que o site mostra (situação
 ## Como cada pergunta está montada
 
 - **Sentido.** (+) quer dizer que concordar reforça a afirmação do raio (ou o polo +1 do tema); (−) quer dizer que concordar a enfraquece. Em cada raio há um item de cada sentido, para equilibrar quem tende a concordar com tudo.
-- **Respostas previstas:** Concordo totalmente, Concordo, Depende, Discordo, Discordo totalmente e os botões Não sei e Não entendi a pergunta. Os dois ficam fora da conta.
+- **Respostas previstas:** Concordo totalmente, Concordo, Depende, Discordo, Discordo totalmente e Não sei. Nenhuma pergunta depende de uma opção "Não entendi".
 - **O que a pessoa vê:** o enunciado e, só nos dilemas, a *Situação* (a cena sem a qual o dilema não existe, descrita sem tomar partido). Afirmações não têm texto acima do enunciado: um exemplo ali funcionava como argumento a favor e facilitava concordar.
 - **Três camadas no texto:** *Entenda* (o que está em jogo, a melhor razão de cada lado e o que a resposta não diz sobre a pessoa), *Exemplos* nas afirmações (um a favor e um contra) e *Aprofunde* (termo técnico, filósofos de cada lado e verbete).
 - **Na página do teste:** ao abrir "Entenda", a pessoa vê primeiro quem concordaria e quem discordaria; a explicação completa (Entenda, exemplos, termos e verbetes) fica em "Aprofunde", logo abaixo.
@@ -41,10 +41,10 @@ Texto das perguntas do teste, com as três camadas que o site mostra (situação
 | 22 | `proposito` | 11 · O sentido da vida é criado por nós | − | afirmação |
 | 23 | `transformar` | 12 · As instituições precisam mudar | + | afirmação |
 | 24 | `tradicao` | 12 · As instituições precisam mudar | − | afirmação |
-| 25 | `genes` | Tema · o passado fixa todas as decisões | + | afirmação |
-| 26 | `veu` | Tema · desigualdades devem favorecer os menos favorecidos | + | dilema (histórico: Rawls, 1971) |
-| 27 | `teletransporte` | Tema · a pessoa acompanha a consciência | + | dilema (adaptado de Locke, *Ensaio* II.27.15) |
-| 28 | `eletrons` | Tema · teorias descrevem entidades inobserváveis | + | afirmação |
+| 25 | `genes` | Tema · Tudo tem uma causa | + | afirmação |
+| 26 | `veu` | Tema · Priorizar quem está pior | + | dilema (histórico: Rawls, 1971) |
+| 27 | `teletransporte` | Tema · A cópia seria você | + | dilema (histórico: Parfit, 1984) |
+| 28 | `eletrons` | Tema · Elétrons existem | + | afirmação |
 | 29 | `beleza` | Tema · Gosto se discute | + | dilema (cenário do site) |
 | 30 | `animais` | Tema · Sentir dor basta | + | dilema (cenário do site) |
 
@@ -69,13 +69,13 @@ Os temas fora da rosa têm uma pergunta cada, por isso não há como equilibrar 
 
 ### 2. `mente` · (−) · dilema histórico
 
-**Situação.** Imagine uma cientista que passou a vida num quarto preto e branco e dispõe de toda a informação física sobre a visão das cores, não apenas da ciência de sua época. Um dia ela sai e vê o vermelho pela primeira vez.
+**Situação.** Uma cientista passou a vida num quarto preto e branco estudando tudo o que a física sabe sobre cores. Um dia ela sai e vê o vermelho pela primeira vez.
 > **Ao ver o vermelho, ela aprende algo novo, que nenhuma ciência física poderia ter ensinado.**
 
 **Entenda.** É o "quarto de Mary", experimento mental de Frank Jackson (1982). Se ela aprende algo, a experiência consciente seria mais do que fatos físicos. A melhor razão para concordar: parece óbvio que ver o vermelho traz uma novidade. A melhor razão para discordar: talvez ela só ganhe uma nova *habilidade* (reconhecer, imaginar), ou talvez, sabendo mesmo *toda* a física, já soubesse como é. Concordar não obriga você a acreditar em almas; obriga só a duvidar de que a física diga tudo.
 
 **Aprofunde.** Termos: *argumento do conhecimento*, *qualia*.
-- Concordariam: **Frank Jackson** (fora do catálogo): defendeu essa conclusão em "Epiphenomenal Qualia" (1982), mas posteriormente passou a rejeitar o argumento contra o fisicalismo. **Descartes**: a mente é outra substância (*Meditações* VI). **Schopenhauer**: a experiência interna revela o que a explicação causal não alcança (MVR I §18).
+- Concordariam: **Frank Jackson** (fora do catálogo): criou o caso para mostrar isso ("Epiphenomenal Qualia", 1982), mas mudou de ideia em 1998 ("Postscript on Qualia"). **Descartes**: a mente é outra substância (*Meditações* VI). **Schopenhauer**: a experiência interna revela o que a explicação causal não alcança (MVR I §18).
 - Discordariam: **Hobbes**: sensações são movimentos no corpo (*Leviatã* 1). **Daniel Dennett** (fora do catálogo): sabendo toda a física, Mary não se surpreenderia (*Consciousness Explained*, 1991). **David Lewis** (fora do catálogo): ela ganha uma habilidade, não um fato ("What Experience Teaches", 1988).
 - Verbetes: SEP `qualia-knowledge`; IEP `know-arg`.
 
@@ -393,87 +393,82 @@ Os temas fora da rosa têm uma pergunta cada, por isso não há como equilibrar 
 
 ## Temas fora da rosa
 
-### 25. `genes` · Tema: o passado fixa todas as decisões · (+) · afirmação
+### 25. `genes` · Tema: tudo tem uma causa · (+) · afirmação
 
-> **Se todas as condições anteriores e as leis da natureza fossem exatamente as mesmas, eu necessariamente tomaria a mesma decisão.**
+> **Cada decisão que eu tomo é resultado de causas anteriores que eu não escolhi.**
 
-**Entenda.** O determinismo diz que o passado e as leis fixam uma única continuação possível. Ter motivos ou sofrer influências não basta para defender essa tese: a questão é se, mantidas todas as condições, outra decisão seria possível. A melhor razão para concordar: decisões também fazem parte da natureza e seguem das condições em que acontecem. A melhor razão para discordar: deliberar pode envolver possibilidades que o passado não fecha. Concordar não resolve a questão da liberdade: compatibilistas defendem que uma decisão determinada ainda pode ser livre.
+**Entenda.** Esta é a pergunta do determinismo, separada da pergunta sobre a liberdade (raio 2). O item antigo falava em "genes, criação e circunstâncias"; a nova versão diz "causas anteriores", que é a tese em debate. A melhor razão para concordar: tudo o mais na natureza tem causas, e não há por que a mente ser exceção. A melhor razão para discordar: escolher parece justamente começar algo novo, que nada antes fixou. Concordar **não** quer dizer achar que você não é livre: quem concorda aqui e também com a pergunta 3 (ou discorda da 4) está perto do compatibilismo, a posição de Hobbes, Hume e Mill.
 
-**Exemplos.** A favor: Imagine repetir uma escolha com o mesmo caráter, os mesmos motivos e absolutamente as mesmas condições; quem concorda espera necessariamente a mesma escolha. Contra: Quem discorda considera possível uma escolha diferente mesmo nessa repetição exata. São hipóteses filosóficas, não experimentos já realizados.
+**Exemplos.** A favor: Você não escolheu seus pais, seu cérebro, a época em que nasceu nem as coisas que viveu na infância. Contra: Na leitura mais comum da física quântica, alguns eventos não são fixados por nada que veio antes.
 
 **Aprofunde.** Termos: *determinismo*, *compatibilismo*, *indeterminismo*.
-- Concordariam: **Espinosa**: nada na natureza é contingente (*Ética* I, prop. 29). **Hume**: a necessidade das ações é entendida pela regularidade da relação entre motivos e condutas (*Investigação* VIII). **Mill**: caráter e motivos inteiramente conhecidos permitiriam inferir a conduta (*Sistema de Lógica* VI.2).
-- Discordariam: **William James**: defende possibilidades alternativas reais, inclusive no caso de escolher um caminho ("O Dilema do Determinismo"). **Epicuro**: distingue necessidade, acaso e o que depende de nós (*Carta a Meneceu* 133–134).
-- Ter uma causa não é o mesmo que ser determinado: há também teorias de causalidade probabilística. A pergunta não usa a física quântica como prova de liberdade.
-- Verbetes: SEP `determinism-causal`, `compatibilism`, `causation-probabilistic`.
+- Concordariam: **Espinosa**: nada na natureza é contingente (*Ética* I, prop. 29). **Hume**: as ações seguem dos motivos como os efeitos das causas (*Investigação* VIII). **Schopenhauer**: toda ação segue necessariamente do caráter e dos motivos (*Sobre a Liberdade da Vontade* 3).
+- Discordariam: **William James**: o universo tem possibilidades reais em aberto ("O Dilema do Determinismo", 1884). **Kierkegaard**: tudo o que vem a existir vem por liberdade, não por necessidade (*Migalhas Filosóficas*, Interlúdio). **Epicuro**: o desvio dos átomos rompe a cadeia da necessidade (*Carta a Meneceu* 133–134; Lucrécio II.251–293).
+- Verbetes: SEP `freewill`, `compatibilism`.
 
-### 26. `veu` · Tema: desigualdades devem favorecer os menos favorecidos · (+) · dilema histórico
+### 26. `veu` · Tema: priorizar quem está pior · (+) · dilema histórico
 
-**Situação.** Imagine escolher as regras econômicas da sociedade sem saber em que posição social você vai viver. As alternativas respeitam as mesmas liberdades básicas, oferecem oportunidades realmente justas e preservam recursos para as gerações futuras.
-> **Eu escolheria as regras que dão as melhores perspectivas a quem fica na posição menos favorecida, mesmo que outra opção produza mais riqueza no total.**
+**Situação.** Imagine que você vai nascer de novo, mas não sabe em que país, família, classe ou corpo. Antes disso, pode escolher as regras da sociedade.
+> **Eu escolheria uma sociedade que protegesse primeiro quem está na pior situação.**
 
-**Entenda.** O cenário adapta a posição original de Rawls. O recorte é o princípio da diferença: comparar instituições pelas perspectivas dos menos favorecidos, depois de respeitar liberdades, oportunidades e a poupança justa entre gerações. A melhor razão para concordar: o benefício coletivo não deveria deixar para trás quem recebe menos da cooperação social. A melhor razão para discordar: direitos de propriedade ou outros critérios de justiça podem importar mais que maximizar essa posição. A pergunta não é sobre dar a mesma quantia de dinheiro a duas pessoas nem sobre somar ganhos individuais de felicidade.
+**Entenda.** É o "véu da ignorância" de John Rawls (*Uma Teoria da Justiça*, 1971): sem saber quem você será, escolheria regras justas para qualquer posição. A melhor razão para concordar: ninguém escolhe onde nasce, então ninguém merece começar em desvantagem. A melhor razão para discordar: o que importa é se cada um adquiriu o que tem de forma justa, e não o desenho final da distribuição; além disso, quem escolhe sob o véu pode preferir arriscar. Concordar não quer dizer ser contra o mercado; Rawls aceita desigualdades que melhorem a vida dos mais pobres.
 
-**Aprofunde.** Termos: *posição original*, *princípio da diferença*, *bens primários sociais*.
-- Concordariam: **Rawls**: respeitadas as prioridades de sua teoria, desigualdades devem favorecer o máximo possível os menos favorecidos (*Uma Teoria da Justiça*, edição revista, §§13 e 46).
-- Discordariam: **Ayn Rand**: os direitos individuais e de propriedade não dependem de realizar um padrão distributivo ("Man’s Rights"; aplicação reconstruída a este cenário). **Robert Nozick** (fora do catálogo): uma distribuição deve ser examinada pela aquisição, transferência e reparação de injustiças, não apenas pelo resultado distributivo (*Anarquia, Estado e Utopia*, cap. 7).
-- Ajudar quem está pobre não basta para aderir ao princípio da diferença. Ele também não é o prioritarismo de bem-estar, que dá mais peso moral a benefícios de quem está pior. A pergunta isola uma parte da teoria de Rawls e não funciona como um teste completo dela.
-- Verbetes: SEP `rawls`, `original-position`, `prioritarianism`.
+**Aprofunde.** Termos: *posição original*, *princípio da diferença*, *prioritarismo*.
+- Concordariam: **Rawls**: as desigualdades só são justas se beneficiam os menos favorecidos (*Uma Teoria da Justiça* §13). **Kant**: o Estado pode cobrar impostos para sustentar quem não consegue se manter (*Metafísica dos Costumes* 6:326). **Confúcio**: o problema não é a escassez, mas a distribuição desigual (*Analectos* 16.1).
+- Discordariam: **Ayn Rand**: ninguém tem direito ao fruto do trabalho de outro ("Man's Rights", 1963). **Hume**: a igualdade perfeita de posses é impraticável e destrutiva (*Investigação sobre os Princípios da Moral* III.2). **Burke**: o governo não deve socorrer os pobres intervindo no mercado (*Pensamentos e Detalhes sobre a Escassez*, 1795).
+- Verbetes: SEP `original-position`, `justice-distributive`.
 
-### 27. `teletransporte` · Tema: a pessoa acompanha a consciência · (+) · dilema histórico
+### 27. `teletransporte` · Tema: a cópia seria você · (+) · dilema histórico
 
-**Situação.** Imagine que sua consciência, com a experiência de ser você e a lembrança de sua vida, passasse por inteiro para outro corpo. Não se criaria uma segunda cópia: sua vida consciente continuaria apenas nesse outro corpo.
-> **A pessoa que acordasse no outro corpo continuaria sendo eu.**
+**Situação.** Um teletransportador escaneia seu corpo na Terra, destrói o original e monta em Marte uma cópia exata, com as mesmas memórias e a mesma personalidade.
+> **Quem sai em Marte sou eu, e não uma cópia que tomou o meu lugar.**
 
-**Entenda.** O cenário adapta o príncipe e o sapateiro de Locke (*Ensaio* II.27.15). Ele distingue ser a mesma pessoa de ser o mesmo organismo humano. A melhor razão para concordar: a pessoa reconheceria como suas as experiências e ações anteriores. A melhor razão para discordar: o organismo que viveu sua vida não acompanharia essa mudança. A pergunta pede uma hipótese sobre identidade, não uma opinião sobre a possibilidade técnica dessa transferência.
+**Entenda.** O caso é de Derek Parfit (*Reasons and Persons*, 1984, cap. 10). A pergunta é o que precisa continuar para você continuar sendo você: o mesmo corpo, ou as mesmas memórias, o mesmo caráter e a mesma continuidade mental. A melhor razão para concordar: tudo o que importa em você chega a Marte, e nada distingue a pessoa de lá de você numa manhã comum. A melhor razão para discordar: se a máquina não destruísse o original, haveria duas pessoas, e você não estaria nas duas; então a cópia é outra pessoa. A resposta não diz se você usaria a máquina: dá para achar que a cópia seria você e ainda ter medo de entrar.
 
-**Aprofunde.** Termos: *identidade pessoal*, *continuidade da consciência*, *animalismo*.
-- Concordariam: **Locke**: no caso do príncipe e do sapateiro, a identidade da pessoa acompanha a consciência da vida passada (*Ensaio* II.27.15).
-- Discordariam: **Eric Olson** (fora do catálogo): se somos animais humanos, a continuidade psicológica não basta para transferir o animal para outro corpo ("An Argument for Animalism", 2003; reconstrução para este cenário).
-- Não é o caso de fabricar uma cópia idêntica. Cópias e ramificações trazem problemas adicionais; a tese de Parfit de que a identidade não é o que mais importa não equivale a dizer que toda cópia é a mesma pessoa. Hume e o Buda não recebem aqui uma resposta deduzida da crítica ao eu permanente.
-- A cobertura do catálogo neste tema é pequena: há posição registrada apenas para Locke. Os demais ficam fora da comparação neste tema.
+**Aprofunde.** Termos: *identidade pessoal*, *continuidade psicológica*, *animalismo*.
+- Concordariam: **Locke**: a pessoa vai até onde vai a consciência, e não o corpo (o príncipe e o sapateiro, *Ensaio* II.27.15; reconstruído). **Derek Parfit** (fora do catálogo): o que importa é a continuidade psicológica, não a identidade (*Reasons and Persons*, 1984, cap. 10–12). **Sydney Shoemaker** (fora do catálogo): defende o critério psicológico em *Personal Identity* (com Richard Swinburne, 1984).
+- Discordariam: **Bernard Williams** (fora do catálogo): imaginar-se no lugar de quem vai ser "copiado" mostra que o corpo importa ("The Self and the Future", 1970). **Eric Olson** (fora do catálogo): somos organismos humanos, e um organismo novo não é o mesmo animal (*The Human Animal*, 1997).
+- Os dossiês só têm posição reconstruída para Locke; Hume e o Buda são lidos às vezes como precursores de Parfit, mas a leitura é disputada.
 - Verbetes: SEP `identity-personal`.
 
-### 28. `eletrons` · Tema: teorias descrevem entidades inobserváveis · (+) · afirmação
+### 28. `eletrons` · Tema: elétrons existem · (+) · afirmação
 
-> **Aceitar uma boa teoria científica envolve acreditar que suas principais entidades inobserváveis existem.**
+> **Os elétrons existem de verdade, e não são só um modelo útil para prever o que vemos.**
 
-**Entenda.** O debate é sobre a crença que acompanha aceitar uma teoria, além de confiar nas previsões. A melhor razão para concordar: entidades que explicam muitos resultados e sustentam previsões bem-sucedidas parecem mais do que instrumentos de cálculo. A melhor razão para discordar: acertar previsões não exige assumir que a teoria descreva corretamente tudo o que há por trás delas. Discordar não exige negar a existência dessas entidades; pode significar suspender o juízo sobre elas. Concordar não exige tratar cada detalhe da teoria como uma verdade definitiva.
+**Entenda.** É o debate do realismo científico. A melhor razão para concordar: se as melhores teorias acertam tanto, seria um milagre que falassem de coisas inexistentes. A melhor razão para discordar: a história da ciência está cheia de entidades que pareciam reais e foram abandonadas, como o éter, e uma teoria pode funcionar sem descrever o mundo como ele é. Discordar não é negar a ciência: quem discorda confia nas previsões e duvida só que a teoria descreva o que não se vê.
 
-**Exemplos.** A favor: Imagine uma teoria que explica observações muito diferentes pela existência de uma entidade que não podemos observar diretamente. Seu sucesso pode ser uma razão para acreditar nela. Contra: Duas teorias podem acertar as mesmas observações e, ainda assim, discordar sobre o que existe por trás delas; as previsões, sozinhas, não escolheriam entre as duas. São exemplos hipotéticos do debate.
+**Exemplos.** A favor: Ninguém jamais viu um elétron, mas a teoria que fala deles faz funcionar o celular em que você talvez esteja lendo isto. Contra: A ciência já teve teorias que funcionavam bem e falavam de coisas que não existiam, como o éter, que a física abandonou no começo do século XX.
 
-**Aprofunde.** Termos: *realismo científico*, *entidades inobserváveis*, *empirismo construtivo*.
-- Concordariam (aproximações históricas): **Epicuro**: infere corpos elementares e vazio a partir do que é observado (*Carta a Heródoto* 38–41; reconstrução para este debate). **Descartes**: aceita partículas imperceptíveis, mas distingue a certeza dos princípios da certeza sobre mecanismos particulares (*Princípios* IV.201–206; reconstrução).
-- Discordariam: **Bas van Fraassen** (fora do catálogo): aceitar uma teoria exige acreditar em sua adequação empírica, sem exigir crença em todas as entidades inobserváveis (*The Scientific Image*, 1980; prefácio à edição grega).
-- Epicuro e Descartes não escreveram sobre elétrons nem responderam ao debate contemporâneo nesses termos. A aproximação é limitada e está marcada como reconstruída. Chamar teorias de instrumentos, como James faz, também não basta para atribuir negação das entidades que elas descrevem.
-- A cobertura deste tema no catálogo é pequena; ele não oferece uma comparação com todos os filósofos.
-- Verbetes: SEP `scientific-realism`, `constructive-empiricism`.
+**Aprofunde.** Termos: *realismo científico*, *instrumentalismo*, *empirismo construtivo*.
+- Concordariam: **Epicuro**: os átomos são invisíveis, mas reais, inferidos a partir do que se vê (*Carta a Heródoto* 38–39). **Descartes**: explica tudo por partículas pequenas demais para serem vistas (*Princípios* IV.201). **Hilary Putnam** (fora do catálogo): o realismo é a única filosofia que não torna o sucesso da ciência um milagre (*Mathematics, Matter and Method*, 1975).
+- Discordariam: **William James**: as teorias são instrumentos, não cópias da realidade (*Pragmatismo* II). **Pierre Duhem** (fora do catálogo): a teoria física resume e classifica leis, não explica a realidade (*A Teoria Física*, 1906). **Bas van Fraassen** (fora do catálogo): basta que a teoria seja adequada ao que se observa (*The Scientific Image*, 1980).
+- Verbetes: SEP `scientific-realism`.
 
 ### 29. `beleza` · Tema: gosto se discute · (+) · dilema (cenário do site)
 
-**Situação.** Duas amigas discordam sobre a beleza de um filme. Uma delas mostra detalhes da composição, compara cenas e explica como eles mudaram sua apreciação da obra.
-> **Essas razões podem tornar uma avaliação de beleza mais bem fundamentada que a outra.**
+**Situação.** Duas amigas saem do cinema. Uma acha o filme uma obra-prima; a outra, uma bobagem bonita. Elas discutem até a pizza esfriar.
+> **Numa discussão sobre se uma obra é bela, uma pessoa pode ter razões melhores do que a outra.**
 
-**Entenda.** O cenário é do site. A melhor razão para concordar: observar melhor, comparar e reconhecer um preconceito pode melhorar uma avaliação. A melhor razão para discordar: esses argumentos podem explicar uma preferência sem torná-la superior à experiência da outra pessoa. A questão não exige uma prova matemática da beleza nem que todos gostem das mesmas obras. Também não decide se a beleza existe independentemente de qualquer observador: Hume parte do sentimento e ainda assim defende um padrão do gosto.
+**Entenda.** O cenário é do site. A pergunta não é se todos devem concordar, mas se há algo a acertar. A melhor razão para concordar: a gente aprende a ver melhor uma obra, e algumas críticas nos fazem perceber o que não tínhamos notado. A melhor razão para discordar: a beleza parece estar em quem olha, e "melhor" aqui pode ser só o gosto de quem tem mais prestígio. Concordar não quer dizer que exista uma única resposta certa para cada obra, nem que você tenha de gostar do que os críticos gostam.
 
-**Aprofunde.** Termos: *juízo estético*, *padrão do gosto*, *razões estéticas*.
-- Concordariam: **Hume**: prática, comparação, delicadeza e menor influência de preconceitos qualificam o julgamento ("Do Padrão do Gosto", 1757). **Ayn Rand**: distingue a avaliação dos meios artísticos da preferência pessoal por uma obra ("Art and Sense of Life", *O Manifesto Romântico*).
-- Discordariam (sem atribuição verificada): O contra-argumento é que razões explicam preferências, mas não estabelecem uma avaliação melhor. Não se atribui essa conclusão a um autor apenas porque ele considera a beleza dependente do observador.
-- Kant admite discussão sobre o gosto, mas rejeita provas conceituais que obriguem alguém a achar uma obra bela (*Crítica do Juízo* §§33 e 56). Sua aproximação ao polo positivo é reconstruída, não uma defesa de demonstrações da beleza.
-- Verbetes: SEP `beauty`, `aesthetic-judgment`.
+**Aprofunde.** Termos: *juízo estético*, *objetivismo* e *subjetivismo estético*.
+- Concordariam: **Hume**: há um padrão do gosto, fixado pelo veredito de críticos qualificados ("Do Padrão do Gosto", 1757). **Kant**: o juízo de gosto pede a concordância de todos, embora não se prove por conceitos (*Crítica do Juízo* §§7–8). **Platão**: o Belo em si é o mesmo para todos (*Banquete* 210e–211b).
+- Discordariam: **Espinosa**: beleza e feiura são modos de imaginar, relativos a quem vê (*Ética* I, apêndice). **Bentham**: o jogo de alfinetes vale tanto quanto a poesia, se der o mesmo prazer (*The Rationale of Reward*, 1825). **Nietzsche**: nada é belo em si; o homem projeta a própria imagem nas coisas (*Crepúsculo dos Ídolos*, "Incursões" 19–20).
+- Verbetes: SEP `aesthetic-judgment`.
 
 ### 30. `animais` · Tema: sentir dor basta · (+) · dilema (cenário do site)
 
-**Situação.** Imagine um animal capaz de sentir dor, mas incapaz de compreender deveres morais ou de ser responsabilizado por suas ações.
-> **A capacidade de sofrer já dá uma razão moral para evitar feri-lo, pelo sofrimento dele próprio.**
+**Situação.** Suponha que um polvo sente dor, mas não fala, não faz planos para o futuro e não entende promessas.
+> **Só o fato de poder sofrer já basta para que o sofrimento dele importe moralmente por si mesmo.**
 
-**Entenda.** O cenário é hipotético: a capacidade de sofrer é uma premissa, não uma conclusão sobre a mente de uma espécie. A melhor razão para concordar: a dor é ruim para quem a sente, mesmo que esse ser não possa assumir compromissos. A melhor razão para discordar: a capacidade de sofrer pode não ser suficiente para fundamentar, por si, uma obrigação moral direta. Discordar não exige aprovar a crueldade; uma teoria pode condená-la por deveres para com outras pessoas ou com o próprio agente. Concordar também não exige direitos idênticos para humanos e animais nem uma proibição absoluta de todo dano.
+**Entenda.** O cenário é do site; em 2021, um relatório para o governo britânico (coordenado por Jonathan Birch) concluiu que há boas evidências de que polvos sentem dor. A pergunta é o que faz um ser merecer consideração: sentir, pensar, ter planos, fazer parte das nossas relações? A melhor razão para concordar: a dor é ruim para quem a sente, seja quem for. A melhor razão para discordar: a moral nasce entre seres que podem ter razões e assumir compromissos, e os deveres para com animais seriam, no fundo, deveres de não sermos cruéis. Discordar não é aprovar a crueldade: Kant e Tomás de Aquino condenam maltratar animais, só que por outras razões. Concordar também não quer dizer que um polvo valha o mesmo que uma pessoa.
 
-**Aprofunde.** Termos: *senciência*, *paciente moral*, *agente moral*, *deveres diretos e indiretos*.
-- Concordariam: **Bentham**: destaca a capacidade de sofrer, em vez da fala ou do raciocínio (*Introdução aos Princípios da Moral e da Legislação* XVII, nota sobre animais). **Peter Singer**: o sofrimento fundamenta interesses que não podem ser ignorados pela espécie ("All Animals Are Equal"). **Rousseau**: a sensibilidade fundamenta obrigações para com os animais (*Discurso sobre a Desigualdade*, prefácio).
-- Discordariam: **Kant**: a obrigação de evitar crueldade com animais é apresentada como um dever para consigo (*Metafísica dos Costumes* 6:443; aproximação reconstruída ao critério da pergunta). **Tomás de Aquino**: explica as proibições de crueldade animal por seus efeitos sobre os humanos ou por razões simbólicas (*Suma contra os Gentios* III.112, §§12–13; aplicação reconstruída ao critério da pergunta).
-- Ser paciente moral, isto é, ter um bem ou sofrimento que deve ser considerado, não exige ser agente moral responsável. Também não é sinônimo de ter todos os direitos de uma pessoa.
-- Verbetes: SEP `moral-animal`, `grounds-moral-status`.
+**Aprofunde.** Termos: *senciência*, *estatuto moral*, *deveres indiretos*.
+- Concordariam: **Bentham**: a questão não é se podem raciocinar, mas se podem sofrer (*Introdução aos Princípios da Moral e da Legislação* 17). **Peter Singer**: se um ser sofre, não há justificativa para ignorar esse sofrimento (*Libertação Animal* 1). **Schopenhauer**: a compaixão se estende aos animais (*Sobre o Fundamento da Moral* §19).
+- Discordariam: **Kant**: só há deveres para com seres racionais; a crueldade com animais é errada por embrutecer quem a pratica (*Metafísica dos Costumes* 6:442–443). **Tomás de Aquino**: não há deveres diretos para com os animais (*Suma contra os Gentios* III.112). **Espinosa**: os animais sentem, mas podemos usá-los como quisermos (*Ética* IV, prop. 37, escólio 1).
+- Verbetes: SEP `moral-animal`.
+
+---
 
 ## Limitações conhecidas
 

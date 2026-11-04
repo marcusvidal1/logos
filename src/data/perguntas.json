@@ -70,7 +70,7 @@
   "dir": -1,
   "kind": "dilema",
   "origin": "dilema (histórico: Jackson, 1982)",
-  "scene": "Imagine uma cientista que passou a vida num quarto preto e branco e dispõe de toda a informação física sobre a visão das cores, não apenas da ciência de sua época. Um dia ela sai e vê o vermelho pela primeira vez.",
+  "scene": "Uma cientista passou a vida num quarto preto e branco estudando tudo o que a física sabe sobre cores. Um dia ela sai e vê o vermelho pela primeira vez.",
   "text": "Ao ver o vermelho, ela aprende algo novo, que nenhuma ciência física poderia ter ensinado.",
   "understand": "É o \"quarto de Mary\", experimento mental de Frank Jackson (1982). Se ela aprende algo, a experiência consciente seria mais do que fatos físicos. A melhor razão para concordar: parece óbvio que ver o vermelho traz uma novidade. A melhor razão para discordar: talvez ela só ganhe uma nova <em>habilidade</em> (reconhecer, imaginar), ou talvez, sabendo mesmo <em>toda</em> a física, já soubesse como é. Concordar não obriga você a acreditar em almas; obriga só a duvidar de que a física diga tudo.",
   "examples": null,
@@ -81,6 +81,10 @@
     "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
+     {
+      "name": "Frank Jackson",
+      "note": "criou o caso para mostrar isso (\"Epiphenomenal Qualia\", 1982), mas mudou de ideia em 1998 (\"Postscript on Qualia\")."
+     },
      {
       "name": "Descartes",
       "id": "descartes",
@@ -113,23 +117,7 @@
     ]
    }
   ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "name": "Frank Jackson",
-      "role": "proponente",
-      "note": "Em 1982, argumentou que Mary aprende algo que não estava em toda a informação física disponível. Esta é sua posição naquele artigo; posteriormente abandonou a conclusão contra o fisicalismo.",
-      "evidence": {
-       "title": "Epiphenomenal Qualia (1982)",
-       "locator": "seção I, p. 130",
-       "url": "https://opessoa.fflch.usp.br/sites/opessoa.fflch.usp.br/files/Epiphenomenal-Qualia.pdf#page=5"
-      }
-     }
-    ]
-   }
-  ],
+  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/qualia-knowledge/\">qualia-knowledge</a>; IEP <a href=\"https://iep.utm.edu/know-arg/\">know-arg</a>."
  },
@@ -1512,11 +1500,11 @@
   "kind": "afirmacao",
   "origin": "afirmação",
   "scene": "",
-  "text": "Se todas as condições anteriores e as leis da natureza fossem exatamente as mesmas, eu necessariamente tomaria a mesma decisão.",
-  "understand": "O determinismo diz que o passado e as leis fixam uma única continuação possível. Ter motivos ou sofrer influências não basta para defender essa tese: a questão é se, mantidas todas as condições, outra decisão seria possível. A melhor razão para concordar: decisões também fazem parte da natureza e seguem das condições em que acontecem. A melhor razão para discordar: deliberar pode envolver possibilidades que o passado não fecha. Concordar não resolve a questão da liberdade: compatibilistas defendem que uma decisão determinada ainda pode ser livre.",
+  "text": "Cada decisão que eu tomo é resultado de causas anteriores que eu não escolhi.",
+  "understand": "Esta é a pergunta do determinismo, separada da pergunta sobre a liberdade (raio 2). O item antigo falava em \"genes, criação e circunstâncias\"; a nova versão diz \"causas anteriores\", que é a tese em debate. A melhor razão para concordar: tudo o mais na natureza tem causas, e não há por que a mente ser exceção. A melhor razão para discordar: escolher parece justamente começar algo novo, que nada antes fixou. Concordar <strong>não</strong> quer dizer achar que você não é livre: quem concorda aqui e também com a pergunta 3 (ou discorda da 4) está perto do compatibilismo, a posição de Hobbes, Hume e Mill.",
   "examples": {
-   "pro": "Imagine repetir uma escolha com o mesmo caráter, os mesmos motivos e absolutamente as mesmas condições; quem concorda espera necessariamente a mesma escolha.",
-   "con": "Quem discorda considera possível uma escolha diferente mesmo nessa repetição exata. São hipóteses filosóficas, não experimentos já realizados."
+   "pro": "Você não escolheu seus pais, seu cérebro, a época em que nasceu nem as coisas que viveu na infância.",
+   "con": "Na leitura mais comum da física quântica, alguns eventos não são fixados por nada que veio antes."
   },
   "options": null,
   "terms": "<em>determinismo</em>, <em>compatibilismo</em>, <em>indeterminismo</em>.",
@@ -1533,12 +1521,12 @@
      {
       "name": "Hume",
       "id": "hume",
-      "note": "a necessidade das ações é entendida pela regularidade da relação entre motivos e condutas (<em>Investigação</em> VIII)."
+      "note": "as ações seguem dos motivos como os efeitos das causas (<em>Investigação</em> VIII)."
      },
      {
-      "name": "Mill",
-      "id": "mill",
-      "note": "caráter e motivos inteiramente conhecidos permitiriam inferir a conduta (<em>Sistema de Lógica</em> VI.2)."
+      "name": "Schopenhauer",
+      "id": "schopenhauer",
+      "note": "toda ação segue necessariamente do caráter e dos motivos (<em>Sobre a Liberdade da Vontade</em> 3)."
      }
     ]
    },
@@ -1549,21 +1537,24 @@
      {
       "name": "William James",
       "id": "james",
-      "note": "defende possibilidades alternativas reais, inclusive no caso de escolher um caminho (\"O Dilema do Determinismo\")."
+      "note": "o universo tem possibilidades reais em aberto (\"O Dilema do Determinismo\", 1884)."
+     },
+     {
+      "name": "Kierkegaard",
+      "id": "kierkegaard",
+      "note": "tudo o que vem a existir vem por liberdade, não por necessidade (<em>Migalhas Filosóficas</em>, Interlúdio)."
      },
      {
       "name": "Epicuro",
       "id": "epicuro",
-      "note": "distingue necessidade, acaso e o que depende de nós (<em>Carta a Meneceu</em> 133–134)."
+      "note": "o desvio dos átomos rompe a cadeia da necessidade (<em>Carta a Meneceu</em> 133–134; Lucrécio II.251–293)."
      }
     ]
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "Ter uma causa não é o mesmo que ser determinado: há também teorias de causalidade probabilística. A pergunta não usa a física quântica como prova de liberdade."
-  ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/determinism-causal/\">determinism-causal</a>, SEP <a href=\"https://plato.stanford.edu/entries/compatibilism/\">compatibilism</a>, SEP <a href=\"https://plato.stanford.edu/entries/causation-probabilistic/\">causation-probabilistic</a>."
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/freewill/\">freewill</a>, SEP <a href=\"https://plato.stanford.edu/entries/compatibilism/\">compatibilism</a>."
  },
  {
   "id": "veu",
@@ -1572,12 +1563,12 @@
   "dir": 1,
   "kind": "dilema",
   "origin": "dilema (histórico: Rawls, 1971)",
-  "scene": "Imagine escolher as regras econômicas da sociedade sem saber em que posição social você vai viver. As alternativas respeitam as mesmas liberdades básicas, oferecem oportunidades realmente justas e preservam recursos para as gerações futuras.",
-  "text": "Eu escolheria as regras que dão as melhores perspectivas a quem fica na posição menos favorecida, mesmo que outra opção produza mais riqueza no total.",
-  "understand": "O cenário adapta a posição original de Rawls. O recorte é o princípio da diferença: comparar instituições pelas perspectivas dos menos favorecidos, depois de respeitar liberdades, oportunidades e a poupança justa entre gerações. A melhor razão para concordar: o benefício coletivo não deveria deixar para trás quem recebe menos da cooperação social. A melhor razão para discordar: direitos de propriedade ou outros critérios de justiça podem importar mais que maximizar essa posição. A pergunta não é sobre dar a mesma quantia de dinheiro a duas pessoas nem sobre somar ganhos individuais de felicidade.",
+  "scene": "Imagine que você vai nascer de novo, mas não sabe em que país, família, classe ou corpo. Antes disso, pode escolher as regras da sociedade.",
+  "text": "Eu escolheria uma sociedade que protegesse primeiro quem está na pior situação.",
+  "understand": "É o \"véu da ignorância\" de John Rawls (<em>Uma Teoria da Justiça</em>, 1971): sem saber quem você será, escolheria regras justas para qualquer posição. A melhor razão para concordar: ninguém escolhe onde nasce, então ninguém merece começar em desvantagem. A melhor razão para discordar: o que importa é se cada um adquiriu o que tem de forma justa, e não o desenho final da distribuição; além disso, quem escolhe sob o véu pode preferir arriscar. Concordar não quer dizer ser contra o mercado; Rawls aceita desigualdades que melhorem a vida dos mais pobres.",
   "examples": null,
   "options": null,
-  "terms": "<em>posição original</em>, <em>princípio da diferença</em>, <em>bens primários sociais</em>.",
+  "terms": "<em>posição original</em>, <em>princípio da diferença</em>, <em>prioritarismo</em>.",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
@@ -1586,7 +1577,17 @@
      {
       "name": "Rawls",
       "id": "rawls",
-      "note": "respeitadas as prioridades de sua teoria, desigualdades devem favorecer o máximo possível os menos favorecidos (<em>Uma Teoria da Justiça</em>, edição revista, §§13 e 46)."
+      "note": "as desigualdades só são justas se beneficiam os menos favorecidos (<em>Uma Teoria da Justiça</em> §13)."
+     },
+     {
+      "name": "Kant",
+      "id": "kant",
+      "note": "o Estado pode cobrar impostos para sustentar quem não consegue se manter (<em>Metafísica dos Costumes</em> 6:326)."
+     },
+     {
+      "name": "Confúcio",
+      "id": "confucio",
+      "note": "o problema não é a escassez, mas a distribuição desigual (<em>Analectos</em> 16.1)."
      }
     ]
    },
@@ -1597,20 +1598,24 @@
      {
       "name": "Ayn Rand",
       "id": "rand",
-      "note": "os direitos individuais e de propriedade não dependem de realizar um padrão distributivo (\"Man’s Rights\"; aplicação reconstruída a este cenário)."
+      "note": "ninguém tem direito ao fruto do trabalho de outro (\"Man's Rights\", 1963)."
      },
      {
-      "name": "Robert Nozick",
-      "note": "uma distribuição deve ser examinada pela aquisição, transferência e reparação de injustiças, não apenas pelo resultado distributivo (<em>Anarquia, Estado e Utopia</em>, cap. 7)."
+      "name": "Hume",
+      "id": "hume",
+      "note": "a igualdade perfeita de posses é impraticável e destrutiva (<em>Investigação sobre os Princípios da Moral</em> III.2)."
+     },
+     {
+      "name": "Burke",
+      "id": "burke",
+      "note": "o governo não deve socorrer os pobres intervindo no mercado (<em>Pensamentos e Detalhes sobre a Escassez</em>, 1795)."
      }
     ]
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "Ajudar quem está pobre não basta para aderir ao princípio da diferença. Ele também não é o prioritarismo de bem-estar, que dá mais peso moral a benefícios de quem está pior. A pergunta isola uma parte da teoria de Rawls e não funciona como um teste completo dela."
-  ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/rawls/\">rawls</a>, SEP <a href=\"https://plato.stanford.edu/entries/original-position/\">original-position</a>, SEP <a href=\"https://plato.stanford.edu/entries/prioritarianism/\">prioritarianism</a>."
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/original-position/\">original-position</a>, SEP <a href=\"https://plato.stanford.edu/entries/justice-distributive/\">justice-distributive</a>."
  },
  {
   "id": "teletransporte",
@@ -1618,51 +1623,51 @@
   "dim": "copia",
   "dir": 1,
   "kind": "dilema",
-  "origin": "dilema (adaptado de Locke, *Ensaio* II.27.15)",
-  "scene": "Imagine que sua consciência, com a experiência de ser você e a lembrança de sua vida, passasse por inteiro para outro corpo. Não se criaria uma segunda cópia: sua vida consciente continuaria apenas nesse outro corpo.",
-  "text": "A pessoa que acordasse no outro corpo continuaria sendo eu.",
-  "understand": "O cenário adapta o príncipe e o sapateiro de Locke (<em>Ensaio</em> II.27.15). Ele distingue ser a mesma pessoa de ser o mesmo organismo humano. A melhor razão para concordar: a pessoa reconheceria como suas as experiências e ações anteriores. A melhor razão para discordar: o organismo que viveu sua vida não acompanharia essa mudança. A pergunta pede uma hipótese sobre identidade, não uma opinião sobre a possibilidade técnica dessa transferência.",
+  "origin": "dilema (histórico: Parfit, 1984)",
+  "scene": "Um teletransportador escaneia seu corpo na Terra, destrói o original e monta em Marte uma cópia exata, com as mesmas memórias e a mesma personalidade.",
+  "text": "Quem sai em Marte sou eu, e não uma cópia que tomou o meu lugar.",
+  "understand": "O caso é de Derek Parfit (<em>Reasons and Persons</em>, 1984, cap. 10). A pergunta é o que precisa continuar para você continuar sendo você: o mesmo corpo, ou as mesmas memórias, o mesmo caráter e a mesma continuidade mental. A melhor razão para concordar: tudo o que importa em você chega a Marte, e nada distingue a pessoa de lá de você numa manhã comum. A melhor razão para discordar: se a máquina não destruísse o original, haveria duas pessoas, e você não estaria nas duas; então a cópia é outra pessoa. A resposta não diz se você usaria a máquina: dá para achar que a cópia seria você e ainda ter medo de entrar.",
   "examples": null,
   "options": null,
-  "terms": "<em>identidade pessoal</em>, <em>continuidade da consciência</em>, <em>animalismo</em>.",
+  "terms": "<em>identidade pessoal</em>, <em>continuidade psicológica</em>, <em>animalismo</em>.",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
     "agree": true,
-    "people": []
+    "people": [
+     {
+      "name": "Locke",
+      "id": "locke",
+      "note": "a pessoa vai até onde vai a consciência, e não o corpo (o príncipe e o sapateiro, <em>Ensaio</em> II.27.15; reconstruído)."
+     },
+     {
+      "name": "Derek Parfit",
+      "note": "o que importa é a continuidade psicológica, não a identidade (<em>Reasons and Persons</em>, 1984, cap. 10–12)."
+     },
+     {
+      "name": "Sydney Shoemaker",
+      "note": "defende o critério psicológico em <em>Personal Identity</em> (com Richard Swinburne, 1984)."
+     }
+    ]
    },
    {
     "label": "Quem (talvez) não concordaria",
     "agree": false,
     "people": [
      {
-      "name": "Eric Olson",
-      "note": "se somos animais humanos, a continuidade psicológica não basta para transferir o animal para outro corpo (\"An Argument for Animalism\", 2003; reconstrução para este cenário)."
-     }
-    ]
-   }
-  ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
+      "name": "Bernard Williams",
+      "note": "imaginar-se no lugar de quem vai ser \"copiado\" mostra que o corpo importa (\"The Self and the Future\", 1970)."
+     },
      {
-      "id": "locke",
-      "name": "Locke",
-      "role": "proponente",
-      "note": "No príncipe e o sapateiro, distingue a mesma pessoa do mesmo organismo humano: a pessoa acompanha a consciência da vida anterior. A pergunta adapta esse caso, sem criar uma cópia adicional.",
-      "evidence": {
-       "title": "Ensaio sobre o Entendimento Humano",
-       "locator": "II.27.15",
-       "url": "https://www.gutenberg.org/files/10615/10615-h/10615-h.htm"
-      }
+      "name": "Eric Olson",
+      "note": "somos organismos humanos, e um organismo novo não é o mesmo animal (<em>The Human Animal</em>, 1997)."
      }
     ]
    }
   ],
+  "documentedSides": [],
   "notes": [
-   "Não é o caso de fabricar uma cópia idêntica. Cópias e ramificações trazem problemas adicionais; a tese de Parfit de que a identidade não é o que mais importa não equivale a dizer que toda cópia é a mesma pessoa. Hume e o Buda não recebem aqui uma resposta deduzida da crítica ao eu permanente.",
-   "A cobertura do catálogo neste tema é pequena: há posição registrada apenas para Locke. Os demais ficam fora da comparação neste tema."
+   "Os dossiês só têm posição reconstruída para Locke; Hume e o Buda são lidos às vezes como precursores de Parfit, mas a leitura é disputada."
   ],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/identity-personal/\">identity-personal</a>."
  },
@@ -1674,14 +1679,14 @@
   "kind": "afirmacao",
   "origin": "afirmação",
   "scene": "",
-  "text": "Aceitar uma boa teoria científica envolve acreditar que suas principais entidades inobserváveis existem.",
-  "understand": "O debate é sobre a crença que acompanha aceitar uma teoria, além de confiar nas previsões. A melhor razão para concordar: entidades que explicam muitos resultados e sustentam previsões bem-sucedidas parecem mais do que instrumentos de cálculo. A melhor razão para discordar: acertar previsões não exige assumir que a teoria descreva corretamente tudo o que há por trás delas. Discordar não exige negar a existência dessas entidades; pode significar suspender o juízo sobre elas. Concordar não exige tratar cada detalhe da teoria como uma verdade definitiva.",
+  "text": "Os elétrons existem de verdade, e não são só um modelo útil para prever o que vemos.",
+  "understand": "É o debate do realismo científico. A melhor razão para concordar: se as melhores teorias acertam tanto, seria um milagre que falassem de coisas inexistentes. A melhor razão para discordar: a história da ciência está cheia de entidades que pareciam reais e foram abandonadas, como o éter, e uma teoria pode funcionar sem descrever o mundo como ele é. Discordar não é negar a ciência: quem discorda confia nas previsões e duvida só que a teoria descreva o que não se vê.",
   "examples": {
-   "pro": "Imagine uma teoria que explica observações muito diferentes pela existência de uma entidade que não podemos observar diretamente. Seu sucesso pode ser uma razão para acreditar nela.",
-   "con": "Duas teorias podem acertar as mesmas observações e, ainda assim, discordar sobre o que existe por trás delas; as previsões, sozinhas, não escolheriam entre as duas. São exemplos hipotéticos do debate."
+   "pro": "Ninguém jamais viu um elétron, mas a teoria que fala deles faz funcionar o celular em que você talvez esteja lendo isto.",
+   "con": "A ciência já teve teorias que funcionavam bem e falavam de coisas que não existiam, como o éter, que a física abandonou no começo do século XX."
   },
   "options": null,
-  "terms": "<em>realismo científico</em>, <em>entidades inobserváveis</em>, <em>empirismo construtivo</em>.",
+  "terms": "<em>realismo científico</em>, <em>instrumentalismo</em>, <em>empirismo construtivo</em>.",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
@@ -1690,12 +1695,16 @@
      {
       "name": "Epicuro",
       "id": "epicuro",
-      "note": "infere corpos elementares e vazio a partir do que é observado (<em>Carta a Heródoto</em> 38–41; reconstrução para este debate)."
+      "note": "os átomos são invisíveis, mas reais, inferidos a partir do que se vê (<em>Carta a Heródoto</em> 38–39)."
      },
      {
       "name": "Descartes",
       "id": "descartes",
-      "note": "aceita partículas imperceptíveis, mas distingue a certeza dos princípios da certeza sobre mecanismos particulares (<em>Princípios</em> IV.201–206; reconstrução)."
+      "note": "explica tudo por partículas pequenas demais para serem vistas (<em>Princípios</em> IV.201)."
+     },
+     {
+      "name": "Hilary Putnam",
+      "note": "o realismo é a única filosofia que não torna o sucesso da ciência um milagre (<em>Mathematics, Matter and Method</em>, 1975)."
      }
     ]
    },
@@ -1704,18 +1713,24 @@
     "agree": false,
     "people": [
      {
+      "name": "William James",
+      "id": "james",
+      "note": "as teorias são instrumentos, não cópias da realidade (<em>Pragmatismo</em> II)."
+     },
+     {
+      "name": "Pierre Duhem",
+      "note": "a teoria física resume e classifica leis, não explica a realidade (<em>A Teoria Física</em>, 1906)."
+     },
+     {
       "name": "Bas van Fraassen",
-      "note": "aceitar uma teoria exige acreditar em sua adequação empírica, sem exigir crença em todas as entidades inobserváveis (<em>The Scientific Image</em>, 1980; prefácio à edição grega)."
+      "note": "basta que a teoria seja adequada ao que se observa (<em>The Scientific Image</em>, 1980)."
      }
     ]
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "Epicuro e Descartes não escreveram sobre elétrons nem responderam ao debate contemporâneo nesses termos. A aproximação é limitada e está marcada como reconstruída. Chamar teorias de instrumentos, como James faz, também não basta para atribuir negação das entidades que elas descrevem.",
-   "A cobertura deste tema no catálogo é pequena; ele não oferece uma comparação com todos os filósofos."
-  ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/scientific-realism/\">scientific-realism</a>, SEP <a href=\"https://plato.stanford.edu/entries/constructive-empiricism/\">constructive-empiricism</a>."
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/scientific-realism/\">scientific-realism</a>."
  },
  {
   "id": "beleza",
@@ -1724,12 +1739,12 @@
   "dir": 1,
   "kind": "dilema",
   "origin": "dilema (cenário do site)",
-  "scene": "Duas amigas discordam sobre a beleza de um filme. Uma delas mostra detalhes da composição, compara cenas e explica como eles mudaram sua apreciação da obra.",
-  "text": "Essas razões podem tornar uma avaliação de beleza mais bem fundamentada que a outra.",
-  "understand": "O cenário é do site. A melhor razão para concordar: observar melhor, comparar e reconhecer um preconceito pode melhorar uma avaliação. A melhor razão para discordar: esses argumentos podem explicar uma preferência sem torná-la superior à experiência da outra pessoa. A questão não exige uma prova matemática da beleza nem que todos gostem das mesmas obras. Também não decide se a beleza existe independentemente de qualquer observador: Hume parte do sentimento e ainda assim defende um padrão do gosto.",
+  "scene": "Duas amigas saem do cinema. Uma acha o filme uma obra-prima; a outra, uma bobagem bonita. Elas discutem até a pizza esfriar.",
+  "text": "Numa discussão sobre se uma obra é bela, uma pessoa pode ter razões melhores do que a outra.",
+  "understand": "O cenário é do site. A pergunta não é se todos devem concordar, mas se há algo a acertar. A melhor razão para concordar: a gente aprende a ver melhor uma obra, e algumas críticas nos fazem perceber o que não tínhamos notado. A melhor razão para discordar: a beleza parece estar em quem olha, e \"melhor\" aqui pode ser só o gosto de quem tem mais prestígio. Concordar não quer dizer que exista uma única resposta certa para cada obra, nem que você tenha de gostar do que os críticos gostam.",
   "examples": null,
   "options": null,
-  "terms": "<em>juízo estético</em>, <em>padrão do gosto</em>, <em>razões estéticas</em>.",
+  "terms": "<em>juízo estético</em>, <em>objetivismo</em> e <em>subjetivismo estético</em>.",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
@@ -1738,27 +1753,45 @@
      {
       "name": "Hume",
       "id": "hume",
-      "note": "prática, comparação, delicadeza e menor influência de preconceitos qualificam o julgamento (\"Do Padrão do Gosto\", 1757)."
+      "note": "há um padrão do gosto, fixado pelo veredito de críticos qualificados (\"Do Padrão do Gosto\", 1757)."
      },
      {
-      "name": "Ayn Rand",
-      "id": "rand",
-      "note": "distingue a avaliação dos meios artísticos da preferência pessoal por uma obra (\"Art and Sense of Life\", <em>O Manifesto Romântico</em>)."
+      "name": "Kant",
+      "id": "kant",
+      "note": "o juízo de gosto pede a concordância de todos, embora não se prove por conceitos (<em>Crítica do Juízo</em> §§7–8)."
+     },
+     {
+      "name": "Platão",
+      "id": "platao",
+      "note": "o Belo em si é o mesmo para todos (<em>Banquete</em> 210e–211b)."
      }
     ]
    },
    {
     "label": "Quem (talvez) não concordaria",
     "agree": false,
-    "people": [],
-    "explanation": "O contra-argumento é que razões explicam preferências, mas não estabelecem uma avaliação melhor. Não se atribui essa conclusão a um autor apenas porque ele considera a beleza dependente do observador."
+    "people": [
+     {
+      "name": "Espinosa",
+      "id": "espinosa",
+      "note": "beleza e feiura são modos de imaginar, relativos a quem vê (<em>Ética</em> I, apêndice)."
+     },
+     {
+      "name": "Bentham",
+      "id": "bentham",
+      "note": "o jogo de alfinetes vale tanto quanto a poesia, se der o mesmo prazer (<em>The Rationale of Reward</em>, 1825)."
+     },
+     {
+      "name": "Nietzsche",
+      "id": "nietzsche",
+      "note": "nada é belo em si; o homem projeta a própria imagem nas coisas (<em>Crepúsculo dos Ídolos</em>, \"Incursões\" 19–20)."
+     }
+    ]
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "Kant admite discussão sobre o gosto, mas rejeita provas conceituais que obriguem alguém a achar uma obra bela (<em>Crítica do Juízo</em> §§33 e 56). Sua aproximação ao polo positivo é reconstruída, não uma defesa de demonstrações da beleza."
-  ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/beauty/\">beauty</a>, SEP <a href=\"https://plato.stanford.edu/entries/aesthetic-judgment/\">aesthetic-judgment</a>."
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/aesthetic-judgment/\">aesthetic-judgment</a>."
  },
  {
   "id": "animais",
@@ -1767,12 +1800,12 @@
   "dir": 1,
   "kind": "dilema",
   "origin": "dilema (cenário do site)",
-  "scene": "Imagine um animal capaz de sentir dor, mas incapaz de compreender deveres morais ou de ser responsabilizado por suas ações.",
-  "text": "A capacidade de sofrer já dá uma razão moral para evitar feri-lo, pelo sofrimento dele próprio.",
-  "understand": "O cenário é hipotético: a capacidade de sofrer é uma premissa, não uma conclusão sobre a mente de uma espécie. A melhor razão para concordar: a dor é ruim para quem a sente, mesmo que esse ser não possa assumir compromissos. A melhor razão para discordar: a capacidade de sofrer pode não ser suficiente para fundamentar, por si, uma obrigação moral direta. Discordar não exige aprovar a crueldade; uma teoria pode condená-la por deveres para com outras pessoas ou com o próprio agente. Concordar também não exige direitos idênticos para humanos e animais nem uma proibição absoluta de todo dano.",
+  "scene": "Suponha que um polvo sente dor, mas não fala, não faz planos para o futuro e não entende promessas.",
+  "text": "Só o fato de poder sofrer já basta para que o sofrimento dele importe moralmente por si mesmo.",
+  "understand": "O cenário é do site; em 2021, um relatório para o governo britânico (coordenado por Jonathan Birch) concluiu que há boas evidências de que polvos sentem dor. A pergunta é o que faz um ser merecer consideração: sentir, pensar, ter planos, fazer parte das nossas relações? A melhor razão para concordar: a dor é ruim para quem a sente, seja quem for. A melhor razão para discordar: a moral nasce entre seres que podem ter razões e assumir compromissos, e os deveres para com animais seriam, no fundo, deveres de não sermos cruéis. Discordar não é aprovar a crueldade: Kant e Tomás de Aquino condenam maltratar animais, só que por outras razões. Concordar também não quer dizer que um polvo valha o mesmo que uma pessoa.",
   "examples": null,
   "options": null,
-  "terms": "<em>senciência</em>, <em>paciente moral</em>, <em>agente moral</em>, <em>deveres diretos e indiretos</em>.",
+  "terms": "<em>senciência</em>, <em>estatuto moral</em>, <em>deveres indiretos</em>.",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
@@ -1781,17 +1814,17 @@
      {
       "name": "Bentham",
       "id": "bentham",
-      "note": "destaca a capacidade de sofrer, em vez da fala ou do raciocínio (<em>Introdução aos Princípios da Moral e da Legislação</em> XVII, nota sobre animais)."
+      "note": "a questão não é se podem raciocinar, mas se podem sofrer (<em>Introdução aos Princípios da Moral e da Legislação</em> 17)."
      },
      {
       "name": "Peter Singer",
       "id": "singer",
-      "note": "o sofrimento fundamenta interesses que não podem ser ignorados pela espécie (\"All Animals Are Equal\")."
+      "note": "se um ser sofre, não há justificativa para ignorar esse sofrimento (<em>Libertação Animal</em> 1)."
      },
      {
-      "name": "Rousseau",
-      "id": "rousseau",
-      "note": "a sensibilidade fundamenta obrigações para com os animais (<em>Discurso sobre a Desigualdade</em>, prefácio)."
+      "name": "Schopenhauer",
+      "id": "schopenhauer",
+      "note": "a compaixão se estende aos animais (<em>Sobre o Fundamento da Moral</em> §19)."
      }
     ]
    },
@@ -1802,21 +1835,24 @@
      {
       "name": "Kant",
       "id": "kant",
-      "note": "a obrigação de evitar crueldade com animais é apresentada como um dever para consigo (<em>Metafísica dos Costumes</em> 6:443; aproximação reconstruída ao critério da pergunta)."
+      "note": "só há deveres para com seres racionais; a crueldade com animais é errada por embrutecer quem a pratica (<em>Metafísica dos Costumes</em> 6:442–443)."
      },
      {
       "name": "Tomás de Aquino",
       "id": "aquino",
-      "note": "explica as proibições de crueldade animal por seus efeitos sobre os humanos ou por razões simbólicas (<em>Suma contra os Gentios</em> III.112, §§12–13; aplicação reconstruída ao critério da pergunta)."
+      "note": "não há deveres diretos para com os animais (<em>Suma contra os Gentios</em> III.112)."
+     },
+     {
+      "name": "Espinosa",
+      "id": "espinosa",
+      "note": "os animais sentem, mas podemos usá-los como quisermos (<em>Ética</em> IV, prop. 37, escólio 1)."
      }
     ]
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "Ser paciente moral, isto é, ter um bem ou sofrimento que deve ser considerado, não exige ser agente moral responsável. Também não é sinônimo de ter todos os direitos de uma pessoa."
-  ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/moral-animal/\">moral-animal</a>, SEP <a href=\"https://plato.stanford.edu/entries/grounds-moral-status/\">grounds-moral-status</a>."
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/moral-animal/\">moral-animal</a>."
  },
  {
   "id": "evidencia",
@@ -1953,43 +1989,47 @@
   "kind": "alternativas",
   "origin": "alternativas",
   "scene": "",
-  "text": "Sobre a providência divina na vida humana, minha posição é…",
-  "understand": "Providência significa que a vida humana participa de um cuidado ou de uma orientação divina, não apenas que existe alguma realidade divina. A melhor razão para concordar: o divino pode ser entendido como fonte de ordem e cuidado que inclui os seres humanos. A melhor razão para discordar: a ordem natural pode dispensar esse cuidado, mesmo para quem admite deuses ou um princípio divino. Responda pelo que você acredita, não por como um deus hipotético deveria ser. Se não tiver posição, use Não sei. Concordar não exige pensar que todos os acontecimentos são bons ou que todos os pedidos serão atendidos.",
+  "text": "Se existisse algo divino, ele seria mais parecido com…",
+  "understand": "A pergunta não é se o divino existe (isso é o raio 6), mas como ele seria. Quem é ateu pode responder também: é uma pergunta sobre qual ideia de divino faz mais sentido. A melhor razão para a primeira: um ser perfeito seria também perfeitamente bom, e o bom se importa com os outros. A melhor razão para a terceira: um ser perfeito não precisaria de nada nem mudaria por nossa causa, e se importar com alguém é depender dele. A do meio é a dos estoicos: a providência cuida do todo, e cada um faz parte dele. Nenhuma das três é a de uma religião específica.",
   "examples": null,
   "options": [
    {
-    "label": "existe uma providência divina que se ocupa da vida humana",
+    "label": "alguém que conhece e se importa com cada pessoa",
     "value": 5
    },
    {
-    "label": "não existe providência divina sobre a vida humana",
+    "label": "uma razão ou ordem que atravessa a natureza e cuida do todo",
+    "value": 3
+   },
+   {
+    "label": "um princípio perfeito que não se ocupa de nós",
     "value": 1
    },
    {
-    "label": "não tenho uma posição formada sobre isso",
+    "label": "não consigo imaginar nada divino",
     "value": 0
    }
   ],
-  "terms": "<em>providência</em>, <em>teísmo</em>, <em>ordem divina</em>.",
+  "terms": "<em>teísmo</em>, <em>panteísmo</em>, <em>deísmo</em>, <em>providência</em>.",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "a providência abrange também os particulares e os atos humanos (<em>Suma Teológica</em> I, q.22, a.2)."
+      "name": "Agostinho",
+      "id": "agostinho",
+      "note": "Deus cuida de cada um como se fosse o único (<em>Confissões</em> III.11)."
      },
      {
-      "name": "Sêneca",
-      "id": "seneca",
-      "note": "a providência inclui o cuidado com os bons, sem prometer uma vida sem dificuldades (<em>Sobre a Providência</em> I–II)."
+      "name": "Tomás de Aquino",
+      "id": "aquino",
+      "note": "a providência alcança cada coisa (<em>Suma Teológica</em> I, q.22)."
      },
      {
       "name": "Platão",
       "id": "platao",
-      "note": "as <em>Leis</em> X argumentam contra a ideia de que os deuses descuidam dos assuntos humanos."
+      "note": "os deuses cuidam até das coisas pequenas (<em>Leis</em> X 899d–905d)."
      }
     ]
    },
@@ -1998,28 +2038,28 @@
     "agree": false,
     "people": [
      {
-      "name": "Epicuro",
-      "id": "epicuro",
-      "note": "os deuses bem-aventurados não governam os assuntos humanos (<em>Máximas Principais</em> 1; leitura reconstruída sobre providência)."
-     },
-     {
       "name": "Espinosa",
       "id": "espinosa",
-      "note": "rejeita fins divinos moldados a partir dos interesses humanos (<em>Ética</em> I, apêndice)."
+      "note": "Deus não ama nem odeia ninguém (<em>Ética</em> V, prop. 17)."
      },
      {
-      "name": "Sartre",
-      "id": "sartre",
-      "note": "seu existencialismo assume uma posição ateísta (<em>O Existencialismo é um Humanismo</em>; consequência reconstruída para a providência)."
+      "name": "Epicuro",
+      "id": "epicuro",
+      "note": "os deuses são felizes e não se ocupam de nós (<em>Máximas Principais</em> 1)."
+     },
+     {
+      "name": "Lao-Tsé",
+      "id": "laotse",
+      "note": "\"o céu e a terra não são benevolentes\" (<em>Tao Te Ching</em> 5)."
      }
     ]
    }
   ],
   "documentedSides": [],
   "notes": [
-   "Uma providência entendida como ordem racional pode concordar com esta tese. Ela não recebe uma posição neutra apenas por não representar Deus como uma pessoa humana ampliada. Suspender o juízo não conta como uma posição de meio-termo no dossiê."
+   "Aristóteles (o primeiro motor pensa só a si mesmo, <em>Metafísica</em> XII.9) seria o exemplo clássico da terceira, mas a leitura é disputada e ele não entra."
   ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/providence-divine/\">providence-divine</a>, SEP <a href=\"https://plato.stanford.edu/entries/stoicism/\">stoicism</a>."
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/providence-divine/\">providence-divine</a>, SEP <a href=\"https://plato.stanford.edu/entries/pantheism/\">pantheism</a>."
  },
  {
   "id": "oracao",
@@ -2029,14 +2069,14 @@
   "kind": "afirmacao",
   "origin": "afirmação",
   "scene": "",
-  "text": "A vida humana transcorre sem o cuidado ou a orientação de qualquer providência divina.",
-  "understand": "É o outro sentido da pergunta 33. A melhor razão para concordar: causas naturais e ações humanas podem explicar a vida sem acrescentar uma providência. A melhor razão para discordar: essas mesmas causas podem ser entendidas como parte de uma ordem divina. A pergunta não é se orações mudam a vontade de Deus, nem se uma pessoa religiosa deve fazer pedidos. A crença em providência é compatível, em algumas teorias, com a ideia de que Deus não muda de vontade.",
+  "text": "Pedir algo ao divino em oração não faz sentido: se ele existe, não muda de ideia por nossa causa.",
+  "understand": "É o problema da oração de pedido: se o divino já sabe tudo e quer o melhor, o que um pedido mudaria? A melhor razão para concordar: um ser perfeito não teria vontades que mudam conforme quem pede. A melhor razão para discordar: pedir faz parte de uma relação, e um Deus que se importa pode ter escolhido agir também por meio dos pedidos. Concordar não é ser contra a religião; muita gente religiosa reza para agradecer ou para mudar a si mesma, não para pedir.",
   "examples": {
-   "pro": "Entender um acontecimento como resultado de condições naturais e escolhas humanas, sem cuidado divino por trás dele.",
-   "con": "Entender essas condições e escolhas como parte do modo pelo qual uma providência atua. O mesmo acontecimento não decide sozinho entre essas interpretações."
+   "pro": "Se o divino já quer o melhor para todos, pedir seria como tentar convencê-lo de que ele estava errado.",
+   "con": "Pais que já pensam em dar um presente ainda gostam que o filho peça, e o pedido muda a relação entre eles."
   },
   "options": null,
-  "terms": "<em>providência</em>, <em>causas naturais</em>, <em>oração de pedido</em>.",
+  "terms": "<em>oração de pedido</em>, <em>imutabilidade divina</em>.",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
@@ -2045,17 +2085,17 @@
      {
       "name": "Espinosa",
       "id": "espinosa",
-      "note": "a natureza não age em vista de fins humanos (<em>Ética</em> I, apêndice)."
+      "note": "a ideia de um Deus que age por fins e atende pedidos é um preconceito (<em>Ética</em> I, apêndice)."
      },
      {
       "name": "Epicuro",
       "id": "epicuro",
-      "note": "a bem-aventurança divina não se ocupa de administrar nossa vida (<em>Máximas Principais</em> 1; reconstrução)."
+      "note": "os deuses não se ocupam de nós (<em>Carta a Meneceu</em> 123–124)."
      },
      {
-      "name": "Sartre",
-      "id": "sartre",
-      "note": "assume um existencialismo ateu (<em>O Existencialismo é um Humanismo</em>; reconstrução)."
+      "name": "Lao-Tsé",
+      "id": "laotse",
+      "note": "o céu e a terra tratam todas as coisas como cães de palha (<em>Tao Te Ching</em> 5)."
      }
     ]
    },
@@ -2064,28 +2104,23 @@
     "agree": false,
     "people": [
      {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "causas naturais e atos humanos não ficam fora da providência (<em>Suma Teológica</em> I, q.22, a.2)."
+      "name": "Agostinho",
+      "id": "agostinho",
+      "note": "as <em>Confissões</em> são escritas como uma conversa com Deus, que ouve (<em>Confissões</em> I.1)."
      },
      {
-      "name": "Sêneca",
-      "id": "seneca",
-      "note": "as adversidades não demonstram abandono divino (<em>Sobre a Providência</em> I–II)."
-     },
-     {
-      "name": "Platão",
-      "id": "platao",
-      "note": "os deuses não descuidam das coisas humanas (<em>Leis</em> X)."
+      "name": "Kierkegaard",
+      "id": "kierkegaard",
+      "note": "cada indivíduo está diante de um Deus pessoal (<em>As Obras do Amor</em>)."
      }
     ]
    }
   ],
   "documentedSides": [],
   "notes": [
-   "Aquino defende que a oração pode fazer parte das causas previstas pela providência, sem alterar a vontade divina (<em>Suma Teológica</em> II-II, q.83, a.2). Isso não é uma indecisão entre providência e ausência de providência."
+   "Tomás de Aquino é um caso disputado (a oração não muda a vontade de Deus, mas faz parte do que ela dispôs, <em>Suma Teológica</em> II-II, q.83, a.2) e não entra como exemplo."
   ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/providence-divine/\">providence-divine</a>, SEP <a href=\"https://plato.stanford.edu/entries/petitionary-prayer/\">petitionary-prayer</a>."
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/petitionary-prayer/\">petitionary-prayer</a>."
  },
  {
   "id": "depois",
@@ -2486,21 +2521,36 @@
   "dir": 1,
   "kind": "dilema",
   "origin": "dilema (histórico: Sêneca, *Da ira*)",
-  "scene": "Uma pessoa vê o pai sendo agredido. Ela o protege com firmeza, por entender que isso é justo, mas sem sentir raiva do agressor.",
-  "text": "O ideal seria conseguir agir assim, sem raiva, mesmo diante dessa injustiça.",
-  "understand": "O caso adapta uma objeção examinada por Sêneca em <em>Da Ira</em> I.12. Para ele, proteger alguém não exige raiva. Aristóteles, por outro lado, admite uma raiva adequada à situação e critica sua ausência quando ela seria devida. A melhor razão para concordar: é possível defender e corrigir sem se deixar mover pela raiva. A melhor razão para discordar: uma indignação proporcional pode fazer parte de perceber a gravidade de uma injustiça. A questão é sobre raiva, não sobre eliminar amor, alegria, compaixão ou todos os sentimentos.",
+  "scene": "Uma pessoa vê alguém maltratando o pai dela. Ela intervém para proteger o pai, mas sem sentir raiva nenhuma, só porque é o certo.",
+  "text": "Agir assim, sem raiva, é melhor do que agir com raiva.",
+  "understand": "É a objeção que Sêneca responde em <em>Da Ira</em> (I.12): \"o homem bom não vai se irar se vir o pai sendo agredido?\". A resposta dele é que vai proteger o pai, por dever, e que a raiva só atrapalharia. Aristóteles pensa o contrário: há uma raiva certa, na hora e na medida certas, e não senti-la seria um defeito. A melhor razão para concordar: a raiva cega, exagera e costuma ir além do necessário. A melhor razão para discordar: quem não sente nada diante de uma injustiça parece não ter entendido o que está acontecendo. Concordar não quer dizer que você consegue não sentir raiva, só que acha melhor não sentir.",
   "examples": null,
   "options": null,
-  "terms": "<em>ira</em>, <em>apatheia</em>, <em>moderação da raiva</em>.",
+  "terms": "<em>apatheia</em> (extirpação das paixões), <em>metriopatheia</em> (moderação).",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
+      "name": "Sêneca",
+      "id": "seneca",
+      "note": "as paixões devem ser extirpadas, não moderadas (<em>Da Ira</em> I.8–12)."
+     },
+     {
+      "name": "Marco Aurélio",
+      "id": "marco-aurelio",
+      "note": "a mansidão é força, e a raiva é indigna do ser racional (<em>Meditações</em> XI.18)."
+     },
+     {
       "name": "Buda",
       "id": "buda",
-      "note": "recomenda abandonar a raiva e vencê-la pela ausência de raiva (<em>Dhammapada</em> 221–223)."
+      "note": "extinguir a raiva é parte da libertação (<em>Dhammapada</em> 3–5)."
+     },
+     {
+      "name": "Schopenhauer",
+      "id": "schopenhauer",
+      "note": "a salvação está em aquietar a vontade (MVR I §68)."
      }
     ]
    },
@@ -2511,37 +2561,23 @@
      {
       "name": "Aristóteles",
       "id": "aristoteles",
-      "note": "elogia a raiva dirigida ao que se deve, na ocasião e medida certas (<em>Ética a Nicômaco</em> IV.5)."
+      "note": "sentir raiva na hora e na medida certas é virtude (<em>Ética a Nicômaco</em> IV.5)."
      },
      {
       "name": "Tomás de Aquino",
       "id": "aquino",
-      "note": "a ira dirigida pela razão contra o vício pode ser boa (<em>Suma Teológica</em> II-II, q.158, a.1)."
-     }
-    ]
-   }
-  ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
+      "note": "contra os estoicos, as paixões moderadas pela razão são boas (<em>Suma Teológica</em> I-II, q.24, a.2)."
+     },
      {
-      "id": "seneca",
-      "name": "Sêneca",
-      "role": "defensor",
-      "note": "Responde expressamente ao caso do pai atacado: o homem bom o protege por dever, sem precisar agir com ira. A cena do site adapta a objeção que ele examina.",
-      "evidence": {
-       "title": "Da Ira",
-       "locator": "I.12; tradução inglesa de Aubrey Stewart (1889)",
-       "url": "https://en.wikisource.org/wiki/Of_Anger/Book_I#XII."
-      }
+      "name": "Agostinho",
+      "id": "agostinho",
+      "note": "os cidadãos da cidade de Deus sentem medo, dor e indignação (<em>Cidade de Deus</em> XIV.9)."
      }
     ]
    }
   ],
-  "notes": [
-   "No vocabulário estoico, paixões são impulsos contrários à razão; o sábio pode ter bons sentimentos e reações involuntárias iniciais. Apatheia não significa uma vida sem afeto."
-  ],
+  "documentedSides": [],
+  "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/stoicism/\">stoicism</a>, SEP <a href=\"https://plato.stanford.edu/entries/emotion/\">emotion</a>."
  },
  {
@@ -2552,28 +2588,43 @@
   "kind": "afirmacao",
   "origin": "afirmação",
   "scene": "",
-  "text": "Há injustiças diante das quais sentir uma raiva proporcional é bom, em vez de ser algo a superar.",
-  "understand": "É o mesmo debate da pergunta 41, sem a cena familiar. A melhor razão para concordar: uma raiva bem dirigida pode expressar a percepção de que alguém foi tratado injustamente. A melhor razão para discordar: reconhecer a injustiça e agir com coragem pode dispensar a raiva. Concordar não aprova qualquer explosão emocional; discordar não exige indiferença às vítimas.",
+  "text": "Uma vida sem paixões fortes seria uma vida mais pobre, não mais sábia.",
+  "understand": "É a mesma pergunta em geral, sem o caso da raiva. A melhor razão para concordar: amor, entusiasmo e indignação movem quase tudo o que fazemos de grande, e cortá-los seria cortar a própria vida. A melhor razão para discordar: as paixões fortes também são a fonte do sofrimento, do ciúme e da violência, e a calma não é frieza. Concordar não quer dizer que toda paixão é boa; quer dizer que o problema é como lidar com elas, não tê-las.",
   "examples": {
-   "pro": "Uma pessoa sente indignação diante de um abuso e busca reparação sem perder a medida.",
-   "con": "Outra reconhece o mesmo abuso e busca a mesma reparação com firmeza e compaixão, sem raiva."
+   "pro": "Muitas das grandes obras de arte e das grandes causas nasceram de uma paixão.",
+   "con": "Muitas das piores decisões da vida de alguém foram tomadas no calor de uma paixão."
   },
   "options": null,
-  "terms": "<em>ira justa</em>, <em>moderação</em>, <em>apatheia</em>.",
+  "terms": "<em>paixões</em>, <em>ataraxia</em>, <em>ascese</em>.",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
-      "name": "Aristóteles",
-      "id": "aristoteles",
-      "note": "a mansidão admite a raiva adequada (<em>Ética a Nicômaco</em> IV.5)."
+      "name": "Nietzsche",
+      "id": "nietzsche",
+      "note": "atacar as paixões pela raiz é atacar a vida pela raiz (<em>Crepúsculo dos Ídolos</em>, \"A Moral como Antinatureza\")."
      },
      {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "a ira conforme à razão pode ser louvável (<em>Suma Teológica</em> II-II, q.158, a.1)."
+      "name": "Hume",
+      "id": "hume",
+      "note": "a razão é, e deve ser, escrava das paixões (<em>Tratado</em> 2.3.3)."
+     },
+     {
+      "name": "Hegel",
+      "id": "hegel",
+      "note": "nada de grande no mundo foi feito sem paixão (<em>Filosofia da História</em>, introdução)."
+     },
+     {
+      "name": "Rousseau",
+      "id": "rousseau",
+      "note": "querer destruir as paixões é vão e ridículo (<em>Emílio</em> IV)."
+     },
+     {
+      "name": "Mill",
+      "id": "mill",
+      "note": "desejos e impulsos fortes fazem parte de um ser humano completo (<em>Sobre a Liberdade</em> III)."
      }
     ]
    },
@@ -2584,21 +2635,24 @@
      {
       "name": "Sêneca",
       "id": "seneca",
-      "note": "a ira não é necessária nem para proteger os familiares (<em>Da Ira</em> I.12)."
+      "note": "<em>Da Ira</em> I."
      },
      {
       "name": "Buda",
       "id": "buda",
-      "note": "abandonar a raiva e responder a ela sem raiva (<em>Dhammapada</em> 221–223)."
+      "note": "da sede nascem a tristeza e o medo (<em>Dhammapada</em> 216)."
+     },
+     {
+      "name": "Schopenhauer",
+      "id": "schopenhauer",
+      "note": "MVR I §68."
      }
     ]
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "Valorizar paixões, entusiasmo ou compaixão em geral não decide este debate específico sobre a raiva."
-  ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/stoicism/\">stoicism</a>, SEP <a href=\"https://plato.stanford.edu/entries/emotion/\">emotion</a>."
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/emotion/\">emotion</a>."
  },
  {
   "id": "pai-ovelha",
@@ -2797,26 +2851,9 @@
     ]
    }
   ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "id": "socrates",
-      "name": "Sócrates",
-      "role": "defensor",
-      "note": "O Sócrates apresentado por Platão recusa a fuga e aceita o argumento das Leis. Isso documenta a posição do personagem neste diálogo, sem resolver a relação com a Apologia nem provar uma defesa irrestrita de toda lei injusta pelo Sócrates histórico.",
-      "evidence": {
-       "title": "Platão, Críton",
-       "locator": "50a–54d; tradução inglesa de Benjamin Jowett",
-       "url": "https://classics.mit.edu/Plato/crito.html"
-      }
-     }
-    ]
-   }
-  ],
+  "documentedSides": [],
   "notes": [
-   "A manifestação do Sócrates apresentado por Platão aparece separadamente, com a passagem do <em>Críton</em>. Na <em>Apologia</em> ele diz que não obedeceria a uma ordem de parar de filosofar: o caso não prova uma obrigação irrestrita de obedecer a toda lei injusta. A relação entre os dois diálogos é disputada."
+   "Sócrates, que é o personagem do caso, não entra como exemplo: na <em>Apologia</em> ele diz que não obedeceria a uma ordem de parar de filosofar, e a tensão entre os dois diálogos é disputada."
   ],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/political-obligation/\">political-obligation</a>, SEP <a href=\"https://plato.stanford.edu/entries/civil-disobedience/\">civil-disobedience</a>."
  },
@@ -3168,22 +3205,32 @@
   "dim": "meios",
   "dir": 1,
   "kind": "dilema",
-  "origin": "dilema (cenário do site)",
-  "scene": "Um grupo acredita que pode encerrar uma ditadura e salvar muitas vidas aterrorizando seus dirigentes. Para isso, propõe matar deliberadamente uma pessoa inocente. A morte dela seria o instrumento da pressão, não um acidente do ataque a um alvo militar.",
-  "text": "Pode ser moralmente aceitável fazer isso, se houver razões muito fortes para esperar que salve muito mais vidas.",
-  "understand": "Este é um cenário do site sobre limites dos meios políticos. A melhor razão para concordar: impedir uma catástrofe maior pode justificar até um dano extremo. A melhor razão para discordar: usar a morte de alguém inocente como instrumento viola um limite que o cálculo das vantagens não pode remover. Considere também a incerteza das previsões, o risco de abuso e os efeitos futuros dessa prática. A pergunta não equipara toda resistência violenta a matar inocentes.",
+  "origin": "dilema (histórico: Camus, *Os justos*)",
+  "scene": "Um grupo luta contra uma ditadura cruel. Uma bomba pode matar o ditador, mas duas crianças estão na mesma carruagem.",
+  "text": "Mesmo assim, a bomba deve ser lançada.",
+  "understand": "O caso vem do atentado de 1905 contra o grão-duque Sérgio, em Moscou, que Camus levou ao teatro em <em>Os Justos</em> (1949): Kaliayev recusa lançar a bomba porque há crianças na carruagem, e os companheiros discutem se ele traiu a causa. É também o centro da briga entre Camus e Sartre sobre a violência revolucionária. A melhor razão para concordar: se a ditadura continuar, muitas outras crianças vão morrer; recusar é manter as mãos limpas à custa dos outros. A melhor razão para discordar: matar inocentes para salvar inocentes transforma a revolta naquilo que ela combate. Concordar não quer dizer gostar da violência, só que às vezes ela é o mal menor.",
   "examples": null,
   "options": null,
-  "terms": "<em>restrições morais</em>, <em>consequencialismo</em>, <em>fins e meios</em>.",
+  "terms": "<em>mãos sujas</em>, <em>violência política</em>, <em>fins e meios</em>.",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
-      "name": "Bentham",
-      "id": "bentham",
-      "note": "o princípio de utilidade avalia inclusive ações de governo pelo saldo de felicidade e sofrimento; aplicado ao caso, poderia admitir uma exceção se o saldo total a justificasse (<em>Introdução aos Princípios da Moral e da Legislação</em> I.2–7). Isso não é uma declaração dele sobre este cenário."
+      "name": "Maquiavel",
+      "id": "maquiavel",
+      "note": "a crueldade \"bem usada\" (<em>O Príncipe</em> 8); \"o fato acusa, o efeito escusa\" (<em>Discursos</em> I.9)."
+     },
+     {
+      "name": "Sartre",
+      "id": "sartre",
+      "note": "na peça <em>As Mãos Sujas</em> (1948), Hoederer defende que não se faz política sem sujar as mãos \"até os cotovelos\"."
+     },
+     {
+      "name": "Marx",
+      "id": "marx",
+      "note": "a violência é a parteira de toda sociedade velha que traz uma nova no ventre (<em>O Capital</em> I, \"A chamada acumulação primitiva\")."
      }
     ]
    },
@@ -3192,28 +3239,38 @@
     "agree": false,
     "people": [
      {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "rejeita matar o inocente (<em>Suma Teológica</em> II-II, q.64, a.6)."
-     },
-     {
-      "name": "Buda",
-      "id": "buda",
-      "note": "recomenda não matar nem fazer matar (<em>Dhammapada</em> 129–130)."
+      "name": "Camus",
+      "id": "camus",
+      "note": "os fins não justificam o assassinato (<em>O Homem Revoltado</em>, 1951; <em>Os Justos</em>)."
      },
      {
       "name": "Kant",
       "id": "kant",
-      "note": "a aplicação de sua proibição de usar alguém apenas como meio exclui esse uso instrumental (<em>Fundamentação</em> 4:429; reconstrução)."
+      "note": "nenhum fim autoriza tratar uma pessoa só como meio (<em>Fundamentação</em> 4:429)."
+     },
+     {
+      "name": "Confúcio",
+      "id": "confucio",
+      "note": "\"Para que matar? Se desejas o bem, o povo será bom\" (<em>Analectos</em> 12.19)."
+     },
+     {
+      "name": "Buda",
+      "id": "buda",
+      "note": "não matar nem fazer matar (<em>Dhammapada</em> 129–130)."
+     },
+     {
+      "name": "Tomás de Aquino",
+      "id": "aquino",
+      "note": "nunca é lícito matar o inocente (<em>Suma Teológica</em> II-II, q.64, a.6)."
      }
     ]
    }
   ],
   "documentedSides": [],
   "notes": [
-   "Não se atribui uma resposta a Marx a partir da metáfora da violência como parteira da história, a Maquiavel a partir de qualquer defesa de crueldade, nem a Sartre a partir da fala de uma personagem. Esses textos não bastam para responder ao caso."
+   "Simone de Beauvoir fica entre os dois (<em>Por uma Moral da Ambiguidade</em> III) e, por ser leitura disputada, não entra como exemplo."
   ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/consequentialism/\">consequentialism</a>, SEP <a href=\"https://plato.stanford.edu/entries/ethics-deontological/\">ethics-deontological</a>, SEP <a href=\"https://plato.stanford.edu/entries/double-effect/\">double-effect</a>."
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/camus/\">camus</a>, SEP <a href=\"https://plato.stanford.edu/entries/machiavelli/\">machiavelli</a>."
  },
  {
   "id": "governante-cruel",
@@ -3223,33 +3280,43 @@
   "kind": "afirmacao",
   "origin": "afirmação",
   "scene": "",
-  "text": "Matar deliberadamente uma pessoa inocente como instrumento político é errado, mesmo quando se espera salvar muito mais vidas com isso.",
-  "understand": "É o limite moral da pergunta 51 em forma de afirmação. A melhor razão para concordar: ninguém deveria ser usado como vítima para realizar um projeto coletivo. A melhor razão para discordar: uma proibição sem exceções pode impedir que se evite um mal muito maior. A pergunta trata de uma morte escolhida como meio; não decide, por si, todos os casos de guerra, legítima defesa ou dano não intencional.",
+  "text": "Um governante que precisa mentir e ser cruel para manter o poder já perdeu o direito de governar.",
+  "understand": "É a pergunta de Maquiavel: a política tem uma moral própria? A melhor razão para concordar: um poder que só se mantém pela mentira e pela crueldade já não protege ninguém, e o direito de governar vem justamente de proteger. A melhor razão para discordar: governar é lidar com pessoas que não jogam limpo, e um governante que se recusa a mentir ou punir com dureza pode entregar o país a alguém muito pior. Concordar não quer dizer que todo governante deve ser santo; quer dizer que há um limite que, ultrapassado, tira a legitimidade.",
   "examples": {
-   "pro": "Recusar a execução de um refém inocente, mesmo sob a promessa de que isso encerraria uma perseguição.",
-   "con": "Considerar uma exceção no caso hipotético em que essa execução fosse o único meio de evitar uma matança muito maior, levando em conta todos os efeitos. O exemplo não supõe que essas garantias existam na política real."
+   "pro": "Governos que mantêm o poder pelo medo e pela propaganda costumam ser lembrados como tiranias, mesmo quando trouxeram ordem.",
+   "con": "Governantes democráticos esconderam informações durante guerras, e muitos historiadores acham que isso salvou vidas."
   },
   "options": null,
-  "terms": "<em>restrições morais</em>, <em>consequencialismo</em>, <em>intenção e previsão</em>.",
+  "terms": "<em>razão de Estado</em>, <em>mãos sujas</em>, <em>legitimidade</em>.",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "não é lícito matar o inocente (<em>Suma Teológica</em> II-II, q.64, a.6)."
+      "name": "Camus",
+      "id": "camus",
+      "note": "<em>O Homem Revoltado</em>."
      },
      {
-      "name": "Buda",
-      "id": "buda",
-      "note": "não matar nem fazer matar (<em>Dhammapada</em> 129–130)."
+      "name": "Lao-Tsé",
+      "id": "laotse",
+      "note": "as armas são instrumentos funestos, e a vitória se celebra com ritos de luto (<em>Tao Te Ching</em> 30–31)."
      },
      {
-      "name": "Kant",
-      "id": "kant",
-      "note": "não tratar alguém apenas como meio (<em>Fundamentação</em> 4:429; aplicação reconstruída ao caso)."
+      "name": "Sêneca",
+      "id": "seneca",
+      "note": "aconselha a Nero a clemência, não a crueldade (<em>Da Clemência</em> I)."
+     },
+     {
+      "name": "Hannah Arendt",
+      "id": "arendt",
+      "note": "a violência destrói o poder em vez de criá-lo (<em>Sobre a Violência</em>, 1970)."
+     },
+     {
+      "name": "Montaigne",
+      "id": "montaigne",
+      "note": "\"Do Útil e do Honesto\" (<em>Ensaios</em> III.1)."
      }
     ]
    },
@@ -3258,18 +3325,26 @@
     "agree": false,
     "people": [
      {
-      "name": "Bentham",
-      "id": "bentham",
-      "note": "uma proibição é avaliada pelo conjunto de consequências, inclusive as futuras e indiretas (<em>Introdução aos Princípios da Moral e da Legislação</em> I.2–7). Trata-se de uma aplicação editorial do princípio, não de uma aprovação textual desse exemplo."
+      "name": "Maquiavel",
+      "id": "maquiavel",
+      "note": "o príncipe precisa aprender a poder não ser bom (<em>O Príncipe</em> 15, 18)."
+     },
+     {
+      "name": "Platão",
+      "id": "platao",
+      "note": "os governantes podem mentir pelo bem da cidade (<em>República</em> III 389b)."
+     },
+     {
+      "name": "Hobbes",
+      "id": "hobbes",
+      "note": "o soberano pode usar todos os meios necessários para a paz (<em>Leviatã</em> 18)."
      }
     ]
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "Condenar a mentira ou preferir a clemência não basta para registrar uma resposta sobre este limite específico."
-  ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/consequentialism/\">consequentialism</a>, SEP <a href=\"https://plato.stanford.edu/entries/ethics-deontological/\">ethics-deontological</a>, SEP <a href=\"https://plato.stanford.edu/entries/double-effect/\">double-effect</a>."
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/machiavelli/\">machiavelli</a>."
  },
  {
   "id": "floresta",
@@ -3277,26 +3352,36 @@
   "dim": "natureza",
   "dir": 1,
   "kind": "dilema",
-  "origin": "dilema (cenário do site, inspirado em Routley, 1973)",
-  "scene": "Imagine, só para separar as razões morais, uma floresta cuja destruição não causasse sofrimento nem prejuízo a nenhum ser capaz de sentir, humano ou não, agora ou no futuro.",
-  "text": "Ainda haveria uma razão moral para preservá-la pelo valor da própria floresta.",
-  "understand": "O cenário se inspira no argumento do último homem de Richard Routley (1973), mas acrescenta uma condição para separar o valor da floresta dos interesses dos animais. A melhor razão para concordar: seres vivos e ecossistemas podem importar por si, mesmo sem alguém que se beneficie deles. A melhor razão para discordar: o valor moral pode depender das experiências ou dos interesses de seres capazes de sentir. O caso é uma abstração; numa floresta real, destruir habitats costuma afetar muitos desses seres.",
+  "origin": "dilema (histórico: Routley, 1973)",
+  "scene": "Uma floresta fica num lugar isolado. Ninguém vai visitá-la, usá-la ou saber dela, e destruí-la não prejudicaria pessoa alguma.",
+  "text": "Mesmo assim, destruí-la seria errado.",
+  "understand": "A ideia vem do argumento do \"último homem\", de Richard Routley (1973): se o último ser humano da Terra destruísse tudo o que é vivo antes de morrer, faria algo errado? Se a resposta for sim, a natureza teria valor por si, e não só pelo que nos dá. A melhor razão para concordar: a intuição de que há algo errado em destruir sem razão continua, mesmo sem ninguém prejudicado. A melhor razão para discordar: \"valor\" é sempre valor para alguém, e uma floresta que ninguém vai ver nem usar só importa pelos seres que vivem nela. Discordar não é ser contra a preservação: quase todas as razões para preservar a natureza também valem para quem discorda.",
   "examples": null,
   "options": null,
-  "terms": "<em>valor intrínseco</em>, <em>senciência</em>, <em>ética ambiental</em>.",
+  "terms": "<em>valor intrínseco</em>, <em>antropocentrismo</em>, <em>ecocentrismo</em>.",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
-      "name": "Richard Routley",
-      "note": "o argumento do último homem questiona uma ética que só reconhece valor a partir dos interesses humanos (\"Is There a Need for a New, an Environmental, Ethic?\", 1973)."
+      "name": "Lao-Tsé",
+      "id": "laotse",
+      "note": "o mundo é um vaso sagrado em que não se deve mexer (<em>Tao Te Ching</em> 29)."
+     },
+     {
+      "name": "Rousseau",
+      "id": "rousseau",
+      "note": "tudo é bom ao sair das mãos do Autor das coisas (<em>Emílio</em> I)."
      },
      {
       "name": "Montaigne",
       "id": "montaigne",
-      "note": "estende o respeito até a árvores e plantas (<em>Ensaios</em> II.11; aproximação reconstruída, não uma teoria de ecossistemas)."
+      "note": "devemos benevolência às outras criaturas, \"até às árvores e plantas\" (<em>Ensaios</em> II.11)."
+     },
+     {
+      "name": "Richard Routley",
+      "note": "\"Is There a Need for a New, an Environmental, Ethic?\" (1973)."
      }
     ]
    },
@@ -3305,22 +3390,30 @@
     "agree": false,
     "people": [
      {
-      "name": "Peter Singer",
-      "id": "singer",
-      "note": "a defesa ambiental considera os interesses de humanos e outros seres sencientes; não atribui, nessa abordagem, interesses próprios a árvores e ecossistemas (<em>Ética Prática</em>, 2ª ed., cap. 10; reconstrução para o cenário)."
+      "name": "Descartes",
+      "id": "descartes",
+      "note": "tornar-nos \"senhores e possuidores da natureza\" (<em>Discurso do Método</em> VI)."
+     },
+     {
+      "name": "Tomás de Aquino",
+      "id": "aquino",
+      "note": "plantas e animais existem para o uso humano (<em>Suma contra os Gentios</em> III.112)."
      },
      {
       "name": "Kant",
       "id": "kant",
-      "note": "a razão para não destruir a beleza natural é apresentada como um dever para consigo, não como um dever devido à floresta (<em>Metafísica dos Costumes</em> 6:443; reconstrução)."
+      "note": "destruir o belo na natureza viola um dever para consigo, não para com ela (<em>Metafísica dos Costumes</em> 6:443)."
+     },
+     {
+      "name": "Peter Singer",
+      "id": "singer",
+      "note": "a natureza importa pelos seres que sentem (<em>Ética Prática</em> 10)."
      }
     ]
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "Discordar desta razão não significa aprovar desmatamento: razões ligadas ao sofrimento, ao futuro e aos próprios deveres do agente continuam relevantes fora da condição imaginada."
-  ],
+  "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/ethics-environmental/\">ethics-environmental</a>."
  },
  {
@@ -3331,28 +3424,43 @@
   "kind": "afirmacao",
   "origin": "afirmação",
   "scene": "",
-  "text": "A natureza só tem importância moral pelo que sua preservação significa para seres capazes de sentir ou ter interesses, e não por um valor próprio de plantas e ecossistemas.",
-  "understand": "É o mesmo debate da pergunta 53. Seres capazes de sentir incluem os animais, não apenas as pessoas. A melhor razão para concordar: uma perda importa porque prejudica alguém ou alguma experiência, e não é claro o que seria o interesse de uma floresta como um todo. A melhor razão para discordar: reduzir tudo a benefícios para quem sente pode deixar de fora o valor de outras formas de vida. Concordar pode sustentar uma proteção ambiental extensa por seus efeitos sobre seres presentes e futuros.",
+  "text": "Transformar a natureza para o bem das pessoas é parte do que nos faz humanos.",
+  "understand": "É a pergunta pelo outro lado. A melhor razão para concordar: cultivar, construir e curar é o que permitiu à humanidade viver mais e melhor, e não há vergonha nisso. A melhor razão para discordar: a ideia de que a natureza existe para nós é justamente o que nos levou a destruí-la, e talvez o humano seja também saber deixar as coisas como estão. Concordar não quer dizer aprovar toda destruição; quem concorda pode querer transformar com cuidado.",
   "examples": {
-   "pro": "Defender um rio por ser essencial à vida e ao bem-estar de pessoas e animais.",
-   "con": "Defender que o próprio rio e o ecossistema merecem respeito, além de todos esses benefícios."
+   "pro": "A agricultura, a medicina e as cidades nasceram de transformar a natureza.",
+   "con": "Muitas culturas tratam rios, montanhas e florestas como algo a respeitar, e não a usar."
   },
   "options": null,
-  "terms": "<em>valor instrumental</em>, <em>valor intrínseco</em>, <em>senciocentrismo</em>.",
+  "terms": "<em>antropocentrismo</em>, <em>domínio da natureza</em>.",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
-      "name": "Peter Singer",
-      "id": "singer",
-      "note": "a consideração de interesses se estende aos animais sencientes; os argumentos sobre o ambiente não tornam ecossistemas sujeitos de experiências (<em>Ética Prática</em>, 2ª ed., cap. 10)."
+      "name": "Descartes",
+      "id": "descartes",
+      "note": "<em>Discurso do Método</em> VI."
      },
      {
-      "name": "Kant",
-      "id": "kant",
-      "note": "o dever contra a destruição da beleza natural é indireto, um dever para consigo (<em>Metafísica dos Costumes</em> 6:443)."
+      "name": "Locke",
+      "id": "locke",
+      "note": "a terra deixada sem cultivo é desperdício (<em>Segundo Tratado</em> V.37)."
+     },
+     {
+      "name": "Aristóteles",
+      "id": "aristoteles",
+      "note": "os animais existem para o ser humano (<em>Política</em> I.8)."
+     },
+     {
+      "name": "Ayn Rand",
+      "id": "rand",
+      "note": "\"A Revolução Anti-Industrial\" (1971)."
+     },
+     {
+      "name": "Espinosa",
+      "id": "espinosa",
+      "note": "podemos usar os animais como convier (<em>Ética</em> IV, prop. 37, escólio 1)."
      }
     ]
    },
@@ -3361,21 +3469,25 @@
     "agree": false,
     "people": [
      {
-      "name": "Montaigne",
-      "id": "montaigne",
-      "note": "recomenda respeito e benevolência também a árvores e plantas (<em>Ensaios</em> II.11; reconstrução limitada)."
+      "name": "Lao-Tsé",
+      "id": "laotse",
+      "note": "<em>Tao Te Ching</em> 29."
      },
      {
-      "name": "Richard Routley",
-      "note": "propõe rever os limites da ética ambiental (1973)."
+      "name": "Rousseau",
+      "id": "rousseau",
+      "note": "tudo degenera nas mãos do homem (<em>Emílio</em> I)."
+     },
+     {
+      "name": "Buda",
+      "id": "buda",
+      "note": "os monges não devem danificar plantas (<em>Vinaya</em>, Pācittiya 11)."
      }
     ]
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "Transformar a natureza para cultivar ou curar não responde sozinho à pergunta sobre o valor dela. Uma regra monástica contra danificar plantas também não basta, sem contexto, para atribuir uma teoria ambiental ao Buda."
-  ],
+  "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/ethics-environmental/\">ethics-environmental</a>."
  },
  {
@@ -3386,28 +3498,33 @@
   "kind": "afirmacao",
   "origin": "afirmação",
   "scene": "",
-  "text": "Mesmo se todas as condições anteriores e as leis da natureza fossem exatamente iguais, mais de uma decisão ainda seria possível.",
-  "understand": "É a negação do determinismo sobre decisões, formulado na pergunta 25. A melhor razão para concordar: o futuro pode conter alternativas que não foram fechadas pelo passado. A melhor razão para discordar: o que parece aberto pode ser apenas desconhecimento das condições que fixam a escolha. Ter causas não implica ser inevitável, e imprevisibilidade não prova indeterminismo. Discordar não obriga a negar a liberdade: essa é outra discussão.",
+  "text": "Algumas coisas acontecem sem causa nenhuma, por puro acaso.",
+  "understand": "É a pergunta 25 pelo outro lado. A melhor razão para concordar: na leitura mais comum da física quântica, alguns eventos, como o momento em que um átomo se desintegra, não são fixados por nada. A melhor razão para discordar: quando dizemos que algo foi \"acaso\", em geral só não conhecemos as causas, como no lançamento de um dado. Concordar não quer dizer que as suas escolhas são aleatórias; um acaso no átomo não torna ninguém mais livre.",
   "examples": {
-   "pro": "Imagine voltar ao instante anterior a uma escolha, com tudo exatamente igual, e ainda haver duas decisões possíveis.",
-   "con": "Imagine que só uma decisão seja possível nesse mesmo estado, embora ninguém tenha informação suficiente para prevê-la. São hipóteses, não resultados de uma experiência."
+   "pro": "Não há como prever quando um átomo de urânio vai se desintegrar, nem em princípio.",
+   "con": "O resultado de um dado parece acaso, mas é fixado pela força do lançamento, pelo ar e pela mesa."
   },
   "options": null,
-  "terms": "<em>indeterminismo</em>, <em>determinismo</em>, <em>previsibilidade</em>.",
+  "terms": "<em>indeterminismo</em>, <em>acaso</em>, <em>determinismo</em>.",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
-      "name": "William James",
-      "id": "james",
-      "note": "usa a escolha entre dois caminhos para defender alternativas reais (\"O Dilema do Determinismo\")."
-     },
-     {
       "name": "Epicuro",
       "id": "epicuro",
-      "note": "distingue o que depende de nós da necessidade e do acaso (<em>Carta a Meneceu</em> 133–134)."
+      "note": "o desvio dos átomos rompe a cadeia da necessidade (Lucrécio II.216–293)."
+     },
+     {
+      "name": "William James",
+      "id": "james",
+      "note": "o universo tem possibilidades reais em aberto (\"O Dilema do Determinismo\", 1884)."
+     },
+     {
+      "name": "Kierkegaard",
+      "id": "kierkegaard",
+      "note": "o que vem a existir vem por liberdade, não por necessidade (<em>Migalhas Filosóficas</em>)."
      }
     ]
    },
@@ -3418,26 +3535,24 @@
      {
       "name": "Espinosa",
       "id": "espinosa",
-      "note": "nada é contingente (<em>Ética</em> I, prop. 29)."
+      "note": "nada na natureza é contingente (<em>Ética</em> I, prop. 29)."
      },
      {
       "name": "Hume",
       "id": "hume",
-      "note": "regularidade entre motivos e ações (<em>Investigação</em> VIII)."
+      "note": "o acaso é só a nossa ignorância das causas (<em>Investigação sobre o Entendimento Humano</em> VI)."
      },
      {
-      "name": "Mill",
-      "id": "mill",
-      "note": "a conduta segue do caráter e dos motivos (<em>Sistema de Lógica</em> VI.2)."
+      "name": "Schopenhauer",
+      "id": "schopenhauer",
+      "note": "toda ação segue necessariamente do caráter e dos motivos (<em>Sobre a Liberdade da Vontade</em>)."
      }
     ]
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "Causalidade probabilística não é ausência de causa. As interpretações da mecânica quântica também não dão uma resposta consensual sobre decisões humanas."
-  ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/determinism-causal/\">determinism-causal</a>, SEP <a href=\"https://plato.stanford.edu/entries/causation-probabilistic/\">causation-probabilistic</a>."
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/chance-randomness/\">chance-randomness</a>, SEP <a href=\"https://plato.stanford.edu/entries/determinism-causal/\">determinism-causal</a>."
  },
  {
   "id": "mesmo-ganho",
@@ -3447,27 +3562,26 @@
   "kind": "afirmacao",
   "origin": "afirmação",
   "scene": "",
-  "text": "Uma organização econômica pode ser justa mesmo quando outra, igualmente compatível com liberdades básicas, oportunidades justas e o futuro das gerações, daria melhores perspectivas aos menos favorecidos.",
-  "understand": "A pergunta nega a prioridade institucional formulada na 26. A melhor razão para concordar: a justiça pode depender de outros critérios, como a história da aquisição de bens ou a utilidade total. A melhor razão para discordar: uma organização não deveria ser escolhida enquanto existir uma alternativa admissível que melhore mais a posição de quem está menos favorecido. Não se comparam ganhos iguais de felicidade entre indivíduos; esse seria outro debate.",
+  "text": "Melhorar a vida de quem já está bem vale tanto quanto melhorar a de quem está mal, se o ganho for do mesmo tamanho.",
+  "understand": "É a pergunta 26 pelo outro lado, sem o véu. Quem concorda conta o bem-estar de todos com o mesmo peso e soma; quem discorda dá prioridade a quem está pior. A melhor razão para concordar: um ganho é um ganho, e não é justo que o bem-estar de alguém conte menos só porque a vida dele já é boa. A melhor razão para discordar: o mesmo ganho faz muito mais diferença na vida de quem está mal, e a justiça começa por quem tem menos. Concordar não quer dizer ser indiferente aos pobres; na prática, quase sempre o mesmo dinheiro rende mais bem-estar para eles.",
   "examples": {
-   "pro": "Defender uma distribuição resultante de aquisições e transferências justas, mesmo que outra favorecesse mais quem tem menos.",
-   "con": "Preferir a alternativa que melhora mais as perspectivas do grupo menos favorecido, depois de respeitadas as demais condições de justiça. São comparações hipotéticas, sem presumir que uma política real cumpra essas condições."
+   "pro": "Uma hora a mais de vida saudável vale o mesmo para um rico e para um pobre.",
+   "con": "Dar um sapato a quem anda descalço parece mais importante do que dar o décimo par a quem já tem nove."
   },
   "options": null,
-  "terms": "<em>princípio da diferença</em>, <em>justiça distributiva</em>, <em>titularidade</em>.",
+  "terms": "<em>prioritarismo</em>, <em>utilitarismo</em>, <em>igualitarismo</em>.",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
-      "name": "Ayn Rand",
-      "id": "rand",
-      "note": "os direitos de propriedade não dependem de produzir a distribuição mais favorável aos menos favorecidos (\"Man’s Rights\"; reconstrução para o caso)."
+      "name": "Henry Sidgwick",
+      "note": "o bem de um indivíduo não importa mais que o bem de outro (<em>Os Métodos da Ética</em> III.13)."
      },
      {
-      "name": "Robert Nozick",
-      "note": "a história de aquisição, transferência e reparação de injustiças importa para a justiça das posses (<em>Anarquia, Estado e Utopia</em>, cap. 7)."
+      "name": "J. J. C. Smart",
+      "note": "defende o utilitarismo que soma o bem-estar de todos (<em>Utilitarianism: For and Against</em>, 1973)."
      }
     ]
    },
@@ -3478,16 +3592,25 @@
      {
       "name": "Rawls",
       "id": "rawls",
-      "note": "o princípio da diferença exige as melhores perspectivas possíveis dos menos favorecidos, dadas as prioridades das liberdades, oportunidades e poupança justa (<em>Uma Teoria da Justiça</em>, edição revista, §§13 e 46)."
+      "note": "as desigualdades só são justas se beneficiam os menos favorecidos (<em>Uma Teoria da Justiça</em> §13)."
+     },
+     {
+      "name": "Kant",
+      "id": "kant",
+      "note": "<em>Metafísica dos Costumes</em> 6:326."
+     },
+     {
+      "name": "Derek Parfit",
+      "note": "benefícios importam mais quanto pior estiver a pessoa (\"Equality or Priority?\", 1991)."
      }
     ]
    }
   ],
   "documentedSides": [],
   "notes": [
-   "Defender socorro aos necessitados ou dar mais bem-estar a quem está pobre não basta para responder a este princípio institucional. Singer não recebe adesão automática a Rawls por defender ajuda aos pobres; criticar igualdade perfeita também não basta para fazer de Hume um opositor deste princípio."
+   "O catálogo não tem um autor com posição explícita deste lado no dossiê: Bentham é disputado, e Peter Singer, embora utilitarista, prioriza quem está pior na prática."
   ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/rawls/\">rawls</a>, SEP <a href=\"https://plato.stanford.edu/entries/justice-distributive/\">justice-distributive</a>, SEP <a href=\"https://plato.stanford.edu/entries/prioritarianism/\">prioritarianism</a>."
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/egalitarianism/\">egalitarianism</a>."
  },
  {
   "id": "corpo-vivo",
@@ -3497,14 +3620,14 @@
   "kind": "afirmacao",
   "origin": "afirmação",
   "scene": "",
-  "text": "Se minha consciência passasse por inteiro para outro corpo, sem deixar uma segunda cópia, a pessoa que acordasse ali não seria eu.",
-  "understand": "É o cenário da pergunta 27 com a conclusão contrária. A melhor razão para concordar: o organismo original não se transferiria junto com a vida consciente. A melhor razão para discordar: a continuidade da consciência de sua própria vida poderia ser o que mantém a pessoa, ainda que não mantenha o mesmo organismo. Rejeitar a transferência não obriga a adotar o animalismo: há outras teorias de identidade pessoal.",
+  "text": "O que faz você ser você é o seu corpo vivo, não as suas memórias.",
+  "understand": "É a pergunta 27 pelo outro lado. Quem concorda acha que somos organismos: um animal humano que nasceu, cresce e um dia morre, mesmo que perca a memória. Quem discorda acha que somos a nossa vida mental: memórias, caráter, continuidade. A melhor razão para concordar: você já foi um bebê que não lembrava de nada e pode um dia ter amnésia, e continua sendo você. A melhor razão para discordar: se o seu cérebro fosse transplantado para outro corpo, parece que você iria junto com ele. Concordar não quer dizer que as memórias não importam, só que não são elas que fazem você ser você.",
   "examples": {
-   "pro": "Para quem se entende como um organismo humano, outro corpo continuaria sendo outro animal, mesmo com essa vida mental.",
-   "con": "No exemplo de Locke, a consciência da vida do príncipe em outro corpo mantém a mesma pessoa, distinguida do mesmo homem."
+   "pro": "Uma pessoa com Alzheimer avançado perdeu as memórias, e a família continua dizendo que é ela.",
+   "con": "Se suas memórias e seu caráter fossem passados inteiros para outro corpo, quem acordasse ali diria ser você."
   },
   "options": null,
-  "terms": "<em>identidade pessoal</em>, <em>consciência</em>, <em>animalismo</em>.",
+  "terms": "<em>animalismo</em>, <em>critério psicológico</em>.",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
@@ -3512,7 +3635,11 @@
     "people": [
      {
       "name": "Eric Olson",
-      "note": "a continuidade psicológica não transfere o animal humano (\"An Argument for Animalism\", 2003; reconstrução para o cenário)."
+      "note": "somos organismos humanos (<em>The Human Animal</em>, 1997)."
+     },
+     {
+      "name": "Bernard Williams",
+      "note": "o corpo importa para a identidade (\"The Self and the Future\", 1970)."
      }
     ]
    },
@@ -3523,15 +3650,17 @@
      {
       "name": "Locke",
       "id": "locke",
-      "note": "o caso do príncipe e do sapateiro distingue a identidade da pessoa da identidade do organismo (<em>Ensaio</em> II.27.15)."
+      "note": "a pessoa vai até onde vai a consciência (<em>Ensaio</em> II.27)."
+     },
+     {
+      "name": "Derek Parfit",
+      "note": "o que importa é a continuidade psicológica (<em>Reasons and Persons</em>, 1984)."
      }
     ]
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "Continuidade da consciência não é apenas semelhança de lembranças. O caso não autoriza concluir que duas cópias simultâneas seriam a mesma pessoa, nem que uma pessoa com amnésia necessariamente deixaria de existir."
-  ],
+  "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/identity-personal/\">identity-personal</a>."
  },
  {
@@ -3542,22 +3671,27 @@
   "kind": "afirmacao",
   "origin": "afirmação",
   "scene": "",
-  "text": "Para aceitar uma teoria científica, basta confiar em sua descrição do que observamos, sem precisar acreditar na existência de suas principais entidades inobserváveis.",
-  "understand": "É a pergunta 28 pelo outro lado: qual compromisso acompanha aceitar uma teoria? A melhor razão para concordar: as previsões podem justificar seu uso sem resolver o que há além do observável. A melhor razão para discordar: acreditar nas entidades de uma teoria bem sustentada pode ser a melhor explicação de seu sucesso. Concordar deixa em aberto a existência dessas entidades; não afirma que elas não existem nem que a ciência é inútil.",
+  "text": "As teorias científicas são ferramentas para prever o que vai acontecer, não retratos de como o mundo é.",
+  "understand": "É a pergunta 28 pelo outro lado, em geral, e não só sobre elétrons. A melhor razão para concordar: o que se testa numa teoria são as previsões, e teorias muito diferentes já previram bem as mesmas coisas. A melhor razão para discordar: se as teorias não descrevessem nada, o sucesso delas seria uma coincidência inexplicável. Concordar não é desconfiar da ciência: quem concorda confia nela para prever e construir.",
   "examples": {
-   "pro": "Usar uma teoria confiável e suspender o juízo sobre uma entidade inobservável que ela postula.",
-   "con": "Considerar que seu sucesso explicativo também é evidência em favor da existência dessa entidade. As duas atitudes podem respeitar as mesmas observações."
+   "pro": "A física de Newton continua sendo usada para lançar satélites, embora não seja mais considerada a descrição correta da gravidade.",
+   "con": "Os átomos já foram tratados como um modelo útil e depois foram observados com microscópios."
   },
   "options": null,
-  "terms": "<em>empirismo construtivo</em>, <em>adequação empírica</em>, <em>realismo científico</em>.",
+  "terms": "<em>instrumentalismo</em>, <em>realismo científico</em>.",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": [
      {
-      "name": "Bas van Fraassen",
-      "note": "aceitar uma teoria não exige crer que toda ela seja verdadeira; a crença exigida se limita à adequação empírica (<em>The Scientific Image</em>, 1980; prefácio à edição grega)."
+      "name": "William James",
+      "id": "james",
+      "note": "as teorias são instrumentos, não cópias da realidade (<em>Pragmatismo</em> II)."
+     },
+     {
+      "name": "Ernst Mach",
+      "note": "a ciência descreve de modo econômico as relações entre o que se observa (<em>A Mecânica</em>, 1883)."
      }
     ]
    },
@@ -3568,21 +3702,24 @@
      {
       "name": "Epicuro",
       "id": "epicuro",
-      "note": "afirma corpos elementares e vazio, além do que se percebe (<em>Carta a Heródoto</em> 38–41)."
+      "note": "os átomos são invisíveis, mas reais (<em>Carta a Heródoto</em> 38–39)."
      },
      {
       "name": "Descartes",
       "id": "descartes",
-      "note": "defende partículas imperceptíveis e distingue graus de certeza em sua explicação (<em>Princípios</em> IV.201–206). Ambos entram como reconstruções limitadas, não como respostas literais ao empirismo contemporâneo."
+      "note": "explica tudo por partículas pequenas demais para serem vistas (<em>Princípios</em> IV.201)."
+     },
+     {
+      "name": "Russell",
+      "id": "russell",
+      "note": "defende a existência das entidades da física."
      }
     ]
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "O debate é sobre a crença exigida ao aceitar uma teoria. Empirismo construtivo e instrumentalismo não são sinônimos."
-  ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/scientific-realism/\">scientific-realism</a>, SEP <a href=\"https://plato.stanford.edu/entries/constructive-empiricism/\">constructive-empiricism</a>."
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/scientific-realism/\">scientific-realism</a>."
  },
  {
   "id": "cada-um",
@@ -3592,20 +3729,40 @@
   "kind": "afirmacao",
   "origin": "afirmação",
   "scene": "",
-  "text": "Razões e comparações podem explicar por que alguém acha uma obra bela, mas nunca tornam uma avaliação de beleza mais bem fundamentada que outra.",
-  "understand": "É a negação da pergunta 29. A melhor razão para concordar: explicar como alguém sente uma obra não estabelece que sua experiência deva valer mais. A melhor razão para discordar: uma comparação atenta pode revelar detalhes ignorados ou um preconceito que distorceu uma avaliação. A tese é mais forte que dizer que pessoas têm preferências diferentes ou que beleza envolve sentimento. Não é preciso aceitar uma hierarquia fixa de artistas para discordar dela.",
+  "text": "Sobre beleza, cada um tem a sua opinião, e nenhuma é melhor que a outra.",
+  "understand": "É a pergunta 29 pelo outro lado, sem a cena do cinema. A melhor razão para concordar: a beleza parece estar em quem olha, e quem diz que o próprio gosto é melhor costuma só ter mais prestígio. A melhor razão para discordar: a gente aprende a ver melhor uma obra, e algumas opiniões vêm de quem prestou mais atenção. Concordar não quer dizer que você não tem gosto; quer dizer que não há como mostrar que o seu é melhor.",
   "examples": {
-   "pro": "Duas pessoas entendem os mesmos aspectos de uma obra e continuam sem considerar uma apreciação superior à outra.",
-   "con": "Alguém muda sua avaliação ao perceber um detalhe importante que havia entendido errado. Os exemplos ilustram argumentos, não resolvem o debate por si."
+   "pro": "Músicas que uma geração achava barulho viraram clássicos para a seguinte.",
+   "con": "Quase ninguém acha que o desenho de uma criança de três anos é tão bom quanto um quadro de Rembrandt."
   },
   "options": null,
-  "terms": "<em>razões estéticas</em>, <em>padrão do gosto</em>, <em>relativismo</em>.",
+  "terms": "<em>subjetivismo estético</em>, <em>padrão do gosto</em>.",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
     "agree": true,
-    "people": [],
-    "explanation": "O argumento sustenta que explicar uma preferência não a torna mais justificada. Não há nesta revisão uma atribuição individual suficientemente verificada desse polo; isso não significa que o argumento não exista."
+    "people": [
+     {
+      "name": "Espinosa",
+      "id": "espinosa",
+      "note": "beleza e feiura são modos de imaginar (<em>Ética</em> I, apêndice)."
+     },
+     {
+      "name": "Bentham",
+      "id": "bentham",
+      "note": "o jogo de alfinetes vale tanto quanto a poesia, se der o mesmo prazer (<em>The Rationale of Reward</em>)."
+     },
+     {
+      "name": "Nietzsche",
+      "id": "nietzsche",
+      "note": "nada é belo em si (<em>Crepúsculo dos Ídolos</em>, \"Incursões\" 19–20)."
+     },
+     {
+      "name": "Lao-Tsé",
+      "id": "laotse",
+      "note": "quando todos conhecem o belo como belo, já há o feio (<em>Tao Te Ching</em> 2)."
+     }
+    ]
    },
    {
     "label": "Quem (talvez) não concordaria",
@@ -3614,21 +3771,24 @@
      {
       "name": "Hume",
       "id": "hume",
-      "note": "distingue o julgamento qualificado de uma opinião menos preparada (\"Do Padrão do Gosto\", 1757)."
+      "note": "há um padrão do gosto (\"Do Padrão do Gosto\", 1757)."
      },
      {
-      "name": "Ayn Rand",
-      "id": "rand",
-      "note": "separa a avaliação estética de uma obra da preferência pessoal por ela (\"Art and Sense of Life\")."
+      "name": "Kant",
+      "id": "kant",
+      "note": "o juízo de gosto pede a concordância de todos (<em>Crítica do Juízo</em> §8)."
+     },
+     {
+      "name": "Platão",
+      "id": "platao",
+      "note": "o Belo em si é o mesmo para todos (<em>Banquete</em> 211b)."
      }
     ]
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "A crítica de Espinosa à beleza como propriedade independente, o critério de prazer de Bentham, a crítica de Nietzsche ao belo em si e os contrastes de Lao-Tsé não estabelecem, sozinhos, que todas as avaliações se equivalem. As quatro atribuições negativas anteriores foram retiradas."
-  ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/beauty/\">beauty</a>, SEP <a href=\"https://plato.stanford.edu/entries/aesthetic-judgment/\">aesthetic-judgment</a>."
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/aesthetic-judgment/\">aesthetic-judgment</a>."
  },
  {
   "id": "razao-linguagem",
@@ -3638,14 +3798,14 @@
   "kind": "afirmacao",
   "origin": "afirmação",
   "scene": "",
-  "text": "Para que o sofrimento de um ser importe moralmente por si, é preciso algo além da capacidade dele de sofrer.",
-  "understand": "A pergunta nega que sentir dor seja uma condição suficiente para consideração direta, como proposto na 30. A melhor razão para concordar: uma teoria pode exigir algum outro fundamento para haver dever direto para com um ser. A melhor razão para discordar: a experiência de sofrer já é um mal para quem sofre, sem precisar de outra qualificação. A questão não exige fala, não confunde compreender deveres com merecer proteção e não decide quais direitos caberiam a cada ser.",
+  "text": "Só seres capazes de pensar e falar merecem consideração moral por si mesmos.",
+  "understand": "É a pergunta 30 pelo outro lado. A melhor razão para concordar: a moral é uma relação entre seres que podem dar e pedir razões, prometer e assumir responsabilidade, e um animal não pode fazer nada disso. A melhor razão para discordar: bebês e pessoas com deficiências graves também não falam nem raciocinam, e ninguém acha que o sofrimento deles não conta por si. Concordar não é aprovar a crueldade com animais; os defensores dessa ideia quase sempre a condenam, por outras razões.",
   "examples": {
-   "pro": "Fundamentar a proibição de crueldade em um dever para com o próprio agente, sem reconhecer no sofrimento animal uma obrigação direta.",
-   "con": "Considerar o sofrimento de um animal uma razão moral por ele próprio, mesmo sem capacidade de cumprir deveres."
+   "pro": "Só faz sentido cobrar promessas, deveres e desculpas de quem pode entender o que são.",
+   "con": "Um bebê recém-nascido não pensa nem fala, e o sofrimento dele importa por si."
   },
   "options": null,
-  "terms": "<em>paciente moral</em>, <em>agente moral</em>, <em>condição suficiente</em>, <em>deveres indiretos</em>.",
+  "terms": "<em>estatuto moral</em>, <em>deveres indiretos</em>, <em>argumento dos casos marginais</em>.",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
@@ -3654,12 +3814,17 @@
      {
       "name": "Kant",
       "id": "kant",
-      "note": "apresenta a obrigação contra a crueldade animal como dever para consigo (<em>Metafísica dos Costumes</em> 6:443; reconstrução)."
+      "note": "só há deveres para com seres racionais (<em>Metafísica dos Costumes</em> 6:442–443)."
+     },
+     {
+      "name": "Descartes",
+      "id": "descartes",
+      "note": "os animais não têm linguagem nem pensamento (<em>Discurso do Método</em> V)."
      },
      {
       "name": "Tomás de Aquino",
       "id": "aquino",
-      "note": "explica as proibições de crueldade animal por seus efeitos sobre os humanos ou por razões simbólicas (<em>Suma contra os Gentios</em> III.112, §§12–13; aplicação reconstruída ao critério da pergunta)."
+      "note": "não há deveres diretos para com os animais (<em>Suma contra os Gentios</em> III.112)."
      }
     ]
    },
@@ -3670,25 +3835,28 @@
      {
       "name": "Bentham",
       "id": "bentham",
-      "note": "a capacidade de sofrer é o critério relevante (<em>Introdução aos Princípios da Moral e da Legislação</em> XVII)."
+      "note": "a questão é se podem sofrer (<em>Introdução aos Princípios da Moral e da Legislação</em> 17)."
      },
      {
       "name": "Peter Singer",
       "id": "singer",
-      "note": "os interesses de quem sofre devem ser considerados (\"All Animals Are Equal\")."
+      "note": "<em>Libertação Animal</em> 1."
      },
      {
-      "name": "Rousseau",
-      "id": "rousseau",
-      "note": "a sensibilidade dos animais fundamenta obrigações para com eles (<em>Discurso sobre a Desigualdade</em>, prefácio)."
+      "name": "Schopenhauer",
+      "id": "schopenhauer",
+      "note": "a compaixão se estende aos animais (<em>Sobre o Fundamento da Moral</em> §19)."
+     },
+     {
+      "name": "Buda",
+      "id": "buda",
+      "note": "amor ilimitado a todos os seres (<em>Metta Sutta</em>)."
      }
     ]
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "Dizer que animais não falam, não fazem contratos ou não têm os mesmos direitos humanos não basta para concluir que seu sofrimento carece de relevância moral direta. Rawls reconhece deveres de compaixão mesmo fora do âmbito de sua teoria da justiça (<em>Uma Teoria da Justiça</em> §77)."
-  ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/moral-animal/\">moral-animal</a>, SEP <a href=\"https://plato.stanford.edu/entries/grounds-moral-status/\">grounds-moral-status</a>."
+  "notes": [],
+  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/moral-animal/\">moral-animal</a>."
  }
 ]

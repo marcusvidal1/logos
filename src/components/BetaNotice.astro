@@ -1,13 +1,13 @@
 ---
-// Aviso de fase beta: aparece na primeira visita e não volta depois de fechado
+// Aviso de revisão: aparece a cada visita ao site (uma vez por aba), mesmo no mesmo aparelho
 ---
 
 <dialog class="beta-notice" id="beta-notice" aria-labelledby="beta-notice-title">
-  <span class="eyebrow">Fase beta</span>
-  <h2 id="beta-notice-title">O logos ainda está em construção</h2>
+  <span class="eyebrow">Em revisão</span>
+  <h2 id="beta-notice-title">O logos está passando por uma revisão</h2>
   <p>
-    Perguntas, posições dos filósofos e resultados ainda podem ter erros ou imprecisões. Uma pesquisa mais completa está em
-    andamento, e as próximas versões vão corrigir e ampliar o conteúdo.
+    Esta é a primeira versão do teste. Perguntas, posições dos filósofos e resultados ainda podem ter erros ou imprecisões:
+    uma pesquisa mais completa está em andamento, e uma versão revisada vai substituir esta quando estiver pronta.
   </p>
   <p class="beta-notice-small">Encontrou algo estranho? Isso ajuda muito: conte para quem te mandou o link.</p>
   <form method="dialog">
@@ -16,17 +16,18 @@
 </dialog>
 
 <script>
-  const KEY = "logos-aviso-beta";
+  // sessionStorage: some quando a pessoa fecha a aba; numa nova visita, o aviso volta
+  const KEY = "logos-aviso-revisao";
   const dialog = document.getElementById("beta-notice") as HTMLDialogElement;
   let seen = false;
   try {
-    seen = localStorage.getItem(KEY) === "1";
+    seen = sessionStorage.getItem(KEY) === "1";
   } catch {}
   if (!seen && typeof dialog.showModal === "function") {
     dialog.showModal();
     dialog.addEventListener("close", () => {
       try {
-        localStorage.setItem(KEY, "1");
+        sessionStorage.setItem(KEY, "1");
       } catch {}
     });
   }

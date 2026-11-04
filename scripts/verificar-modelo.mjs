@@ -70,7 +70,6 @@ try {
     assert.ok(!q.sides.some((s) => s.people.some((other) => (p.id ?? p.name) === (other.id ?? other.name))), "manifestação não se repete como hipótese");
     assert.ok(R.exampleItem(p).includes(p.evidence.url.replace(/&/g, "&amp;")));
   }
-  assert.ok(QUESTIONS.find((q) => q.id === "criton").documentedSides.some((s) => s.people.some((p) => p.id === "socrates")), "Críton documenta o personagem, sem deduzir uma posição geral");
   assert.equal(S.decodeAnswers(`v=${S.VERSION}&r=${"3".repeat(31)}`), null);
 
   // Falta de documentação não pode contar como neutralidade ou oposição.
