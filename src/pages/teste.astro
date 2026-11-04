@@ -66,9 +66,10 @@ const options = [
       </div>
 
       <details class="q-understand" id="q-understand">
-        <summary><span aria-hidden="true">¹</span> Entenda: ideias e possíveis afinidades</summary>
+        <summary><span aria-hidden="true">¹</span> <span id="q-understand-label">Entenda: ideias e possíveis afinidades</span></summary>
         <div class="q-understand-body">
-          <p class="q-context">Os grupos com “talvez” são aproximações do projeto, baseadas em textos dos pensadores. Não são respostas dadas por eles a esta pergunta.</p>
+          <p class="q-context" id="q-plain" hidden></p>
+          <p class="q-context" id="q-sides-note">Os grupos com “talvez” são aproximações do projeto, baseadas em textos dos pensadores. Não são respostas dadas por eles a esta pergunta.</p>
           <div class="q-sides" id="q-documented" hidden>
             <div id="q-documented-agree-group" hidden>
               <h2>Quem concordaria</h2>
@@ -90,7 +91,7 @@ const options = [
             </div>
           </div>
           <details class="q-deep" id="q-deep">
-            <summary>Aprofunde: o que está em jogo, exemplos e leituras</summary>
+            <summary id="q-deep-label">Aprofunde: o que está em jogo, exemplos e leituras</summary>
             <div class="q-deep-body">
               <p class="q-context" id="q-context"></p>
               <div class="q-examples" id="q-examples">
@@ -230,6 +231,15 @@ const options = [
     $("q-agree").innerHTML = exampleSide(agree);
     $("q-disagree-label").textContent = disagree.label;
     $("q-disagree").innerHTML = exampleSide(disagree);
+    // Sem nomes ligados à pergunta (beta do modelo por eixo): o "Entenda" mostra a explicação direto
+    const hasPeople = q.documentedSides.length > 0 || q.sides.some((s) => s.people.length || s.explanation);
+    $("q-understand-label").textContent = hasPeople ? "Entenda: ideias e possíveis afinidades" : "Entenda a pergunta";
+    $("q-deep-label").textContent = hasPeople ? "Aprofunde: o que está em jogo, exemplos e leituras" : "Leituras";
+    $("q-sides-note").hidden = !hasPeople;
+    $("q-plain").hidden = hasPeople;
+    $("q-plain").innerHTML = hasPeople ? "" : q.understand;
+    $("q-context").hidden = !hasPeople;
+    $("q-deep").hidden = !hasPeople && !q.refs;
     const notes = $("q-notes");
     notes.hidden = !q.notes.length;
     notes.innerHTML = q.notes.map((n) => `<li>${n}</li>`).join("");

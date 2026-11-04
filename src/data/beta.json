@@ -1,17 +1,17 @@
 [
  {
-  "id": "P001",
-  "version": "P001-3",
+  "id": "D30-01",
+  "version": "dialogo-novo-2:D30-01",
   "mode": "beta",
   "dim": "E01",
   "branchName": "Realidade e existência",
   "themeName": "Constituição da realidade",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "redação do projeto",
+  "origin": "amostra de tom do logos",
   "scene": "",
-  "text": "Tudo o que existe no mundo, inclusive a mente, é físico ou formado apenas por coisas físicas.",
-  "understand": "Pense em seres, acontecimentos e experiências, sem incluir números ou outros objetos abstratos. Físico não significa apenas aquilo que podemos ver ou tocar.",
+  "text": "Tudo o que existe faz parte do mundo físico.",
+  "understand": "Isso inclui a mente e os sentimentos: eles também seriam parte do funcionamento físico do mundo. A pergunta é se existe algo além disso.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -19,51 +19,31 @@
    {
     "label": "Quem (talvez) concordaria",
     "agree": true,
-    "people": [
-     {
-      "id": "hobbes",
-      "name": "Thomas Hobbes",
-      "note": "Descreve o universo e suas partes como corpos, sem limitar corpo ao que podemos ver ou tocar; isso fundamenta a aproximação à frase. <span class=\"muted\">Ressalva: Usar talvez. Corpo em 1651 não é tradução literal da física atual; a ressalva sobre espíritos e linguagem dirigida a Deus impede deduzir ateísmo desse trecho.</span>"
-     }
-    ]
+    "people": []
    },
    {
     "label": "Quem (talvez) não concordaria",
     "agree": false,
-    "people": [
-     {
-      "id": "descartes",
-      "name": "René Descartes",
-      "note": "Argumenta que o sujeito pensante é distinto do corpo e pode existir sem ele; essa distinção fundamenta a aproximação contrária à frase. <span class=\"muted\">Ressalva: Usar talvez. A ponte não é mera falta de explicação cerebral, ausência de interação ou prova empírica de imortalidade. A versão de Bennett é modernizada; o texto português é paráfrase.</span>"
-     },
-     {
-      "id": "aristoteles",
-      "name": "Aristóteles",
-      "note": "Reconhece uma substância eterna e imóvel, separada das coisas sensíveis e sem magnitude, o que fundamenta a aproximação contrária à suficiência do físico. <span class=\"muted\">Ressalva: Usar talvez. Não se conclui apenas pela invisibilidade, não se identifica esse princípio ao criador cristão e não se resolve aqui a natureza da alma humana.</span>"
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "A mente e a vida podem fazer parte de um mundo inteiramente físico, mesmo sendo complexas.",
-   "Pode existir uma mente ou outro ser que não seja físico nem formado pelo que é físico."
-  ],
-  "refs": ""
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/physicalism/\">Physicalism</a>"
  },
  {
-  "id": "P002",
-  "version": "P002-3",
+  "id": "D30-02",
+  "version": "dialogo-novo-2:D30-02",
   "mode": "beta",
   "dim": "E05",
   "branchName": "Mente, identidade e liberdade",
   "themeName": "Experiência consciente",
   "dir": 1,
-  "kind": "afirmacao",
-  "origin": "redação do projeto",
-  "scene": "",
-  "text": "Todos os fatos sobre o que sentimos, como a dor ou a experiência de ver uma cor, são físicos.",
-  "understand": "A frase inclui como a dor ou a cor é sentida por quem vive a experiência. Não pergunta se a ciência de hoje já sabe explicar tudo isso.",
+  "kind": "dilema",
+  "origin": "amostra de tom do logos",
+  "scene": "Mary é uma cientista que sempre viveu num ambiente preto e branco. Ela conhece todos os fatos físicos sobre a visão das cores. Um dia, sai dali e vê vermelho pela primeira vez.",
+  "text": "Quando vê vermelho, Mary descobre um fato novo que nenhuma explicação física poderia ter ensinado.",
+  "understand": "Ela já conhece toda a parte física, não apenas a ciência disponível hoje. A pergunta é se sentir a cor revela algo além desse conhecimento.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -79,135 +59,23 @@
     "people": []
    }
   ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "name": "David Lewis",
-      "note": "Em 1988, afirma uma visão materialista da experiência e defende habilidades novas como alternativa à descoberta de informação não física. <span class=\"muted\">Ressalva: Apoio à tese por sua posição positiva e resposta publicada. Não nega toda aprendizagem nova ou torna a hipótese da habilidade a única defesa possível.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "What Experience Teaches",
-       "locator": "Three Ways to Miss the Point, segundo caso, e The Hypothesis of Phenomenal Information; PDF, páginas 3 e 5 contando a primeira como 1",
-       "url": "https://www.andrewmbailey.com/dkl/What_Experience_Teaches.pdf"
-      }
-     }
-    ]
-   },
-   {
-    "agree": false,
-    "people": [
-     {
-      "name": "Frank Jackson",
-      "note": "Em 1982, defende que toda a informação física ainda deixa de fora o aspecto sentido de experiências como dor e visão de cor. <span class=\"muted\">Ressalva: Exibir 1982 e a nota obrigatória: em Mind and Illusion (2003), declara ter abandonado sua oposição ao fisicalismo. Não é experimento realizado ou mero limite da ciência atual.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Epiphenomenal Qualia",
-       "locator": "Seção I, p. 130, caso de Mary",
-       "url": "https://opessoa.fflch.usp.br/sites/opessoa.fflch.usp.br/files/Epiphenomenal-Qualia.pdf"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Viver uma experiência pode dar uma habilidade nova, sem mostrar que exista algo não físico nela.",
-   "Mesmo sabendo tudo sobre o lado físico, pode faltar algo sobre como a experiência é sentida."
-  ],
-  "refs": ""
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://opessoa.fflch.usp.br/sites/opessoa.fflch.usp.br/files/Epiphenomenal-Qualia.pdf\">Frank Jackson — Epiphenomenal Qualia</a>, <a href=\"https://plato.stanford.edu/entries/physicalism/\">Physicalism</a>"
  },
  {
-  "id": "P003",
-  "version": "P003-3",
+  "id": "D30-03",
+  "version": "dialogo-novo-2:D30-03",
   "mode": "beta",
   "dim": "E07",
   "branchName": "Mente, identidade e liberdade",
   "themeName": "Agência livre",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "redação do projeto",
+  "origin": "redação do logos",
   "scene": "",
-  "text": "Há decisões em que somos livres para agir, mesmo sendo influenciados pela educação, pelos desejos e pelas circunstâncias.",
-  "understand": "A frase admite influências. A dúvida é se, mesmo com elas, ainda há alguma decisão em que somos livres para agir.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem (talvez) concordaria",
-    "agree": true,
-    "people": [
-     {
-      "id": "hume",
-      "name": "David Hume",
-      "note": "Define liberdade como poder agir ou não conforme a vontade, compatível com motivos e circunstâncias; isso fundamenta a aproximação à frase. <span class=\"muted\">Ressalva: Usar talvez para a ponte à formação e às influências do enunciado. Não certificar a alegação de unanimidade ou identificar sua necessidade a todo determinismo contemporâneo.</span>"
-     },
-     {
-      "id": "maquiavel",
-      "name": "Maquiavel",
-      "note": "No capítulo XXV, preserva ação e preparação diante da fortuna, mas também reconhece disposições e dificuldades de adaptação; isso fundamenta a aproximação à frase. <span class=\"muted\">Ressalva: Usar talvez. A ponte vai do debate político à formulação geral; metade não é medição de livre-arbítrio nem intensidade de afinidade.</span>"
-     }
-    ]
-   },
-   {
-    "label": "Quem (talvez) não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "id": "aquino",
-      "name": "Tomás de Aquino",
-      "note": "Em I.83.1, ad 5, considera que inclinações por hábitos e paixões não eliminam o julgamento racional e o livre-arbítrio; ad 3 não exige ser causa primeira de si. <span class=\"muted\">Ressalva: O apoio é à ação racional sob inclinações, no seu quadro filosófico. Não resolve sozinho todo contrafactual causal ou uma classificação contemporânea de Aquino.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Suma Teológica",
-       "locator": "I, q.83, a.1, resposta e réplicas 2–5",
-       "url": "https://www.newadvent.org/summa/1083.htm"
-      }
-     }
-    ]
-   },
-   {
-    "agree": false,
-    "people": [
-     {
-      "name": "Paul-Henri Thiry, barão d’Holbach",
-      "note": "No capítulo XI, nega agência livre e critica a ausência de obstáculos como critério suficiente, pela determinação dos motivos e da vontade. <span class=\"muted\">Ressalva: Preservar o critério do autor. Não inferir inutilidade de educação, deliberação ou esforço, nem atribuir uma réplica nominal aos demais nomes.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "The System of Nature, volume I",
-       "locator": "Parte I, capítulo XI: negação da ação livre; objeção à liberdade como ausência de obstáculos; conclusão sobre motivos e circunstâncias",
-       "url": "https://www.gutenberg.org/files/8909/8909-h/8909-h.htm"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Posso ter algum controle sobre minhas escolhas, mesmo sem ter escolhido tudo o que me influencia.",
-   "Fazer o que quero pode não bastar para ser livre, se não controlo os motivos que me fazem querer."
-  ],
-  "refs": ""
- },
- {
-  "id": "P004",
-  "version": "P004-3",
-  "mode": "beta",
-  "dim": "E11",
-  "branchName": "Conhecimento e verdade",
-  "themeName": "Conhecimento sem observação",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "redação do projeto",
-  "scene": "",
-  "text": "Podemos justificar algumas verdades pela razão, sem usar observações como prova.",
-  "understand": "A dúvida é o que justifica aceitar uma afirmação como verdadeira. Aprender palavras ou números pela experiência é diferente de usar observações como prova.",
+  "text": "Algumas decisões que tomamos são livres de verdade.",
+  "understand": "Pense em escolhas como estudar, mudar de trabalho ou manter uma promessa. A pergunta é se podemos ser autores das nossas decisões, mesmo sofrendo influências.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -216,515 +84,6 @@
     "label": "Quem (talvez) concordaria",
     "agree": true,
     "people": []
-   },
-   {
-    "label": "Quem (talvez) não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "character": true,
-      "name": "Leibniz, personagem Teófilo",
-      "note": "O personagem distingue a prova racional de verdades necessárias das verdades obtidas por experiência. <span class=\"muted\">Ressalva: O papel dos sentidos em despertar a atenção é preservado. A posição não dispensa toda aprendizagem de palavras e símbolos.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Novos Ensaios sobre o Entendimento Humano",
-       "locator": "Livro I, cap. I, trecho sobre prova das verdades necessárias; PDF p. 21",
-       "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book1.pdf"
-      }
-     },
-     {
-      "id": "agostinho",
-      "name": "Agostinho, interlocutores de Sobre o Livre-Arbítrio",
-      "note": "O diálogo argumenta que a validade universal das regras numéricas não é obtida pela percepção sensorial de cada caso. <span class=\"muted\">Ressalva: Recorte matemático, sem atribuir ao autor a dispensa de toda experiência ou ensino. Distinguir os interlocutores e o argumento do diálogo.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Sobre o Livre-Arbítrio",
-       "locator": "II.8.20–24, conhecimento dos números e de suas regras",
-       "url": "https://www.augustinus.it/italiano/libero_arbitrio/libero_arbitrio_2_libro.htm"
-      }
-     },
-     {
-      "id": "aquino",
-      "name": "Tomás de Aquino",
-      "note": "Princípios evidentes por si são reconhecidos por quem compreende os termos. <span class=\"muted\">Ressalva: I.84.6 preserva a origem sensível do material conhecido, sem fazer dos sentidos a causa inteira da intelecção. Não confundir aprender conceitos e justificar uma verdade.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Suma Teológica",
-       "locator": "I–II, q.94, a.2 e a.4, respostas; a.6, contexto sobre erro e costumes",
-       "url": "https://www.newadvent.org/summa/2094.htm"
-      }
-     },
-     {
-      "id": "hobbes",
-      "name": "Thomas Hobbes",
-      "note": "O capítulo V distingue ciência obtida por método e encadeamento de definições da aquisição por experiência apenas. <span class=\"muted\">Ressalva: A relação é com a possibilidade de justificação racional delimitada, não com dispensar a experiência para aprender toda concepção. Não inferir oposição pelo rótulo empirista.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Leviatã",
-       "locator": "V, definições, causas do absurdo e seção Science",
-       "url": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm"
-      }
-     },
-     {
-      "id": "descartes",
-      "name": "René Descartes",
-      "note": "O texto admite demonstração de propriedades de figuras nunca percebidas e necessidade não criada pelo sujeito. <span class=\"muted\">Ressalva: Não é negação de experimentos na ciência; VI do Discurso exige observações para discriminar explicações de particulares.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Meditações",
-       "locator": "V, início: naturezas matemáticas, triângulo e figuras não percebidas; PDF p. 24, paginação interna 23",
-       "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf"
-      }
-     },
-     {
-      "id": "espinosa",
-      "name": "Espinosa",
-      "note": "O exemplo do quarto proporcional distingue ensaios em casos, regra recebida e compreensão racional ou intuitiva. <span class=\"muted\">Ressalva: Razão e ciência intuitiva são gêneros distintos na exposição; a atribuição não os funde numa única faculdade indiferenciada.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Ética",
-       "locator": "II.40, escólios 1–2, com exemplo do quarto proporcional e II.41–42",
-       "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm"
-      }
-     },
-     {
-      "id": "locke",
-      "name": "John Locke",
-      "note": "Intuição e demonstração permitem reconhecer relações entre ideias sem testar empiricamente cada caso. <span class=\"muted\">Ressalva: Origem de ideias em sensação e reflexão não significa justificação de cada proposição por generalização de observações. A palavra intuição não quer dizer palpite.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Ensaio sobre o Entendimento Humano",
-       "locator": "IV.2, §§1–7 e §14, intuição, demonstração e conhecimento sensível",
-       "url": "https://www.gutenberg.org/cache/epub/10616/pg10616-images.html"
-      }
-     },
-     {
-      "id": "hume",
-      "name": "David Hume",
-      "note": "Relações de ideias, como proposições geométricas e aritméticas, podem ser descobertas pelo pensamento sem depender de objetos existentes. <span class=\"muted\">Ressalva: A tese é sobre justificação nesse domínio. Não significa que todo fato se prove sem experiência ou que os conceitos sejam aprendidos sem ela.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Investigação sobre o Entendimento Humano",
-       "locator": "4.1–6, SBN 25–27",
-       "url": "https://davidhume.org/texts/e/4"
-      }
-     },
-     {
-      "id": "kant",
-      "name": "Immanuel Kant",
-      "note": "A introdução distingue começar com a experiência e derivar inteiramente dela, apresentando necessidade e universalidade estrita como marcas de conhecimento a priori. <span class=\"muted\">Ressalva: A priori não significa experiência dispensável em todo aprendizado ou qualquer palpite tido como evidente.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Crítica da Razão Pura",
-       "locator": "Introdução I–II, começo da segunda edição, conhecimento a priori e universalidade",
-       "url": "https://www.gutenberg.org/files/4280/4280-h/4280-h.htm"
-      }
-     },
-     {
-      "id": "russell",
-      "name": "Bertrand Russell",
-      "note": "O capítulo VII admite conhecimento lógico e matemático a priori, embora a experiência possa ocasionar a aprendizagem. <span class=\"muted\">Ressalva: Recorte de 1912. Não dispensa experiência para toda afirmação sobre existência concreta nem certifica todas as fases posteriores do autor.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "The Problems of Philosophy",
-       "locator": "Capítulo VII, princípios lógicos e matemática, distinção entre ocasião e prova",
-       "url": "https://www.gutenberg.org/files/5827/5827-h/5827-h.htm"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Algumas relações podem ser compreendidas pela razão, sem precisar observar vários casos para justificá-las.",
-   "Usar o raciocínio não basta para dispensar a observação: a regra usada no argumento pode depender dela."
-  ],
-  "refs": ""
- },
- {
-  "id": "P005",
-  "version": "P005-3",
-  "mode": "beta",
-  "dim": "E12",
-  "branchName": "Conhecimento e verdade",
-  "themeName": "Objetividade da verdade",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "redação do projeto",
-  "scene": "",
-  "text": "Algo pode ter acontecido mesmo que todo mundo acredite que não aconteceu.",
-  "understand": "A frase separa o que aconteceu do que as pessoas acreditam. Não pergunta se conseguimos provar o acontecimento.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem (talvez) concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem (talvez) não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "id": "russell",
-      "name": "Bertrand Russell",
-      "note": "Em 1912, no capítulo XII, sustenta que uma crença sobre o passado é verdadeira pelo que aconteceu, não pela força ou pelo consenso dessa crença. <span class=\"muted\">Ressalva: O recorte não afirma que todos os fatos sociais independam de convenções ou que saibamos descobrir a verdade em qualquer caso.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "The Problems of Philosophy",
-       "locator": "Capítulo XII, terceiro requisito e exemplo da morte de Charles I",
-       "url": "https://www.gutenberg.org/files/5827/5827-h/5827-h.htm"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Uma crença compartilhada por todos ainda pode estar errada.",
-   "Mesmo havendo um fato, pode ser difícil saber o que aconteceu."
-  ],
-  "refs": ""
- },
- {
-  "id": "P006",
-  "version": "P006-3",
-  "mode": "beta",
-  "dim": "E18",
-  "branchName": "Linguagem, lógica e ciência",
-  "themeName": "Realismo científico",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "redação do projeto",
-  "scene": "",
-  "text": "A ciência deve tentar chegar perto da verdade, inclusive sobre o que não podemos observar.",
-  "understand": "Pense no que está além da nossa capacidade de observação, não apenas no que ninguém viu ainda. A pergunta é sobre buscar a verdade, não garantir que já a encontramos.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem (talvez) concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem (talvez) não concordaria",
-    "agree": false,
-    "people": [
-     {
-      "name": "Bas van Fraassen",
-      "note": "Considera a adequação aos fenômenos observáveis o critério de sucesso da ciência; acreditar na verdade de toda a descrição teórica vai além do que aceitar a teoria exige. <span class=\"muted\">Ressalva: Usar talvez para a ponte ao objetivo exigido da ciência. Não proíbe crenças pessoais adicionais, não nega entidades e não limita adequação aos dados já observados.</span>"
-     }
-    ]
-   }
-  ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "name": "Stathis Psillos",
-      "note": "No livro de 1999, defende crença racional na verdade aproximada de teorias bem confirmadas. O resumo Science and Truth (2012) explicita o objetivo de conhecer também a estrutura inobservável do mundo. <span class=\"muted\">Ressalva: Recortes do livro e do resumo autoral, não leitura integral de todos os argumentos. Não garante verdade de toda teoria atual ou ingresso automático do autor no ranking.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Scientific Realism: How Science Tracks Truth",
-       "locator": "Capítulo 4, pp. 68–69, e capítulo 9, p. 214; PDF pp. 92–93 e 238; início do capítulo cotejado com o sumário; consulta adicional: capítulo 5, pp. 97–101, PDF pp. 121–125, sucesso, retificação de crenças e previsões novas",
-       "url": "https://www.davidpapineau.co.uk/uploads/1/8/5/5/18551740/_philosophical_issues_in_science__stathis_psillos_-_scientific_realism__how_science_tracks_truth-routledge__1999_.pdf"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "A ciência pode buscar conhecimento próximo da verdade também sobre o que não está ao alcance da observação.",
-   "Pode bastar, como objetivo da ciência, descrever corretamente os fenômenos observáveis, sem exigir crença em todo o restante da teoria."
-  ],
-  "refs": ""
- },
- {
-  "id": "P007",
-  "version": "P007-3",
-  "mode": "beta",
-  "dim": "E21",
-  "branchName": "Ética e vida boa",
-  "themeName": "Validade moral",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "redação do projeto",
-  "scene": "",
-  "text": "Uma ação pode ser moralmente errada mesmo que toda uma sociedade a aprove.",
-  "understand": "A dúvida é se a aprovação de uma sociedade basta para tornar uma ação moralmente correta. Errada não significa apenas proibida por lei.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem (talvez) concordaria",
-    "agree": true,
-    "people": [
-     {
-      "id": "kant",
-      "name": "Immanuel Kant",
-      "note": "A fórmula da humanidade limita tratar pessoas apenas como instrumentos; esse limite fundamenta a aproximação à possibilidade de erro mesmo sob aprovação social. <span class=\"muted\">Ressalva: Usar talvez. A aplicação à sociedade hipotética é interpretação, não resposta literal de Kant. A versão de Bennett é modernizada e não certifica toda a metaética do autor.</span>"
-     }
-    ]
-   },
-   {
-    "label": "Quem (talvez) não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "id": "aquino",
-      "name": "Tomás de Aquino",
-      "note": "Em I–II.94.4 e 94.6, reconhece práticas aceitas que considera erradas e costumes que prejudicam o reconhecimento de certos princípios. <span class=\"muted\">Ressalva: Não equivale a um código detalhado idêntico em todos os casos. O relato atribuído a César documenta o argumento de Aquino; não foi certificado como etnografia.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Suma Teológica",
-       "locator": "I–II, q.94, a.2 e a.4, respostas; a.6, contexto sobre erro e costumes",
-       "url": "https://www.newadvent.org/summa/2094.htm"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Uma sociedade pode aceitar uma prática e ainda ter razões morais para rejeitá-la.",
-   "Quem critica um costume também precisa dar razões; discordar dele, por si só, não prova que seja errado."
-  ],
-  "refs": ""
- },
- {
-  "id": "P008",
-  "version": "P008-3",
-  "mode": "beta",
-  "dim": "E22",
-  "branchName": "Ética e vida boa",
-  "themeName": "Consequências e limites",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "redação do projeto",
-  "scene": "",
-  "text": "No fim das contas, as regras morais devem ser justificadas pelas consequências para todos os afetados.",
-  "understand": "A frase coloca os resultados, bons ou ruins para os envolvidos, como base final das regras. Não basta considerar as consequências importantes, nem é preciso calcular tudo antes de agir.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem (talvez) concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem (talvez) não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "id": "mill",
-      "name": "John Stuart Mill",
-      "note": "A felicidade de todos os envolvidos fundamenta a moral, com princípios secundários para orientar as ações. <span class=\"muted\">Ressalva: Concordância sobre a base final, não dever de refazer um cálculo a cada ato. A qualidade dos prazeres importa; a versão Bennett é modernizada e não encerra a classificação de toda a teoria.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Utilitarianism",
-       "locator": "Capítulo II; edição consultada pp. 5–8, 12–13 e 16–17; PDF pp. 7–10, 14–15 e 18–19",
-       "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1863_1.pdf"
-      }
-     },
-     {
-      "id": "bentham",
-      "name": "Jeremy Bentham",
-      "note": "Em IPML I, julga ações e medidas de governo pela tendência a aumentar ou diminuir a felicidade; o interesse da comunidade considera os interesses de seus membros. <span class=\"muted\">Ressalva: É fundamento moral, não simples contagem de votos ou dever de cálculo exato a cada ação. Corpo do texto e nota de 1822 permanecem distintos.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Introdução aos Princípios da Moral e da Legislação",
-       "locator": "I.1–14, em especial §§2–7; nota de julho de 1822 distinguida do corpo",
-       "url": "https://www.econlib.org/library/Bentham/bnthPML.html?chapter_num=2"
-      }
-     }
-    ]
-   },
-   {
-    "agree": false,
-    "people": [
-     {
-      "id": "hegel",
-      "name": "G. W. F. Hegel",
-      "note": "No Remark de §118, critica tanto ignorar consequências quanto fazê-las o critério do justo e do bom, distinguindo consequências da ação e efeitos contingentes externos. <span class=\"muted\">Ressalva: Discordância documental nesse recorte, sem réplica a Mill, rejeição de toda teoria posterior ou afirmação de que resultados sejam irrelevantes. Remark e Addition permanecem distintos.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Filosofia do Direito",
-       "locator": "§§118–124, parágrafos/Remarks, com Additions separadas",
-       "url": "https://www.marxists.org/reference/archive/hegel/works/pr/prmorali.htm"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "As regras precisam, no fim, se justificar pelo que suas consequências têm de bom ou ruim para os afetados.",
-   "As consequências importam, mas pode haver limites morais que não dependem apenas de resultados melhores."
-  ],
-  "refs": ""
- },
- {
-  "id": "P009",
-  "version": "P009-3",
-  "mode": "beta",
-  "dim": "E23",
-  "branchName": "Ética e vida boa",
-  "themeName": "Bem-estar e prazer",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "redação do projeto",
-  "scene": "",
-  "text": "Uma vida é boa para quem a vive apenas pelo prazer e pela ausência de sofrimento que ela proporciona.",
-  "understand": "A pergunta é sobre o que torna a vida boa para a própria pessoa. Prazer inclui tranquilidade e satisfação. A dúvida é se amizade ou conhecimento valem por si, além do prazer que trazem.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem (talvez) concordaria",
-    "agree": true,
-    "people": [
-     {
-      "id": "locke",
-      "name": "John Locke",
-      "note": "II.21.41–42 define felicidade plena por prazer e inclui prazeres da mente e do corpo. <span class=\"muted\">Ressalva: A aplicação ao bem para a pessoa é ponte com talvez. Não infere utilitarismo ou prazer como único fundamento de toda obrigação. Apoio positivo na versão modernizada de Bennett; a transcrição Gutenberg antes localizada é lacunar.</span>"
-     }
-    ]
-   },
-   {
-    "label": "Quem (talvez) não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "id": "mill",
-      "name": "John Stuart Mill",
-      "note": "A teoria de vida do capítulo II apresenta prazer e ausência de dor como fins e distingue qualidades de prazer. <span class=\"muted\">Ressalva: Concordância sobre o fundamento do valor, não egoísmo, prazer só corporal ou soma simples de intensidade. Versão modernizada de Bennett, não tradução portuguesa literal.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Utilitarianism",
-       "locator": "Capítulo II; edição consultada pp. 5–8, 12–13 e 16–17; PDF pp. 7–10, 14–15 e 18–19",
-       "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1863_1.pdf"
-      }
-     },
-     {
-      "id": "epicuro",
-      "name": "Epicuro",
-      "note": "A Carta a Meneceu apresenta prazer como finalidade da vida feliz; tranquilidade, prudência e virtudes participam dessa vida. <span class=\"muted\">Ressalva: Texto transmitido por Diógenes Laércio, não réplica ao argumento posterior de Nozick. Não significa luxo, escolha de todo prazer ou rejeição de toda dor.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Carta a Meneceu",
-       "locator": "§§128–134, preservados no livro X de Diógenes Laércio",
-       "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X"
-      }
-     },
-     {
-      "id": "bentham",
-      "name": "Jeremy Bentham",
-      "note": "IPML I.3–5 relaciona bem, benefício e interesse individual ao prazer e à redução de dor. <span class=\"muted\">Ressalva: O objeto aqui é o bem para a pessoa; o padrão moral não se torna interesse próprio de quem age. Não é medida científica certificada de bem-estar.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Introdução aos Princípios da Moral e da Legislação",
-       "locator": "I.1–14, em especial §§2–7; nota de julho de 1822 distinguida do corpo",
-       "url": "https://www.econlib.org/library/Bentham/bnthPML.html?chapter_num=2"
-      }
-     }
-    ]
-   },
-   {
-    "agree": false,
-    "people": [
-     {
-      "id": "aristoteles",
-      "name": "Aristóteles",
-      "note": "Ética a Nicômaco I identifica o bem humano com atividade conforme a virtude e reconhece bens externos, não somente prazer e ausência de dor. <span class=\"muted\">Ressalva: Discordância com apenas, sem negar prazer na vida boa. Preservar o sentido de eudaimonia e a diferença entre atividade e mera posse de virtude; não é resposta histórica a Epicuro.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Ética a Nicômaco",
-       "locator": "I.5 e I.7–8; modos de vida, atividade virtuosa, prazer e bens externos",
-       "url": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html"
-      }
-     },
-     {
-      "id": "aquino",
-      "name": "Tomás de Aquino",
-      "note": "I–II, q.2, a.6 distingue o bem constitutivo da felicidade e o deleite que dele resulta, recusando que a felicidade se reduza a este. <span class=\"muted\">Ressalva: Recorte de felicidade em Aquino, não identidade completa com bem-estar contemporâneo. Não condena todo prazer ou resolve sozinho a noção moderna de sentido da vida.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Suma Teológica",
-       "locator": "I–II, q.2, a.6 e a.8, respostas e contexto",
-       "url": "https://www.newadvent.org/summa/2002.htm"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Amizade, conhecimento e realizações são bons para mim pelo prazer que trazem ou ajudam a proporcionar.",
-   "Algumas dessas coisas podem ser boas para mim por si mesmas, além do prazer que trazem."
-  ],
-  "refs": ""
- },
- {
-  "id": "P010",
-  "version": "P010-3",
-  "mode": "beta",
-  "dim": "E29",
-  "branchName": "Política, justiça e sociedade",
-  "themeName": "Liberdade política e dano",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "redação do projeto",
-  "scene": "",
-  "text": "Um adulto que entende o risco e pode decidir por si deve ser livre para corrê-lo, desde que só ele esteja em risco e continue livre para mudar de decisão.",
-  "understand": "A dúvida é se alguém pode impedi-lo ou puni-lo só para protegê-lo. Aconselhar é diferente de obrigar. Poder mudar de decisão não significa conseguir desfazer consequências.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem (talvez) concordaria",
-    "agree": true,
-    "people": [
-     {
-      "id": "mill",
-      "name": "John Stuart Mill",
-      "note": "No domínio delimitado pelo autor, o bem físico ou moral do próprio agente não basta para coerção; advertir e persuadir são diferentes de obrigar. O exemplo da ponte explicita o risco conhecido. <span class=\"muted\">Ressalva: Transposição a um adulto informado e capaz com liberdade futura preservada. As exclusões coloniais históricas de Mill permanecem identificadas como restrições do texto. A atribuição não as endossa nem apresenta defesa irrestrita de toda escolha moderna.</span>"
-     }
-    ]
    },
    {
     "label": "Quem (talvez) não concordaria",
@@ -733,118 +92,22 @@
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "Se a pessoa entende o risco e só ela está em risco, a decisão deve continuar com ela.",
-   "Mesmo nessas condições, um risco muito grave para a pessoa pode justificar impedi-la de correr esse risco."
-  ],
-  "refs": ""
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/freewill/\">Free Will</a>"
  },
  {
-  "id": "P011",
-  "version": "P011-3",
+  "id": "D30-04",
+  "version": "dialogo-novo-2:D30-04",
   "mode": "beta",
-  "dim": "E30",
-  "branchName": "Política, justiça e sociedade",
-  "themeName": "Justiça distributiva",
-  "dir": 1,
-  "kind": "alternativas",
-  "origin": "redação do projeto",
-  "scene": "",
-  "text": "Qual destas ideias pesa mais para você numa economia justa?",
-  "understand": "Pense nas regras da economia, e não na divisão de um único objeto. Escolha o que mais pesa, mesmo que outras ideias também importem. A lista não cobre todas as possibilidades.",
-  "examples": null,
-  "options": [
-   {
-    "label": "Diminuir diferenças de recursos, porque a igualdade tem valor por si mesma.",
-    "value": 1
-   },
-   {
-    "label": "Melhorar ao máximo as perspectivas de vida de quem está em pior situação, respeitando liberdades básicas, oportunidades justas e deveres com as próximas gerações.",
-    "value": 2
-   },
-   {
-    "label": "Respeitar bens obtidos e passados adiante de forma justa, corrigindo injustiças anteriores.",
-    "value": 3
-   },
-   {
-    "label": "Garantir recursos suficientes para todos, sem exigir que todos tenham o mesmo.",
-    "value": 4
-   },
-   {
-    "label": "Combinar essas ideias, sem dar sempre prioridade à mesma.",
-    "value": 5
-   }
-  ],
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem (talvez) concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem (talvez) não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "id": "rawls",
-      "name": "John Rawls",
-      "note": "<em>Alternativa: Melhorar ao máximo as perspectivas de vida de quem está em pior situação, respeitando liberdades básicas, oportunidades justas e deveres com as próximas gerações.</em><br>§46 vincula desigualdades ao maior benefício dos menos favorecidos, com poupança justa e igualdade equitativa de oportunidades; preserva prioridades de liberdades básicas e oportunidades. <span class=\"muted\">Ressalva: Resumo institucional da edição revista de 1999, não maximização de mínimo isolado ou escolha histórica de Rawls diante do menu. Deveres com gerações futuras não esgota a poupança justa.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "A Theory of Justice, edição revista",
-       "locator": "§46, p. 266; PDF p. 289; formulação dos princípios e prioridades",
-       "url": "https://laisve.lt/wp-content/uploads/2023/04/Rawls-A-Theory-of-Justice.pdf"
-      }
-     },
-     {
-      "name": "Robert Nozick",
-      "note": "<em>Alternativa: Respeitar bens obtidos e passados adiante de forma justa, corrigindo injustiças anteriores.</em><br>A concepção articula aquisição, transferência e retificação; injustiças anteriores podem exigir medidas reparadoras. <span class=\"muted\">Ressalva: Vínculo com a ideia da alternativa, não escolha histórica diante do menu. Legítimas não equivale a atuais; o excerto não condena toda transferência ou compensação nem resolve todas as aquisições concretas.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Anarchy, State, and Utopia",
-       "locator": "Capítulo VII, trecho identificado como parágrafo 111 pela transcrição",
-       "url": "https://www.laits.utexas.edu/poltheory/sidgwick/shortrefs/asu.c07.html"
-      }
-     },
-     {
-      "name": "Harry Frankfurt",
-      "note": "<em>Alternativa: Garantir recursos suficientes para todos, sem exigir que todos tenham o mesmo.</em><br>A abertura do ensaio apresenta a importância moral de cada pessoa ter o suficiente, em contraste com igualdade econômica como fim em si. <span class=\"muted\">Ressalva: Só o trecho autoral de abertura foi consultado, não o capítulo inteiro. A relação não fixa quanto é suficiente, mínimo de sobrevivência ou a escolha do autor diante do menu; não o inclui automaticamente no núcleo de 40 ou no ranking.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Equality as a moral ideal",
-       "locator": "Capítulo 11, trecho de abertura disponibilizado pela editora; a coletânea situa o capítulo nas pp. 134–158, não todas consultadas",
-       "url": "https://www.cambridge.org/core/books/abs/importance-of-what-we-care-about/equality-as-a-moral-ideal/D526A330039E1F5C101EA455BCC742D7"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Diminuir diferenças, melhorar a vida de quem tem menos vantagens e garantir o suficiente para todos podem ser prioridades diferentes.",
-   "Também podemos perguntar como os bens chegaram às pessoas e se há injustiças anteriores a corrigir."
-  ],
-  "refs": ""
- },
- {
-  "id": "P012",
-  "version": "P012-3",
-  "mode": "beta",
-  "dim": "E35",
-  "branchName": "Arte e beleza",
-  "themeName": "Razões sobre beleza",
+  "dim": "E11",
+  "branchName": "Conhecimento e verdade",
+  "themeName": "Conhecimento sem observação",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "redação do projeto",
+  "origin": "redação do logos",
   "scene": "",
-  "text": "Uma opinião sobre o que é belo pode ser mais bem justificada que outra.",
-  "understand": "Ao discutir se uma pintura é bela, podemos olhar detalhes e comparar. A dúvida é se isso ajuda a justificar melhor uma opinião, sem obrigar alguém a gostar.",
+  "text": "Algumas verdades podem ser conhecidas só pelo raciocínio, sem observar o mundo para conferir.",
+  "understand": "Pense em um cálculo ou no que podemos concluir a partir de uma definição. A questão é se ao menos algumas verdades dispensam uma confirmação pela observação.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -852,13 +115,7 @@
    {
     "label": "Quem (talvez) concordaria",
     "agree": true,
-    "people": [
-     {
-      "id": "hegel",
-      "name": "G. W. F. Hegel",
-      "note": "A defesa do tratamento filosófico da arte relaciona a adequação da forma ao conteúdo e recusa indiferença de toda configuração artística. <span class=\"muted\">Ressalva: A ponte aproxima adequação expressiva e razões para avaliar beleza. Recorte de arte, não de toda beleza natural ou de critérios idênticos aos de Hume; lições mediadas por edição, sem tradução portuguesa literal certificada.</span>"
-     }
-    ]
+    "people": []
    },
    {
     "label": "Quem (talvez) não concordaria",
@@ -866,89 +123,287 @@
     "people": []
    }
   ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "id": "hume",
-      "name": "David Hume",
-      "note": "ST 23–25 associa o padrão de gosto a prática, comparação, delicadeza e ausência de preconceito e admite discussão sobre críticos adequados. <span class=\"muted\">Ressalva: Fundamentação comparativa, sem beleza independente de todo sentimento, crítico infalível ou universalidade empiricamente certificada.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Of the Standard of Taste",
-       "locator": "ST 23–25; Miller pp. 241–242",
-       "url": "https://davidhume.org/texts/empl1/st"
-      }
-     },
-     {
-      "id": "burke",
-      "name": "Edmund Burke",
-      "note": "A introdução On Taste admite aperfeiçoamento e revisão do juízo por conhecimento, atenção e exercício. <span class=\"muted\">Ressalva: Não significa reação idêntica de todos ou demonstração matemática. Os princípios comuns alegados são uma tese histórica, não ciência experimental certificada.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Investigação sobre o Sublime e o Belo",
-       "locator": "Introdução On Taste: abertura, conhecimento artístico e considerações finais sobre exercício e revisão de juízos",
-       "url": "https://www.gutenberg.org/files/15043/15043-h/15043-h.htm"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Olhar com atenção e comparar pode revelar detalhes que dão razões melhores para uma avaliação de beleza.",
-   "Mesmo depois de ouvir essas razões, a experiência de achar algo belo não pode ser substituída pela opinião de outra pessoa."
-  ],
-  "refs": ""
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/apriori/\">A Priori Justification and Knowledge</a>"
  },
  {
-  "id": "P013",
-  "version": "P013-3",
+  "id": "D30-05",
+  "version": "dialogo-novo-2:D30-05",
+  "mode": "beta",
+  "dim": "E12",
+  "branchName": "Conhecimento e verdade",
+  "themeName": "Objetividade da verdade",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "amostra de tom do logos",
+  "scene": "",
+  "text": "Uma afirmação pode ser verdadeira mesmo que ninguém acredite nela.",
+  "understand": "Pense em uma afirmação sobre algo que aconteceu. A pergunta é se o que as pessoas acreditam pode mudar a verdade dessa afirmação.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "Quem (talvez) concordaria",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "Quem (talvez) não concordaria",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/truth/\">Truth</a>"
+ },
+ {
+  "id": "D30-06",
+  "version": "dialogo-novo-2:D30-06",
+  "mode": "beta",
+  "dim": "E18",
+  "branchName": "Linguagem, lógica e ciência",
+  "themeName": "Realismo científico",
+  "dir": 1,
+  "kind": "dilema",
+  "origin": "redação do logos",
+  "scene": "Uma teoria fala de partículas pequenas demais para serem observadas diretamente. Com ela, cientistas conseguem explicar resultados e fazer previsões muito precisas.",
+  "text": "Aceitar essa teoria também envolve acreditar que essas partículas existem de verdade.",
+  "understand": "A questão não é se a teoria pode ser corrigida no futuro. É se aceitá-la hoje envolve acreditar em algo que não observamos diretamente.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "Quem (talvez) concordaria",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "Quem (talvez) não concordaria",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/scientific-realism/\">Scientific Realism</a>"
+ },
+ {
+  "id": "D30-07",
+  "version": "dialogo-novo-2:D30-07",
+  "mode": "beta",
+  "dim": "E21",
+  "branchName": "Ética e vida boa",
+  "themeName": "Validade moral",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "redação do logos",
+  "scene": "",
+  "text": "Algumas coisas são erradas mesmo que toda uma sociedade as aprove.",
+  "understand": "Pense em um costume que uma sociedade aprova e outra condena. A pergunta é se a primeira pode estar moralmente errada, mesmo seguindo suas próprias regras.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "Quem (talvez) concordaria",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "Quem (talvez) não concordaria",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/moral-relativism/\">Moral Relativism</a>"
+ },
+ {
+  "id": "D30-08",
+  "version": "dialogo-novo-2:D30-08",
+  "mode": "beta",
+  "dim": "E22",
+  "branchName": "Ética e vida boa",
+  "themeName": "Consequências e limites",
+  "dir": 1,
+  "kind": "dilema",
+  "origin": "amostra de tom do logos",
+  "scene": "Um bonde desgovernado vai atingir cinco pessoas. Você pode puxar uma alavanca para desviá-lo para outro trilho, onde há uma pessoa. Ninguém consegue sair dos trilhos a tempo.",
+  "text": "Puxar a alavanca é a decisão certa nessa situação.",
+  "understand": "Considere que essas são as únicas opções e que o resultado é certo. A escolha é entre deixar cinco pessoas morrerem e desviar o bonde, causando a morte de uma.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "Quem (talvez) concordaria",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "Quem (talvez) não concordaria",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/consequentialism/\">Consequentialism</a>"
+ },
+ {
+  "id": "D30-09",
+  "version": "dialogo-novo-2:D30-09",
+  "mode": "beta",
+  "dim": "E23",
+  "branchName": "Ética e vida boa",
+  "themeName": "Bem-estar e prazer",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "redação do logos",
+  "scene": "",
+  "text": "O que torna uma vida boa é ter prazer e sofrer o mínimo possível.",
+  "understand": "Prazer inclui alegria, tranquilidade e outras experiências agradáveis, não só diversão. A pergunta é se uma vida pode ser boa por algo além do que ela nos faz sentir.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "Quem (talvez) concordaria",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "Quem (talvez) não concordaria",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/well-being/\">Well-Being</a>"
+ },
+ {
+  "id": "D30-10",
+  "version": "dialogo-novo-2:D30-10",
+  "mode": "beta",
+  "dim": "E29",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Liberdade política e dano",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "amostra de tom do logos",
+  "scene": "",
+  "text": "Um adulto deve poder viver como quiser, desde que não prejudique outras pessoas.",
+  "understand": "Pense em decisões sobre a própria vida, como hábitos e relacionamentos. A pergunta é se o governo pode proibir algo só para proteger a pessoa dela mesma.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "Quem (talvez) concordaria",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "Quem (talvez) não concordaria",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://www.gutenberg.org/files/34901/34901-h/34901-h.htm\">John Stuart Mill — On Liberty</a>, <a href=\"https://plato.stanford.edu/entries/paternalism/\">Paternalism</a>"
+ },
+ {
+  "id": "D30-11",
+  "version": "dialogo-novo-2:D30-11",
+  "mode": "beta",
+  "dim": "E30",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Justiça distributiva",
+  "dir": 1,
+  "kind": "dilema",
+  "origin": "amostra de tom do logos",
+  "scene": "Imagine que você vai escolher as regras de uma sociedade sem saber em que família nascerá. Você pode acabar entre os mais ricos ou entre os mais pobres.",
+  "text": "Eu escolheria as regras que deixassem os mais pobres na melhor situação possível, mesmo que outra opção gerasse mais riqueza no total.",
+  "understand": "As duas opções respeitam as mesmas liberdades e oferecem oportunidades justas. A escolha é entre melhorar a situação de quem tem menos ou aumentar a riqueza total da sociedade.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "Quem (talvez) concordaria",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "Quem (talvez) não concordaria",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/original-position/\">Original Position</a>"
+ },
+ {
+  "id": "D30-12",
+  "version": "dialogo-novo-2:D30-12",
+  "mode": "beta",
+  "dim": "E35",
+  "branchName": "Arte e beleza",
+  "themeName": "Razões sobre beleza",
+  "dir": 1,
+  "kind": "dilema",
+  "origin": "cena cotidiana adaptada do logos",
+  "scene": "Duas pessoas discordam sobre a beleza de um filme. Uma delas compara cenas e mostra detalhes de imagem e som que a outra não tinha percebido.",
+  "text": "Uma dessas avaliações pode ter mais fundamento que a outra.",
+  "understand": "As duas pessoas podem continuar gostando de coisas diferentes. A pergunta é se atenção, experiência e boas razões podem dar mais força a uma avaliação.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "Quem (talvez) concordaria",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "Quem (talvez) não concordaria",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://davidhume.org/texts/empl1/st\">David Hume — Of the Standard of Taste</a>"
+ },
+ {
+  "id": "D30-13",
+  "version": "dialogo-novo-2:D30-13",
   "mode": "beta",
   "dim": "E37",
   "branchName": "Religião, existência e sentido",
   "themeName": "Existência divina",
   "dir": 1,
-  "kind": "alternativas",
-  "origin": "redação do projeto",
+  "kind": "afirmacao",
+  "origin": "amostra de tom do logos",
   "scene": "",
-  "text": "Qual destas ideias sobre o divino se aproxima mais da sua?",
-  "understand": "Ter vontade não exige corpo ou decisões como as nossas. Uma realidade divina sem escolhas ou propósitos ainda pode envolver pensamento. A pergunta não exige certeza; visões que misturam as duas primeiras opções cabem na última.",
+  "text": "Deus existe.",
+  "understand": "Você pode acreditar em Deus sem seguir uma religião. Aqui, a pergunta é sobre a existência, não sobre práticas religiosas.",
   "examples": null,
-  "options": [
-   {
-    "label": "Acredito em uma ou mais divindades que conhecem, têm vontade e agem com propósitos.",
-    "value": 1
-   },
-   {
-    "label": "Acredito numa realidade divina que não age por escolhas ou propósitos.",
-    "value": 2
-   },
-   {
-    "label": "Acredito que não existe nenhuma realidade divina.",
-    "value": 3
-   },
-   {
-    "label": "Não afirmo que exista, nem que não exista, uma realidade divina.",
-    "value": 4
-   },
-   {
-    "label": "Minha ideia não cabe bem nessas opções.",
-    "value": 5
-   }
-  ],
+  "options": null,
   "terms": "",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
     "agree": true,
-    "people": [
-     {
-      "id": "espinosa",
-      "name": "Espinosa",
-      "note": "<em>Alternativa: Acredito numa realidade divina que não age por escolhas ou propósitos.</em><br>O prefácio IV identifica Deus ou Natureza e nega que opere em vista de fins; I.32 distingue necessidade e liberdade da vontade. <span class=\"muted\">Ressalva: A classificação como impessoal é uma reconstrução para esta alternativa. Não nega pensamento como atributo, existência divina ou causalidade. Não é uma resposta literal a uma pergunta do logos nem uma discordância de toda concepção de divindade pessoal.</span>"
-     }
-    ]
+    "people": []
    },
    {
     "label": "Quem (talvez) não concordaria",
@@ -956,83 +411,31 @@
     "people": []
    }
   ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "id": "aquino",
-      "name": "Tomás de Aquino",
-      "note": "<em>Alternativa: Acredito em uma ou mais divindades que conhecem, têm vontade e agem com propósitos.</em><br>I.19.1 afirma intelecto e vontade em Deus; I.19.2 apresenta o que Deus quer como ordenado a sua bondade como fim. <span class=\"muted\">Ressalva: Documenta os atributos definidos nesta alternativa. Pessoal é o rótulo editorial da pergunta, sem exigir corpo, emoções ou deliberação humana; não afirma uma réplica histórica a Espinosa.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Suma Teológica",
-       "locator": "I, questão 19, artigos 1–2, resposta e contexto imediato",
-       "url": "https://www.newadvent.org/summa/1019.htm"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "A realidade pode ser compreendida sem acrescentar uma dimensão divina à explicação.",
-   "Pode haver razões filosóficas, experiências ou compromissos religiosos para reconhecer alguma forma de divindade."
-  ],
-  "refs": ""
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/god-ultimates/\">God and Other Ultimates</a>"
  },
  {
-  "id": "P014",
-  "version": "P014-3",
+  "id": "D30-14",
+  "version": "dialogo-novo-2:D30-14",
   "mode": "beta",
   "dim": "E39",
   "branchName": "Religião, existência e sentido",
   "themeName": "Continuidade após a morte",
   "dir": 1,
-  "kind": "alternativas",
-  "origin": "redação do projeto",
+  "kind": "afirmacao",
+  "origin": "redação do logos",
   "scene": "",
-  "text": "Qual destas ideias sobre o que acontece depois da morte se aproxima mais da sua?",
-  "understand": "A pergunta é sobre a pessoa ou a experiência continuar. A matéria do corpo e as lembranças nos outros são outra questão. A primeira opção reúne sobrevivência da alma e ressurreição, sem dizer que são iguais.",
+  "text": "A morte do corpo não é o fim de toda experiência: algo de nós continua depois dela.",
+  "understand": "Pense em alguma forma de continuidade da vida consciente, como vida após a morte ou renascimento. Não se trata apenas de ficar na memória de outras pessoas.",
   "examples": null,
-  "options": [
-   {
-    "label": "A própria pessoa pode continuar existindo, por sobrevivência da alma ou por ressurreição.",
-    "value": 1
-   },
-   {
-    "label": "Pode haver outra vida ligada a esta, sem uma alma ou um eu permanente passando de corpo em corpo.",
-    "value": 2
-   },
-   {
-    "label": "Não há experiência depois da morte. Ser lembrado por outras pessoas não é sobreviver.",
-    "value": 3
-   },
-   {
-    "label": "Não afirmo nem nego que haja vida ou experiência depois da morte.",
-    "value": 4
-   },
-   {
-    "label": "Minha ideia não cabe bem nessas opções.",
-    "value": 5
-   }
-  ],
+  "options": null,
   "terms": "",
   "sides": [
    {
     "label": "Quem (talvez) concordaria",
     "agree": true,
-    "people": [
-     {
-      "character": true,
-      "name": "Platão, personagem Sócrates na Apologia",
-      "note": "<em>Alternativa: Não afirmo nem nego que haja vida ou experiência depois da morte.</em><br>A passagem considera ausência de consciência e migração da alma sem decidir entre as alternativas. <span class=\"muted\">Ressalva: A ponte aproxima esse recorte de suspender o juízo sobre continuidade. Não equivale a pirronismo sistemático ou ausência de esperança e confiança no cuidado divino; não se funde à posição do Fédon.</span>"
-     },
-     {
-      "id": "buda",
-      "name": "Buda",
-      "note": "<em>Alternativa: Pode haver outra vida ligada a esta, sem uma alma ou um eu permanente passando de corpo em corpo.</em><br>MN 38 rejeita uma consciência idêntica transmigrante e expõe seu condicionamento; a leitura conjunta de não-eu em SN 22.59 e renascimento em MN 36 sustenta a ponte para continuidade sem eu permanente. <span class=\"muted\">Ressalva: Voz do Buda segundo o cânone páli transmitido, não fala histórica certificada. Ponte com talvez, sem negar pessoas convencionais, homogeneizar escolas ou demonstrar renascimento cientificamente. Não confundir Sāti ou notas do tradutor com a conclusão do discurso.</span>"
-     }
-    ]
+    "people": []
    },
    {
     "label": "Quem (talvez) não concordaria",
@@ -1040,65 +443,23 @@
     "people": []
    }
   ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "id": "epicuro",
-      "name": "Epicuro",
-      "note": "<em>Alternativa: Não há experiência depois da morte. Ser lembrado por outras pessoas não é sobreviver.</em><br>A Carta a Meneceu descreve a morte como privação da consciência, não só ausência de medo. <span class=\"muted\">Ressalva: Vínculo com fim da experiência, não desaparecimento de matéria ou renascimento. Transcrição MIT com falhas, sem citação literal portuguesa.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Carta a Meneceu",
-       "locator": "§§123–125; parágrafos sobre deuses e morte",
-       "url": "https://classics.mit.edu/Epicurus/menoec.html"
-      }
-     },
-     {
-      "character": true,
-      "name": "Platão, personagem Sócrates no Fédon",
-      "note": "<em>Alternativa: A própria pessoa pode continuar existindo, por sobrevivência da alma ou por ressurreição.</em><br>O argumento de afinidade aproxima a alma do invisível e indissolúvel e sustenta sua existência separada após a morte do corpo. <span class=\"muted\">Ressalva: Recorte do personagem no Fédon, não comprovação empírica, resposta da Apologia ou posição histórica de Sócrates certificada.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Fédon",
-       "locator": "78b–81a; argumento da afinidade entre alma e realidade invisível",
-       "url": "https://classics.mit.edu/Plato/phaedo.html"
-      }
-     },
-     {
-      "id": "agostinho",
-      "name": "Agostinho",
-      "note": "<em>Alternativa: A própria pessoa pode continuar existindo, por sobrevivência da alma ou por ressurreição.</em><br>O trecho afirma ressurreição para vida eterna e distingue corpo espiritual de simples espírito. <span class=\"muted\">Ressalva: A alternativa inclui ressurreição; não reduzir a doutrina a viver para sempre sem corpo nem apresentá-la como resultado empírico.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Enchiridion — Manual de fé, esperança e caridade",
-       "locator": "Capítulo XXIII na organização consultada, §§84 e 88–91",
-       "url": "https://ccel.org/ccel/augustine/enchiridion/enchiridion.chapter23.html"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "A pessoa pode continuar existindo, ou pode haver uma vida ligada à anterior sem um eu permanente. São concepções diferentes.",
-   "Também se pode negar que haja experiência depois da morte ou deixar essa questão sem afirmação ou negação."
-  ],
-  "refs": ""
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/afterlife/\">Afterlife</a>"
  },
  {
-  "id": "P015",
-  "version": "P015-3",
+  "id": "D30-15",
+  "version": "dialogo-novo-2:D30-15",
   "mode": "beta",
   "dim": "E40",
   "branchName": "Religião, existência e sentido",
   "themeName": "Sentido da vida",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "redação do projeto",
+  "origin": "redação do logos",
   "scene": "",
-  "text": "Para uma vida ter sentido, a pessoa precisa se envolver em algo, como um projeto ou o cuidado de alguém.",
-  "understand": "Isso pode incluir relações e atividades do dia a dia. A dúvida é se o envolvimento é necessário, não se qualquer atividade basta. Estar ocupado ou feliz não significa, por si só, ter sentido na vida.",
+  "text": "O sentido da vida é algo que cada pessoa constrói, não algo que já vem pronto.",
+  "understand": "Pense no que faz a vida valer a pena para você. A afirmação diz que esse sentido nasce das nossas escolhas e dos projetos a que nos dedicamos.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1114,42 +475,23 @@
     "people": []
    }
   ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "name": "Susan Wolf",
-      "note": "Sua proposta requer envolvimento pessoal ligado adequadamente a algo digno dele; componentes subjetivo e objetivo não são requisitos simplesmente independentes. <span class=\"muted\">Ressalva: A relação é com necessidade, não suficiência de qualquer projeto. Não se infere subjetivismo exclusivo ou identidade de sentido, felicidade e moralidade; primeira conferência de Wolf, sem atribuição das falas dos comentadores e sem ingresso automático no núcleo ou ranking.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Meaning in Life and Why It Matters",
-       "locator": "Primeira conferência, pp. 9 e 20–21; PDF pp. 28 e 39–40",
-       "url": "https://personal.lse.ac.uk/robert49/teaching/ph103/pdf/WolfSusanne_2010_Meaning-in-Life-and-Why-It-Matters.pdf"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Algo pode ter valor, mas, se a pessoa não se importa nem se envolve com isso, talvez falte uma parte do sentido para ela.",
-   "A pessoa também pode se envolver muito com algo vazio ou destrutivo. Isso sugere que envolvimento sozinho pode não bastar."
-  ],
-  "refs": ""
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/life-meaning/\">The Meaning of Life</a>"
  },
  {
-  "id": "P016",
-  "version": "P016-3",
+  "id": "D30-16",
+  "version": "dialogo-novo-2:D30-16",
   "mode": "beta",
   "dim": "E01",
   "branchName": "Realidade e existência",
   "themeName": "Constituição da realidade",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "redação do projeto",
+  "origin": "redação do logos",
   "scene": "",
-  "text": "Mesmo uma descrição completa do mundo físico deixaria de fora algo que existe e não é físico nem formado só por coisas físicas.",
-  "understand": "Deixar de fora significa existir algo além do físico, não apenas faltar uma explicação. Imagine uma descrição completa, não a ciência atual. Pense em seres, acontecimentos e experiências; números e outros objetos abstratos ficam de fora.",
+  "text": "Existe uma parte da realidade que não é física.",
+  "understand": "Algo não precisa ser visível ou palpável para ser físico. A pergunta é se existe alguma coisa além de tudo o que é físico.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1157,46 +499,31 @@
    {
     "label": "Quem (talvez) concordaria",
     "agree": true,
-    "people": [
-     {
-      "id": "descartes",
-      "name": "René Descartes",
-      "note": "A distinção real entre sujeito pensante não extenso e corpo extenso fornece a base para reconstruir algo concreto além do físico. <span class=\"muted\">Ressalva: Ponte ontológica, não dificuldade científica atual ou mera falta de vocabulário. Não prova por si imortalidade e reutiliza a base de P001; versão modernizada de Bennett.</span>"
-     }
-    ]
+    "people": []
    },
    {
     "label": "Quem (talvez) não concordaria",
     "agree": false,
-    "people": [
-     {
-      "id": "hobbes",
-      "name": "Thomas Hobbes",
-      "note": "O universo e suas partes são corpos; a passagem não limita corpos ao que é visível ou palpável. <span class=\"muted\">Ressalva: Ponte do corporalismo histórico à existência concreta além da base física, não adesão à física contemporânea ou ateísmo automático. Mesma base de P001, sem evidência independente.</span>"
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "Podemos precisar de outras palavras para falar da mente e da vida social, mesmo que tudo nesse âmbito seja físico ou formado pelo físico.",
-   "Pode existir algo, como uma mente, que não seja físico nem formado só por coisas físicas. Isso é mais que precisar de outra explicação."
-  ],
-  "refs": ""
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/physicalism/\">Physicalism</a>"
  },
  {
-  "id": "P017",
-  "version": "P017-3",
+  "id": "D30-17",
+  "version": "dialogo-novo-2:D30-17",
   "mode": "beta",
   "dim": "E05",
   "branchName": "Mente, identidade e liberdade",
   "themeName": "Experiência consciente",
   "dir": 1,
-  "kind": "dilema",
-  "origin": "adaptação identificada de Jackson (1982)",
-  "scene": "Imagine Mary, uma cientista que sempre viveu num ambiente preto e branco e nunca teve uma experiência de cor. Ela conhece todos os fatos físicos sobre a visão das cores. Ao sair, vê vermelho pela primeira vez.",
-  "text": "Mary descobre um fato novo sobre como é ver vermelho, além dos fatos físicos que já conhecia.",
-  "understand": "Não falta nenhum fato físico sobre a visão das cores. A dúvida é se ver vermelho revela outro fato, além de novas habilidades ou maneiras de conhecer. Imaginar e reconhecer a cor são exemplos de habilidades.",
+  "kind": "afirmacao",
+  "origin": "redação do logos",
+  "scene": "",
+  "text": "A dor é uma experiência inteiramente física.",
+  "understand": "Isso não significa que a dor seja menos real ou importante. A questão é se sentir dor exige algo além dos processos físicos do organismo.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1212,57 +539,23 @@
     "people": []
    }
   ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "name": "Frank Jackson",
-      "note": "No artigo de 1982, o argumento de Mary supõe informação física completa e conclui que a experiência fornece informação adicional não incluída nela. <span class=\"muted\">Ressalva: Posição de 1982, não atemporal: a abertura de Mind and Illusion (2003), registrada em P-JACKSON-MIND-ILLUSION-2003, documenta a mudança posterior. A nota deve acompanhar a atribuição; não é experimento empírico ou nova lacuna científica.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Epiphenomenal Qualia",
-       "locator": "Seção I, p. 130, caso de Mary",
-       "url": "https://opessoa.fflch.usp.br/sites/opessoa.fflch.usp.br/files/Epiphenomenal-Qualia.pdf"
-      }
-     }
-    ]
-   },
-   {
-    "agree": false,
-    "people": [
-     {
-      "name": "David Lewis",
-      "note": "A hipótese da habilidade rejeita informação fenomenal adicional e explica saber como é uma experiência por capacidades de recordar, imaginar e reconhecer. <span class=\"muted\">Ressalva: Objeção publicada em 1988 ao argumento do conhecimento, não negação de toda novidade, capacidade ou informação em outros contextos. A paginação da reprodução não foi atribuída à primeira publicação; não representa todas as respostas possíveis.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "What Experience Teaches",
-       "locator": "Seção The Ability Hypothesis; PDF pp. 11–13",
-       "url": "https://www.andrewmbailey.com/dkl/What_Experience_Teaches.pdf"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Ver vermelho parece revelar um fato sobre como é a experiência que faltava mesmo com todo o conhecimento físico.",
-   "A experiência pode ensinar Mary a imaginar, recordar e reconhecer a cor sem acrescentar um fato além dos físicos."
-  ],
-  "refs": ""
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://opessoa.fflch.usp.br/sites/opessoa.fflch.usp.br/files/Epiphenomenal-Qualia.pdf\">Frank Jackson — Epiphenomenal Qualia</a>, <a href=\"https://plato.stanford.edu/entries/physicalism/\">Physicalism</a>"
  },
  {
-  "id": "P018",
-  "version": "P018-3",
+  "id": "D30-18",
+  "version": "dialogo-novo-2:D30-18",
   "mode": "beta",
   "dim": "E07",
   "branchName": "Mente, identidade e liberdade",
   "themeName": "Agência livre",
   "dir": 1,
-  "kind": "afirmacao",
-  "origin": "redação do projeto",
-  "scene": "",
-  "text": "Nenhuma ação humana é realmente livre, mesmo quando ninguém obriga a pessoa a agir.",
-  "understand": "A frase nega que exista qualquer ação livre. Não estar sendo forçado a agir não é uma definição de liberdade aceita por todos. Ter motivos ou causas, por si só, não decide a resposta.",
+  "kind": "dilema",
+  "origin": "cena cotidiana criada pelo logos",
+  "scene": "Você escolhe um curso porque gosta do assunto. Ninguém manda você fazer isso, mas seus gostos vieram da sua criação e das experiências que teve.",
+  "text": "Mesmo nesse caso, a sensação de escolher livremente é uma ilusão.",
+  "understand": "Você decidiu sem ser obrigado por outra pessoa. A pergunta é se isso pode ser uma escolha realmente livre, apesar das influências sobre seus gostos.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1275,87 +568,26 @@
    {
     "label": "Quem (talvez) não concordaria",
     "agree": false,
-    "people": [
-     {
-      "id": "hume",
-      "name": "David Hume",
-      "note": "A definição de VIII.23 admite liberdade quando o agente pode agir ou não segundo as determinações da vontade. <span class=\"muted\">Ressalva: A ponte recusa a negativa universal sob o critério humeano; não exige controle último de todos os motivos ou transforma sua alegação de acordo universal em fato. Mesma base de P003.</span>"
-     },
-     {
-      "id": "maquiavel",
-      "name": "Maquiavel",
-      "note": "O capítulo XXV recusa extinguir o livre-arbítrio diante da fortuna e preserva condução das ações. <span class=\"muted\">Ressalva: Ponte à negativa universal, sem teoria completa de coação, controle último ou contrafactual moderno. Metade não é estatística; mesma base de P003.</span>"
-     },
-     {
-      "id": "locke",
-      "name": "John Locke",
-      "note": "II.21 admite liberdade do agente para agir ou não conforme sua preferência, distinguindo voluntário e livre. <span class=\"muted\">Ressalva: A ponte é à negativa de toda ação livre. Não atribui por isso liberdade ao próprio ato de querer; §§20–23 distinguem essa outra questão. Não encerra todas as revisões do capítulo.</span>"
-     },
-     {
-      "id": "mill",
-      "name": "John Stuart Mill",
-      "note": "VI.2 distingue necessidade causal de fatalismo e admite que a pessoa participe causalmente da formação de seu caráter. <span class=\"muted\">Ressalva: Ponte contra a negativa universal, não ausência de causas, suficiência de não ser coagido ou poder de alterar qualquer traço por decisão direta. Excerto da oitava edição de 1872; mesma base de P033.</span>"
-     },
-     {
-      "id": "hegel",
-      "name": "G. W. F. Hegel",
-      "note": "§4 apresenta liberdade como caráter essencial da vontade e o direito como sua efetivação; §15 distingue liberdade plena de capricho. <span class=\"muted\">Ressalva: A ponte contrapõe essa concepção à negativa de toda ação livre, sem vontade sem causas, liberdade de qualquer capricho ou suficiência de não haver coação. Corpo e Remark publicados, não adições confundidas.</span>"
-     }
-    ]
+    "people": []
    }
   ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "name": "Paul-Henri Thiry, barão d’Holbach",
-      "note": "O capítulo XI nega agência livre e afirma que deixar de ser restringido não torna o agente livre, pois os motivos continuam determinando a ação. <span class=\"muted\">Ressalva: Obra de 1770, tradução inglesa de 1820–1821 sem tradutor identificado na página. Não é prova neurocientífica, inutilidade da educação ou réplica direta a todos os demais autores; mesma base já usada em P003.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "The System of Nature, volume I",
-       "locator": "Parte I, capítulo XI: negação da ação livre; objeção à liberdade como ausência de obstáculos; conclusão sobre motivos e circunstâncias",
-       "url": "https://www.gutenberg.org/files/8909/8909-h/8909-h.htm"
-      }
-     }
-    ]
-   },
-   {
-    "agree": false,
-    "people": [
-     {
-      "id": "hobbes",
-      "name": "Thomas Hobbes",
-      "note": "Leviatã XXI afirma liberdade e necessidade como compatíveis e chama livres ações voluntárias na ausência de impedimento externo. <span class=\"muted\">Ressalva: É o critério do autor, que admite medo e liberdade. Não equivale a toda noção atual de ausência de coação nem a vontade sem causas.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Leviatã",
-       "locator": "XXI, Liberty What até Liberty and Necessity Consistent",
-       "url": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Podemos admitir algumas ações livres, mesmo sem escolher todas as causas dos nossos desejos.",
-   "Ninguém nos obrigar a agir pode não dar controle suficiente sobre nossos motivos para que a ação seja livre."
-  ],
-  "refs": ""
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/freewill/\">Free Will</a>"
  },
  {
-  "id": "P019",
-  "version": "P019-3",
+  "id": "D30-19",
+  "version": "dialogo-novo-2:D30-19",
   "mode": "beta",
   "dim": "E11",
   "branchName": "Conhecimento e verdade",
   "themeName": "Conhecimento sem observação",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "redação do projeto",
+  "origin": "redação do logos",
   "scene": "",
-  "text": "A única justificativa para aceitar os pontos de partida da geometria como verdadeiros é tirar regras gerais do que observamos.",
-  "understand": "Esses pontos de partida são os axiomas: afirmações usadas para provar outras. A dúvida é por que aceitá-los como verdadeiros. Aprender com desenhos e exemplos não decide se observar é a única justificativa.",
+  "text": "Para saber se uma afirmação é verdadeira, sempre precisamos conferir alguma coisa pela experiência.",
+  "understand": "A pergunta não é como aprendemos a falar ou a contar. É se toda conclusão precisa de uma confirmação pela experiência.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1371,81 +603,23 @@
     "people": []
    }
   ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "id": "mill",
-      "name": "John Stuart Mill",
-      "note": "II.V.4 apresenta a evidência dos axiomas geométricos como generalizações da observação, distinguindo sua posição da de Whewell. <span class=\"muted\">Ressalva: Recorte da sétima edição consultada, não tese atribuída a todos os empiristas ou negação de toda forma de justificação a priori.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "A System of Logic",
-       "locator": "Livro II, cap. V, §4; edição consultada, pp. 258–259",
-       "url": "https://www.gutenberg.org/cache/epub/35420/pg35420-images.html"
-      }
-     }
-    ]
-   },
-   {
-    "agree": false,
-    "people": [
-     {
-      "id": "hume",
-      "name": "David Hume",
-      "note": "Investigação 4.1 situa a geometria entre relações de ideias e preserva a evidência de verdades euclidianas independentemente de figuras existentes na natureza. <span class=\"muted\">Ressalva: Não nega qualquer experiência na aprendizagem, não certifica todas as fases de Hume nem constitui réplica histórica ao posterior Mill.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Investigação sobre o Entendimento Humano",
-       "locator": "4.1–6, SBN 25–27",
-       "url": "https://davidhume.org/texts/e/4"
-      }
-     },
-     {
-      "id": "kant",
-      "name": "Immanuel Kant",
-      "note": "A introdução V apresenta princípios de geometria pura como sintéticos a priori e recorre à intuição, não à generalização de casos observados. <span class=\"muted\">Ressalva: Não confundir intuição com simples observação de desenhos ou análise de conceitos; não certifica toda a teoria da geometria ou sua aplicação à física atual.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Crítica da Razão Pura",
-       "locator": "Introdução da segunda edição, seção V, proposições matemáticas e princípio geométrico da linha reta entre dois pontos",
-       "url": "https://www.gutenberg.org/files/4280/4280-h/4280-h.htm"
-      }
-     },
-     {
-      "id": "russell",
-      "name": "Bertrand Russell",
-      "note": "O livro de 1912 distingue ocasião de aprendizagem e prova e inclui geometria na matemática a priori; XIII distingue evidência dos axiomas e das conexões inferenciais. <span class=\"muted\">Ressalva: Recorte de 1912, não todas as fases posteriores ou afirmação de inutilidade de desenhos e ensino. O item não determina qual geometria descreve o espaço físico.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "The Problems of Philosophy",
-       "locator": "Capítulo VII, princípios lógicos e matemática, distinção entre ocasião e prova",
-       "url": "https://www.gutenberg.org/files/5827/5827-h/5827-h.htm"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Podemos tomar a observação de figuras como a base da qual tiramos as regras gerais usadas na geometria.",
-   "Observar exemplos pode ajudar a aprender sem ser a única razão para aceitar esses pontos de partida."
-  ],
-  "refs": ""
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/apriori/\">A Priori Justification and Knowledge</a>"
  },
  {
-  "id": "P020",
-  "version": "P020-3",
+  "id": "D30-20",
+  "version": "dialogo-novo-2:D30-20",
   "mode": "beta",
   "dim": "E12",
   "branchName": "Conhecimento e verdade",
   "themeName": "Objetividade da verdade",
   "dir": 1,
-  "kind": "afirmacao",
-  "origin": "redação do projeto",
-  "scene": "",
-  "text": "A mesma afirmação sobre o que aconteceu pode ser verdadeira de um ponto de vista e falsa de outro, sem ninguém estar enganado.",
-  "understand": "Pense na frase “a porta estava aberta às oito”, sobre a mesma porta, dia e horário, com o mesmo sentido. A dúvida é se muda a verdade, não só a informação disponível. Estar enganado não significa mentir.",
+  "kind": "dilema",
+  "origin": "cena cotidiana criada pelo logos",
+  "scene": "Duas pessoas discordam se choveu ontem, no mesmo horário e lugar. Uma diz que sim; a outra, que não.",
+  "text": "As duas versões podem ser verdadeiras, cada uma para quem acredita nela.",
+  "understand": "As pessoas estão falando do mesmo acontecimento, no mesmo horário e lugar. A pergunta é se as duas versões podem ser verdadeiras, e não apenas sinceras.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1461,43 +635,23 @@
     "people": []
    }
   ],
-  "documentedSides": [
-   {
-    "agree": false,
-    "people": [
-     {
-      "id": "russell",
-      "name": "Bertrand Russell",
-      "note": "No capítulo XII de 1912, a verdade ou falsidade da crença sobre o passado depende do acontecimento, não da vividez, cuidado ou perspectiva interna de quem crê. <span class=\"muted\">Ressalva: A afirmação e seus referentes precisam ser mantidos. Diferentes descrições, domínios ou perguntas não são automaticamente a mesma tese; a relação reutiliza a base de P005 e não certifica todas as fases de Russell.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "The Problems of Philosophy",
-       "locator": "Capítulo XII, terceiro requisito e exemplo da morte de Charles I",
-       "url": "https://www.gutenberg.org/files/5827/5827-h/5827-h.htm"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Uma crença pode ser sincera e bem pensada, mas sua verdade ainda depender do que aconteceu.",
-   "Pontos de vista podem mudar descrições e justificativas. É preciso distinguir isso de mudar a verdade da mesma afirmação."
-  ],
-  "refs": ""
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/truth/\">Truth</a>"
  },
  {
-  "id": "P021",
-  "version": "P021-3",
+  "id": "D30-21",
+  "version": "dialogo-novo-2:D30-21",
   "mode": "beta",
   "dim": "E18",
   "branchName": "Linguagem, lógica e ciência",
   "themeName": "Realismo científico",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "redação do projeto",
+  "origin": "redação do logos",
   "scene": "",
-  "text": "Posso aceitar uma teoria científica por acreditar que ela descreve corretamente o que pode ser observado, deixando em aberto se existe aquilo que ela propõe além disso.",
-  "understand": "Observável, neste debate, é o que podemos perceber com os sentidos, sem instrumentos e em condições favoráveis, mesmo que ainda não tenhamos observado. A pergunta é se é legítimo aceitar a teoria assim. Deixar em aberto não é negar que algo exista.",
+  "text": "Para aceitar uma teoria científica, basta que ela explique o que observamos e faça boas previsões.",
+  "understand": "Nessa visão, aceitar uma teoria não exige acreditar que tudo o que ela descreve existe de verdade. Ela pode funcionar como uma ferramenta para entender e prever fenômenos.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1513,42 +667,23 @@
     "people": []
    }
   ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "name": "Bas van Fraassen",
-      "note": "No prefácio, aceitar uma teoria envolve crença em adequação empírica e compromisso pragmático, sem exigir crença na verdade de toda a descrição do inobservável. <span class=\"muted\">Ressalva: A concordância é com a legitimidade dessa aceitação. O autor permite crenças adicionais, não nega entidades e não reduz adequação aos dados já coletados ou aceitação à ausência de qualquer crença.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Prefácio à edição grega de The Scientific Image",
-       "locator": "Discussão de crença e adequação empírica; pp. 5–6 do texto, PDF pp. 5–6",
-       "url": "https://www.princeton.edu/~fraassen/books/pdfs/Sci_ImagePrefaceGreek.pdf"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "É possível aceitar a teoria acreditando no que ela diz sobre o observável e deixar em aberto o que propõe além disso.",
-   "O sucesso de teorias bem confirmadas pode dar razões para acreditar também no que elas dizem sobre o inobservável."
-  ],
-  "refs": ""
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/scientific-realism/\">Scientific Realism</a>"
  },
  {
-  "id": "P022",
-  "version": "P022-3",
+  "id": "D30-22",
+  "version": "dialogo-novo-2:D30-22",
   "mode": "beta",
   "dim": "E21",
   "branchName": "Ética e vida boa",
   "themeName": "Validade moral",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "redação do projeto",
+  "origin": "redação do logos",
   "scene": "",
-  "text": "Para julgar se uma ação é certa ou errada, só valem os valores de cada pessoa ou cultura.",
-  "understand": "Não se pergunta só se os costumes variam. A dúvida é se os próprios valores aceitos podem ser julgados por alguma base que não dependa apenas de sua aceitação. Admitir essa base não exige regras idênticas para toda situação.",
+  "text": "O certo e o errado dependem da cultura: não há uma regra moral válida para todas.",
+  "understand": "A frase vai além de dizer que as culturas discordam. Ela diz que não existe uma resposta moral que valha para todas elas.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1564,54 +699,23 @@
     "people": []
    }
   ],
-  "documentedSides": [
-   {
-    "agree": false,
-    "people": [
-     {
-      "id": "aquino",
-      "name": "Tomás de Aquino",
-      "note": "Em I–II.94.4 e 94.6, princípios comuns da razão prática não se reduzem aos valores aceitos; costumes podem obscurecer seu reconhecimento. <span class=\"muted\">Ressalva: A discordância é com a ausência de qualquer critério além da aceitação. Conclusões e casos particulares admitem variação e erro; não é código uniforme nem certificação do exemplo etnográfico.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Suma Teológica",
-       "locator": "I–II, q.94, a.2 e a.4, respostas; a.6, contexto sobre erro e costumes",
-       "url": "https://www.newadvent.org/summa/2094.htm"
-      }
-     },
-     {
-      "character": true,
-      "name": "Vigário saboiano (personagem de Rousseau)",
-      "note": "Em Emílio IV, a personagem defende um princípio natural de justiça e virtude, distinguindo-o das ideias adquiridas e dos costumes divergentes. <span class=\"muted\">Ressalva: Identificar a personagem. Sua crítica nominal a Montaigne e alegação de acordo moral não certificam unanimidade dos povos nem que qualquer sentimento individual seja correto.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Emílio",
-       "locator": "IV, profissão de fé: princípio inato de justiça, crítica a Montaigne e distinção entre ideias e sentimentos",
-       "url": "https://www.gutenberg.org/files/5427/5427-h/5427-h.htm"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Os valores aceitos podem ser julgados por uma base que não dependa só de serem aceitos, mesmo quando é difícil aplicá-la.",
-   "Só os valores de cada pessoa ou cultura dão base válida para julgar uma ação; não existe outro critério além deles."
-  ],
-  "refs": ""
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/moral-relativism/\">Moral Relativism</a>"
  },
  {
-  "id": "P023",
-  "version": "P023-3",
+  "id": "D30-23",
+  "version": "dialogo-novo-2:D30-23",
   "mode": "beta",
   "dim": "E22",
   "branchName": "Ética e vida boa",
   "themeName": "Consequências e limites",
   "dir": 1,
-  "kind": "afirmacao",
-  "origin": "redação do projeto",
-  "scene": "",
-  "text": "Alguns limites morais na forma de tratar uma pessoa se justificam por algo além de produzir melhores resultados.",
-  "understand": "A dúvida é por que esses limites valem. Uma regra pode barrar uma vantagem imediata e ainda ser defendida pelos bons resultados de segui-la em geral. Isso é diferente de defender um limite por uma razão que não dependa só dos resultados.",
+  "kind": "dilema",
+  "origin": "adaptação do caso do assassino à porta recuperado do logos",
+  "scene": "Um homem armado procura uma pessoa para matá-la. Você sabe onde ela se esconde e pode despistá-lo com uma mentira.",
+  "text": "Mentir continua sendo errado, mesmo para salvar essa pessoa.",
+  "understand": "Considere que a mentira pode impedir o assassinato. A pergunta é se uma proibição de mentir deve valer mesmo quando respeitá-la coloca uma vida em risco.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1627,59 +731,23 @@
     "people": []
    }
   ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "id": "kant",
-      "name": "Immanuel Kant",
-      "note": "Na seção II, a natureza racional como fim em si limita os fins escolhidos e o uso de meios, sem obter esse valor da produção de melhores resultados. <span class=\"muted\">Ressalva: O limite é não tratar meramente como meio; tratar também como meio é distinto. O texto inclui promover fins dos outros e não foi convertido em resposta a um dilema contemporâneo.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Fundamentação da Metafísica dos Costumes",
-       "locator": "Seção II; versão consultada pp. 28–30, PDF pp. 16–18; fórmula da humanidade e exemplos",
-       "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1785_chapter2.pdf"
-      }
-     }
-    ]
-   },
-   {
-    "agree": false,
-    "people": [
-     {
-      "id": "mill",
-      "name": "John Stuart Mill",
-      "note": "No capítulo II, a felicidade geral fundamenta a moral, inclusive os princípios secundários que orientam a ação. Seu fundamento não é uma validade independente dos resultados. <span class=\"muted\">Ressalva: A discordância é sobre fundamento último: Mill não dispensa regras nem exige cálculo direto de cada ato. Não se resolve aqui sua classificação de atos/regras ou sua resposta a um dilema particular.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Utilitarianism",
-       "locator": "Capítulo II; edição consultada pp. 5–8, 12–13 e 16–17; PDF pp. 7–10, 14–15 e 18–19",
-       "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1863_1.pdf"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Alguns limites valem por razões morais que não dependem só de produzir melhores resultados.",
-   "Regras e limites podem ser importantes porque promovem o bem geral, inclusive quando orientam práticas duradouras."
-  ],
-  "refs": ""
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/consequentialism/\">Consequentialism</a>"
  },
  {
-  "id": "P024",
-  "version": "P024-3",
+  "id": "D30-24",
+  "version": "dialogo-novo-2:D30-24",
   "mode": "beta",
   "dim": "E23",
   "branchName": "Ética e vida boa",
   "themeName": "Bem-estar e prazer",
   "dir": 1,
   "kind": "dilema",
-  "origin": "adaptação editorial da máquina de experiências de Nozick e da comparação de vidas de Crisp",
-  "scene": "Imagine duas vidas que duram o mesmo tempo. Por dentro, tudo é sentido da mesma forma, com os mesmos prazeres e sofrimentos. Em uma, as amizades e conquistas são reais. Na outra, uma máquina simula tudo isso, e a pessoa nunca descobre.",
-  "text": "Mesmo assim, ter amizades e conquistas reais pode tornar a vida melhor para quem a vive.",
-  "understand": "Pense no que cada vida tem de bom para a própria pessoa. A máquina funciona, sem descoberta ou sofrimento extra. A questão não é se você entraria nela ou qual vida ajuda mais os outros.",
+  "origin": "máquina de experiências de Nozick, adaptada pelo logos; afirmação invertida em relação à amostra",
+  "scene": "Você pode entrar numa máquina que simula uma vida cheia de alegria, afeto e realizações. Tudo parece real e, depois de entrar, você não saberia que é uma simulação. Ficaria nela pelo resto da vida.",
+  "text": "Eu preferiria continuar fora da máquina, mesmo tendo uma vida menos prazerosa.",
+  "understand": "A máquina funciona sem falhas e lá dentro tudo parece real. A questão é se viver algo de verdade importa além da sensação que isso traz.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1687,12 +755,7 @@
    {
     "label": "Quem (talvez) concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Robert Nozick",
-      "note": "O argumento da máquina sustenta que importam fazer, ser e contatar a realidade além de como a vida parece por dentro; isso fundamenta a aproximação ao valor de vínculos e realizações reais. <span class=\"muted\">Ressalva: A autoria e o argumento são documentais; aplicar importar para nós ao bem para quem vive é ponte editorial com talvez. O cenário foi adaptado e não prova que toda vida real seja melhor.</span>"
-     }
-    ]
+    "people": []
    },
    {
     "label": "Quem (talvez) não concordaria",
@@ -1700,42 +763,23 @@
     "people": []
    }
   ],
-  "documentedSides": [
-   {
-    "agree": false,
-    "people": [
-     {
-      "name": "Roger Crisp",
-      "note": "Na seção 5, a resposta a Nozick compara P e Q com experiências indistinguíveis e desenvolve a defesa hedonista da igualdade de bem-estar entre essas vidas. <span class=\"muted\">Ressalva: É defesa da resposta hedonista, não prova conclusiva ou decisão pessoal de entrar: o texto evita essa escolha. A comparação do logos é adaptação, não transcrição de todos os casos.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Hedonism Reconsidered",
-       "locator": "Seção 5, trechos nas pp. 635–639; PDF pp. 17–21",
-       "url": "https://vegstudies.univie.ac.at/fileadmin/user_upload/inst_ethik_wiss_dialog/Crisp__R._2006_Hedonism_reconsidered_j.1933-1592.2006.tb00551.x.pdf"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Ter amizades e conquistas reais pode melhorar a vida da pessoa, mesmo sem mudar como ela se sente.",
-   "Se só as experiências de prazer e sofrimento tornam a vida boa ou ruim para a pessoa, as duas vidas podem ser igualmente boas para ela."
-  ],
-  "refs": ""
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/well-being/\">Well-Being</a>"
  },
  {
-  "id": "P025",
-  "version": "P025-3",
+  "id": "D30-25",
+  "version": "dialogo-novo-2:D30-25",
   "mode": "beta",
   "dim": "E29",
   "branchName": "Política, justiça e sociedade",
   "themeName": "Liberdade política e dano",
   "dir": 1,
-  "kind": "afirmacao",
-  "origin": "redação do projeto",
-  "scene": "",
-  "text": "Uma pessoa adulta, capaz de decidir, conhece e aceita um risco que só afeta a ela. O governo pode proibir essa escolha apenas para protegê-la.",
-  "understand": "A pessoa escolhe por vontade própria e continua livre para mudar de decisão, sem entregar para sempre esse poder a outra pessoa. Mudar de ideia não desfaz um dano já ocorrido. A questão é se protegê-la basta para proibir; conselho e ajuda são diferentes.",
+  "kind": "dilema",
+  "origin": "cena cotidiana criada pelo logos",
+  "scene": "Uma pessoa adulta quer praticar um esporte perigoso. Ela conhece os riscos, decide sem pressão e não coloca outras pessoas em perigo.",
+  "text": "O governo deveria poder proibir essa prática só para proteger essa pessoa.",
+  "understand": "Considere que só essa pessoa corre risco. A pergunta é se protegê-la justifica impedir uma escolha que ela entende e quer fazer.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1748,35 +792,26 @@
    {
     "label": "Quem (talvez) não concordaria",
     "agree": false,
-    "people": [
-     {
-      "id": "mill",
-      "name": "John Stuart Mill",
-      "note": "O bem do próprio agente não basta para coerção no domínio delimitado por Mill; o exemplo do risco conhecido distingue advertir de impedir à força. <span class=\"muted\">Ressalva: Ponte para a hipótese contemporânea, com talvez. Preservar as restrições históricas e a liberdade futura; risco aceito não é endosso irrestrito de qualquer autolesão, nem dano necessariamente reversível.</span>"
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "Em algum caso, proteger a própria pessoa pode bastar para proibir o risco, mesmo quando ela o conhece e aceita.",
-   "A pessoa pode ter direito a assumir o risco conhecido; advertir e ajudar não exige que o governo proíba sua escolha só para protegê-la."
-  ],
-  "refs": ""
+  "notes": [],
+  "refs": "<a href=\"https://www.gutenberg.org/files/34901/34901-h/34901-h.htm\">John Stuart Mill — On Liberty</a>, <a href=\"https://plato.stanford.edu/entries/paternalism/\">Paternalism</a>"
  },
  {
-  "id": "P026",
-  "version": "P026-3",
+  "id": "D30-26",
+  "version": "dialogo-novo-2:D30-26",
   "mode": "beta",
   "dim": "E30",
   "branchName": "Política, justiça e sociedade",
   "themeName": "Justiça distributiva",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "redação do projeto",
-  "scene": "Compare duas formas de organizar a economia. As duas garantem liberdades básicas iguais para todos. Pessoas com capacidades e disposição semelhantes têm chances parecidas de acesso a cargos e profissões, sem depender da origem social. As duas também respeitam uma poupança justa para as próximas gerações. Uma dá melhores condições de vida aos grupos menos favorecidos.",
-  "text": "Entre essas duas formas de organização, devemos escolher a que oferece melhores condições de vida aos grupos menos favorecidos.",
-  "understand": "A comparação é entre regras da economia, não a divisão de um objeto. Condições de vida incluem oportunidades, renda e patrimônio ao longo da vida, não só felicidade ou renda deste mês. Melhorá-las não autoriza tirar liberdades, oportunidades justas ou recursos devidos às próximas gerações.",
+  "origin": "redação do logos",
+  "scene": "",
+  "text": "Aumentar a riqueza total da sociedade pode ser mais importante do que deixar os mais pobres na melhor situação possível.",
+  "understand": "Compare duas formas de organizar a economia, com as mesmas liberdades e oportunidades justas. Uma gera mais riqueza no total; a outra melhora mais a vida de quem tem menos.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1792,43 +827,23 @@
     "people": []
    }
   ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "id": "rawls",
-      "name": "John Rawls",
-      "note": "Na formulação institucional, o benefício máximo aos menos favorecidos respeita a prioridade das liberdades e oportunidades e a poupança justa; a cena preserva essas condições. <span class=\"muted\">Ressalva: Adaptação da comparação institucional, com perspectivas de bens primários e posições representativas. Não é regra para toda distribuição isolada, igualdade estrita ou qualquer aumento de um mínimo.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "A Theory of Justice, edição revista",
-       "locator": "§46, p. 266; PDF p. 289; formulação dos princípios e prioridades",
-       "url": "https://laisve.lt/wp-content/uploads/2023/04/Rawls-A-Theory-of-Justice.pdf"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Respeitadas as condições da cena, a melhor situação dos grupos menos favorecidos deve decidir entre as duas organizações.",
-   "Mesmo assim, outro critério de justiça pode ter prioridade, como a origem legítima dos bens, a igualdade ou garantir um mínimo suficiente."
-  ],
-  "refs": ""
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/original-position/\">Original Position</a>"
  },
  {
-  "id": "P027",
-  "version": "P027-3",
+  "id": "D30-27",
+  "version": "dialogo-novo-2:D30-27",
   "mode": "beta",
   "dim": "E35",
   "branchName": "Arte e beleza",
   "themeName": "Razões sobre beleza",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "redação do projeto",
+  "origin": "redação do logos",
   "scene": "",
-  "text": "A prática de observar com atenção e fazer comparações nunca dá razões melhores para avaliar a beleza de algo.",
-  "understand": "Imagine alguém que revê uma avaliação ao notar um detalhe antes ignorado. A dúvida é se isso pode melhorar as razões, não só mudar o gosto. Nunca significa em nenhuma ocasião; a pergunta não exige que todo especialista acerte.",
+  "text": "Quando o assunto é beleza, nenhuma opinião é melhor que outra: é só gosto pessoal.",
+  "understand": "Pense em avaliações sobre a beleza de uma música, pintura ou filme. A frase diz que conhecer mais a obra ou apresentar razões nunca torna uma avaliação melhor que outra.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1844,54 +859,23 @@
     "people": []
    }
   ],
-  "documentedSides": [
-   {
-    "agree": false,
-    "people": [
-     {
-      "id": "hume",
-      "name": "David Hume",
-      "note": "ST 23–25 atribui papel à prática, comparação, delicadeza, bom senso e ausência de preconceito no julgamento qualificado, contrariando a negação de qualquer melhora. <span class=\"muted\">Ressalva: Não é fórmula infalível, unanimidade observada ou beleza independente de todo sentimento. Identificar bons críticos admite discussão; a base também usada em P012 não é evidência independente.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Of the Standard of Taste",
-       "locator": "ST 23–25; Miller pp. 241–242",
-       "url": "https://davidhume.org/texts/empl1/st"
-      }
-     },
-     {
-      "id": "burke",
-      "name": "Edmund Burke",
-      "note": "Na introdução On Taste, o julgamento pode melhorar por conhecimento, atenção e exercício, e juízos precipitados podem ser revistos. <span class=\"muted\">Ressalva: Não se certificam fisiologia, exemplos históricos ou generalizações universais do autor. A fonte também usada em P012 não é evidência independente nem réplica a outro nome exibido.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Investigação sobre o Sublime e o Belo",
-       "locator": "Introdução On Taste: abertura, conhecimento artístico e considerações finais sobre exercício e revisão de juízos",
-       "url": "https://www.gutenberg.org/files/15043/15043-h/15043-h.htm"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Notar detalhes e fazer comparações pode dar razões para rever uma avaliação apressada.",
-   "Essas atividades podem mudar o gosto sem dar razões melhores para julgar a beleza."
-  ],
-  "refs": ""
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://davidhume.org/texts/empl1/st\">David Hume — Of the Standard of Taste</a>"
  },
  {
-  "id": "P028",
-  "version": "P028-3",
+  "id": "D30-28",
+  "version": "dialogo-novo-2:D30-28",
   "mode": "beta",
   "dim": "E37",
   "branchName": "Religião, existência e sentido",
   "themeName": "Existência divina",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "redação do projeto",
+  "origin": "redação do logos",
   "scene": "",
-  "text": "Não existe nenhum deus nem outra forma de realidade divina.",
-  "understand": "A afirmação inclui todas as formas de divino, não só o Deus de uma religião. Não acreditar é diferente de afirmar que não existe; deixar a questão em aberto não equivale a concordar. Algo ser a base de tudo não o torna automaticamente divino.",
+  "text": "Não existe nenhum Deus nem outra realidade divina.",
+  "understand": "Você pode valorizar religiões ou tradições e ainda concordar com essa frase. Aqui, a questão é a existência do divino, não o valor cultural da religião.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1907,98 +891,23 @@
     "people": []
    }
   ],
-  "documentedSides": [
-   {
-    "agree": false,
-    "people": [
-     {
-      "id": "aquino",
-      "name": "Tomás de Aquino",
-      "note": "O corpo da resposta de I.2.3 defende a existência de Deus, contrariando a negação de toda realidade divina. <span class=\"muted\">Ressalva: Distinguir corpo e objeções. A atribuição registra sua tese, sem certificar as vias ou todos os atributos de Deus.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Suma Teológica",
-       "locator": "I, questão 2, artigo 3, corpo da resposta e réplicas",
-       "url": "https://www.newadvent.org/summa/1002.htm"
-      }
-     },
-     {
-      "id": "epicuro",
-      "name": "Epicuro",
-      "note": "A Carta a Meneceu afirma que há deuses, distinguindo-os das representações da multidão. <span class=\"muted\">Ressalva: Preservar o alcance textual sem decidir aqui natureza, agência ou disputa ontológica dos deuses. Não inferir ateísmo da crítica às crenças populares.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Carta a Meneceu",
-       "locator": "§§123–125; parágrafos sobre deuses e morte",
-       "url": "https://classics.mit.edu/Epicurus/menoec.html"
-      }
-     },
-     {
-      "id": "marco-aurelio",
-      "name": "Marco Aurélio",
-      "note": "Meditações II.11 afirma a existência dos deuses e seu cuidado, após considerar alternativas. <span class=\"muted\">Ressalva: A hipótese alternativa não apaga a afirmação seguinte. O vínculo não resolve todos os exercícios do autor ou toda a doutrina de providência.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Meditações",
-       "locator": "II.1–3 e II.11; cooperação, providência e bens morais",
-       "url": "https://classics.mit.edu/Antoninus/meditations.2.two.html"
-      }
-     },
-     {
-      "id": "agostinho",
-      "name": "Agostinho",
-      "note": "Confissões I.1.1 invoca Deus como criador e fim do repouso humano. <span class=\"muted\">Ressalva: Profissão textual de fé, não demonstração empírica ou exposição completa de atributos, providência ou sentido.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Confissões",
-       "locator": "I.1.1, invocação e repouso em Deus",
-       "url": "https://www.newadvent.org/fathers/110101.htm"
-      }
-     },
-     {
-      "id": "descartes",
-      "name": "René Descartes",
-      "note": "O Discurso IV argumenta a favor do ser perfeito identificado como Deus, de que depende a existência do autor. <span class=\"muted\">Ressalva: Registra tese e argumento históricos, sem declarar a prova consensual ou resolver todos os atributos divinos.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Discurso do Método",
-       "locator": "IV, dúvida, cogito, distinção mente/corpo e argumento de Deus pela perfeição",
-       "url": "https://www.gutenberg.org/files/59/59-h/59-h.htm"
-      }
-     },
-     {
-      "id": "espinosa",
-      "name": "Espinosa",
-      "note": "O prefácio de Ética IV identifica o ser eterno e infinito como Deus ou Natureza. <span class=\"muted\">Ressalva: Conservar o vocabulário do texto: não é teísmo pessoal ou Natureza como simples ambiente. Ausência de fins não é negação de toda realidade divina.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Ética",
-       "locator": "IV, prefácio: Deus ou Natureza, causas finais, bem/mal e modelo humano",
-       "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Buscar explicações sem recorrer a deuses é diferente de afirmar que nenhuma realidade divina existe.",
-   "Reconhecer alguma forma de divino não exige adotar a mesma concepção de uma religião ou de todos os autores apresentados."
-  ],
-  "refs": ""
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/god-ultimates/\">God and Other Ultimates</a>"
  },
  {
-  "id": "P029",
-  "version": "P029-3",
+  "id": "D30-29",
+  "version": "dialogo-novo-2:D30-29",
   "mode": "beta",
   "dim": "E39",
   "branchName": "Religião, existência e sentido",
   "themeName": "Continuidade após a morte",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "redação do projeto",
+  "origin": "redação do logos",
   "scene": "",
-  "text": "A morte do corpo é o fim definitivo. Não há vida consciente depois dela, nem ressurreição ou renascimento.",
-  "understand": "São ideias diferentes, e a frase nega todas. Renascimento não exige, aqui, uma alma idêntica passando entre corpos. Ser lembrado ou ter a matéria do corpo reaproveitada é outra coisa. Deixar a questão em aberto não é afirmar um fim definitivo.",
+  "text": "Quando morremos, deixamos de ter qualquer experiência para sempre.",
+  "understand": "A pergunta é se alguma experiência nossa continua depois da morte. Deixar lembranças ou obras é uma forma diferente de continuidade.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -2014,81 +923,23 @@
     "people": []
    }
   ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "id": "epicuro",
-      "name": "Epicuro",
-      "note": "A Carta a Meneceu descreve a morte como privação de toda sensação e o morto como não mais presente para experimentar. <span class=\"muted\">Ressalva: A tese não implica ateísmo, ausência de luto ou equivalência com teorias atuais do cérebro. A mesma base de P014 não constitui evidência independente.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Carta a Meneceu",
-       "locator": "§§123–125; parágrafos sobre deuses e morte",
-       "url": "https://classics.mit.edu/Epicurus/menoec.html"
-      }
-     }
-    ]
-   },
-   {
-    "agree": false,
-    "people": [
-     {
-      "character": true,
-      "name": "Platão, personagem Sócrates no Fédon",
-      "note": "O argumento da afinidade e a descrição do destino da alma se opõem a tomar a morte corporal como fim definitivo. <span class=\"muted\">Ressalva: Preservar a personagem, o diálogo e os graus e condições do argumento; não é prova empírica ou posição uniforme de Platão em todos os diálogos.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Fédon",
-       "locator": "78b–81a; argumento da afinidade entre alma e realidade invisível",
-       "url": "https://classics.mit.edu/Plato/phaedo.html"
-      }
-     },
-     {
-      "id": "buda",
-      "name": "Buda",
-      "note": "MN 36 apresenta vidas anteriores e reaparecimento de seres após a morte do corpo, contrariando a negação explícita de renascimento. <span class=\"muted\">Ressalva: Voz do discurso transmitido, não prova científica ou registro certificado da fala histórica. MN 38 rejeita a consciência idêntica que transmigra; a relação não equivale à ponte de identidade de P014.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Mahāsaccaka Sutta",
-       "locator": "MN 36, passagem da rejeição de prazer não sensual à recordação de vidas, recortes finais",
-       "url": "https://www.accesstoinsight.org/tipitaka/mn/mn.036.than.html"
-      }
-     },
-     {
-      "id": "agostinho",
-      "name": "Agostinho",
-      "note": "Enchiridion XXIII, §§84 e 91, sustenta ressurreição para vida eterna e corpo espiritual que continua sendo corpo. <span class=\"muted\">Ressalva: Doutrina textual, não comprovação empírica. Não reduzir ressurreição a alma eternamente sem corpo ou simples reanimação clínica.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Enchiridion — Manual de fé, esperança e caridade",
-       "locator": "Capítulo XXIII na organização consultada, §§84 e 88–91",
-       "url": "https://ccel.org/ccel/augustine/enchiridion/enchiridion.chapter23.html"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "A experiência pode terminar definitivamente com a morte, sem que lembranças ou permanência da matéria sejam vida após a morte.",
-   "Pode haver sobrevivência, ressurreição ou renascimento, sem que essas ideias exijam todas o mesmo tipo de alma ou consciência."
-  ],
-  "refs": ""
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/afterlife/\">Afterlife</a>"
  },
  {
-  "id": "P030",
-  "version": "P030-3",
+  "id": "D30-30",
+  "version": "dialogo-novo-2:D30-30",
   "mode": "beta",
   "dim": "E40",
   "branchName": "Religião, existência e sentido",
   "themeName": "Sentido da vida",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "redação do projeto",
+  "origin": "redação do logos",
   "scene": "",
-  "text": "A vida pode ganhar sentido quando nos envolvemos em algo que não vale só porque gostamos dele ou o escolhemos.",
-  "understand": "Cuidar de alguém é um exemplo possível: a relação pode importar para além do simples gosto de quem cuida. Não basta só escolher uma atividade, nem só ela ter valor sem envolvimento. Também não se exige fama, carreira ou grandes feitos.",
+  "text": "O sentido da vida precisa ser descoberto, porque não depende só do que cada um escolhe.",
+  "understand": "A ideia é que algumas coisas podem dar sentido à vida independentemente da nossa opinião. Isso não exige acreditar em Deus ou em um destino escrito.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -2104,27 +955,8 @@
     "people": []
    }
   ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "name": "Susan Wolf",
-      "note": "A proposta liga envolvimento pessoal a algo digno dele, cujo valor não se reduz ao simples interesse do sujeito; os componentes precisam estar adequadamente relacionados. <span class=\"muted\">Ressalva: A concordância é com essa possibilidade de sentido, não com a suficiência de qualquer projeto, do valor isolado ou de uma finalidade imposta. Concordar com P015 e P030 é compatível e não deve ser anulado por média.</span>",
-      "role": "defensor",
-      "evidence": {
-       "title": "Meaning in Life and Why It Matters",
-       "locator": "Primeira conferência, pp. 9 e 20–21; PDF pp. 28 e 39–40",
-       "url": "https://personal.lse.ac.uk/robert49/teaching/ph103/pdf/WolfSusanne_2010_Meaning-in-Life-and-Why-It-Matters.pdf"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "A ligação pessoal com uma atividade ou relação pode importar para que ela contribua para o sentido da vida.",
-   "Escolher ou gostar de algo pode não bastar: o valor daquilo com que nos envolvemos também pode importar."
-  ],
-  "refs": ""
+  "documentedSides": [],
+  "notes": [],
+  "refs": "<a href=\"https://plato.stanford.edu/entries/life-meaning/\">The Meaning of Life</a>"
  }
 ]
