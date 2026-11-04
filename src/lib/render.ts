@@ -75,7 +75,7 @@ export function exampleItem(ex: Example | DocumentedExample): string {
   return `
   <li class="example">
     ${avatar(name, 34)}
-    <div><strong>${name}</strong>${p ? "" : ` <span class="muted">fora do catálogo</span>`}<p>${ex.note.charAt(0).toUpperCase() + ex.note.slice(1)}</p>${source}</div>
+    <div><strong>${name}</strong>${p || ex.character ? "" : ` <span class="muted">fora do catálogo</span>`}<p>${ex.note.charAt(0).toUpperCase() + ex.note.slice(1)}</p>${source}</div>
   </li>`;
 }
 

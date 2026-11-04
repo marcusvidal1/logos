@@ -119,14 +119,17 @@ const options = [
 </Base>
 
 <script>
-  import { MODES, MODE_BY_ID, type ModeId } from "../data/questions";
+  import { BETA, MODES, MODE_BY_ID, type BetaQuestion, type ModeId, type Question } from "../data/questions";
   import { AXES, AXIS_BY_ID, DIM_BY_ID, isAxis } from "../data/axes";
   import { UNCLEAR, answerStorageKey, decodeAnswers, encodeAnswers } from "../lib/score";
   import { exampleItem, exampleSide } from "../lib/render";
 
   // Formato pelo endereço (/teste?modo=ensaio); sem ele, o Diálogo
-  const mode = MODE_BY_ID[new URLSearchParams(location.search).get("modo") as ModeId] ?? MODES[0];
-  const QUESTIONS = mode.questions;
+  const modeParam = new URLSearchParams(location.search).get("modo");
+  // O beta testa a compreensão das perguntas novas: sem rosa de progresso e sem resultado
+  const isBeta = modeParam === "beta";
+  const mode = isBeta ? BETA : (MODE_BY_ID[modeParam as ModeId] ?? MODES[0]);
+  const QUESTIONS: (Question | BetaQuestion)[] = mode.questions;
   // A versão no nome evita retomar respostas dadas às perguntas antigas; cada formato guarda as suas
   const KEY = answerStorageKey(mode.id);
   // -1 = ainda não respondida; 0 = não sei; 1..5 = resposta; UNCLEAR = não entendeu
@@ -143,7 +146,7 @@ const options = [
   } catch {}
   // Vindo do resultado de um formato menor (/teste?modo=ensaio#v=…&r=…): as respostas dele
   // são o começo deste, e o teste segue da primeira pergunta nova
-  const carried = decodeAnswers(location.hash.slice(1));
+  const carried = isBeta ? null : decodeAnswers(location.hash.slice(1));
   if (Array.isArray(carried) && carried.length < QUESTIONS.length) {
     answers = [...carried, ...new Array(QUESTIONS.length - carried.length).fill(-1)];
     current = carried.length;
@@ -168,6 +171,7 @@ const options = [
   const letters = "abcde";
   $("q-total").textContent = String(QUESTIONS.length);
   if (mode.id !== "dialogo") document.title = `${mode.name} · logos`;
+  if (isBeta) document.querySelector<SVGElement>(".q-progress svg")!.style.display = "none";
 
   function save() {
     try {
@@ -177,7 +181,7 @@ const options = [
 
   // Cada raio cresce conforme as perguntas daquela afirmação são respondidas
   function renderProgress() {
-    AXES.forEach((a, i) => {
+    if (!isBeta) AXES.forEach((a, i) => {
       const done = QUESTIONS.filter((q, qi) => q.dim === a.id && answers[qi] >= 0).length;
       const k = perAxis[i] ? done / perAxis[i] : 0;
       const [x, y] = spokeEnds[i];
@@ -193,8 +197,13 @@ const options = [
   function render() {
     const q = QUESTIONS[current];
     $("q-index").textContent = String(current + 1);
-    $("q-branch").textContent = isAxis(q.dim) ? AXIS_BY_ID[q.dim].branch : "Outros temas";
-    $("q-axis").textContent = DIM_BY_ID[q.dim].name;
+    if ("branchName" in q) {
+      $("q-branch").textContent = q.branchName;
+      $("q-axis").textContent = q.themeName;
+    } else {
+      $("q-branch").textContent = isAxis(q.dim) ? AXIS_BY_ID[q.dim].branch : "Outros temas";
+      $("q-axis").textContent = DIM_BY_ID[q.dim].name;
+    }
     $("q-kind").hidden = q.kind !== "dilema";
     // Os textos vêm de conteudo/perguntas.md, já em HTML
     const scene = $("q-scene");
@@ -206,6 +215,8 @@ const options = [
     $("q-pro").innerHTML = q.examples?.pro ?? "";
     $("q-con").innerHTML = q.examples?.con ?? "";
     $("q-terms").innerHTML = q.terms;
+    $("q-terms").parentElement!.hidden = !q.terms;
+    $("q-refs").parentElement!.hidden = !q.refs;
     const [agree, disagree] = [q.sides.find((s) => s.agree)!, q.sides.find((s) => !s.agree)!];
     $("q-documented").hidden = !q.documentedSides.length;
     for (const [agrees, suffix] of [[true, "agree"], [false, "disagree"]] as const) {
@@ -254,7 +265,7 @@ const options = [
     $<HTMLButtonElement>("prev").disabled = current === 0;
     const next = $<HTMLButtonElement>("next");
     const last = current === QUESTIONS.length - 1;
-    next.textContent = last ? "Ver resultado →" : "Próxima →";
+    next.textContent = last ? (isBeta ? "Concluir →" : "Ver resultado →") : "Próxima →";
     next.disabled = value < 0;
   }
 
@@ -267,7 +278,7 @@ const options = [
     try {
       localStorage.removeItem(KEY);
     } catch {}
-    location.href = `/resultado#${encodeAnswers(answers)}`;
+    location.href = `${isBeta ? "/beta" : "/resultado"}#${encodeAnswers(answers)}`;
   }
 
   function go(delta: number) {
@@ -628,7 +639,8 @@ const options = [
     color: var(--ink-2);
   }
 
-  .q-notes[hidden] {
+  .q-notes[hidden],
+  .q-meta[hidden] {
     display: none;
   }
 

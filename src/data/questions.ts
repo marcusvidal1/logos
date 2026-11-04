@@ -1,5 +1,6 @@
 import type { DimId } from "./axes";
 import data from "./perguntas.json";
+import beta from "./beta.json";
 
 // Gerado de conteudo/perguntas.md e conteudo/perguntas-ensaio.md por
 // scripts/gerar-dados.mjs (npm run dados).
@@ -10,6 +11,8 @@ export interface Example {
   id?: string;
   name: string;
   note: string;
+  // Personagem de uma obra: não é um autor fora do catálogo
+  character?: boolean;
 }
 
 export interface DocumentedExample extends Example {
@@ -59,3 +62,14 @@ export const MODES: Mode[] = [
 ];
 export const MODE_BY_ID = Object.fromEntries(MODES.map((m) => [m.id, m])) as Record<ModeId, Mode>;
 export const modeOfLength = (n: number) => MODES.find((m) => m.questions.length === n);
+
+// Beta do novo Diálogo: perguntas já fechadas na pesquisa, ainda sem pontuação.
+// Fica fora de MODES: não gera resultado nem se confunde com o Diálogo pelo tamanho.
+export interface BetaQuestion extends Omit<Question, "mode" | "dim"> {
+  mode: "beta";
+  dim: string;
+  version: string;
+  branchName: string;
+  themeName: string;
+}
+export const BETA = { id: "beta" as const, name: "Beta do novo Diálogo", questions: beta as BetaQuestion[] };

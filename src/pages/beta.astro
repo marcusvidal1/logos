@@ -1,0 +1,148 @@
+---
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import { BETA } from "../data/questions";
+---
+
+<Base title="Beta do novo Diálogo · logos" description="Ajude a testar as perguntas da próxima versão do logos.">
+  <Header />
+  <main class="wrap beta">
+    <section class="beta-intro" id="intro">
+      <span class="eyebrow">Beta</span>
+      <h1>Ajude a testar o novo Diálogo</h1>
+      <p class="lead">
+        A próxima versão do logos tem {BETA.questions.length} perguntas novas, reescritas com mais cuidado com as fontes. Antes de usá-las no
+        resultado, queremos saber se elas são claras.
+      </p>
+      <ul class="beta-points">
+        <li>Responda como no teste normal. Quando uma pergunta confundir você, marque <strong>Não entendi a pergunta</strong>.</li>
+        <li>Este beta <strong>não mostra um filósofo no fim</strong>: as posições dos filósofos para as perguntas novas ainda estão sendo conferidas.</li>
+        <li>No fim, você recebe um link com as suas respostas para mandar a quem te convidou.</li>
+      </ul>
+      <a class="btn btn-primary" href="/teste?modo=beta">Começar o beta <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="beta-done" id="done" hidden>
+      <span class="eyebrow">Beta concluído</span>
+      <h1>Obrigado por testar!</h1>
+      <p class="lead" id="done-text"></p>
+      <ol class="beta-unclear" id="unclear" hidden></ol>
+      <div class="beta-actions">
+        <button class="btn btn-primary" type="button" id="share">Mandar o retorno</button>
+        <a class="btn btn-ghost" href="/teste?modo=beta">Refazer o beta</a>
+        <span class="beta-copied" id="copied" role="status"></span>
+      </div>
+      <p class="muted beta-note">Quer ver um resultado? O <a href="/teste">teste atual</a> continua funcionando com as perguntas anteriores.</p>
+    </section>
+  </main>
+  <Footer />
+</Base>
+
+<script>
+  import { BETA } from "../data/questions";
+  import { UNCLEAR } from "../lib/score";
+
+  // Respostas do beta no endereço (#v=…&r=…), uma por pergunta: 0 não sei, 6 não entendi
+  const code = new URLSearchParams(location.hash.slice(1)).get("r") ?? "";
+  const valid = new RegExp(`^[0-${UNCLEAR}]{${BETA.questions.length}}$`).test(code);
+  if (valid) {
+    const answers = code.split("").map(Number);
+    document.getElementById("intro")!.hidden = true;
+    document.getElementById("done")!.hidden = false;
+    const unclear = BETA.questions.map((q, i) => ({ ...q, n: i + 1 })).filter((q) => answers[q.n - 1] === UNCLEAR);
+    const dunno = answers.filter((v) => v === 0).length;
+    document.getElementById("done-text")!.textContent = unclear.length
+      ? `Você marcou ${unclear.length === 1 ? "uma pergunta" : `${unclear.length} perguntas`} como "não entendi". Ao mandar o retorno, conte o que confundiu:`
+      : `Você entendeu todas as perguntas${dunno ? ` (e respondeu "não sei" em ${dunno})` : ""}. Se alguma pareceu estranha mesmo assim, conte ao mandar o retorno.`;
+    const list = document.getElementById("unclear")!;
+    list.hidden = !unclear.length;
+    list.innerHTML = unclear.map((q) => `<li><span>Pergunta ${q.n} · ${q.themeName}</span>${q.text}</li>`).join("");
+
+    const status = document.getElementById("copied")!;
+    document.getElementById("share")!.addEventListener("click", async () => {
+      const text = unclear.length
+        ? `Fiz o beta do novo Diálogo do logos. Não entendi ${unclear.length === 1 ? "1 pergunta" : `${unclear.length} perguntas`}:`
+        : "Fiz o beta do novo Diálogo do logos e entendi todas as perguntas.";
+      const url = location.href;
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: "logos · beta", text, url });
+          return;
+        } catch {}
+      }
+      try {
+        await navigator.clipboard.writeText(`${text} ${url}`);
+        status.textContent = "Link copiado!";
+      } catch {
+        status.textContent = "Copie o endereço da página para mandar.";
+      }
+    });
+  }
+</script>
+
+<style>
+  .beta {
+    max-width: 720px;
+    padding: 72px 0 96px;
+  }
+
+  .beta section {
+    display: grid;
+    gap: 18px;
+    justify-items: start;
+  }
+
+  .beta section[hidden] {
+    display: none;
+  }
+
+  .beta h1 {
+    margin: 0;
+  }
+
+  .beta-points {
+    margin: 0;
+    padding-left: 20px;
+    display: grid;
+    gap: 8px;
+    color: var(--ink-2);
+  }
+
+  .beta-unclear {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 12px;
+  }
+
+  /* Itens criados pelo script, fora do escopo do Astro */
+  .beta-unclear :global(li) {
+    padding: 14px 16px;
+    border-radius: var(--radius-sm);
+    background: var(--surface-2);
+  }
+
+  .beta-unclear :global(span) {
+    display: block;
+    font-size: 0.78rem;
+    color: var(--ink-3);
+  }
+
+  .beta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .beta-copied {
+    font-size: 0.9rem;
+    color: var(--good);
+  }
+
+  .beta-note {
+    font-size: 0.9rem;
+  }
+</style>
