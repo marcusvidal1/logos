@@ -28,6 +28,7 @@ import { BETA } from "../data/questions";
       <h1>Obrigado por testar!</h1>
       <p class="lead" id="done-text"></p>
       <ol class="beta-unclear" id="unclear" hidden></ol>
+      <p class="muted beta-note" id="outdated" hidden>As perguntas do beta foram atualizadas depois destas respostas. Os textos acima são os da versão atual, que pode estar diferente da que foi respondida.</p>
       <div class="beta-actions">
         <button class="btn btn-primary" type="button" id="share">Mandar o retorno</button>
         <a class="btn btn-ghost" href="/teste?modo=beta">Refazer o beta</a>
@@ -44,7 +45,8 @@ import { BETA } from "../data/questions";
   import { UNCLEAR } from "../lib/score";
 
   // Respostas do beta no endereço (#v=…&r=…), uma por pergunta: 0 não sei, 6 não entendi
-  const code = new URLSearchParams(location.hash.slice(1)).get("r") ?? "";
+  const params = new URLSearchParams(location.hash.slice(1));
+  const code = params.get("r") ?? "";
   const valid = new RegExp(`^[0-${UNCLEAR}]{${BETA.questions.length}}$`).test(code);
   if (valid) {
     const answers = code.split("").map(Number);
@@ -55,6 +57,8 @@ import { BETA } from "../data/questions";
     document.getElementById("done-text")!.textContent = unclear.length
       ? `Você marcou ${unclear.length === 1 ? "uma pergunta" : `${unclear.length} perguntas`} como "não entendi". Ao mandar o retorno, conte o que confundiu:`
       : `Você entendeu todas as perguntas${dunno ? ` (e respondeu "não sei" em ${dunno})` : ""}. Se alguma pareceu estranha mesmo assim, conte ao mandar o retorno.`;
+    // Respondido numa versão anterior das perguntas: o texto mostrado pode não ser o que a pessoa leu
+    document.getElementById("outdated")!.hidden = params.get("b") === BETA.version;
     const list = document.getElementById("unclear")!;
     list.hidden = !unclear.length;
     list.innerHTML = unclear.map((q) => `<li><span>Pergunta ${q.n} · ${q.themeName}</span>${q.text}</li>`).join("");

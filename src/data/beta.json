@@ -1,7 +1,7 @@
 [
  {
   "id": "P001",
-  "version": "P001-2",
+  "version": "P001-3",
   "mode": "beta",
   "dim": "E01",
   "branchName": "Realidade e existência",
@@ -10,8 +10,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "Tudo o que existe de concreto, inclusive a mente, é físico ou inteiramente constituído pelo físico.",
-  "understand": "Concreto inclui seres, acontecimentos e experiências; não significa sólido ou visível. A ideia é que não há, nesse âmbito, algo que exista além do físico e do que ele constitui. Isso não torna sentimentos ilusórios nem exige explicar tudo apenas com termos da física. A pergunta deixa em aberto a existência de números e outros objetos abstratos. Discordar não escolhe, por si só, uma religião ou uma teoria específica da mente.",
+  "text": "Tudo o que existe no mundo, inclusive a mente, é físico ou formado apenas por coisas físicas.",
+  "understand": "Pense em seres, acontecimentos e experiências, sem incluir números ou outros objetos abstratos. Físico não significa apenas aquilo que podemos ver ou tocar.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -23,7 +23,7 @@
      {
       "id": "hobbes",
       "name": "Thomas Hobbes",
-      "note": "O capítulo 46 apresenta o universo e suas partes como corpos; a corporeidade não se limita ao que é visível ou palpável. <span class=\"muted\">Ressalva: A ponte aproxima o corporalismo de 1651 da suficiência de uma base física. Corpo não é tradução literal da física contemporânea; o comentário sobre espíritos e linguagem de honra a Deus impede deduzir ateísmo do recorte.</span>"
+      "note": "Descreve o universo e suas partes como corpos, sem limitar corpo ao que podemos ver ou tocar; isso fundamenta a aproximação à frase. <span class=\"muted\">Ressalva: Usar talvez. Corpo em 1651 não é tradução literal da física atual; a ressalva sobre espíritos e linguagem dirigida a Deus impede deduzir ateísmo desse trecho.</span>"
      }
     ]
    },
@@ -34,26 +34,26 @@
      {
       "id": "descartes",
       "name": "René Descartes",
-      "note": "A distinção real permite ao sujeito pensante não extenso existir sem o corpo no argumento da Meditação VI. <span class=\"muted\">Ressalva: A ponte traduz a distinção entre pensamento e extensão para a negação da suficiência da base física. Não é apenas uma lacuna cerebral nem prova empírica de imortalidade; a paráfrase usa versão modernizada de Bennett.</span>"
+      "note": "Argumenta que o sujeito pensante é distinto do corpo e pode existir sem ele; essa distinção fundamenta a aproximação contrária à frase. <span class=\"muted\">Ressalva: Usar talvez. A ponte não é mera falta de explicação cerebral, ausência de interação ou prova empírica de imortalidade. A versão de Bennett é modernizada; o texto português é paráfrase.</span>"
      },
      {
       "id": "aristoteles",
       "name": "Aristóteles",
-      "note": "XII.7 conclui pela existência de substância eterna, imóvel, separada das coisas sensíveis e sem magnitude. <span class=\"muted\">Ressalva: A ponte trata esse princípio como realidade não constituída pelo físico no recorte editorial. A oposição não decorre só de invisibilidade, não equivale ao criador cristão e não resolve a natureza da alma humana.</span>"
+      "note": "Reconhece uma substância eterna e imóvel, separada das coisas sensíveis e sem magnitude, o que fundamenta a aproximação contrária à suficiência do físico. <span class=\"muted\">Ressalva: Usar talvez. Não se conclui apenas pela invisibilidade, não se identifica esse princípio ao criador cristão e não se resolve aqui a natureza da alma humana.</span>"
      }
     ]
    }
   ],
   "documentedSides": [],
   "notes": [
-   "Aquilo que parece diferente, como vida e mente, pode ser constituído por organizações distintas da mesma base física.",
-   "Se uma mente ou outro ser puder existir sem qualquer base física, a realidade não se esgota no físico."
+   "A mente e a vida podem fazer parte de um mundo inteiramente físico, mesmo sendo complexas.",
+   "Pode existir uma mente ou outro ser que não seja físico nem formado pelo que é físico."
   ],
   "refs": ""
  },
  {
   "id": "P002",
-  "version": "P002-2",
+  "version": "P002-3",
   "mode": "beta",
   "dim": "E05",
   "branchName": "Mente, identidade e liberdade",
@@ -62,8 +62,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "Todos os fatos sobre como é ter uma experiência consciente são fatos físicos.",
-  "understand": "A questão é se o modo como uma dor ou uma cor é vivido inclui fatos de natureza não física. A tese não nega que haja experiência. Não basta apontar lacunas na ciência atual para decidir isso. Concordar não significa que ler uma descrição dê as mesmas capacidades que viver a experiência. Ter uma sensação, adquirir uma habilidade e aprender um fato são coisas que o debate precisa distinguir.",
+  "text": "Todos os fatos sobre o que sentimos, como a dor ou a experiência de ver uma cor, são físicos.",
+  "understand": "A frase inclui como a dor ou a cor é sentida por quem vive a experiência. Não pergunta se a ciência de hoje já sabe explicar tudo isso.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -85,7 +85,7 @@
     "people": [
      {
       "name": "David Lewis",
-      "note": "Afirma aceitar a identificação materialista entre experiência e estado físico e rejeita informação fenomenal independente; a hipótese da habilidade explica a novidade de lembrar, imaginar e reconhecer. <span class=\"muted\">Ressalva: A atribuição combina sua posição positiva e sua resposta publicada ao argumento. Não nega toda novidade, não exige chamar qualquer aprendizagem de habilidade nem prova empiricamente a tese.</span>",
+      "note": "Em 1988, afirma uma visão materialista da experiência e defende habilidades novas como alternativa à descoberta de informação não física. <span class=\"muted\">Ressalva: Apoio à tese por sua posição positiva e resposta publicada. Não nega toda aprendizagem nova ou torna a hipótese da habilidade a única defesa possível.</span>",
       "role": "defensor",
       "evidence": {
        "title": "What Experience Teaches",
@@ -100,7 +100,7 @@
     "people": [
      {
       "name": "Frank Jackson",
-      "note": "Na p. 127 e no argumento de Mary da p. 130, sustenta que a informação física completa deixa de fora o aspecto sentido das experiências. <span class=\"muted\">Ressalva: Posição de 1982. A nota de mudança é obrigatória: em Mind and Illusion (2003), o autor adere ao fisicalismo e reexamina o argumento. Não é experimento empírico ou mero limite atual da ciência.</span>",
+      "note": "Em 1982, defende que toda a informação física ainda deixa de fora o aspecto sentido de experiências como dor e visão de cor. <span class=\"muted\">Ressalva: Exibir 1982 e a nota obrigatória: em Mind and Illusion (2003), declara ter abandonado sua oposição ao fisicalismo. Não é experimento realizado ou mero limite da ciência atual.</span>",
       "role": "defensor",
       "evidence": {
        "title": "Epiphenomenal Qualia",
@@ -112,14 +112,14 @@
    }
   ],
   "notes": [
-   "Viver uma experiência pode dar novas capacidades de lembrar, imaginar ou reconhecer, sem revelar um fato não físico.",
-   "Pode parecer que a experiência revela algo sobre como é sentir que nem toda a informação física inclui."
+   "Viver uma experiência pode dar uma habilidade nova, sem mostrar que exista algo não físico nela.",
+   "Mesmo sabendo tudo sobre o lado físico, pode faltar algo sobre como a experiência é sentida."
   ],
   "refs": ""
  },
  {
   "id": "P003",
-  "version": "P003-2",
+  "version": "P003-3",
   "mode": "beta",
   "dim": "E07",
   "branchName": "Mente, identidade e liberdade",
@@ -129,7 +129,7 @@
   "origin": "redação do projeto",
   "scene": "",
   "text": "Há decisões em que somos livres para agir, mesmo sendo influenciados pela educação, pelos desejos e pelas circunstâncias.",
-  "understand": "A pergunta é se há liberdade em alguma decisão, não se estamos livres de toda influência. Uma ação pode ser voluntária e ainda ter sua liberdade discutida. A ausência de coação, por si só, não resolve todos os casos. Reconhecer influências não decide se elas determinam completamente a ação, nem qual controle seria suficiente para chamar uma escolha de livre.",
+  "understand": "A frase admite influências. A dúvida é se, mesmo com elas, ainda há alguma decisão em que somos livres para agir.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -141,12 +141,12 @@
      {
       "id": "hume",
       "name": "David Hume",
-      "note": "Define liberdade como poder agir ou não segundo a vontade, conciliada com motivos e circunstâncias. <span class=\"muted\">Ressalva: A ponte aproxima essa definição da formação e das influências de P003. Não adota seu diagnóstico de unanimidade nem toda definição contemporânea de determinismo.</span>"
+      "note": "Define liberdade como poder agir ou não conforme a vontade, compatível com motivos e circunstâncias; isso fundamenta a aproximação à frase. <span class=\"muted\">Ressalva: Usar talvez para a ponte à formação e às influências do enunciado. Não certificar a alegação de unanimidade ou identificar sua necessidade a todo determinismo contemporâneo.</span>"
      },
      {
       "id": "maquiavel",
       "name": "Maquiavel",
-      "note": "XXV preserva ação e preparação diante da fortuna, reconhecendo disposições e limites de adaptação. <span class=\"muted\">Ressalva: A ponte vai da agência política à formulação geral. Metade não é porcentagem de livre-arbítrio nem intensidade de perfil.</span>"
+      "note": "No capítulo XXV, preserva ação e preparação diante da fortuna, mas também reconhece disposições e dificuldades de adaptação; isso fundamenta a aproximação à frase. <span class=\"muted\">Ressalva: Usar talvez. A ponte vai do debate político à formulação geral; metade não é medição de livre-arbítrio nem intensidade de afinidade.</span>"
      }
     ]
    },
@@ -163,7 +163,7 @@
      {
       "id": "aquino",
       "name": "Tomás de Aquino",
-      "note": "I.83.1, ad 5, preserva o juízo livre diante de hábitos e paixões; ad 3 não exige ser causa primeira de si. <span class=\"muted\">Ressalva: A concordância trata da agência racional sob inclinações; não resolve todo contrafactual causal ou a classificação contemporânea de Aquino.</span>",
+      "note": "Em I.83.1, ad 5, considera que inclinações por hábitos e paixões não eliminam o julgamento racional e o livre-arbítrio; ad 3 não exige ser causa primeira de si. <span class=\"muted\">Ressalva: O apoio é à ação racional sob inclinações, no seu quadro filosófico. Não resolve sozinho todo contrafactual causal ou uma classificação contemporânea de Aquino.</span>",
       "role": "defensor",
       "evidence": {
        "title": "Suma Teológica",
@@ -178,7 +178,7 @@
     "people": [
      {
       "name": "Paul-Henri Thiry, barão d’Holbach",
-      "note": "O capítulo XI nega agência livre, inclusive sob deliberação ou ausência de obstáculos, pela determinação dos motivos e da vontade. <span class=\"muted\">Ressalva: Preservar seu critério de liberdade. A posição não nega eficácia da educação, da deliberação ou do esforço e não é réplica direta atribuída aos outros autores da pergunta.</span>",
+      "note": "No capítulo XI, nega agência livre e critica a ausência de obstáculos como critério suficiente, pela determinação dos motivos e da vontade. <span class=\"muted\">Ressalva: Preservar o critério do autor. Não inferir inutilidade de educação, deliberação ou esforço, nem atribuir uma réplica nominal aos demais nomes.</span>",
       "role": "defensor",
       "evidence": {
        "title": "The System of Nature, volume I",
@@ -190,14 +190,14 @@
    }
   ],
   "notes": [
-   "Podemos ter algum controle sobre a ação ao avaliar motivos e escolher, mesmo sem ter escolhido todas as influências que recebemos.",
-   "Agir conforme a própria vontade pode parecer insuficiente para ser livre se os motivos que determinam essa vontade estiverem fora do nosso controle."
+   "Posso ter algum controle sobre minhas escolhas, mesmo sem ter escolhido tudo o que me influencia.",
+   "Fazer o que quero pode não bastar para ser livre, se não controlo os motivos que me fazem querer."
   ],
   "refs": ""
  },
  {
   "id": "P004",
-  "version": "P004-2",
+  "version": "P004-3",
   "mode": "beta",
   "dim": "E11",
   "branchName": "Conhecimento e verdade",
@@ -206,8 +206,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "Podemos justificar algumas verdades pela razão, sem depender de observações para fundamentá-las.",
-  "understand": "A questão é o fundamento da justificativa, não como aprendemos a pensar. Aprender palavras, símbolos ou conceitos pela experiência não torna toda prova uma generalização de observações. Em sentido oposto, deduzir algo de uma regra obtida por observação ainda usa uma base empírica. Não se afirma que toda verdade possa ser demonstrada sem experiência.",
+  "text": "Podemos justificar algumas verdades pela razão, sem usar observações como prova.",
+  "understand": "A dúvida é o que justifica aceitar uma afirmação como verdadeira. Aprender palavras ou números pela experiência é diferente de usar observações como prova.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -341,14 +341,14 @@
    }
   ],
   "notes": [
-   "Algumas relações podem ser compreendidas ou demonstradas pela razão, sem testar uma sequência de casos observados.",
-   "Uma conclusão obtida por raciocínio ainda pode depender de premissas aprendidas pela observação."
+   "Algumas relações podem ser compreendidas pela razão, sem precisar observar vários casos para justificá-las.",
+   "Usar o raciocínio não basta para dispensar a observação: a regra usada no argumento pode depender dela."
   ],
   "refs": ""
  },
  {
   "id": "P005",
-  "version": "P005-2",
+  "version": "P005-3",
   "mode": "beta",
   "dim": "E12",
   "branchName": "Conhecimento e verdade",
@@ -357,8 +357,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "Um acontecimento pode ter ocorrido mesmo que todas as pessoas acreditem que ele não ocorreu.",
-  "understand": "A pergunta separa o que aconteceu das crenças a respeito disso. Não afirma que todos os fatos sejam independentes de pessoas ou convenções. Concordar também não garante que saibamos descobrir o que ocorreu. Dúvida, falta de prova e crença falsa não são a mesma coisa.",
+  "text": "Algo pode ter acontecido mesmo que todo mundo acredite que não aconteceu.",
+  "understand": "A frase separa o que aconteceu do que as pessoas acreditam. Não pergunta se conseguimos provar o acontecimento.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -381,7 +381,7 @@
      {
       "id": "russell",
       "name": "Bertrand Russell",
-      "note": "No capítulo XII, a verdade da crença sobre um acontecimento passado depende do que ocorreu, não da vividez, cuidado ou consenso da crença. <span class=\"muted\">Ressalva: Recorte de The Problems of Philosophy (1912). Não prova que todos os fatos sociais independam de convenções nem que tenhamos acesso infalível à verdade.</span>",
+      "note": "Em 1912, no capítulo XII, sustenta que uma crença sobre o passado é verdadeira pelo que aconteceu, não pela força ou pelo consenso dessa crença. <span class=\"muted\">Ressalva: O recorte não afirma que todos os fatos sociais independam de convenções ou que saibamos descobrir a verdade em qualquer caso.</span>",
       "role": "defensor",
       "evidence": {
        "title": "The Problems of Philosophy",
@@ -393,14 +393,14 @@
    }
   ],
   "notes": [
-   "Uma crença compartilhada pode estar errada se não corresponder ao que aconteceu.",
-   "Avaliar o que aconteceu exige lidar com evidências e relatos; reconhecer uma verdade independente não garante acesso infalível a ela."
+   "Uma crença compartilhada por todos ainda pode estar errada.",
+   "Mesmo havendo um fato, pode ser difícil saber o que aconteceu."
   ],
   "refs": ""
  },
  {
   "id": "P006",
-  "version": "P006-2",
+  "version": "P006-3",
   "mode": "beta",
   "dim": "E18",
   "branchName": "Linguagem, lógica e ciência",
@@ -409,8 +409,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "A ciência deve buscar descrições aproximadamente verdadeiras também do que existe além daquilo que podemos observar.",
-  "understand": "A pergunta é sobre o objetivo da ciência, não sobre a certeza de cada teoria atual. Inobservável não quer dizer apenas algo que ainda não foi observado. O contraste é entre buscar verdade também sobre esse domínio e considerar suficiente, como objetivo da ciência, descrever corretamente os fenômenos observáveis. As duas posições podem admitir teorias, testes e previsões.",
+  "text": "A ciência deve tentar chegar perto da verdade, inclusive sobre o que não podemos observar.",
+  "understand": "Pense no que está além da nossa capacidade de observação, não apenas no que ninguém viu ainda. A pergunta é sobre buscar a verdade, não garantir que já a encontramos.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -426,7 +426,7 @@
     "people": [
      {
       "name": "Bas van Fraassen",
-      "note": "A adequação empírica é o critério final do sucesso da ciência; crença na verdade de toda a descrição teórica excede o que sua aceitação exige. <span class=\"muted\">Ressalva: A ponte ao deve refere-se ao objetivo exigido da ciência enquanto tal. Não proíbe crenças ou objetivos pessoais adicionais, não nega entidades e não reduz adequação aos dados já observados.</span>"
+      "note": "Considera a adequação aos fenômenos observáveis o critério de sucesso da ciência; acreditar na verdade de toda a descrição teórica vai além do que aceitar a teoria exige. <span class=\"muted\">Ressalva: Usar talvez para a ponte ao objetivo exigido da ciência. Não proíbe crenças pessoais adicionais, não nega entidades e não limita adequação aos dados já observados.</span>"
      }
     ]
    }
@@ -437,7 +437,7 @@
     "people": [
      {
       "name": "Stathis Psillos",
-      "note": "Defende crença justificada na verdade aproximada de teorias bem confirmadas, inclusive no domínio inobservável; o resumo autoral de 2012 explicita o objetivo de conhecimento. <span class=\"muted\">Ressalva: Recorte do livro de 1999 e do resumo Science and Truth (2012), não conferência completa. Falibilidade não equivale a certeza em toda teoria atual; nome explicativo sem ingresso automático no ranking.</span>",
+      "note": "No livro de 1999, defende crença racional na verdade aproximada de teorias bem confirmadas. O resumo Science and Truth (2012) explicita o objetivo de conhecer também a estrutura inobservável do mundo. <span class=\"muted\">Ressalva: Recortes do livro e do resumo autoral, não leitura integral de todos os argumentos. Não garante verdade de toda teoria atual ou ingresso automático do autor no ranking.</span>",
       "role": "defensor",
       "evidence": {
        "title": "Scientific Realism: How Science Tracks Truth",
@@ -449,14 +449,14 @@
    }
   ],
   "notes": [
-   "O objetivo da ciência inclui conhecer o mundo também em seus aspectos inobserváveis; há razões para confiar, de modo falível, em teorias bem confirmadas.",
-   "A ciência pode cumprir seu objetivo com teorias adequadas aos fenômenos observáveis, sem exigir que se acredite em toda a sua descrição do inobservável."
+   "A ciência pode buscar conhecimento próximo da verdade também sobre o que não está ao alcance da observação.",
+   "Pode bastar, como objetivo da ciência, descrever corretamente os fenômenos observáveis, sem exigir crença em todo o restante da teoria."
   ],
   "refs": ""
  },
  {
   "id": "P007",
-  "version": "P007-2",
+  "version": "P007-3",
   "mode": "beta",
   "dim": "E21",
   "branchName": "Ética e vida boa",
@@ -466,7 +466,7 @@
   "origin": "redação do projeto",
   "scene": "",
   "text": "Uma ação pode ser moralmente errada mesmo que toda uma sociedade a aprove.",
-  "understand": "Aprovação social significa aqui que a sociedade considera a ação aceitável. A pergunta é se esse acordo basta para torná-la moralmente correta. Errada não significa apenas ilegal. Concordar não exige escolher uma religião ou uma teoria sobre a existência de fatos morais; discordar não equivale a aprovar uma prática específica.",
+  "understand": "A dúvida é se a aprovação de uma sociedade basta para tornar uma ação moralmente correta. Errada não significa apenas proibida por lei.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -478,7 +478,7 @@
      {
       "id": "kant",
       "name": "Immanuel Kant",
-      "note": "A natureza racional como fim em si fornece um limite às escolhas; tratar uma pessoa meramente como meio não é autorizado por fins contingentes. <span class=\"muted\">Ressalva: Aplicar esse limite à aprovação social hipotética é uma ponte, não uma frase de Kant sobre o cenário. Versão modernizada de Bennett, não tradução literal; não se certifica toda sua metaética.</span>"
+      "note": "A fórmula da humanidade limita tratar pessoas apenas como instrumentos; esse limite fundamenta a aproximação à possibilidade de erro mesmo sob aprovação social. <span class=\"muted\">Ressalva: Usar talvez. A aplicação à sociedade hipotética é interpretação, não resposta literal de Kant. A versão de Bennett é modernizada e não certifica toda a metaética do autor.</span>"
      }
     ]
    },
@@ -495,7 +495,7 @@
      {
       "id": "aquino",
       "name": "Tomás de Aquino",
-      "note": "Em I–II, q.94, a.4 e a.6, distingue princípios e casos e admite costumes que corrompem o reconhecimento de preceitos; certas práticas aceitas continuam sendo consideradas erradas. <span class=\"muted\">Ressalva: Não equivale a código detalhado idêntico em todos os casos. O relato atribuído a César é evidência da argumentação de Aquino, não certificação etnográfica própria.</span>",
+      "note": "Em I–II.94.4 e 94.6, reconhece práticas aceitas que considera erradas e costumes que prejudicam o reconhecimento de certos princípios. <span class=\"muted\">Ressalva: Não equivale a um código detalhado idêntico em todos os casos. O relato atribuído a César documenta o argumento de Aquino; não foi certificado como etnografia.</span>",
       "role": "defensor",
       "evidence": {
        "title": "Suma Teológica",
@@ -507,14 +507,14 @@
    }
   ],
   "notes": [
-   "Uma sociedade pode aceitar uma prática e ainda assim haver razões morais para condená-la.",
-   "Quem critica uma prática também precisa justificar seus critérios; a simples rejeição pessoal ou externa não demonstra que a sociedade esteja errada."
+   "Uma sociedade pode aceitar uma prática e ainda ter razões morais para rejeitá-la.",
+   "Quem critica um costume também precisa dar razões; discordar dele, por si só, não prova que seja errado."
   ],
   "refs": ""
  },
  {
   "id": "P008",
-  "version": "P008-2",
+  "version": "P008-3",
   "mode": "beta",
   "dim": "E22",
   "branchName": "Ética e vida boa",
@@ -523,8 +523,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "O valor das consequências para todos os afetados é o fundamento último das regras que devem orientar nossas ações.",
-  "understand": "A pergunta é pelo critério que justifica as regras morais em última instância. Considerar consequências importantes não basta para concordar: elas precisam ser a base final, e não um fator ao lado de limites independentes. Isso não exige fazer um cálculo antes de cada ação nem autoriza ignorar os afetados que são minoria.",
+  "text": "No fim das contas, as regras morais devem ser justificadas pelas consequências para todos os afetados.",
+  "understand": "A frase coloca os resultados, bons ou ruins para os envolvidos, como base final das regras. Não basta considerar as consequências importantes, nem é preciso calcular tudo antes de agir.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -547,7 +547,7 @@
      {
       "id": "mill",
       "name": "John Stuart Mill",
-      "note": "A felicidade geral é o fundamento moral, com princípios secundários para orientar a ação. O capítulo II distingue o padrão relativo aos envolvidos do interesse próprio. <span class=\"muted\">Ressalva: Relação com fundamento último, não cálculo improvisado de cada ato. Qualidade dos prazeres importa; a concordância não resolve a disputa sobre todas as classificações de Mill. Versão modernizada de Bennett.</span>",
+      "note": "A felicidade de todos os envolvidos fundamenta a moral, com princípios secundários para orientar as ações. <span class=\"muted\">Ressalva: Concordância sobre a base final, não dever de refazer um cálculo a cada ato. A qualidade dos prazeres importa; a versão Bennett é modernizada e não encerra a classificação de toda a teoria.</span>",
       "role": "defensor",
       "evidence": {
        "title": "Utilitarianism",
@@ -558,7 +558,7 @@
      {
       "id": "bentham",
       "name": "Jeremy Bentham",
-      "note": "IPML I aplica utilidade a ações e governo conforme sua tendência a aumentar ou diminuir a felicidade dos envolvidos; o interesse da comunidade considera os interesses de seus membros. <span class=\"muted\">Ressalva: Fundamento último, não dever de cálculo exato antes de cada ato. Considerar os afetados não se reduz a contar votos ou ignorar minoria; corpo e nota de 1822 distinguidos.</span>",
+      "note": "Em IPML I, julga ações e medidas de governo pela tendência a aumentar ou diminuir a felicidade; o interesse da comunidade considera os interesses de seus membros. <span class=\"muted\">Ressalva: É fundamento moral, não simples contagem de votos ou dever de cálculo exato a cada ação. Corpo do texto e nota de 1822 permanecem distintos.</span>",
       "role": "defensor",
       "evidence": {
        "title": "Introdução aos Princípios da Moral e da Legislação",
@@ -574,7 +574,7 @@
      {
       "id": "hegel",
       "name": "G. W. F. Hegel",
-      "note": "No Remark de §118, critica fazer das consequências o critério do justo e do bom e também critica ignorá-las, distinguindo as imanentes à ação de efeitos introduzidos por contingências externas. <span class=\"muted\">Ressalva: Discordância documental nesse recorte, não réplica histórica a Mill ou refutação de toda versão posterior de consequencialismo. Não atribuir irrelevância dos resultados nem confundir Remark e Addition.</span>",
+      "note": "No Remark de §118, critica tanto ignorar consequências quanto fazê-las o critério do justo e do bom, distinguindo consequências da ação e efeitos contingentes externos. <span class=\"muted\">Ressalva: Discordância documental nesse recorte, sem réplica a Mill, rejeição de toda teoria posterior ou afirmação de que resultados sejam irrelevantes. Remark e Addition permanecem distintos.</span>",
       "role": "defensor",
       "evidence": {
        "title": "Filosofia do Direito",
@@ -586,14 +586,14 @@
    }
   ],
   "notes": [
-   "As regras morais precisam ser justificadas, em última instância, pelo valor de suas consequências para os afetados.",
-   "Consequências importam, mas não bastam como fundamento: também há exigências morais que não dependem apenas do valor dos resultados."
+   "As regras precisam, no fim, se justificar pelo que suas consequências têm de bom ou ruim para os afetados.",
+   "As consequências importam, mas pode haver limites morais que não dependem apenas de resultados melhores."
   ],
   "refs": ""
  },
  {
   "id": "P009",
-  "version": "P009-2",
+  "version": "P009-3",
   "mode": "beta",
   "dim": "E23",
   "branchName": "Ética e vida boa",
@@ -603,7 +603,7 @@
   "origin": "redação do projeto",
   "scene": "",
   "text": "Uma vida é boa para quem a vive apenas pelo prazer e pela ausência de sofrimento que ela proporciona.",
-  "understand": "Boa para quem a vive significa aqui o que torna a vida boa para a própria pessoa, não apenas moralmente correta ou admirável. Prazer inclui experiências mentais, satisfação e tranquilidade, não só diversão intensa. A palavra apenas é decisiva: a pergunta é se amizade, conhecimento ou realizações têm valor para a pessoa somente pelo prazer e pela redução do sofrimento, ou também por algo além disso.",
+  "understand": "A pergunta é sobre o que torna a vida boa para a própria pessoa. Prazer inclui tranquilidade e satisfação. A dúvida é se amizade ou conhecimento valem por si, além do prazer que trazem.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -693,14 +693,14 @@
    }
   ],
   "notes": [
-   "Amizade, conhecimento e realizações tornam a vida melhor para a pessoa pelas experiências agradáveis que envolvem ou ajudam a proporcionar.",
-   "Ter vínculos ou realizar algo de verdade pode tornar a vida melhor para a pessoa mesmo além das experiências agradáveis produzidas."
+   "Amizade, conhecimento e realizações são bons para mim pelo prazer que trazem ou ajudam a proporcionar.",
+   "Algumas dessas coisas podem ser boas para mim por si mesmas, além do prazer que trazem."
   ],
   "refs": ""
  },
  {
   "id": "P010",
-  "version": "P010-2",
+  "version": "P010-3",
   "mode": "beta",
   "dim": "E29",
   "branchName": "Política, justiça e sociedade",
@@ -709,8 +709,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "Uma pessoa adulta, informada e capaz de decidir deve poder assumir um risco que afeta apenas a si mesma, preservando sua liberdade de rever a decisão.",
-  "understand": "A pergunta é se podemos impedir ou punir alguém apenas para protegê-lo de sua própria escolha. A hipótese exclui risco imposto a terceiros, falta de informação e incapacidade de decidir. Aconselhar ou tentar convencer é diferente de obrigar. Preservar a liberdade de rever a decisão não significa poder desfazer todas as consequências dela.",
+  "text": "Um adulto que entende o risco e pode decidir por si deve ser livre para corrê-lo, desde que só ele esteja em risco e continue livre para mudar de decisão.",
+  "understand": "A dúvida é se alguém pode impedi-lo ou puni-lo só para protegê-lo. Aconselhar é diferente de obrigar. Poder mudar de decisão não significa conseguir desfazer consequências.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -734,14 +734,14 @@
   ],
   "documentedSides": [],
   "notes": [
-   "Mesmo uma escolha arriscada pode expressar o modo como a pessoa quer viver; proteger seu bem não basta para retirar dela a decisão.",
-   "Mesmo diante de uma escolha informada, a gravidade de um possível dano à própria pessoa pode ser considerada uma razão para impedi-la."
+   "Se a pessoa entende o risco e só ela está em risco, a decisão deve continuar com ela.",
+   "Mesmo nessas condições, um risco muito grave para a pessoa pode justificar impedi-la de correr esse risco."
   ],
   "refs": ""
  },
  {
   "id": "P011",
-  "version": "P011-2",
+  "version": "P011-3",
   "mode": "beta",
   "dim": "E30",
   "branchName": "Política, justiça e sociedade",
@@ -750,28 +750,28 @@
   "kind": "alternativas",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "Qual destas razões tem mais peso para você ao avaliar a justiça de uma organização econômica?",
-  "understand": "A pergunta trata das regras e instituições econômicas, não de dividir um objeto isolado. Escolha a razão que mais pesa para você, mesmo que outras também importem. Igualdade por si mesma, melhores perspectivas dos menos favorecidos, origem legítima dos bens e recursos suficientes são critérios diferentes. Suficiente não recebeu aqui um valor monetário ou definição única. A lista é uma introdução, não reúne todas as teorias de justiça.",
+  "text": "Qual destas ideias pesa mais para você numa economia justa?",
+  "understand": "Pense nas regras da economia, e não na divisão de um único objeto. Escolha o que mais pesa, mesmo que outras ideias também importem. A lista não cobre todas as possibilidades.",
   "examples": null,
   "options": [
    {
-    "label": "Reduzir diferenças de recursos porque a igualdade tem valor por si mesma.",
+    "label": "Diminuir diferenças de recursos, porque a igualdade tem valor por si mesma.",
     "value": 1
    },
    {
-    "label": "Melhorar ao máximo as perspectivas de quem está em pior posição, respeitando liberdades básicas, oportunidades justas e deveres com as próximas gerações.",
+    "label": "Melhorar ao máximo as perspectivas de vida de quem está em pior situação, respeitando liberdades básicas, oportunidades justas e deveres com as próximas gerações.",
     "value": 2
    },
    {
-    "label": "Respeitar aquisições, trocas e doações legítimas, corrigindo injustiças anteriores.",
+    "label": "Respeitar bens obtidos e passados adiante de forma justa, corrigindo injustiças anteriores.",
     "value": 3
    },
    {
-    "label": "Garantir que todos tenham recursos suficientes, sem exigir igualdade por si só.",
+    "label": "Garantir recursos suficientes para todos, sem exigir que todos tenham o mesmo.",
     "value": 4
    },
    {
-    "label": "Combinar critérios, sem uma preferência fixa entre eles para todos os casos.",
+    "label": "Combinar essas ideias, sem dar sempre prioridade à mesma.",
     "value": 5
    }
   ],
@@ -795,7 +795,7 @@
      {
       "id": "rawls",
       "name": "John Rawls",
-      "note": "<em>Alternativa: Melhorar ao máximo as perspectivas de quem está em pior posição, respeitando liberdades básicas, oportunidades justas e deveres com as próximas gerações.</em><br>§46 vincula desigualdades ao maior benefício dos menos favorecidos, com poupança justa e igualdade equitativa de oportunidades; preserva prioridades de liberdades básicas e oportunidades. <span class=\"muted\">Ressalva: Resumo institucional da edição revista de 1999, não maximização de mínimo isolado ou escolha histórica de Rawls diante do menu. Deveres com gerações futuras não esgota a poupança justa.</span>",
+      "note": "<em>Alternativa: Melhorar ao máximo as perspectivas de vida de quem está em pior situação, respeitando liberdades básicas, oportunidades justas e deveres com as próximas gerações.</em><br>§46 vincula desigualdades ao maior benefício dos menos favorecidos, com poupança justa e igualdade equitativa de oportunidades; preserva prioridades de liberdades básicas e oportunidades. <span class=\"muted\">Ressalva: Resumo institucional da edição revista de 1999, não maximização de mínimo isolado ou escolha histórica de Rawls diante do menu. Deveres com gerações futuras não esgota a poupança justa.</span>",
       "role": "defensor",
       "evidence": {
        "title": "A Theory of Justice, edição revista",
@@ -805,7 +805,7 @@
      },
      {
       "name": "Robert Nozick",
-      "note": "<em>Alternativa: Respeitar aquisições, trocas e doações legítimas, corrigindo injustiças anteriores.</em><br>A concepção articula aquisição, transferência e retificação; injustiças anteriores podem exigir medidas reparadoras. <span class=\"muted\">Ressalva: Vínculo com a ideia da alternativa, não escolha histórica diante do menu. Legítimas não equivale a atuais; o excerto não condena toda transferência ou compensação nem resolve todas as aquisições concretas.</span>",
+      "note": "<em>Alternativa: Respeitar bens obtidos e passados adiante de forma justa, corrigindo injustiças anteriores.</em><br>A concepção articula aquisição, transferência e retificação; injustiças anteriores podem exigir medidas reparadoras. <span class=\"muted\">Ressalva: Vínculo com a ideia da alternativa, não escolha histórica diante do menu. Legítimas não equivale a atuais; o excerto não condena toda transferência ou compensação nem resolve todas as aquisições concretas.</span>",
       "role": "defensor",
       "evidence": {
        "title": "Anarchy, State, and Utopia",
@@ -815,7 +815,7 @@
      },
      {
       "name": "Harry Frankfurt",
-      "note": "<em>Alternativa: Garantir que todos tenham recursos suficientes, sem exigir igualdade por si só.</em><br>A abertura do ensaio apresenta a importância moral de cada pessoa ter o suficiente, em contraste com igualdade econômica como fim em si. <span class=\"muted\">Ressalva: Só o trecho autoral de abertura foi consultado, não o capítulo inteiro. A relação não fixa quanto é suficiente, mínimo de sobrevivência ou a escolha do autor diante do menu; não o inclui automaticamente no núcleo de 40 ou no ranking.</span>",
+      "note": "<em>Alternativa: Garantir recursos suficientes para todos, sem exigir que todos tenham o mesmo.</em><br>A abertura do ensaio apresenta a importância moral de cada pessoa ter o suficiente, em contraste com igualdade econômica como fim em si. <span class=\"muted\">Ressalva: Só o trecho autoral de abertura foi consultado, não o capítulo inteiro. A relação não fixa quanto é suficiente, mínimo de sobrevivência ou a escolha do autor diante do menu; não o inclui automaticamente no núcleo de 40 ou no ranking.</span>",
       "role": "defensor",
       "evidence": {
        "title": "Equality as a moral ideal",
@@ -827,14 +827,14 @@
    }
   ],
   "notes": [
-   "Podemos avaliar instituições pelas diferenças de recursos, pelas perspectivas dos menos favorecidos ou por todos terem o suficiente; esses critérios podem levar a avaliações distintas.",
-   "A história das aquisições e transferências também pode importar: uma distribuição não é legitimada apenas por ser a que existe hoje."
+   "Diminuir diferenças, melhorar a vida de quem tem menos vantagens e garantir o suficiente para todos podem ser prioridades diferentes.",
+   "Também podemos perguntar como os bens chegaram às pessoas e se há injustiças anteriores a corrigir."
   ],
   "refs": ""
  },
  {
   "id": "P012",
-  "version": "P012-2",
+  "version": "P012-3",
   "mode": "beta",
   "dim": "E35",
   "branchName": "Arte e beleza",
@@ -843,8 +843,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "É possível dar razões para considerar uma avaliação de beleza mais bem fundamentada que outra.",
-  "understand": "A pergunta é se uma avaliação de beleza pode ser examinada e justificada melhor que outra, por exemplo pela atenção ao objeto e pela comparação. Não pergunta se uma pessoa tem o dever de gostar de algo, nem se a maioria decide o que é belo. Dar razões não significa demonstrar a beleza por uma regra ou eliminar toda divergência.",
+  "text": "Uma opinião sobre o que é belo pode ser mais bem justificada que outra.",
+  "understand": "Ao discutir se uma pintura é bela, podemos olhar detalhes e comparar. A dúvida é se isso ajuda a justificar melhor uma opinião, sem obrigar alguém a gostar.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -896,14 +896,14 @@
    }
   ],
   "notes": [
-   "Atenção, conhecimento e comparação podem revelar aspectos que uma primeira impressão não considerou e levar à revisão da avaliação.",
-   "A opinião de outras pessoas e regras críticas não substituem a experiência de achar algo belo, mesmo quando nos fazem examinar nosso juízo com cuidado."
+   "Olhar com atenção e comparar pode revelar detalhes que dão razões melhores para uma avaliação de beleza.",
+   "Mesmo depois de ouvir essas razões, a experiência de achar algo belo não pode ser substituída pela opinião de outra pessoa."
   ],
   "refs": ""
  },
  {
   "id": "P013",
-  "version": "P013-2",
+  "version": "P013-3",
   "mode": "beta",
   "dim": "E37",
   "branchName": "Religião, existência e sentido",
@@ -912,28 +912,28 @@
   "kind": "alternativas",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "Qual destas posições sobre divindade mais se aproxima da sua?",
-  "understand": "Fins são propósitos. Conhecer e querer não significam necessariamente ter corpo, emoções ou tomar decisões como nós. Um princípio último só entra aqui se você o considera divino. Se sua visão combinar aspectos pessoais e impessoais, use a última opção. A pergunta não exige certeza nem decide se há cuidado divino com a vida humana.",
+  "text": "Qual destas ideias sobre o divino se aproxima mais da sua?",
+  "understand": "Ter vontade não exige corpo ou decisões como as nossas. Uma realidade divina sem escolhas ou propósitos ainda pode envolver pensamento. A pergunta não exige certeza; visões que misturam as duas primeiras opções cabem na última.",
   "examples": null,
   "options": [
    {
-    "label": "Reconheço uma ou mais divindades pessoais, que conhecem e querem, agindo em vista de fins.",
+    "label": "Acredito em uma ou mais divindades que conhecem, têm vontade e agem com propósitos.",
     "value": 1
    },
    {
-    "label": "Reconheço uma realidade divina impessoal, que não age por escolhas e propósitos.",
+    "label": "Acredito numa realidade divina que não age por escolhas ou propósitos.",
     "value": 2
    },
    {
-    "label": "Considero que não existe uma realidade divina.",
+    "label": "Acredito que não existe nenhuma realidade divina.",
     "value": 3
    },
    {
-    "label": "Não afirmo que exista nem que não exista uma realidade divina.",
+    "label": "Não afirmo que exista, nem que não exista, uma realidade divina.",
     "value": 4
    },
    {
-    "label": "Minha concepção não cabe bem nessas alternativas.",
+    "label": "Minha ideia não cabe bem nessas opções.",
     "value": 5
    }
   ],
@@ -946,7 +946,7 @@
      {
       "id": "espinosa",
       "name": "Espinosa",
-      "note": "<em>Alternativa: Reconheço uma realidade divina impessoal, que não age por escolhas e propósitos.</em><br>O prefácio IV identifica Deus ou Natureza e nega que opere em vista de fins; I.32 distingue necessidade e liberdade da vontade. <span class=\"muted\">Ressalva: A classificação como impessoal é uma reconstrução para esta alternativa. Não nega pensamento como atributo, existência divina ou causalidade. Não é uma resposta literal a uma pergunta do logos nem uma discordância de toda concepção de divindade pessoal.</span>"
+      "note": "<em>Alternativa: Acredito numa realidade divina que não age por escolhas ou propósitos.</em><br>O prefácio IV identifica Deus ou Natureza e nega que opere em vista de fins; I.32 distingue necessidade e liberdade da vontade. <span class=\"muted\">Ressalva: A classificação como impessoal é uma reconstrução para esta alternativa. Não nega pensamento como atributo, existência divina ou causalidade. Não é uma resposta literal a uma pergunta do logos nem uma discordância de toda concepção de divindade pessoal.</span>"
      }
     ]
    },
@@ -963,7 +963,7 @@
      {
       "id": "aquino",
       "name": "Tomás de Aquino",
-      "note": "<em>Alternativa: Reconheço uma ou mais divindades pessoais, que conhecem e querem, agindo em vista de fins.</em><br>I.19.1 afirma intelecto e vontade em Deus; I.19.2 apresenta o que Deus quer como ordenado a sua bondade como fim. <span class=\"muted\">Ressalva: Documenta os atributos definidos nesta alternativa. Pessoal é o rótulo editorial da pergunta, sem exigir corpo, emoções ou deliberação humana; não afirma uma réplica histórica a Espinosa.</span>",
+      "note": "<em>Alternativa: Acredito em uma ou mais divindades que conhecem, têm vontade e agem com propósitos.</em><br>I.19.1 afirma intelecto e vontade em Deus; I.19.2 apresenta o que Deus quer como ordenado a sua bondade como fim. <span class=\"muted\">Ressalva: Documenta os atributos definidos nesta alternativa. Pessoal é o rótulo editorial da pergunta, sem exigir corpo, emoções ou deliberação humana; não afirma uma réplica histórica a Espinosa.</span>",
       "role": "defensor",
       "evidence": {
        "title": "Suma Teológica",
@@ -982,7 +982,7 @@
  },
  {
   "id": "P014",
-  "version": "P014-2",
+  "version": "P014-3",
   "mode": "beta",
   "dim": "E39",
   "branchName": "Religião, existência e sentido",
@@ -991,28 +991,28 @@
   "kind": "alternativas",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "Qual destas posições mais se aproxima da sua sobre a continuidade após a morte?",
-  "understand": "A pergunta trata da continuidade da pessoa ou da experiência, não da matéria do corpo ou de ser lembrado. Ressurreição e sobrevivência sem corpo são concepções diferentes, reunidas aqui por admitirem continuidade pessoal. Continuidade entre vidas sem eu permanente não é apenas lembrança ou legado. Suspender o juízo é diferente de afirmar que nada continua; se sua concepção não cabe no mapa, há uma opção própria.",
+  "text": "Qual destas ideias sobre o que acontece depois da morte se aproxima mais da sua?",
+  "understand": "A pergunta é sobre a pessoa ou a experiência continuar. A matéria do corpo e as lembranças nos outros são outra questão. A primeira opção reúne sobrevivência da alma e ressurreição, sem dizer que são iguais.",
   "examples": null,
   "options": [
    {
-    "label": "A própria pessoa pode continuar existindo após a morte, por sobrevivência da alma ou por ressurreição.",
+    "label": "A própria pessoa pode continuar existindo, por sobrevivência da alma ou por ressurreição.",
     "value": 1
    },
    {
-    "label": "Pode haver continuidade entre vidas sem uma alma ou um eu permanente que passe de um corpo a outro.",
+    "label": "Pode haver outra vida ligada a esta, sem uma alma ou um eu permanente passando de corpo em corpo.",
     "value": 2
    },
    {
-    "label": "Não há continuidade de experiência após a morte; lembranças nos outros não são sobrevivência.",
+    "label": "Não há experiência depois da morte. Ser lembrado por outras pessoas não é sobreviver.",
     "value": 3
    },
    {
-    "label": "Não afirmo nem nego que haja continuidade após a morte.",
+    "label": "Não afirmo nem nego que haja vida ou experiência depois da morte.",
     "value": 4
    },
    {
-    "label": "Minha concepção não cabe bem nessas alternativas.",
+    "label": "Minha ideia não cabe bem nessas opções.",
     "value": 5
    }
   ],
@@ -1025,12 +1025,12 @@
      {
       "character": true,
       "name": "Platão, personagem Sócrates na Apologia",
-      "note": "<em>Alternativa: Não afirmo nem nego que haja continuidade após a morte.</em><br>A passagem considera ausência de consciência e migração da alma sem decidir entre as alternativas. <span class=\"muted\">Ressalva: A ponte aproxima esse recorte de suspender o juízo sobre continuidade. Não equivale a pirronismo sistemático ou ausência de esperança e confiança no cuidado divino; não se funde à posição do Fédon.</span>"
+      "note": "<em>Alternativa: Não afirmo nem nego que haja vida ou experiência depois da morte.</em><br>A passagem considera ausência de consciência e migração da alma sem decidir entre as alternativas. <span class=\"muted\">Ressalva: A ponte aproxima esse recorte de suspender o juízo sobre continuidade. Não equivale a pirronismo sistemático ou ausência de esperança e confiança no cuidado divino; não se funde à posição do Fédon.</span>"
      },
      {
       "id": "buda",
       "name": "Buda",
-      "note": "<em>Alternativa: Pode haver continuidade entre vidas sem uma alma ou um eu permanente que passe de um corpo a outro.</em><br>MN 38 rejeita uma consciência idêntica transmigrante e expõe seu condicionamento; a leitura conjunta de não-eu em SN 22.59 e renascimento em MN 36 sustenta a ponte para continuidade sem eu permanente. <span class=\"muted\">Ressalva: Voz do Buda segundo o cânone páli transmitido, não fala histórica certificada. Ponte com talvez, sem negar pessoas convencionais, homogeneizar escolas ou demonstrar renascimento cientificamente. Não confundir Sāti ou notas do tradutor com a conclusão do discurso.</span>"
+      "note": "<em>Alternativa: Pode haver outra vida ligada a esta, sem uma alma ou um eu permanente passando de corpo em corpo.</em><br>MN 38 rejeita uma consciência idêntica transmigrante e expõe seu condicionamento; a leitura conjunta de não-eu em SN 22.59 e renascimento em MN 36 sustenta a ponte para continuidade sem eu permanente. <span class=\"muted\">Ressalva: Voz do Buda segundo o cânone páli transmitido, não fala histórica certificada. Ponte com talvez, sem negar pessoas convencionais, homogeneizar escolas ou demonstrar renascimento cientificamente. Não confundir Sāti ou notas do tradutor com a conclusão do discurso.</span>"
      }
     ]
    },
@@ -1047,7 +1047,7 @@
      {
       "id": "epicuro",
       "name": "Epicuro",
-      "note": "<em>Alternativa: Não há continuidade de experiência após a morte; lembranças nos outros não são sobrevivência.</em><br>A Carta a Meneceu descreve a morte como privação da consciência, não só ausência de medo. <span class=\"muted\">Ressalva: Vínculo com fim da experiência, não desaparecimento de matéria ou renascimento. Transcrição MIT com falhas, sem citação literal portuguesa.</span>",
+      "note": "<em>Alternativa: Não há experiência depois da morte. Ser lembrado por outras pessoas não é sobreviver.</em><br>A Carta a Meneceu descreve a morte como privação da consciência, não só ausência de medo. <span class=\"muted\">Ressalva: Vínculo com fim da experiência, não desaparecimento de matéria ou renascimento. Transcrição MIT com falhas, sem citação literal portuguesa.</span>",
       "role": "defensor",
       "evidence": {
        "title": "Carta a Meneceu",
@@ -1058,7 +1058,7 @@
      {
       "character": true,
       "name": "Platão, personagem Sócrates no Fédon",
-      "note": "<em>Alternativa: A própria pessoa pode continuar existindo após a morte, por sobrevivência da alma ou por ressurreição.</em><br>O argumento de afinidade aproxima a alma do invisível e indissolúvel e sustenta sua existência separada após a morte do corpo. <span class=\"muted\">Ressalva: Recorte do personagem no Fédon, não comprovação empírica, resposta da Apologia ou posição histórica de Sócrates certificada.</span>",
+      "note": "<em>Alternativa: A própria pessoa pode continuar existindo, por sobrevivência da alma ou por ressurreição.</em><br>O argumento de afinidade aproxima a alma do invisível e indissolúvel e sustenta sua existência separada após a morte do corpo. <span class=\"muted\">Ressalva: Recorte do personagem no Fédon, não comprovação empírica, resposta da Apologia ou posição histórica de Sócrates certificada.</span>",
       "role": "defensor",
       "evidence": {
        "title": "Fédon",
@@ -1069,7 +1069,7 @@
      {
       "id": "agostinho",
       "name": "Agostinho",
-      "note": "<em>Alternativa: A própria pessoa pode continuar existindo após a morte, por sobrevivência da alma ou por ressurreição.</em><br>O trecho afirma ressurreição para vida eterna e distingue corpo espiritual de simples espírito. <span class=\"muted\">Ressalva: A alternativa inclui ressurreição; não reduzir a doutrina a viver para sempre sem corpo nem apresentá-la como resultado empírico.</span>",
+      "note": "<em>Alternativa: A própria pessoa pode continuar existindo, por sobrevivência da alma ou por ressurreição.</em><br>O trecho afirma ressurreição para vida eterna e distingue corpo espiritual de simples espírito. <span class=\"muted\">Ressalva: A alternativa inclui ressurreição; não reduzir a doutrina a viver para sempre sem corpo nem apresentá-la como resultado empírico.</span>",
       "role": "defensor",
       "evidence": {
        "title": "Enchiridion — Manual de fé, esperança e caridade",
@@ -1081,14 +1081,14 @@
    }
   ],
   "notes": [
-   "Há tradições que defendem sobrevivência pessoal ou ressurreição, e outras que falam de renascimento condicionado sem um eu permanente; não são a mesma explicação.",
-   "Também se pode defender que a morte encerra a experiência ou suspender o juízo sobre continuidade, sem identificar essas duas posturas."
+   "A pessoa pode continuar existindo, ou pode haver uma vida ligada à anterior sem um eu permanente. São concepções diferentes.",
+   "Também se pode negar que haja experiência depois da morte ou deixar essa questão sem afirmação ou negação."
   ],
   "refs": ""
  },
  {
   "id": "P015",
-  "version": "P015-2",
+  "version": "P015-3",
   "mode": "beta",
   "dim": "E40",
   "branchName": "Religião, existência e sentido",
@@ -1097,8 +1097,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "Uma vida só ganha sentido se a própria pessoa se envolve em projetos ou compromissos.",
-  "understand": "A pergunta é se é preciso envolvimento pessoal para haver sentido na vida. Não afirma que qualquer projeto basta, nem que estar ocupado ou feliz seja o mesmo que viver com sentido. Projetos e compromissos incluem aqui relações, cuidados e atividades com que a pessoa se envolve; não se limitam a carreira ou grandes realizações. Trata-se de uma dimensão da vida, não de medir a dignidade ou o valor de uma pessoa.",
+  "text": "Para uma vida ter sentido, a pessoa precisa se envolver em algo, como um projeto ou o cuidado de alguém.",
+  "understand": "Isso pode incluir relações e atividades do dia a dia. A dúvida é se o envolvimento é necessário, não se qualquer atividade basta. Estar ocupado ou feliz não significa, por si só, ter sentido na vida.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1132,14 +1132,14 @@
    }
   ],
   "notes": [
-   "Contribuir para algo sem se importar ou se envolver com isso pode deixar de fora uma parte importante do sentido vivido pela pessoa.",
-   "O envolvimento pode se dirigir a algo vazio ou destrutivo; reconhecer sua importância não dispensa perguntar pelo valor do projeto ou compromisso."
+   "Algo pode ter valor, mas, se a pessoa não se importa nem se envolve com isso, talvez falte uma parte do sentido para ela.",
+   "A pessoa também pode se envolver muito com algo vazio ou destrutivo. Isso sugere que envolvimento sozinho pode não bastar."
   ],
   "refs": ""
  },
  {
   "id": "P016",
-  "version": "P016-2",
+  "version": "P016-3",
   "mode": "beta",
   "dim": "E01",
   "branchName": "Realidade e existência",
@@ -1148,8 +1148,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "Mesmo uma descrição completa da realidade física deixaria de fora algo concreto que não é físico nem inteiramente constituído pelo físico.",
-  "understand": "Concreto inclui seres, acontecimentos e experiências, não só o que é sólido ou visível. Deixar de fora significa aqui existir algo além da realidade física e do que ela constitui, não apenas precisar de outras palavras ou explicações. A hipótese supõe uma descrição física completa; a falta atual de conhecimento não decide a resposta. Números e outros objetos abstratos ficam fora deste item.",
+  "text": "Mesmo uma descrição completa do mundo físico deixaria de fora algo que existe e não é físico nem formado só por coisas físicas.",
+  "understand": "Deixar de fora significa existir algo além do físico, não apenas faltar uma explicação. Imagine uma descrição completa, não a ciência atual. Pense em seres, acontecimentos e experiências; números e outros objetos abstratos ficam de fora.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1179,14 +1179,14 @@
   ],
   "documentedSides": [],
   "notes": [
-   "Pode ser preciso usar descrições psicológicas ou sociais mesmo quando tudo o que existe nesse âmbito é físico ou constituído pelo físico.",
-   "Uma concepção que reconheça uma mente não física, por exemplo, admite algo concreto além dessa base física; essa é uma tese sobre existência, não apenas sobre palavras."
+   "Podemos precisar de outras palavras para falar da mente e da vida social, mesmo que tudo nesse âmbito seja físico ou formado pelo físico.",
+   "Pode existir algo, como uma mente, que não seja físico nem formado só por coisas físicas. Isso é mais que precisar de outra explicação."
   ],
   "refs": ""
  },
  {
   "id": "P017",
-  "version": "P017-2",
+  "version": "P017-3",
   "mode": "beta",
   "dim": "E05",
   "branchName": "Mente, identidade e liberdade",
@@ -1194,9 +1194,9 @@
   "dir": 1,
   "kind": "dilema",
   "origin": "adaptação identificada de Jackson (1982)",
-  "scene": "Imagine Mary, uma cientista que nunca teve uma experiência de cor e sempre viveu num ambiente preto e branco. Por hipótese, ela conhece todos os fatos físicos sobre a visão das cores. Ao sair, vê o vermelho pela primeira vez.",
-  "text": "Ao ver o vermelho pela primeira vez, Mary descobre um fato sobre como é essa experiência que não estava em todo o conhecimento físico que já possuía.",
-  "understand": "O cenário supõe conhecimento físico completo, não apenas a ciência disponível hoje. A novidade de ver uma cor é parte da hipótese; a pergunta é se ela revela um fato adicional, além dos fatos físicos, ou se pode envolver novas habilidades ou maneiras de conhecer sem acrescentar um fato não físico. É uma adaptação de um argumento filosófico, não um experimento realizado.",
+  "scene": "Imagine Mary, uma cientista que sempre viveu num ambiente preto e branco e nunca teve uma experiência de cor. Ela conhece todos os fatos físicos sobre a visão das cores. Ao sair, vê vermelho pela primeira vez.",
+  "text": "Mary descobre um fato novo sobre como é ver vermelho, além dos fatos físicos que já conhecia.",
+  "understand": "Não falta nenhum fato físico sobre a visão das cores. A dúvida é se ver vermelho revela outro fato, além de novas habilidades ou maneiras de conhecer. Imaginar e reconhecer a cor são exemplos de habilidades.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1245,14 +1245,14 @@
    }
   ],
   "notes": [
-   "Parece que saber como é ver vermelho revela algo que Mary ainda não sabia, apesar de todo o conhecimento físico suposto.",
-   "Ter a experiência pode ensinar a reconhecer, imaginar ou recordar algo sem revelar informação fenomenal adicional aos fatos já conhecidos."
+   "Ver vermelho parece revelar um fato sobre como é a experiência que faltava mesmo com todo o conhecimento físico.",
+   "A experiência pode ensinar Mary a imaginar, recordar e reconhecer a cor sem acrescentar um fato além dos físicos."
   ],
   "refs": ""
  },
  {
   "id": "P018",
-  "version": "P018-2",
+  "version": "P018-3",
   "mode": "beta",
   "dim": "E07",
   "branchName": "Mente, identidade e liberdade",
@@ -1261,8 +1261,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "Nenhuma ação humana é realmente livre, mesmo quando a pessoa age sem ser coagida.",
-  "understand": "A pergunta nega que exista qualquer ação livre. Agir sem coação é uma condição mencionada, não uma definição de liberdade aceita por todos. Não se pergunta se toda ação é livre, se escolhas têm causas ou se a vontade escolhe a si mesma. Diferentes autores usam critérios distintos para o controle e a liberdade do agente.",
+  "text": "Nenhuma ação humana é realmente livre, mesmo quando ninguém obriga a pessoa a agir.",
+  "understand": "A frase nega que exista qualquer ação livre. Não estar sendo forçado a agir não é uma definição de liberdade aceita por todos. Ter motivos ou causas, por si só, não decide a resposta.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1338,14 +1338,14 @@
    }
   ],
   "notes": [
-   "Pode haver liberdade para agir sob certas condições de controle, mesmo quando a pessoa não escolheu todas as causas de sua vontade.",
-   "A ausência de coação pode não dar controle suficiente sobre os motivos da ação; por isso, uma ação voluntária ainda poderia ser considerada não livre."
+   "Podemos admitir algumas ações livres, mesmo sem escolher todas as causas dos nossos desejos.",
+   "Ninguém nos obrigar a agir pode não dar controle suficiente sobre nossos motivos para que a ação seja livre."
   ],
   "refs": ""
  },
  {
   "id": "P019",
-  "version": "P019-2",
+  "version": "P019-3",
   "mode": "beta",
   "dim": "E11",
   "branchName": "Conhecimento e verdade",
@@ -1354,8 +1354,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "Ao aceitar axiomas geométricos como verdadeiros, a única justificativa possível é generalizar o que observamos.",
-  "understand": "Axiomas são afirmações usadas como ponto de partida de uma demonstração. A pergunta é por que aceitá-los como verdadeiros, não apenas o que se pode deduzir deles. Aprender conceitos com desenhos não decide se a observação é sua única justificativa. O item recorta esse debate filosófico, sem afirmar que toda geometria descreva o espaço físico.",
+  "text": "A única justificativa para aceitar os pontos de partida da geometria como verdadeiros é tirar regras gerais do que observamos.",
+  "understand": "Esses pontos de partida são os axiomas: afirmações usadas para provar outras. A dúvida é por que aceitá-los como verdadeiros. Aprender com desenhos e exemplos não decide se observar é a única justificativa.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1428,14 +1428,14 @@
    }
   ],
   "notes": [
-   "A observação de figuras e relações pode ser tomada como a evidência a partir da qual generalizamos os princípios geométricos.",
-   "Observar exemplos pode ajudar a aprender, sem ser a única razão para aceitar um princípio geométrico; as alternativas à indução também podem diferir entre si."
+   "Podemos tomar a observação de figuras como a base da qual tiramos as regras gerais usadas na geometria.",
+   "Observar exemplos pode ajudar a aprender sem ser a única razão para aceitar esses pontos de partida."
   ],
   "refs": ""
  },
  {
   "id": "P020",
-  "version": "P020-2",
+  "version": "P020-3",
   "mode": "beta",
   "dim": "E12",
   "branchName": "Conhecimento e verdade",
@@ -1444,8 +1444,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "Uma mesma afirmação sobre o que aconteceu, mantido seu significado, pode ser verdadeira para uma perspectiva e falsa para outra, sem que ninguém esteja enganado.",
-  "understand": "Considere a mesma afirmação sobre o mesmo acontecimento, sem mudar o lugar, o momento ou o significado a que ela se refere. As pessoas podem ter evidências e justificativas diferentes; a pergunta é se a própria verdade pode variar entre perspectivas, não se ambas agem de boa-fé. Contar partes diferentes de uma história não é, por si só, afirmar e negar a mesma coisa.",
+  "text": "A mesma afirmação sobre o que aconteceu pode ser verdadeira de um ponto de vista e falsa de outro, sem ninguém estar enganado.",
+  "understand": "Pense na frase “a porta estava aberta às oito”, sobre a mesma porta, dia e horário, com o mesmo sentido. A dúvida é se muda a verdade, não só a informação disponível. Estar enganado não significa mentir.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1480,14 +1480,14 @@
    }
   ],
   "notes": [
-   "Podemos distinguir crenças, mesmo compartilhadas e sinceras, do que ocorreu e que pode torná-las verdadeiras ou falsas.",
-   "Perspectivas podem alterar descrições ou critérios de justificação; é preciso esclarecer se isso altera a verdade da mesma afirmação ou apenas o modo de avaliá-la."
+   "Uma crença pode ser sincera e bem pensada, mas sua verdade ainda depender do que aconteceu.",
+   "Pontos de vista podem mudar descrições e justificativas. É preciso distinguir isso de mudar a verdade da mesma afirmação."
   ],
   "refs": ""
  },
  {
   "id": "P021",
-  "version": "P021-2",
+  "version": "P021-3",
   "mode": "beta",
   "dim": "E18",
   "branchName": "Linguagem, lógica e ciência",
@@ -1496,8 +1496,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "Posso aceitar uma teoria científica acreditando em sua adequação aos fenômenos observáveis, sem afirmar nem negar a existência das entidades inobserváveis que ela propõe.",
-  "understand": "A pergunta é se esse compromisso de crença é legítimo na aceitação científica. Suspender o juízo não é negar a existência das entidades. Observável e já observado são coisas diferentes: adequação empírica não é apenas ajustar os dados coletados. Aceitar uma teoria também pode envolver usá-la para investigar e orientar a pesquisa; não é só declarar uma crença.",
+  "text": "Posso aceitar uma teoria científica por acreditar que ela descreve corretamente o que pode ser observado, deixando em aberto se existe aquilo que ela propõe além disso.",
+  "understand": "Observável, neste debate, é o que podemos perceber com os sentidos, sem instrumentos e em condições favoráveis, mesmo que ainda não tenhamos observado. A pergunta é se é legítimo aceitar a teoria assim. Deixar em aberto não é negar que algo exista.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1531,14 +1531,14 @@
    }
   ],
   "notes": [
-   "A aceitação pode exigir crença na adequação empírica sem exigir crença em toda a descrição do inobservável; crenças adicionais podem continuar permitidas.",
-   "O sucesso de teorias bem confirmadas pode ser defendido como razão para acreditar também em aspectos inobserváveis, sem garantir certeza em toda hipótese atual."
+   "É possível aceitar a teoria acreditando no que ela diz sobre o observável e deixar em aberto o que propõe além disso.",
+   "O sucesso de teorias bem confirmadas pode dar razões para acreditar também no que elas dizem sobre o inobservável."
   ],
   "refs": ""
  },
  {
   "id": "P022",
-  "version": "P022-2",
+  "version": "P022-3",
   "mode": "beta",
   "dim": "E21",
   "branchName": "Ética e vida boa",
@@ -1547,8 +1547,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "Para avaliar uma ação, só existem os valores de cada pessoa ou cultura; não há critério que possa valer além deles.",
-  "understand": "A pergunta é se a validade de uma avaliação moral se esgota nos valores aceitos por uma pessoa ou cultura. Não basta constatar que os costumes variam: é preciso considerar se esses próprios valores podem ser julgados por algum critério que não dependa apenas de sua aceitação. Admitir tal critério não exige uma regra detalhada idêntica para todos os casos, nem certeza sobre como aplicá-lo.",
+  "text": "Para julgar se uma ação é certa ou errada, só valem os valores de cada pessoa ou cultura.",
+  "understand": "Não se pergunta só se os costumes variam. A dúvida é se os próprios valores aceitos podem ser julgados por alguma base que não dependa apenas de sua aceitação. Admitir essa base não exige regras idênticas para toda situação.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1594,14 +1594,14 @@
    }
   ],
   "notes": [
-   "Pode haver princípios que permitam julgar os valores aceitos por uma pessoa ou sociedade, mesmo com desacordos e dificuldades de aplicação.",
-   "Uma avaliação pode encontrar sua validade dentro de valores pessoais ou culturais, sem um critério que valha além desses referenciais."
+   "Os valores aceitos podem ser julgados por uma base que não dependa só de serem aceitos, mesmo quando é difícil aplicá-la.",
+   "Só os valores de cada pessoa ou cultura dão base válida para julgar uma ação; não existe outro critério além deles."
   ],
   "refs": ""
  },
  {
   "id": "P023",
-  "version": "P023-2",
+  "version": "P023-3",
   "mode": "beta",
   "dim": "E22",
   "branchName": "Ética e vida boa",
@@ -1610,8 +1610,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "Há limites morais ao modo de tratar alguém cuja validade não vem de produzir melhores consequências.",
-  "understand": "A pergunta é sobre o fundamento desses limites. Uma regra pode impedir uma escolha vantajosa num caso e ainda ser defendida pelos bons resultados de seguir essa regra em geral. Aqui se pergunta se há limites com validade própria, além dessa justificativa pelos resultados. Admiti-los não exige ignorar as consequências; rejeitá-los não significa dispensar regras ou fazer o que traz vantagem pessoal.",
+  "text": "Alguns limites morais na forma de tratar uma pessoa se justificam por algo além de produzir melhores resultados.",
+  "understand": "A dúvida é por que esses limites valem. Uma regra pode barrar uma vantagem imediata e ainda ser defendida pelos bons resultados de segui-la em geral. Isso é diferente de defender um limite por uma razão que não dependa só dos resultados.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1662,14 +1662,14 @@
    }
   ],
   "notes": [
-   "Respeitar alguém pode impor condições ao que fazemos que não dependem de alcançar um saldo melhor de resultados.",
-   "Regras e limites podem ter importância, mas sua justificação final pode depender do bem que promovem, inclusive quando orientam práticas duradouras."
+   "Alguns limites valem por razões morais que não dependem só de produzir melhores resultados.",
+   "Regras e limites podem ser importantes porque promovem o bem geral, inclusive quando orientam práticas duradouras."
   ],
   "refs": ""
  },
  {
   "id": "P024",
-  "version": "P024-2",
+  "version": "P024-3",
   "mode": "beta",
   "dim": "E23",
   "branchName": "Ética e vida boa",
@@ -1677,9 +1677,9 @@
   "dir": 1,
   "kind": "dilema",
   "origin": "adaptação editorial da máquina de experiências de Nozick e da comparação de vidas de Crisp",
-  "scene": "Compare duas vidas de mesma duração, com experiências indistinguíveis por dentro, incluindo os mesmos prazeres e sofrimentos. Numa delas, há amizades e realizações reais. Na outra, a experiência dessas amizades e realizações é produzida por uma máquina, sem que a pessoa perceba a simulação.",
-  "text": "Mesmo nessas condições, ter vínculos e realizações reais pode tornar a vida melhor para quem a vive do que apenas experimentá-los numa simulação.",
-  "understand": "Compare o bem que cada vida tem para a própria pessoa, e não apenas o mérito moral ou a ajuda que ela oferece aos outros. Assuma que a máquina funciona e que não há descoberta posterior da simulação, sofrimento extra ou perda de prazeres: a diferença é viver esses vínculos e realizações de verdade. A pergunta não é se você aceitaria entrar na máquina. É possível valorizar o prazer e também reconhecer outros bens por si mesmos.",
+  "scene": "Imagine duas vidas que duram o mesmo tempo. Por dentro, tudo é sentido da mesma forma, com os mesmos prazeres e sofrimentos. Em uma, as amizades e conquistas são reais. Na outra, uma máquina simula tudo isso, e a pessoa nunca descobre.",
+  "text": "Mesmo assim, ter amizades e conquistas reais pode tornar a vida melhor para quem a vive.",
+  "understand": "Pense no que cada vida tem de bom para a própria pessoa. A máquina funciona, sem descoberta ou sofrimento extra. A questão não é se você entraria nela ou qual vida ajuda mais os outros.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1718,14 +1718,14 @@
    }
   ],
   "notes": [
-   "Vínculos e realizações reais podem contribuir para o bem da pessoa além do que ela sente, mesmo sem melhorar sua experiência.",
-   "Se tudo o que torna uma vida boa para a pessoa depende de como ela é experimentada, experiências igualmente prazerosas e dolorosas podem sustentar o mesmo bem-estar."
+   "Ter amizades e conquistas reais pode melhorar a vida da pessoa, mesmo sem mudar como ela se sente.",
+   "Se só as experiências de prazer e sofrimento tornam a vida boa ou ruim para a pessoa, as duas vidas podem ser igualmente boas para ela."
   ],
   "refs": ""
  },
  {
   "id": "P025",
-  "version": "P025-2",
+  "version": "P025-3",
   "mode": "beta",
   "dim": "E29",
   "branchName": "Política, justiça e sociedade",
@@ -1734,8 +1734,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "O governo pode proibir uma escolha informada de uma pessoa adulta e capaz apenas para protegê-la de um risco que afeta só a ela.",
-  "understand": "Na hipótese, a pessoa conhece o risco, decide voluntariamente e preserva a liberdade de rever sua decisão: não está entregando a outra pessoa o controle permanente de suas escolhas. Isso não garante poder desfazer um dano já ocorrido. A pergunta é se a proteção da própria pessoa basta para justificar a proibição, não se a escolha é sensata. Advertir, aconselhar ou oferecer ajuda é diferente de obrigar.",
+  "text": "Uma pessoa adulta, capaz de decidir, conhece e aceita um risco que só afeta a ela. O governo pode proibir essa escolha apenas para protegê-la.",
+  "understand": "A pessoa escolhe por vontade própria e continua livre para mudar de decisão, sem entregar para sempre esse poder a outra pessoa. Mudar de ideia não desfaz um dano já ocorrido. A questão é se protegê-la basta para proibir; conselho e ajuda são diferentes.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1759,14 +1759,14 @@
   ],
   "documentedSides": [],
   "notes": [
-   "Mesmo diante de um risco grave conhecido, a proteção pode ser considerada razão suficiente para impedir a escolha da própria pessoa.",
-   "O controle da própria vida pode justificar permitir o risco informado, com conselho e ajuda, sem que o governo o proíba só para proteger quem escolhe."
+   "Em algum caso, proteger a própria pessoa pode bastar para proibir o risco, mesmo quando ela o conhece e aceita.",
+   "A pessoa pode ter direito a assumir o risco conhecido; advertir e ajudar não exige que o governo proíba sua escolha só para protegê-la."
   ],
   "refs": ""
  },
  {
   "id": "P026",
-  "version": "P026-2",
+  "version": "P026-3",
   "mode": "beta",
   "dim": "E30",
   "branchName": "Política, justiça e sociedade",
@@ -1774,9 +1774,9 @@
   "dir": 1,
   "kind": "afirmacao",
   "origin": "redação do projeto",
-  "scene": "Compare duas formas de organizar as instituições econômicas. Ambas respeitam liberdades básicas iguais, igualdade equitativa de oportunidades e uma poupança justa para as próximas gerações. Uma delas oferece perspectivas melhores aos grupos menos favorecidos.",
-  "text": "Entre essas duas formas de organização, deve-se escolher a que oferece melhores perspectivas aos grupos menos favorecidos.",
-  "understand": "A comparação é entre regras e instituições, não entre pessoas disputando um objeto. Perspectivas são condições e recursos para conduzir a vida, como oportunidades, renda e patrimônio; não apenas felicidade sentida ou renda deste mês. A hipótese não permite sacrificar liberdades ou oportunidades justas para aumentar recursos. Ela também preserva os deveres entre gerações, sem fixar uma taxa de poupança.",
+  "scene": "Compare duas formas de organizar a economia. As duas garantem liberdades básicas iguais para todos. Pessoas com capacidades e disposição semelhantes têm chances parecidas de acesso a cargos e profissões, sem depender da origem social. As duas também respeitam uma poupança justa para as próximas gerações. Uma dá melhores condições de vida aos grupos menos favorecidos.",
+  "text": "Entre essas duas formas de organização, devemos escolher a que oferece melhores condições de vida aos grupos menos favorecidos.",
+  "understand": "A comparação é entre regras da economia, não a divisão de um objeto. Condições de vida incluem oportunidades, renda e patrimônio ao longo da vida, não só felicidade ou renda deste mês. Melhorá-las não autoriza tirar liberdades, oportunidades justas ou recursos devidos às próximas gerações.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1811,14 +1811,14 @@
    }
   ],
   "notes": [
-   "Respeitadas as condições anteriores, melhorar as perspectivas dos menos favorecidos pode ser o critério decisivo de justiça entre as duas organizações.",
-   "Mesmo nessa comparação, alguém pode exigir outros critérios decisivos, como a origem legítima dos bens, suficiência ou igualdade, em vez de dar prioridade final às melhores perspectivas do grupo menos favorecido."
+   "Respeitadas as condições da cena, a melhor situação dos grupos menos favorecidos deve decidir entre as duas organizações.",
+   "Mesmo assim, outro critério de justiça pode ter prioridade, como a origem legítima dos bens, a igualdade ou garantir um mínimo suficiente."
   ],
   "refs": ""
  },
  {
   "id": "P027",
-  "version": "P027-2",
+  "version": "P027-3",
   "mode": "beta",
   "dim": "E35",
   "branchName": "Arte e beleza",
@@ -1827,8 +1827,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "Prática, atenção e comparação nunca tornam uma avaliação de beleza mais bem fundamentada que outra.",
-  "understand": "A pergunta é se essas atividades podem melhorar as razões de uma avaliação, por exemplo ao perceber detalhes antes ignorados ou rever um juízo apressado. Nunca significa em nenhuma ocasião: admitir alguma melhora já contraria a afirmação. Não se pergunta se todo especialista acerta, se a maioria decide ou se alguém deve gostar de uma obra. Melhor fundamentação não exige fórmula que prove a beleza nem unanimidade de sentimentos.",
+  "text": "A prática de observar com atenção e fazer comparações nunca dá razões melhores para avaliar a beleza de algo.",
+  "understand": "Imagine alguém que revê uma avaliação ao notar um detalhe antes ignorado. A dúvida é se isso pode melhorar as razões, não só mudar o gosto. Nunca significa em nenhuma ocasião; a pergunta não exige que todo especialista acerte.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1874,14 +1874,14 @@
    }
   ],
   "notes": [
-   "Examinar detalhes, comparar obras e conhecer melhor o objeto pode dar razões para rever uma avaliação e distinguir juízos mais atentos dos precipitados.",
-   "Pode-se considerar que essas atividades mudam preferências e sensibilidade sem tornar uma avaliação de beleza mais justificada que outra."
+   "Notar detalhes e fazer comparações pode dar razões para rever uma avaliação apressada.",
+   "Essas atividades podem mudar o gosto sem dar razões melhores para julgar a beleza."
   ],
   "refs": ""
  },
  {
   "id": "P028",
-  "version": "P028-2",
+  "version": "P028-3",
   "mode": "beta",
   "dim": "E37",
   "branchName": "Religião, existência e sentido",
@@ -1890,8 +1890,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "Não existe qualquer deus ou realidade divina, pessoal ou impessoal.",
-  "understand": "A afirmação nega toda realidade divina, não apenas o Deus de uma religião ou uma divindade com características humanas. Não acreditar que exista e afirmar que não existe são posições diferentes; suspender o juízo não equivale a concordar com a negação. Reconhecer um princípio último só entra aqui se ele for considerado divino. A pergunta não decide se existe providência, vida após a morte ou alguma religião verdadeira.",
+  "text": "Não existe nenhum deus nem outra forma de realidade divina.",
+  "understand": "A afirmação inclui todas as formas de divino, não só o Deus de uma religião. Não acreditar é diferente de afirmar que não existe; deixar a questão em aberto não equivale a concordar. Algo ser a base de tudo não o torna automaticamente divino.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -1981,14 +1981,14 @@
    }
   ],
   "notes": [
-   "Pode-se buscar explicações da realidade sem postular divindades; dispensar uma hipótese, porém, não é por si só demonstrar sua inexistência.",
-   "Reconhecer uma divindade pode envolver concepções diferentes de um ser humano ampliado, incluindo uma realidade divina impessoal."
+   "Buscar explicações sem recorrer a deuses é diferente de afirmar que nenhuma realidade divina existe.",
+   "Reconhecer alguma forma de divino não exige adotar a mesma concepção de uma religião ou de todos os autores apresentados."
   ],
   "refs": ""
  },
  {
   "id": "P029",
-  "version": "P029-2",
+  "version": "P029-3",
   "mode": "beta",
   "dim": "E39",
   "branchName": "Religião, existência e sentido",
@@ -1997,8 +1997,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "A morte do corpo é o fim definitivo: não há sobrevivência consciente, ressurreição nem renascimento.",
-  "understand": "A afirmação exclui essas possibilidades após a morte corporal. Sobrevivência da alma, ressurreição e renascimento são concepções diferentes, reunidas aqui por não reduzirem a morte ao fim definitivo; não se afirma que todas preservem a identidade do mesmo modo. Ser lembrado ou ter a matéria do corpo reaproveitada não é o que se pergunta. Suspender o juízo não é afirmar que nada continua.",
+  "text": "A morte do corpo é o fim definitivo. Não há vida consciente depois dela, nem ressurreição ou renascimento.",
+  "understand": "São ideias diferentes, e a frase nega todas. Renascimento não exige, aqui, uma alma idêntica passando entre corpos. Ser lembrado ou ter a matéria do corpo reaproveitada é outra coisa. Deixar a questão em aberto não é afirmar um fim definitivo.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -2071,14 +2071,14 @@
    }
   ],
   "notes": [
-   "Pode-se sustentar que a experiência termina com a morte, sem que lembranças, legado ou permanência da matéria sejam uma vida após a morte.",
-   "Pode-se reconhecer alguma forma de sobrevivência, ressurreição ou renascimento, sem tratar essas concepções como equivalentes ou todas como transferência de uma mesma consciência."
+   "A experiência pode terminar definitivamente com a morte, sem que lembranças ou permanência da matéria sejam vida após a morte.",
+   "Pode haver sobrevivência, ressurreição ou renascimento, sem que essas ideias exijam todas o mesmo tipo de alma ou consciência."
   ],
   "refs": ""
  },
  {
   "id": "P030",
-  "version": "P030-2",
+  "version": "P030-3",
   "mode": "beta",
   "dim": "E40",
   "branchName": "Religião, existência e sentido",
@@ -2087,8 +2087,8 @@
   "kind": "afirmacao",
   "origin": "redação do projeto",
   "scene": "",
-  "text": "Uma vida pode ganhar sentido quando a pessoa se envolve em algo cujo valor não depende apenas de ela escolhê-lo ou gostar dele.",
-  "understand": "A pergunta admite que possamos nos envolver em algo que vale por mais do que nossa preferência individual. Não afirma que qualquer atividade escolhida tenha valor, nem que algo valioso dê sentido automaticamente sem ligação pessoal. Relações e cuidados também podem entrar aqui; não se trata só de carreira ou grandes feitos. Sentido, felicidade, mérito moral e dignidade da pessoa não são a mesma questão.",
+  "text": "A vida pode ganhar sentido quando nos envolvemos em algo que não vale só porque gostamos dele ou o escolhemos.",
+  "understand": "Cuidar de alguém é um exemplo possível: a relação pode importar para além do simples gosto de quem cuida. Não basta só escolher uma atividade, nem só ela ter valor sem envolvimento. Também não se exige fama, carreira ou grandes feitos.",
   "examples": null,
   "options": null,
   "terms": "",
@@ -2122,8 +2122,8 @@
    }
   ],
   "notes": [
-   "Envolver-se pessoalmente pode ser importante para que um projeto ou relação contribua para o sentido de uma vida, mesmo quando seu valor não nasce só dessa preferência.",
-   "Gostar ou escolher algo não precisa bastar para torná-lo digno de envolvimento; o valor do objeto também pode importar."
+   "A ligação pessoal com uma atividade ou relação pode importar para que ela contribua para o sentido da vida.",
+   "Escolher ou gostar de algo pode não bastar: o valor daquilo com que nos envolvemos também pode importar."
   ],
   "refs": ""
  }

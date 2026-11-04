@@ -278,7 +278,7 @@ const options = [
     try {
       localStorage.removeItem(KEY);
     } catch {}
-    location.href = `${isBeta ? "/beta" : "/resultado"}#${encodeAnswers(answers)}`;
+    location.href = isBeta ? `/beta#${encodeAnswers(answers)}&b=${BETA.version}` : `/resultado#${encodeAnswers(answers)}`;
   }
 
   function go(delta: number) {
