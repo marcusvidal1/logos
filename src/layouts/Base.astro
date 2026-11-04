@@ -6,6 +6,7 @@ import "@fontsource/poppins/400.css";
 import "@fontsource/poppins/500.css";
 import "@fontsource/poppins/600.css";
 import "../styles/global.css";
+import BetaNotice from "../components/BetaNotice.astro";
 
 interface Props {
   title: string;
@@ -46,5 +47,6 @@ const url = new URL(Astro.url.pathname, Astro.site);
   </head>
   <body>
     <slot />
+    <BetaNotice />
   </body>
 </html>
