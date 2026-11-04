@@ -183,6 +183,20 @@
   margin-bottom: 2px;
 }
 
+.res-idea small {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 400;
+  color: var(--ink-3);
+}
+
+.res-intro {
+  color: var(--ink-2);
+  max-width: 62ch;
+}
+
 .res-close {
   list-style: none;
   margin: 0;

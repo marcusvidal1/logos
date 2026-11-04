@@ -4,6 +4,8 @@ import dossies from "./dossies.json";
 export interface Book {
   title: string;
   year: string;
+  // Quando não é só o filósofo (ex.: escrito com outro autor)
+  author?: string;
   note: string;
 }
 
@@ -23,7 +25,12 @@ export interface Philosopher {
   origin: string;
   school: string;
   idea: string;
+  // Paráfrase em português, não tradução literal; a nota explica o termo ou a origem
+  ideaParaphrase?: boolean;
+  ideaNote?: string;
   bio: string;
+  // Apresentação mais longa, mostrada quando o filósofo é o destaque do resultado
+  intro?: string;
   book: Book;
   // Do dossiê (conteudo/dossies.md). null = não documentada ou não aplicável:
   // fica fora da comparação, não conta como discordância.
@@ -253,8 +260,12 @@ const BASE: Base[] = [
     origin: "Stuttgart",
     school: "idealismo",
     idea: "O que é racional é efetivo, e o que é efetivo é racional.",
-    bio: "Viu a história como o espírito tomando consciência de si através de conflitos que vão sendo superados. Sua dialética influenciou de Marx aos existencialistas.",
-    book: { title: "Fenomenologia do Espírito", year: "1807", note: "A jornada da consciência até o saber absoluto, com a famosa dialética do senhor e do escravo." },
+    ideaParaphrase: true,
+    ideaNote: "Efetivo é um conceito do sistema de Hegel. A frase exige distinguir efetividade de algo que simplesmente existe; não justifica automaticamente qualquer governo ou costume.",
+    bio: "Hegel desenvolveu uma filosofia sistemática na qual liberdade, história e instituições se relacionam. Na filosofia do direito, a vida ética envolve família, sociedade civil e Estado. Seu conceito de liberdade vai além de fazer simplesmente o que se deseja.",
+    intro: "Para Hegel, compreender a liberdade envolve examinar como ela se realiza na vida social e nas instituições. Sua análise das ações considera intenção e consequências; sua vida ética articula formação do caráter, deveres e direitos. O reconhecimento dos interesses individuais participa dessa relação com a vida coletiva.",
+    book: { title: "Fenomenologia do Espírito", year: "1807", author: "G. W. F. Hegel", note: "Um percurso por diferentes formas de consciência, que inclui a análise do reconhecimento e da relação entre senhor e servo." },
+    // Ficha conferida na pesquisa (03/11/2026); as posições continuam as do dossiê
   },
   {
     id: "schopenhauer",
@@ -290,11 +301,15 @@ const BASE: Base[] = [
     id: "marx",
     name: "Karl Marx",
     dates: "1818–1883",
-    origin: "Tréveris",
+    origin: "Tréveris (Trier)",
     school: "marxismo",
     idea: "Os filósofos só interpretaram o mundo; o que importa é transformá-lo.",
-    bio: "Explicou a história pela luta de classes e pelas condições materiais de produção. Para ele, ideias, leis e religião refletem os interesses de quem domina.",
-    book: { title: "Manifesto Comunista", year: "1848", note: "Escrito com Engels: curto, direto e um dos textos políticos mais influentes da história." },
+    ideaParaphrase: true,
+    ideaNote: "Paráfrase da tese XI sobre Feuerbach, escrita em 1845. A articulação entre compreender e transformar acompanha o conjunto das teses.",
+    bio: "Marx analisou como relações de produção e conflitos de classe se ligam à vida social e política. Com Engels, discutiu como as ideias dominantes se relacionam com o poder material. Sua crítica do capitalismo examina a venda da força de trabalho e a transformação das relações sociais.",
+    intro: "Marx investiga como produção, relações sociais e conflitos de classe estruturam formas de vida. Sua crítica liga ideias e instituições às condições em que surgem. A ação histórica ocorre em circunstâncias herdadas; em seus textos políticos, meios e programas precisam ser lidos em seu período. Parte importante dessa obra foi escrita com Engels.",
+    book: { title: "Manifesto Comunista", year: "1848", author: "Karl Marx e Friedrich Engels", note: "Escrito com Engels, apresenta uma análise dos conflitos de classe e um programa político comunista." },
+    // Ficha conferida na pesquisa (03/11/2026); as posições continuam as do dossiê
   },
   {
     id: "james",

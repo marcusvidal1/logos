@@ -181,7 +181,13 @@ function heroSlide(m: Match<Philosopher>, eyebrow = "Suas respostas se aproximam
       <p class="res-school-tag">${SCHOOL_BY_ID[m.item.school].name}</p>
       <p class="res-match"><b>${Math.round(m.match)}</b> de afinidade nos ${m.compared.length} temas comparados · ${m.item.dates} · ${m.item.origin}</p>
       <p class="lead">${m.item.bio}</p>
-      <p class="res-idea"><span>Ideia central</span>${m.item.idea}</p>`;
+      ${m.item.intro ? `<p class="res-intro">${m.item.intro}</p>` : ""}
+      ${ideaBox(m.item)}`;
+}
+
+export function ideaBox(p: Philosopher): string {
+  const label = p.ideaParaphrase ? "Ideia central, em paráfrase" : "Ideia central";
+  return `<p class="res-idea"><span>${label}</span>${p.idea}${p.ideaNote ? `<small>${p.ideaNote}</small>` : ""}</p>`;
 }
 
 // Empate: um filósofo por vez, lado a lado, passando com o dedo ou pelas setas.
@@ -343,7 +349,7 @@ export function resultPage(profile: Profile, asked: Set<DimId>): string {
           <div class="book-spine"><span>${b.item.book.title}</span></div>
           <div>
             <h3>${b.item.book.title}</h3>
-            <p class="muted">${b.item.name} · ${b.item.book.year}</p>
+            <p class="muted">${b.item.book.author ?? b.item.name} · ${b.item.book.year}</p>
             <p>${b.item.book.note}</p>
           </div>
         </article>`,
@@ -371,7 +377,7 @@ export function resultPage(profile: Profile, asked: Set<DimId>): string {
         <span class="res-pct">${Math.round(nemesis.match)}</span>
       </div>
       <p>${nemesis.item.bio}</p>
-      <p class="res-idea"><span>Ideia central</span>${nemesis.item.idea}</p>
+      ${ideaBox(nemesis.item)}
     </article>
     <ul class="res-why res-why-nemesis">
       ${nemesisGaps.map((g) => gapCard(g, nemesis.item)).join("")}
