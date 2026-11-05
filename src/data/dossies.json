@@ -119,8 +119,8 @@
    "pessoal": {
     "value": 1,
     "status": "explicita",
-    "source": "<em>Apologia</em> 41c–d",
-    "why": "Nada de mal acontece ao homem bom, e os deuses não descuidam do que é dele."
+    "source": "Platão, <em>Apologia</em> 41c–d",
+    "why": "No recorte do Sócrates da Apologia, os deuses não descuidam do homem bom. Atribuição circunscrita ao personagem documentado por Platão."
    },
    "depois": {
     "value": 0,
@@ -171,10 +171,10 @@
     "why": "Sem base encontrada."
    },
    "meios": {
-    "value": -1,
-    "status": "reconstruida",
-    "source": "<em>Críton</em> 49a–d",
-    "why": "Nunca se deve cometer injustiça nem retribuir o mal com o mal."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Críton 49a–d",
+    "why": "O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica."
    },
    "natureza": {
     "value": null,
@@ -266,10 +266,10 @@
     "why": "Sem base encontrada."
    },
    "pior": {
-    "value": 0.5,
-    "status": "reconstruida",
-    "source": "<em>Leis</em> V 744e",
-    "why": "Limita a riqueza máxima a quatro vezes a mínima para evitar a discórdia."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Leis V 744e",
+    "why": "Socorro aos pobres, igualdade de posses, crítica da exploração e utilidade marginal não estabelecem adesão nem oposição ao princípio da diferença institucional de Rawls. O número anterior foi suspenso para este recorte até pesquisa específica."
    },
    "copia": {
     "value": null,
@@ -304,8 +304,8 @@
    "pessoal": {
     "value": 1,
     "status": "explicita",
-    "source": "<em>Leis</em> X 899d–905d",
-    "why": "Argumenta contra quem pensa que os deuses descuidam das coisas humanas, mesmo as pequenas."
+    "source": "<em>Leis</em> X, 899d–905d",
+    "why": "O argumento combate a ideia de que os deuses descuidam dos assuntos humanos, inclusive dos detalhes. Não promete imunidade humana a dificuldades."
    },
    "depois": {
     "value": 1,
@@ -326,10 +326,10 @@
     "why": "A justiça é uma ordem da alma, não um conjunto de atos externos."
    },
    "paixoes": {
-    "value": 0,
-    "status": "disputada",
-    "source": "<em>Fédon</em> 64d–67a; <em>República</em> IV 441e–442b",
-    "why": "O <em>Fédon</em> pede a purificação dos prazeres do corpo; a <em>República</em> põe a razão no comando das outras partes da alma, com o ânimo como aliado."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Fédon 64d–67a; República IV 441e–442b",
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": -0.5,
@@ -356,10 +356,10 @@
     "why": "Sem base encontrada."
    },
    "meios": {
-    "value": 0.5,
-    "status": "reconstruida",
-    "source": "<em>República</em> III 389b, 414b–c; <em>Político</em> 293c–e",
-    "why": "O governante pode mentir pelo bem da cidade (a \"nobre mentira\"), e o verdadeiro político pode matar ou exilar para curá-la."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "República III 389b, 414b–c; Político 293c–e",
+    "why": "O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica."
    },
    "natureza": {
     "value": null,
@@ -445,16 +445,16 @@
     "why": "Mudar leis com facilidade enfraquece o hábito de obedecer; só vale para ganhos grandes."
    },
    "causa": {
-    "value": -0.5,
-    "status": "disputada",
-    "source": "<em>Metafísica</em> VI.3; <em>Da Interpretação</em> 9",
-    "why": "Há acaso e futuros contingentes; os intérpretes divergem sobre até onde isso vai."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Metafísica VI.3; Da Interpretação 9",
+    "why": "A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica."
    },
    "pior": {
-    "value": 0,
-    "status": "disputada",
-    "source": "<em>Política</em> II.5",
-    "why": "Defende a propriedade privada com uso comum; critica o comunismo de Platão."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Política II.5",
+    "why": "Socorro aos pobres, igualdade de posses, crítica da exploração e utilidade marginal não estabelecem adesão nem oposição ao princípio da diferença institucional de Rawls. O número anterior foi suspenso para este recorte até pesquisa específica."
    },
    "copia": {
     "value": null,
@@ -475,10 +475,10 @@
     "why": "Há critérios para uma boa tragédia (unidade, enredo, catarse)."
    },
    "dor": {
-    "value": -1,
-    "status": "reconstruida",
-    "source": "<em>Política</em> I.8, 1256b",
-    "why": "Os animais existem em vista dos seres humanos."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Política I.8, 1256b",
+    "why": "Ausência de fala, contratos, direitos iguais ou proibição absoluta de matar não implica ausência de consideração moral direta pelo sofrimento. A referência anterior não basta para essa conclusão; atribuição suspensa até pesquisa específica."
    },
    "evidencia": {
     "value": null,
@@ -487,10 +487,10 @@
     "why": "A <em>EN</em> I.3 pede a precisão própria de cada assunto, mas isso não responde à pergunta."
    },
    "pessoal": {
-    "value": -1,
-    "status": "disputada",
-    "source": "<em>Metafísica</em> XII.9 1074b; <em>EN</em> X.8 1179a",
-    "why": "O primeiro motor pensa só a si mesmo. Na <em>EN</em> há uma frase condicional (\"se os deuses se ocupam das coisas humanas\"), que alguns leem como abertura."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Metafísica XII.9 1074b; EN X.8 1179a",
+    "why": "A referência anterior não estabelece uma posição determinada sobre providência humana efetiva neste recorte. Suspensão de juízo, hipótese condicional, origem divina, crítica de uma prova e ausência de um Deus criador não equivalem automaticamente à mesma resposta; atribuição suspensa até pesquisa específica."
    },
    "depois": {
     "value": -0.5,
@@ -513,8 +513,8 @@
    "paixoes": {
     "value": -1,
     "status": "explicita",
-    "source": "<em>EN</em> II.6 1106b; IV.5 1125b–1126a",
-    "why": "Sentir raiva, medo ou prazer na hora e na medida certas é próprio da virtude; não sentir raiva quando se deve é um defeito."
+    "source": "<em>Ética a Nicômaco</em> IV.5, 1125b–1126a",
+    "why": "Elogia sentir raiva com as pessoas, na ocasião e na medida certas; a ausência de raiva devida também é um defeito."
    },
    "proximos": {
     "value": 1,
@@ -547,10 +547,10 @@
     "why": "Sem base encontrada."
    },
    "natureza": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>Política</em> I.8 1256b",
-    "why": "As plantas existem para os animais, e os animais para o ser humano."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Política I.8 1256b",
+    "why": "O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica."
    }
   }
  },
@@ -631,9 +631,9 @@
    },
    "causa": {
     "value": -1,
-    "status": "explicita",
-    "source": "<em>Carta a Meneceu</em> 133–134; Lucrécio II.251–293",
-    "why": "Rejeita a necessidade universal: o desvio dos átomos não tem causa anterior."
+    "status": "reconstruida",
+    "source": "<em>Carta a Meneceu</em> 133–134",
+    "why": "Distingue necessidade, acaso e o que depende de nós, recusando um destino que governe tudo. A resposta ao contrafactual moderno de condições idênticas é uma reconstrução, não uma tese de que decisões são eventos sem causa."
    },
    "pior": {
     "value": null,
@@ -648,10 +648,10 @@
     "why": "Sem base encontrada."
    },
    "eletrons": {
-    "value": 1,
-    "status": "explicita",
-    "source": "<em>Carta a Heródoto</em> 38–39",
-    "why": "Afirma átomos invisíveis como reais, inferidos a partir do que se vê."
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Carta a Heródoto</em> 38–41",
+    "why": "Infere corpos elementares e vazio a partir dos fenômenos. É aproximação histórica à crença em entidades inobserváveis, não uma posição sobre elétrons ou uma adesão à ciência contemporânea."
    },
    "gosto": {
     "value": null,
@@ -660,10 +660,10 @@
     "why": "Sem base encontrada."
    },
    "dor": {
-    "value": -0.5,
-    "status": "explicita",
+    "value": null,
+    "status": "nao-documentada",
     "source": "KD 32",
-    "why": "Com os animais que não podem fazer pactos não há justiça nem injustiça."
+    "why": "Ausência de fala, contratos, direitos iguais ou proibição absoluta de matar não implica ausência de consideração moral direta pelo sofrimento. A referência anterior não basta para essa conclusão; atribuição suspensa até pesquisa específica."
    },
    "evidencia": {
     "value": 0.5,
@@ -673,9 +673,9 @@
    },
    "pessoal": {
     "value": -1,
-    "status": "explicita",
-    "source": "<em>Máximas</em> 1; <em>Carta a Meneceu</em> 123–124",
-    "why": "Os deuses existem, felizes e imperturbáveis, e não se ocupam de nós."
+    "status": "reconstruida",
+    "source": "<em>Máximas Principais</em> 1; <em>Carta a Meneceu</em> 123–124",
+    "why": "A bem-aventurança divina exclui perturbação e administração dos acontecimentos humanos. Reconstrução da negação de providência humana; não nega a existência de deuses."
    },
    "depois": {
     "value": -1,
@@ -696,10 +696,10 @@
     "why": "As virtudes são inseparáveis da vida agradável, mas valem como meio para o prazer."
    },
    "paixoes": {
-    "value": 0.5,
-    "status": "reconstruida",
-    "source": "<em>Carta a Meneceu</em> 127–128; <em>Máximas</em> 29",
-    "why": "O fim é a ausência de perturbação, cortando os desejos vãos; o sábio ainda sente dor."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Carta a Meneceu 127–128; Máximas 29",
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": 0.5,
@@ -881,10 +881,10 @@
     "why": "O treino (<em>askēsis</em>) do corpo e da alma é o caminho da virtude."
    },
    "paixoes": {
-    "value": 0.5,
-    "status": "reconstruida",
+    "value": null,
+    "status": "nao-documentada",
     "source": "DL VI.70–71",
-    "why": "O treino serve para tornar a pessoa indiferente ao prazer e à dor."
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": -0.5,
@@ -1000,10 +1000,10 @@
     "why": "Segue as leis e os costumes do lugar, sem opinião."
    },
    "causa": {
-    "value": 0,
-    "status": "explicita",
+    "value": null,
+    "status": "nao-documentada",
     "source": "PH III.13–29",
-    "why": "Suspende o juízo sobre a existência de causas."
+    "why": "A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica."
    },
    "pior": {
     "value": null,
@@ -1042,10 +1042,10 @@
     "why": "Não dá assentimento ao que não é evidente; só às aparências. Não afirma que crer seja um erro, porque isso seria outro dogma."
    },
    "pessoal": {
-    "value": 0,
-    "status": "explicita",
+    "value": null,
+    "status": "nao-documentada",
     "source": "PH III.2–12",
-    "why": "Diz, seguindo o costume, que os deuses existem e providenciam, sem crer dogmaticamente; os argumentos sobre a providência se equilibram."
+    "why": "A referência anterior não estabelece uma posição determinada sobre providência humana efetiva neste recorte. Suspensão de juízo, hipótese condicional, origem divina, crítica de uma prova e ausência de um Deus criador não equivalem automaticamente à mesma resposta; atribuição suspensa até pesquisa específica."
    },
    "depois": {
     "value": null,
@@ -1066,10 +1066,10 @@
     "why": "Sem base encontrada."
    },
    "paixoes": {
-    "value": -0.5,
-    "status": "explicita",
+    "value": null,
+    "status": "nao-documentada",
     "source": "PH I.25–30",
-    "why": "O cético busca imperturbabilidade nas opiniões e moderação (<em>metriopatheia</em>) nos afetos inevitáveis, como a fome e a dor."
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": null,
@@ -1186,9 +1186,9 @@
    },
    "causa": {
     "value": 1,
-    "status": "explicita",
-    "source": "<em>Cartas</em> 107.11; <em>Sobre a Providência</em> 5.8",
-    "why": "O destino conduz tudo por uma cadeia de causas."
+    "status": "reconstruida",
+    "source": "<em>Sobre a Providência</em> 5.8",
+    "why": "A cadeia do destino ordena todos os acontecimentos públicos e privados segundo uma lei duradoura. A aplicação à hipótese moderna de repetir uma decisão sob condições idênticas é uma reconstrução da necessidade estoica, não simples inferência de que tudo tem alguma causa."
    },
    "pior": {
     "value": null,
@@ -1215,10 +1215,10 @@
     "why": "Sem base encontrada."
    },
    "dor": {
-    "value": -0.5,
-    "status": "disputada",
-    "source": "<em>Cartas</em> 108.17–22; <em>Sobre a Ira</em> I.3",
-    "why": "Foi vegetariano na juventude por argumentos pitagóricos, mas segue a tese estoica de que os animais não têm razão."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Cartas 108.17–22; Sobre a Ira I.3",
+    "why": "Ausência de fala, contratos, direitos iguais ou proibição absoluta de matar não implica ausência de consideração moral direta pelo sofrimento. A referência anterior não basta para essa conclusão; atribuição suspensa até pesquisa específica."
    },
    "evidencia": {
     "value": null,
@@ -1229,8 +1229,8 @@
    "pessoal": {
     "value": 1,
     "status": "explicita",
-    "source": "<em>Da providência</em> I–II",
-    "why": "Deus ama os bons como um pai severo e os põe à prova."
+    "source": "<em>Sobre a Providência</em> I–II",
+    "why": "A providência inclui o cuidado divino com os bons; as dificuldades podem ser entendidas como parte desse cuidado. Ordem racional estoica não recebe valor neutro só por diferir do teísmo pessoal moderno."
    },
    "depois": {
     "value": 0,
@@ -1253,8 +1253,8 @@
    "paixoes": {
     "value": 1,
     "status": "explicita",
-    "source": "<em>Da ira</em> I.8–12; <em>Cartas</em> 116",
-    "why": "As paixões devem ser extirpadas, não moderadas; o homem bom protege o pai por dever, sem raiva."
+    "source": "<em>Da Ira</em> I.8–12",
+    "why": "Rejeita a utilidade da ira: o homem bom pode proteger o pai por dever sem sentir raiva. Não se atribui a eliminação de todos os sentimentos."
    },
    "proximos": {
     "value": -0.5,
@@ -1281,16 +1281,16 @@
     "why": "Sem base encontrada."
    },
    "meios": {
-    "value": -0.5,
-    "status": "reconstruida",
-    "source": "<em>Da clemência</em> I",
-    "why": "Aconselha a Nero clemência, e não crueldade, como base do poder."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Da clemência I",
+    "why": "O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica."
    },
    "natureza": {
-    "value": -0.5,
-    "status": "reconstruida",
-    "source": "Cícero, <em>Da natureza dos deuses</em> II.154–162",
-    "why": "Para os estoicos, o mundo foi feito para deuses e homens. É doutrina da escola, não uma passagem dele."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Cícero, Da natureza dos deuses II.154–162",
+    "why": "O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica."
    }
   }
  },
@@ -1370,10 +1370,10 @@
     "why": "Não espere a República de Platão; contente-se com um pequeno progresso."
    },
    "causa": {
-    "value": 1,
-    "status": "explicita",
-    "source": "<em>Meditações</em> 10.5",
-    "why": "Tudo o que acontece a você foi preparado desde a eternidade."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Meditações 10.5",
+    "why": "A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica."
    },
    "pior": {
     "value": null,
@@ -1400,10 +1400,10 @@
     "why": "Sem base encontrada."
    },
    "dor": {
-    "value": -0.5,
-    "status": "explicita",
-    "source": "<em>Meditações</em> 6.23",
-    "why": "Trate com generosidade os animais, que não têm razão, como quem tem razão trata quem não tem."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Meditações 6.23",
+    "why": "Ausência de fala, contratos, direitos iguais ou proibição absoluta de matar não implica ausência de consideração moral direta pelo sofrimento. A referência anterior não basta para essa conclusão; atribuição suspensa até pesquisa específica."
    },
    "evidencia": {
     "value": null,
@@ -1436,10 +1436,10 @@
     "why": "Exorta a si mesmo a ser simples, bom, justo e piedoso, a exemplo de Antonino."
    },
    "paixoes": {
-    "value": 1,
-    "status": "reconstruida",
-    "source": "<em>Meditações</em> XI.18; VII.24",
-    "why": "A raiva é indigna do ser racional; mansidão é força."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Meditações XI.18; VII.24",
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": -0.5,
@@ -1585,10 +1585,10 @@
     "why": "A beleza é unidade, número e ordem: tem medida objetiva."
    },
    "dor": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>A Cidade de Deus</em> I.20",
-    "why": "Não há comunidade de direitos com os animais."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "A Cidade de Deus I.20",
+    "why": "Ausência de fala, contratos, direitos iguais ou proibição absoluta de matar não implica ausência de consideração moral direta pelo sofrimento. A referência anterior não basta para essa conclusão; atribuição suspensa até pesquisa específica."
    },
    "evidencia": {
     "value": -0.5,
@@ -1599,8 +1599,8 @@
    "pessoal": {
     "value": 1,
     "status": "explicita",
-    "source": "<em>Confissões</em> I.1; III.11.19",
-    "why": "Deus cuida de cada um como se fosse o único."
+    "source": "<em>Confissões</em> III.11.19",
+    "why": "Apresenta Deus como quem cuida de cada pessoa e de todas; no episódio, o cuidado não depende de o autor já reconhecer Deus."
    },
    "depois": {
     "value": 1,
@@ -1621,10 +1621,10 @@
     "why": "\"Ama e faz o que quiseres\": a ordem do amor vem antes das regras."
    },
    "paixoes": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>Cidade de Deus</em> XIV.9",
-    "why": "Critica a apatia estoica: os cidadãos da cidade de Deus sentem medo, desejo, dor e alegria."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Cidade de Deus XIV.9",
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": 0.5,
@@ -1651,16 +1651,16 @@
     "why": "Sem base encontrada."
    },
    "meios": {
-    "value": -0.5,
-    "status": "reconstruida",
-    "source": "<em>Contra Fausto</em> XXII.74–75; <em>Contra a mentira</em>",
-    "why": "Admite a guerra justa, mas nunca fazer o mal para obter um bem, nem mentir."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Contra Fausto XXII.74–75; Contra a mentira",
+    "why": "O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica."
    },
    "natureza": {
-    "value": 0.5,
-    "status": "disputada",
-    "source": "<em>Cidade de Deus</em> XII.4; I.20",
-    "why": "Todas as naturezas são boas pelo que são, não pela conveniência humana; mas o \"não matarás\" não vale para animais e plantas."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Cidade de Deus XII.4; I.20",
+    "why": "O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica."
    }
   }
  },
@@ -1741,15 +1741,15 @@
    },
    "causa": {
     "value": -0.5,
-    "status": "explicita",
-    "source": "<em>ST</em> I, q.22, a.4; q.115, a.6",
-    "why": "A providência não impõe necessidade a tudo: há causas contingentes."
+    "status": "reconstruida",
+    "source": "<em>ST</em> I, q.115, a.4; I, q.83, a.1",
+    "why": "A influência dos corpos celestes não determina a vontade; o juízo racional permite escolhas não fixadas pelo instinto. É aproximação ao debate moderno, sem negar a providência."
    },
    "pior": {
-    "value": 0.5,
-    "status": "explicita",
-    "source": "<em>ST</em> II-II, q.66, a.7",
-    "why": "Em necessidade urgente, os bens se tornam comuns."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "ST II-II, q.66, a.7",
+    "why": "Socorro aos pobres, igualdade de posses, crítica da exploração e utilidade marginal não estabelecem adesão nem oposição ao princípio da diferença institucional de Rawls. O número anterior foi suspenso para este recorte até pesquisa específica."
    },
    "copia": {
     "value": null,
@@ -1771,9 +1771,9 @@
    },
    "dor": {
     "value": -1,
-    "status": "explicita",
-    "source": "<em>Suma contra os Gentios</em> III.112",
-    "why": "Não há deveres diretos para com os animais; a crueldade importa porque pode endurecer contra os homens."
+    "status": "reconstruida",
+    "source": "<em>Suma contra os Gentios</em> III.112, §§12–13, tradução de Vernon J. Bourke",
+    "why": "A passagem explica proibições de crueldade animal por seus efeitos sobre os humanos ou por razões simbólicas. Aplicação reconstruída ao critério de consideração direta do teste; não se deduz ausência de sofrimento da ausência de razão."
    },
    "evidencia": {
     "value": -0.5,
@@ -1784,8 +1784,8 @@
    "pessoal": {
     "value": 1,
     "status": "explicita",
-    "source": "<em>ST</em> I q.20; q.22",
-    "why": "Deus ama todas as coisas, e a providência alcança cada uma."
+    "source": "<em>ST</em> I, q.22, a.2; II-II, q.83, a.2",
+    "why": "A providência inclui particulares e atos humanos. A oração pode integrar as causas dispostas por ela sem mudar a vontade divina; isso não torna sua posição disputada entre providência e ausência de providência."
    },
    "depois": {
     "value": 1,
@@ -1808,8 +1808,8 @@
    "paixoes": {
     "value": -1,
     "status": "explicita",
-    "source": "<em>ST</em> I-II q.24 a.2; q.59 a.2",
-    "why": "Contra os estoicos: as paixões moderadas pela razão são boas."
+    "source": "<em>ST</em> II-II, q.158, a.1",
+    "why": "A ira dirigida pela razão contra o vício pode ser boa e louvável; não se condena toda ira."
    },
    "proximos": {
     "value": 1,
@@ -1836,16 +1836,16 @@
     "why": "Sem base encontrada."
    },
    "meios": {
-    "value": -0.5,
-    "status": "explicita",
-    "source": "<em>ST</em> II-II q.40; q.64 a.6",
-    "why": "Há guerra justa, mas nunca é lícito matar o inocente."
-   },
-   "natureza": {
     "value": -1,
     "status": "explicita",
-    "source": "<em>Suma contra os gentios</em> III.112; <em>ST</em> II-II q.64 a.1",
-    "why": "Plantas e animais existem para o uso humano."
+    "source": "<em>ST</em> II-II, q.64, a.6",
+    "why": "Rejeita matar o inocente. A pergunta trata de morte deliberadamente escolhida como meio; não confunde isso com dano acidental ou com a discussão do duplo efeito."
+   },
+   "natureza": {
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Suma contra os gentios III.112; ST II-II q.64 a.1",
+    "why": "O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica."
    }
   }
  },
@@ -1925,10 +1925,10 @@
     "why": "Admira os fundadores de novas ordens, mas a renovação que defende é uma volta aos princípios originais."
    },
    "causa": {
-    "value": -0.5,
-    "status": "reconstruida",
-    "source": "<em>O Príncipe</em> 25",
-    "why": "Rejeita a opinião de que \"as coisas do mundo\" são tão governadas pela fortuna e por Deus que a prudência não pode corrigi-las: a fortuna é árbitra de metade das nossas ações e deixa a outra metade a nós. Fala de fortuna, não de causas no sentido moderno; por isso reconstruída e só -0,5."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "O Príncipe 25",
+    "why": "A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica."
    },
    "pior": {
     "value": null,
@@ -2021,10 +2021,10 @@
     "why": "A liberdade das cidades é não viver sob a vontade de outro; a leitura republicana de Skinner e Pettit parte dele."
    },
    "meios": {
-    "value": 1,
-    "status": "explicita",
-    "source": "<em>O Príncipe</em> 8, 15, 18; <em>Discursos</em> I.9",
-    "why": "A crueldade \"bem usada\"; \"o fato acusa, o efeito escusa\"."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "O Príncipe 8, 15, 18; Discursos I.9",
+    "why": "O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica."
    },
    "natureza": {
     "value": null,
@@ -2141,9 +2141,9 @@
    },
    "dor": {
     "value": 0.5,
-    "status": "explicita",
-    "source": "<em>Ensaios</em> II.11, II.12",
-    "why": "Diz sentir compaixão pelos animais e condena a crueldade contra eles."
+    "status": "reconstruida",
+    "source": "<em>Ensaios</em> II.11, final",
+    "why": "A condenação da crueldade e a benevolência para com animais sustentam consideração por eles. Aproximação ao critério de sofrimento, sem atribuir uma teoria moderna de condições necessárias e suficientes."
    },
    "evidencia": {
     "value": 0,
@@ -2176,10 +2176,10 @@
     "why": "Sem base encontrada."
    },
    "paixoes": {
-    "value": -0.5,
-    "status": "reconstruida",
-    "source": "<em>Ensaios</em> III.10; III.13",
-    "why": "Recomenda poupar a vontade e moderar, não arrancar, as paixões."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Ensaios III.10; III.13",
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": null,
@@ -2206,16 +2206,16 @@
     "why": "Sem base encontrada."
    },
    "meios": {
-    "value": -0.5,
-    "status": "explicita",
-    "source": "<em>Ensaios</em> III.1",
-    "why": "\"Do útil e do honesto\": reconhece que o Estado às vezes precisa de ações vis, mas recusa fazê-las."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Ensaios III.1",
+    "why": "O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica."
    },
    "natureza": {
     "value": 0.5,
-    "status": "explicita",
-    "source": "<em>Ensaios</em> II.11; II.12",
-    "why": "Devemos justiça aos homens e benevolência às outras criaturas, \"até às árvores e plantas\"; critica a presunção humana sobre os animais."
+    "status": "reconstruida",
+    "source": "<em>Ensaios</em> II.11, final",
+    "why": "Estende um dever de humanidade e respeito a árvores e plantas. Aproximação limitada ao valor para além dos seres sencientes; não lhe atribui uma teoria moderna do valor dos ecossistemas."
    }
   }
  },
@@ -2295,16 +2295,16 @@
     "why": "A rebelião e as doutrinas que enfraquecem o soberano são a doença do Estado."
    },
    "causa": {
-    "value": 1,
-    "status": "explicita",
-    "source": "<em>Of Liberty and Necessity</em>",
-    "why": "Toda ação tem causas necessárias."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Of Liberty and Necessity",
+    "why": "A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica."
    },
    "pior": {
-    "value": 0.5,
-    "status": "explicita",
-    "source": "<em>Leviatã</em> 30",
-    "why": "Quem não pode se sustentar não deve ficar à caridade privada: o Estado deve provê-lo."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Leviatã 30",
+    "why": "Socorro aos pobres, igualdade de posses, crítica da exploração e utilidade marginal não estabelecem adesão nem oposição ao princípio da diferença institucional de Rawls. O número anterior foi suspenso para este recorte até pesquisa específica."
    },
    "copia": {
     "value": null,
@@ -2325,10 +2325,10 @@
     "why": "Sem base encontrada."
    },
    "dor": {
-    "value": -0.5,
-    "status": "reconstruida",
-    "source": "<em>Leviatã</em> 14",
-    "why": "Não é possível fazer pactos com animais, e sem pacto não há justiça."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Leviatã 14",
+    "why": "Ausência de fala, contratos, direitos iguais ou proibição absoluta de matar não implica ausência de consideração moral direta pelo sofrimento. A referência anterior não basta para essa conclusão; atribuição suspensa até pesquisa específica."
    },
    "evidencia": {
     "value": null,
@@ -2361,10 +2361,10 @@
     "why": "As virtudes morais são as leis de natureza, meios para a paz."
    },
    "paixoes": {
-    "value": -1,
-    "status": "reconstruida",
-    "source": "<em>Leviatã</em> 6, 11",
-    "why": "As paixões movem toda ação; a felicidade é um contínuo desejo, não a quietude."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Leviatã 6, 11",
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": null,
@@ -2391,10 +2391,10 @@
     "why": "Liberdade é ausência de impedimentos externos; o cidadão de Luca não é mais livre que o de Constantinopla por isso."
    },
    "meios": {
-    "value": 0.5,
-    "status": "reconstruida",
-    "source": "<em>Leviatã</em> 18",
-    "why": "O soberano pode usar todos os meios necessários para a paz."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Leviatã 18",
+    "why": "O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica."
    },
    "natureza": {
     "value": null,
@@ -2480,10 +2480,10 @@
     "why": "Obedecer às leis e aos costumes do país; não pretende reformar o Estado."
    },
    "causa": {
-    "value": 0,
-    "status": "disputada",
-    "source": "<em>Princípios</em> II.37; I.40–41",
-    "why": "A natureza é mecânica, mas a vontade é livre; ele diz não saber conciliar isso com a providência."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Princípios II.37; I.40–41",
+    "why": "A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica."
    },
    "pior": {
     "value": null,
@@ -2498,10 +2498,10 @@
     "why": "Sem base encontrada."
    },
    "eletrons": {
-    "value": 1,
-    "status": "explicita",
-    "source": "<em>Princípios</em> IV.201",
-    "why": "Explica tudo por partículas pequenas demais para serem vistas."
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Princípios da Filosofia</em> IV.201–206",
+    "why": "Afirma partículas imperceptíveis, mas distingue certeza moral e certeza metafísica e admite mecanismos particulares alternativos. A aproximação ao realismo contemporâneo é limitada; não é uma tese sobre elétrons."
    },
    "gosto": {
     "value": null,
@@ -2510,10 +2510,10 @@
     "why": "Sem base encontrada."
    },
    "dor": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>Discurso</em> V; carta a Newcastle, 23/11/1646",
-    "why": "Os animais são autômatos, sem pensamento."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Discurso V; carta a Newcastle, 23/11/1646",
+    "why": "Ausência de fala, contratos, direitos iguais ou proibição absoluta de matar não implica ausência de consideração moral direta pelo sofrimento. A referência anterior não basta para essa conclusão; atribuição suspensa até pesquisa específica."
    },
    "evidencia": {
     "value": 0.5,
@@ -2522,10 +2522,10 @@
     "why": "O erro vem de julgar além do que se percebe clara e distintamente; mas ele exclui as verdades da fé (<em>Discurso</em> III)."
    },
    "pessoal": {
-    "value": 0.5,
-    "status": "reconstruida",
-    "source": "<em>Meditações</em> IV; <em>Princípios</em> I.28",
-    "why": "Deus é bom e não enganador, mas seus fins são impenetráveis."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Meditações IV; Princípios I.28",
+    "why": "A referência anterior não estabelece uma posição determinada sobre providência humana efetiva neste recorte. Suspensão de juízo, hipótese condicional, origem divina, crítica de uma prova e ausência de um Deus criador não equivalem automaticamente à mesma resposta; atribuição suspensa até pesquisa específica."
    },
    "depois": {
     "value": 0.5,
@@ -2546,10 +2546,10 @@
     "why": "A generosidade é \"a chave de todas as outras virtudes\" (art. 161); a moral provisória é feita de máximas de conduta."
    },
    "paixoes": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>As paixões da alma</em> 211–212",
-    "why": "As paixões são boas por natureza; só se evita o mau uso e o excesso."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "As paixões da alma 211–212",
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": null,
@@ -2582,10 +2582,10 @@
     "why": "Sem base encontrada."
    },
    "natureza": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>Discurso</em> VI",
-    "why": "Tornar-nos \"senhores e possuidores da natureza\"."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Discurso VI",
+    "why": "O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica."
    }
   }
  },
@@ -2668,7 +2668,7 @@
     "value": 1,
     "status": "explicita",
     "source": "<em>Ética</em> I, prop. 29",
-    "why": "Nada na natureza é contingente; tudo é determinado."
+    "why": "Nada na natureza é contingente: os acontecimentos são determinados pela necessidade da natureza divina."
    },
    "pior": {
     "value": null,
@@ -2689,16 +2689,16 @@
     "why": "Sem base encontrada."
    },
    "gosto": {
-    "value": -0.5,
-    "status": "explicita",
-    "source": "<em>Ética</em> I, apêndice",
-    "why": "Beleza e feiura são modos de imaginar, relativos à nossa constituição."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Ética I, apêndice",
+    "why": "Negar um belo independente do observador, adotar o prazer como critério ou observar contrastes culturais não basta para concluir que razões nunca qualificam melhor uma avaliação estética. A atribuição negativa anterior foi retirada."
    },
    "dor": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>Ética</em> IV, prop. 37, escólio 1",
-    "why": "Podemos usar os animais como quisermos; não há laço moral com eles."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Ética IV, prop. 37, escólio 1",
+    "why": "Ausência de fala, contratos, direitos iguais ou proibição absoluta de matar não implica ausência de consideração moral direta pelo sofrimento. A referência anterior não basta para essa conclusão; atribuição suspensa até pesquisa específica."
    },
    "evidencia": {
     "value": 0,
@@ -2709,8 +2709,8 @@
    "pessoal": {
     "value": -1,
     "status": "explicita",
-    "source": "<em>Ética</em> V prop. 17 cor.; I apêndice",
-    "why": "Deus não tem paixões e não ama nem odeia ninguém; a ideia de um Deus que age por fins é preconceito."
+    "source": "<em>Ética</em> I, apêndice",
+    "why": "Rejeita uma natureza orientada por fins e interesses humanos. A necessidade natural não equivale ao cuidado providencial definido no teste; não se usa apenas a frase de que Deus não tem paixões."
    },
    "depois": {
     "value": 0,
@@ -2731,10 +2731,10 @@
     "why": "A ética descreve o \"homem livre\", guiado pela razão, mais do que regras."
    },
    "paixoes": {
-    "value": 0.5,
-    "status": "explicita",
-    "source": "<em>Ética</em> V prop. 3",
-    "why": "Um afeto que é paixão deixa de sê-lo quando formamos dele uma ideia clara; não se eliminam os afetos, transformam-se."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Ética V prop. 3",
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": null,
@@ -2767,10 +2767,10 @@
     "why": "Sem base encontrada."
    },
    "natureza": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>Ética</em> IV prop. 37 esc. 1",
-    "why": "A proibição de matar animais vem de superstição; podemos usá-los como convier."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Ética IV prop. 37 esc. 1",
+    "why": "O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica."
    }
   }
  },
@@ -2856,22 +2856,22 @@
     "why": "Sem base encontrada."
    },
    "pior": {
-    "value": 0,
-    "status": "disputada",
-    "source": "<em>Segundo Tratado</em> §27; <em>Primeiro Tratado</em> §42",
-    "why": "Defende a propriedade pelo trabalho, mas o necessitado tem direito ao excedente alheio."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Segundo Tratado §27; Primeiro Tratado §42",
+    "why": "Socorro aos pobres, igualdade de posses, crítica da exploração e utilidade marginal não estabelecem adesão nem oposição ao princípio da diferença institucional de Rawls. O número anterior foi suspenso para este recorte até pesquisa específica."
    },
    "copia": {
-    "value": 0.5,
-    "status": "reconstruida",
-    "source": "<em>Ensaio</em> II.27.9–16",
-    "why": "A pessoa vai até onde vai a consciência (o príncipe e o sapateiro); o corpo não decide."
+    "value": 1,
+    "status": "explicita",
+    "source": "<em>Ensaio sobre o Entendimento Humano</em> II.27.15",
+    "why": "No exemplo do príncipe e do sapateiro, a consciência da vida passada acompanha a mesma pessoa em outro corpo. Isso não resolve o caso de cópias simultâneas nem endossa qualquer teletransportador."
    },
    "eletrons": {
-    "value": 0,
-    "status": "disputada",
-    "source": "<em>Ensaio</em> IV.3.25–26",
-    "why": "Aceita corpúsculos invisíveis, mas acha que suas essências reais nos são inacessíveis."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Ensaio IV.3.25–26",
+    "why": "A fonte anteriormente usada não basta para uma posição neste recorte: falar de instrumentos, limitar o conhecimento das essências ou defender uma forma particular de realismo exige distinguir crença, conhecimento e aceitação de teorias. Atribuição suspensa até pesquisa específica."
    },
    "gosto": {
     "value": null,
@@ -2880,10 +2880,10 @@
     "why": "Sem base encontrada."
    },
    "dor": {
-    "value": -0.5,
-    "status": "explicita",
-    "source": "<em>Alguns Pensamentos sobre a Educação</em> §116",
-    "why": "A crueldade com animais é má porque endurece as crianças contra os homens."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Alguns Pensamentos sobre a Educação §116",
+    "why": "Ausência de fala, contratos, direitos iguais ou proibição absoluta de matar não implica ausência de consideração moral direta pelo sofrimento. A referência anterior não basta para essa conclusão; atribuição suspensa até pesquisa específica."
    },
    "evidencia": {
     "value": 1,
@@ -2892,10 +2892,10 @@
     "why": "O amor à verdade é não receber nenhuma proposição com mais segurança do que as provas permitem; mesmo a revelação é julgada pela razão."
    },
    "pessoal": {
-    "value": 1,
-    "status": "reconstruida",
-    "source": "<em>Segundo tratado</em> II.6",
-    "why": "Somos obra de Deus, enviados ao mundo por ordem dele e para servi-lo."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Segundo tratado II.6",
+    "why": "A referência anterior não estabelece uma posição determinada sobre providência humana efetiva neste recorte. Suspensão de juízo, hipótese condicional, origem divina, crítica de uma prova e ausência de um Deus criador não equivalem automaticamente à mesma resposta; atribuição suspensa até pesquisa específica."
    },
    "depois": {
     "value": 1,
@@ -2952,10 +2952,10 @@
     "why": "Sem base encontrada."
    },
    "natureza": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>Segundo tratado</em> V.37, 42",
-    "why": "A terra deixada sem cultivo é desperdício; o trabalho é que dá valor a quase tudo."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Segundo tratado V.37, 42",
+    "why": "O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica."
    }
   }
  },
@@ -3036,21 +3036,21 @@
    },
    "causa": {
     "value": 1,
-    "status": "explicita",
-    "source": "<em>Investigação</em> VIII; <em>Tratado</em> 2.3.1–2",
-    "why": "Doutrina da necessidade: as ações seguem dos motivos como os efeitos das causas."
+    "status": "reconstruida",
+    "source": "<em>Investigação sobre o Entendimento Humano</em> VIII.1",
+    "why": "Defende a necessidade das ações pela uniformidade da relação entre motivos, caráter e condutas. A tradução para a hipótese de repetição exata é uma reconstrução; não lhe atribui uma necessidade metafísica além de sua análise da causalidade."
    },
    "pior": {
-    "value": -0.5,
-    "status": "explicita",
-    "source": "<em>Investigação sobre os Princípios da Moral</em> III.2",
-    "why": "A igualdade perfeita de posses é impraticável e destrutiva."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Investigação sobre os Princípios da Moral III.2",
+    "why": "Socorro aos pobres, igualdade de posses, crítica da exploração e utilidade marginal não estabelecem adesão nem oposição ao princípio da diferença institucional de Rawls. O número anterior foi suspenso para este recorte até pesquisa específica."
    },
    "copia": {
-    "value": 0.5,
-    "status": "disputada",
-    "source": "<em>Tratado</em> 1.4.6; Parfit, <em>Reasons and Persons</em>, ap. J",
-    "why": "A identidade pessoal é uma \"ficção\"; Parfit lê Hume como precursor da sua visão, mas a projeção é discutível."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Tratado 1.4.6; Parfit, Reasons and Persons, ap. J",
+    "why": "A crítica a um eu permanente não determina a resposta à transferência da consciência nem à identidade de uma cópia. Atribuição anterior retirada; falta base específica para este cenário."
    },
    "eletrons": {
     "value": null,
@@ -3061,8 +3061,8 @@
    "gosto": {
     "value": 0.5,
     "status": "explicita",
-    "source": "\"Do Padrão do Gosto\" (1757)",
-    "why": "Há um padrão do gosto, fixado pelo veredito de críticos qualificados."
+    "source": "“Do Padrão do Gosto” (1757)",
+    "why": "A base sentimental da beleza não iguala todos os julgamentos: prática, comparação, delicadeza e afastamento de preconceitos qualificam a apreciação. Admite diferenças de temperamento e contexto que não se eliminam por um padrão único."
    },
    "dor": {
     "value": null,
@@ -3077,10 +3077,10 @@
     "why": "O sábio proporciona sua crença à evidência."
    },
    "pessoal": {
-    "value": -0.5,
-    "status": "reconstruida",
-    "source": "<em>Diálogos sobre a religião natural</em> XI–XII",
-    "why": "A causa da ordem talvez tenha alguma analogia remota com a inteligência, mas não há como inferir bondade."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Diálogos sobre a religião natural XI–XII",
+    "why": "A referência anterior não estabelece uma posição determinada sobre providência humana efetiva neste recorte. Suspensão de juízo, hipótese condicional, origem divina, crítica de uma prova e ausência de um Deus criador não equivalem automaticamente à mesma resposta; atribuição suspensa até pesquisa específica."
    },
    "depois": {
     "value": -1,
@@ -3101,10 +3101,10 @@
     "why": "As ações só têm mérito como sinais do caráter; a virtude é uma qualidade da mente aprovada por quem a observa."
    },
    "paixoes": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>Tratado</em> 2.3.3",
-    "why": "A razão é, e deve ser, escrava das paixões."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Tratado 2.3.3",
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": 0.5,
@@ -3226,10 +3226,10 @@
     "why": "Sem base encontrada."
    },
    "pior": {
-    "value": 0.5,
-    "status": "explicita",
-    "source": "<em>Contrato Social</em> II.11",
-    "why": "A legislação deve sempre tender a manter a igualdade."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Contrato Social II.11",
+    "why": "Socorro aos pobres, igualdade de posses, crítica da exploração e utilidade marginal não estabelecem adesão nem oposição ao princípio da diferença institucional de Rawls. O número anterior foi suspenso para este recorte até pesquisa específica."
    },
    "copia": {
     "value": null,
@@ -3250,10 +3250,10 @@
     "why": "Sem base encontrada."
    },
    "dor": {
-    "value": 0.5,
+    "value": 1,
     "status": "explicita",
-    "source": "<em>Discurso sobre a Desigualdade</em>, prefácio",
-    "why": "Os animais são sensíveis e por isso participam do direito natural: não devem ser maltratados sem necessidade."
+    "source": "<em>Discurso sobre a Origem e os Fundamentos da Desigualdade</em>, prefácio",
+    "why": "A sensibilidade, em vez da razão, fundamenta a participação dos animais no direito natural e obrigações humanas para com eles. Essa proteção não exclui conflitos de autopreservação."
    },
    "evidencia": {
     "value": -0.5,
@@ -3263,9 +3263,9 @@
    },
    "pessoal": {
     "value": 0.5,
-    "status": "explicita",
-    "source": "<em>Emílio</em> IV; carta a Voltaire (1756)",
-    "why": "Deus é bom e há uma providência geral, não uma que cuide de cada acontecimento."
+    "status": "reconstruida",
+    "source": "Carta a Voltaire sobre a Providência (18/08/1756)",
+    "why": "Defende providência geral e uma ordem benfazeja, sem convertê-las em favores particulares ou garantia de que cada acontecimento beneficie uma pessoa. Aproximação ao cuidado providencial humano, com esse limite."
    },
    "depois": {
     "value": 0.5,
@@ -3286,10 +3286,10 @@
     "why": "Sem base encontrada."
    },
    "paixoes": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>Emílio</em> IV",
-    "why": "As paixões são os principais instrumentos da nossa conservação; querer destruí-las é vão e ridículo."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Emílio IV",
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": 0.5,
@@ -3322,10 +3322,10 @@
     "why": "Sem base encontrada."
    },
    "natureza": {
-    "value": 0.5,
-    "status": "explicita",
-    "source": "<em>Emílio</em> I",
-    "why": "\"Tudo é bom ao sair das mãos do Autor das coisas; tudo degenera nas mãos do homem.\""
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Emílio I",
+    "why": "O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica."
    }
   }
  },
@@ -3405,16 +3405,16 @@
     "why": "Nega o direito de revolução, mas vê na Revolução Francesa um sinal de progresso moral."
    },
    "causa": {
-    "value": 1,
-    "status": "explicita",
+    "value": null,
+    "status": "nao-documentada",
     "source": "CRP A189/B232",
-    "why": "No mundo dos fenômenos, tudo o que acontece tem uma causa (a Segunda Analogia)."
+    "why": "A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica."
    },
    "pior": {
-    "value": 0.5,
-    "status": "explicita",
+    "value": null,
+    "status": "nao-documentada",
     "source": "MC 6:326",
-    "why": "O Estado pode cobrar impostos para sustentar quem não consegue se manter."
+    "why": "Socorro aos pobres, igualdade de posses, crítica da exploração e utilidade marginal não estabelecem adesão nem oposição ao princípio da diferença institucional de Rawls. O número anterior foi suspenso para este recorte até pesquisa específica."
    },
    "copia": {
     "value": null,
@@ -3430,15 +3430,15 @@
    },
    "gosto": {
     "value": 0.5,
-    "status": "explicita",
-    "source": "CJ §§7–8, 33",
-    "why": "O juízo de gosto exige concordância de todos, mas não se prova por conceitos."
+    "status": "reconstruida",
+    "source": "<em>Crítica do Juízo</em> §§33 e 56–57",
+    "why": "O juízo de gosto não se decide por provas conceituais, mas admite discussão e pretensão à concordância. Aproximação limitada à possibilidade de fundamentar melhor uma apreciação, não demonstração objetiva da beleza."
    },
    "dor": {
     "value": -1,
-    "status": "explicita",
-    "source": "MC 6:442–443",
-    "why": "Só há deveres para com seres racionais; a crueldade com animais é errada por embrutecer quem a pratica."
+    "status": "reconstruida",
+    "source": "<em>Metafísica dos Costumes</em> 6:443, §17",
+    "why": "A proibição de crueldade animal é apresentada como dever do agente para consigo, porque afeta sua disposição moral. É reconstrução para o critério de relevância direta do sofrimento; não exige fala atual dos pacientes morais."
    },
    "evidencia": {
     "value": -0.5,
@@ -3471,10 +3471,10 @@
     "why": "Só a boa vontade é boa sem restrição; o mérito está em agir por dever, mesmo sem inclinação."
    },
    "paixoes": {
-    "value": 0.5,
-    "status": "explicita",
-    "source": "<em>Metafísica dos costumes</em> 6:407–409; <em>Antropologia</em> §§73–74",
-    "why": "Defende a \"apatia moral\" e trata as paixões como doenças da mente; mas há um dever de cultivar a simpatia (6:456)."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Metafísica dos costumes 6:407–409; Antropologia §§73–74",
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": 0,
@@ -3502,15 +3502,15 @@
    },
    "meios": {
     "value": -1,
-    "status": "explicita",
-    "source": "<em>À paz perpétua</em> 8:346–347; <em>Fundamentação</em> 4:429",
-    "why": "Nenhum fim autoriza tratar uma pessoa só como meio; mesmo na guerra há atos proibidos."
+    "status": "reconstruida",
+    "source": "<em>Fundamentação da Metafísica dos Costumes</em> 4:429",
+    "why": "Usar deliberadamente a morte de uma pessoa inocente como instrumento político a trata apenas como meio. É aplicação da fórmula da humanidade ao cenário do site."
    },
    "natureza": {
     "value": -0.5,
-    "status": "explicita",
-    "source": "<em>Metafísica dos costumes</em> 6:443",
-    "why": "Destruir o que é belo na natureza viola um dever para consigo mesmo, não para com ela."
+    "status": "reconstruida",
+    "source": "<em>Metafísica dos Costumes</em> 6:443, §17",
+    "why": "Condena destruir a beleza natural por um dever para consigo e pelo efeito sobre a disposição moral. Aproximação limitada ao polo de deveres indiretos; não autoriza a destruição nem equivale à ética de Singer."
    }
   }
  },
@@ -3596,10 +3596,10 @@
     "why": "Sem base encontrada."
    },
    "pior": {
-    "value": -0.5,
-    "status": "explicita",
-    "source": "<em>Pensamentos e Detalhes sobre a Escassez</em> (1795)",
-    "why": "O governo não deve socorrer os pobres com intervenções no mercado."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Pensamentos e Detalhes sobre a Escassez (1795)",
+    "why": "Socorro aos pobres, igualdade de posses, crítica da exploração e utilidade marginal não estabelecem adesão nem oposição ao princípio da diferença institucional de Rawls. O número anterior foi suspenso para este recorte até pesquisa específica."
    },
    "copia": {
     "value": null,
@@ -3686,10 +3686,10 @@
     "why": "Sem base encontrada."
    },
    "meios": {
-    "value": -0.5,
-    "status": "reconstruida",
-    "source": "<em>Reflexões</em>",
-    "why": "Condena a violência revolucionária, embora defenda a guerra contra a França revolucionária."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Reflexões",
+    "why": "O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica."
    },
    "natureza": {
     "value": null,
@@ -3781,10 +3781,10 @@
     "why": "Sem base encontrada."
    },
    "pior": {
-    "value": 0,
-    "status": "disputada",
-    "source": "<em>Princípios do Código Civil</em>",
-    "why": "A igualdade aumenta a felicidade total, mas cede quando conflita com a segurança da propriedade."
+    "value": -0.5,
+    "status": "reconstruida",
+    "source": "<em>Introdução aos Princípios da Moral e da Legislação</em> I.2–7",
+    "why": "O princípio de utilidade avalia ações de governo pelo saldo total de felicidade. Reconstrução do contraste com uma prioridade institucional ao grupo menos favorecido; não implica igual utilidade marginal do dinheiro nem rejeição de socorro aos pobres."
    },
    "copia": {
     "value": null,
@@ -3799,16 +3799,16 @@
     "why": "Sem base encontrada."
    },
    "gosto": {
-    "value": -0.5,
-    "status": "explicita",
-    "source": "<em>The Rationale of Reward</em> (1825)",
-    "why": "Preconceito à parte, o jogo de alfinetes vale tanto quanto a poesia, se der o mesmo prazer."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "The Rationale of Reward (1825)",
+    "why": "Negar um belo independente do observador, adotar o prazer como critério ou observar contrastes culturais não basta para concluir que razões nunca qualificam melhor uma avaliação estética. A atribuição negativa anterior foi retirada."
    },
    "dor": {
     "value": 1,
     "status": "explicita",
-    "source": "IPML 17",
-    "why": "A questão não é se podem raciocinar ou falar, mas se podem sofrer."
+    "source": "<em>Introdução aos Princípios da Moral e da Legislação</em> XVII, §1, nota sobre animais",
+    "why": "A capacidade de sofrer, em vez de falar ou raciocinar, fundamenta a consideração de interesses. Isso não estabelece direitos ou tratamentos idênticos em todos os casos."
    },
    "evidencia": {
     "value": null,
@@ -3873,8 +3873,8 @@
    "meios": {
     "value": 0.5,
     "status": "reconstruida",
-    "source": "<em>Introdução aos princípios</em> I; manuscritos sobre a tortura (1804)",
-    "why": "Só as consequências contam; chegou a admitir a tortura em casos extremos."
+    "source": "<em>Introdução aos Princípios da Moral e da Legislação</em> I.2–7",
+    "why": "O princípio de utilidade avalia todas as ações, inclusive as de governo, pelo saldo de felicidade e sofrimento. Uma exceção ao limite contra matar inocentes é uma aplicação editorial possível, condicionada a todas as consequências, não uma aprovação textual do cenário."
    },
    "natureza": {
     "value": null,
@@ -3990,10 +3990,10 @@
     "why": "A arte é a aparição sensível da Ideia; há critérios para julgá-la."
    },
    "dor": {
-    "value": -1,
-    "status": "reconstruida",
-    "source": "<em>Filosofia do Direito</em> §§44, 47",
-    "why": "Os animais não têm direito sobre a própria vida; podem ser propriedade."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Filosofia do Direito §§44, 47",
+    "why": "Ausência de fala, contratos, direitos iguais ou proibição absoluta de matar não implica ausência de consideração moral direta pelo sofrimento. A referência anterior não basta para essa conclusão; atribuição suspensa até pesquisa específica."
    },
    "evidencia": {
     "value": null,
@@ -4002,10 +4002,10 @@
     "why": "Sem base encontrada."
    },
    "pessoal": {
-    "value": 0,
-    "status": "disputada",
-    "source": "<em>Filosofia da religião</em>; SEP <a href=\"https://plato.stanford.edu/entries/hegel/\">hegel</a>",
-    "why": "O absoluto como espírito; os intérpretes divergem entre um Deus pessoal e um panteísmo."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Filosofia da religião; SEP hegel",
+    "why": "A referência anterior não estabelece uma posição determinada sobre providência humana efetiva neste recorte. Suspensão de juízo, hipótese condicional, origem divina, crítica de uma prova e ausência de um Deus criador não equivalem automaticamente à mesma resposta; atribuição suspensa até pesquisa específica."
    },
    "depois": {
     "value": null,
@@ -4026,10 +4026,10 @@
     "why": "Critica o formalismo do dever kantiano; a virtude é a retidão dentro da vida ética da comunidade."
    },
    "paixoes": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>Filosofia da história</em>, introdução",
-    "why": "Nada de grande no mundo foi feito sem paixão."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Filosofia da história, introdução",
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": 0.5,
@@ -4056,16 +4056,16 @@
     "why": "Sem base encontrada."
    },
    "meios": {
-    "value": 0.5,
-    "status": "disputada",
-    "source": "<em>Filosofia da história</em>, introdução",
-    "why": "Os indivíduos históricos pisam \"flores inocentes\" a caminho; é descrição ou aprovação, conforme o intérprete."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Filosofia da história, introdução",
+    "why": "O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica."
    },
    "natureza": {
-    "value": -0.5,
-    "status": "explicita",
-    "source": "<em>Filosofia do direito</em> §44",
-    "why": "A vontade tem o direito de se apropriar de toda coisa."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Filosofia do direito §44",
+    "why": "O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica."
    }
   }
  },
@@ -4147,8 +4147,8 @@
    "causa": {
     "value": 1,
     "status": "explicita",
-    "source": "<em>Sobre a Liberdade da Vontade</em>, cap. 3",
-    "why": "Toda ação segue necessariamente do caráter e dos motivos."
+    "source": "<em>Parerga e Paralipomena</em>, ensaios sobre a liberdade e o fatalismo; <em>Sobre a Liberdade da Vontade</em> 3",
+    "why": "Mantidos o caráter e as circunstâncias, a pessoa não pode agir de outro modo. Texto consultado: tradução de T. Bailey Saunders, <em>On Human Nature</em>, seção “Free-Will and Fatalism”."
    },
    "pior": {
     "value": null,
@@ -4178,7 +4178,7 @@
     "value": 1,
     "status": "explicita",
     "source": "<em>Sobre o Fundamento da Moral</em> §19",
-    "why": "A compaixão se estende aos animais; maltratá-los é cruel e errado."
+    "why": "A compaixão que fundamenta a moral estende-se aos animais; rejeita que a conduta para com eles não tenha significado moral."
    },
    "evidencia": {
     "value": null,
@@ -4211,10 +4211,10 @@
     "why": "A moral nasce da compaixão, não de regras; o caráter não muda."
    },
    "paixoes": {
-    "value": 1,
-    "status": "explicita",
+    "value": null,
+    "status": "nao-documentada",
     "source": "MVR I §68",
-    "why": "A salvação está em negar a vontade, pela ascese."
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": -0.5,
@@ -4247,10 +4247,10 @@
     "why": "Sem base encontrada."
    },
    "natureza": {
-    "value": 0.5,
-    "status": "reconstruida",
-    "source": "MVR II; <em>Sobre o fundamento da moral</em> §19",
-    "why": "A mesma vontade se manifesta em todos os seres; condena a crueldade com animais."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "MVR II; Sobre o fundamento da moral §19",
+    "why": "O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica."
    }
   }
  },
@@ -4332,14 +4332,14 @@
    "causa": {
     "value": 1,
     "status": "explicita",
-    "source": "<em>Sistema de Lógica</em> VI.2",
-    "why": "Doutrina da necessidade: as ações seguem dos motivos e do caráter."
+    "source": "<em>Sistema de Lógica</em> VI.2, §§1–3",
+    "why": "Dados o caráter e todos os motivos, a conduta poderia ser inferida sem erro. Isso não elimina a formação do caráter nem equivale a fatalismo."
    },
    "pior": {
-    "value": 0.5,
-    "status": "reconstruida",
-    "source": "<em>Princípios de Economia Política</em> II.2",
-    "why": "Defende limitar as heranças; no fim da vida simpatizava com reformas socialistas."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Princípios de Economia Política II.2",
+    "why": "Socorro aos pobres, igualdade de posses, crítica da exploração e utilidade marginal não estabelecem adesão nem oposição ao princípio da diferença institucional de Rawls. O número anterior foi suspenso para este recorte até pesquisa específica."
    },
    "copia": {
     "value": null,
@@ -4362,8 +4362,8 @@
    "dor": {
     "value": 1,
     "status": "explicita",
-    "source": "<em>Utilitarismo</em> 2; \"Whewell on Moral Philosophy\" (1852)",
-    "why": "A felicidade de toda a criação senciente conta."
+    "source": "<em>Utilitarismo</em> II",
+    "why": "O padrão moral inclui, tanto quanto a natureza das coisas permite, toda a criação senciente; não apenas pessoas capazes de cumprir deveres."
    },
    "evidencia": {
     "value": 0.5,
@@ -4372,10 +4372,10 @@
     "why": "Avalia a religião pela evidência e conclui pelo ceticismo, mas admite a esperança."
    },
    "pessoal": {
-    "value": 0,
-    "status": "disputada",
+    "value": null,
+    "status": "nao-documentada",
     "source": "\"Teísmo\"; \"Natureza\"",
-    "why": "Considera possível um criador benevolente de poder limitado; não chega a afirmá-lo."
+    "why": "A referência anterior não estabelece uma posição determinada sobre providência humana efetiva neste recorte. Suspensão de juízo, hipótese condicional, origem divina, crítica de uma prova e ausência de um Deus criador não equivalem automaticamente à mesma resposta; atribuição suspensa até pesquisa específica."
    },
    "depois": {
     "value": 0,
@@ -4396,10 +4396,10 @@
     "why": "O motivo não muda a moralidade do ato, embora mude o mérito de quem age."
    },
    "paixoes": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>Sobre a liberdade</em> III",
-    "why": "Desejos e impulsos fortes são parte de um ser humano completo."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Sobre a liberdade III",
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": -0.5,
@@ -4432,10 +4432,10 @@
     "why": "Sem base encontrada."
    },
    "natureza": {
-    "value": 0,
-    "status": "disputada",
-    "source": "\"Natureza\"; <em>Princípios</em> IV.6",
-    "why": "Diz que a natureza não é modelo moral, mas lamenta um mundo sem lugares selvagens."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "\"Natureza\"; Princípios IV.6",
+    "why": "O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica."
    }
   }
  },
@@ -4515,10 +4515,10 @@
     "why": "Sem base encontrada."
    },
    "causa": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>Migalhas Filosóficas</em>, Interlúdio",
-    "why": "Tudo o que vem a existir vem por liberdade, não por necessidade."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Migalhas Filosóficas, Interlúdio",
+    "why": "A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica."
    },
    "pior": {
     "value": null,
@@ -4581,10 +4581,10 @@
     "why": "Sem base encontrada."
    },
    "paixoes": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>Temor e tremor</em>; <em>Pós-escrito</em>",
-    "why": "A fé é a paixão mais alta; falta paixão à época, não razão."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Temor e tremor; Pós-escrito",
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": -0.5,
@@ -4700,16 +4700,16 @@
     "why": "O que importa é transformar o mundo."
    },
    "causa": {
-    "value": 0.5,
-    "status": "disputada",
-    "source": "<em>Contribuição à Crítica da Economia Política</em>, prefácio (1859)",
-    "why": "As condições materiais determinam a consciência, mas o grau de determinismo da teoria é disputado."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Contribuição à Crítica da Economia Política, prefácio (1859)",
+    "why": "A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica."
    },
    "pior": {
-    "value": 0.5,
-    "status": "disputada",
-    "source": "<em>Crítica do Programa de Gotha</em>",
-    "why": "\"A cada um segundo suas necessidades\", mas critica quem põe a distribuição no centro."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Crítica do Programa de Gotha",
+    "why": "Socorro aos pobres, igualdade de posses, crítica da exploração e utilidade marginal não estabelecem adesão nem oposição ao princípio da diferença institucional de Rawls. O número anterior foi suspenso para este recorte até pesquisa específica."
    },
    "copia": {
     "value": null,
@@ -4796,16 +4796,16 @@
     "why": "O trabalhador é livre para vender sua força de trabalho e obrigado a vendê-la."
    },
    "meios": {
-    "value": 1,
-    "status": "explicita",
-    "source": "<em>O Capital</em> I, \"A chamada acumulação primitiva\"; <em>Manifesto</em> IV",
-    "why": "A violência é a parteira de toda sociedade velha que traz uma nova no ventre; \"derrubada violenta\"."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "O Capital I, \"A chamada acumulação primitiva\"; Manifesto IV",
+    "why": "O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica."
    },
    "natureza": {
-    "value": 0,
-    "status": "disputada",
-    "source": "<em>Manuscritos de 1844</em>; <em>O Capital</em> III cap. 46",
-    "why": "A natureza é o \"corpo inorgânico\" humanizado pelo trabalho; mas ninguém é dono da terra, só usufrutuário, com o dever de deixá-la melhor às gerações seguintes."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Manuscritos de 1844; O Capital III cap. 46",
+    "why": "O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica."
    }
   }
  },
@@ -4887,8 +4887,8 @@
    "causa": {
     "value": -1,
     "status": "explicita",
-    "source": "\"O Dilema do Determinismo\"",
-    "why": "O universo tem possibilidades reais em aberto."
+    "source": "“O Dilema do Determinismo” (1884), exemplo dos caminhos Divinity Avenue e Oxford Street",
+    "why": "Defende alternativas reais que o restante do mundo não fixa em uma única possibilidade."
    },
    "pior": {
     "value": null,
@@ -4903,10 +4903,10 @@
     "why": "Sem base encontrada."
    },
    "eletrons": {
-    "value": -0.5,
-    "status": "explicita",
-    "source": "<em>Pragmatismo</em> II",
-    "why": "As teorias são instrumentos, não cópias da realidade."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Pragmatismo II",
+    "why": "A fonte anteriormente usada não basta para uma posição neste recorte: falar de instrumentos, limitar o conhecimento das essências ou defender uma forma particular de realismo exige distinguir crença, conhecimento e aceitação de teorias. Atribuição suspensa até pesquisa específica."
    },
    "gosto": {
     "value": null,
@@ -4915,10 +4915,10 @@
     "why": "Sem base encontrada."
    },
    "dor": {
-    "value": null,
-    "status": "nao-documentada",
-    "source": "",
-    "why": "Sem base encontrada."
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "“The Moral Philosopher and the Moral Life”, em <em>The Will to Believe</em>",
+    "why": "Sem seres sencientes não há exigências morais; a existência de sentimentos e reivindicações faz surgir a dimensão moral. Aproximação ao sofrimento como razão moral direta, não uma lista de direitos de cada espécie."
    },
    "evidencia": {
     "value": -1,
@@ -4951,10 +4951,10 @@
     "why": "Sem base encontrada."
    },
    "paixoes": {
-    "value": -0.5,
-    "status": "reconstruida",
+    "value": null,
+    "status": "nao-documentada",
     "source": "\"A vontade de crer\"; \"O sentimento de racionalidade\"",
-    "why": "As paixões têm papel legítimo na vida e na crença."
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": null,
@@ -4981,10 +4981,10 @@
     "why": "Sem base encontrada."
    },
    "meios": {
-    "value": -0.5,
-    "status": "reconstruida",
+    "value": null,
+    "status": "nao-documentada",
     "source": "\"O equivalente moral da guerra\" (1910)",
-    "why": "Busca substituir a guerra por outras formas de disciplina e coragem."
+    "why": "O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica."
    },
    "natureza": {
     "value": null,
@@ -5070,16 +5070,16 @@
     "why": "Quer a transvaloração de todos os valores, mas despreza socialistas, democratas e revolucionários."
    },
    "causa": {
-    "value": 0.5,
-    "status": "disputada",
+    "value": null,
+    "status": "nao-documentada",
     "source": "ABM 21",
-    "why": "Nega a vontade livre, mas chama a própria ideia de causa e efeito de ficção útil."
+    "why": "A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica."
    },
    "pior": {
-    "value": -0.5,
-    "status": "reconstruida",
-    "source": "<em>Zaratustra</em> II, \"Das tarântulas\"",
-    "why": "Ataca os pregadores da igualdade."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Zaratustra II, \"Das tarântulas\"",
+    "why": "Socorro aos pobres, igualdade de posses, crítica da exploração e utilidade marginal não estabelecem adesão nem oposição ao princípio da diferença institucional de Rawls. O número anterior foi suspenso para este recorte até pesquisa específica."
    },
    "copia": {
     "value": null,
@@ -5094,10 +5094,10 @@
     "why": "Sem base encontrada."
    },
    "gosto": {
-    "value": -0.5,
-    "status": "explicita",
-    "source": "<em>Crepúsculo</em>, \"Incursões\" 19–20",
-    "why": "Nada é belo em si: o homem projeta a própria imagem nas coisas."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Crepúsculo, \"Incursões\" 19–20",
+    "why": "Negar um belo independente do observador, adotar o prazer como critério ou observar contrastes culturais não basta para concluir que razões nunca qualificam melhor uma avaliação estética. A atribuição negativa anterior foi retirada."
    },
    "dor": {
     "value": null,
@@ -5136,10 +5136,10 @@
     "why": "Avalia tipos de pessoa e não regras; há quem o leia como ético das virtudes, e quem não."
    },
    "paixoes": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>Crepúsculo dos ídolos</em>, \"A moral como antinatureza\" 1",
-    "why": "Atacar as paixões pela raiz é atacar a vida pela raiz."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Crepúsculo dos ídolos, \"A moral como antinatureza\" 1",
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": null,
@@ -5261,10 +5261,10 @@
     "why": "Sem base encontrada."
    },
    "pior": {
-    "value": 0.5,
-    "status": "reconstruida",
-    "source": "<em>Roads to Freedom</em> (1918)",
-    "why": "Defende que todos tenham o necessário garantido."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Roads to Freedom (1918)",
+    "why": "Socorro aos pobres, igualdade de posses, crítica da exploração e utilidade marginal não estabelecem adesão nem oposição ao princípio da diferença institucional de Rawls. O número anterior foi suspenso para este recorte até pesquisa específica."
    },
    "copia": {
     "value": null,
@@ -5273,10 +5273,10 @@
     "why": "Sem base encontrada."
    },
    "eletrons": {
-    "value": 0.5,
-    "status": "reconstruida",
-    "source": "<em>The Analysis of Matter</em> (1927)",
-    "why": "A física conhece a estrutura do mundo, não a natureza intrínseca (realismo estrutural)."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "The Analysis of Matter (1927)",
+    "why": "A fonte anteriormente usada não basta para uma posição neste recorte: falar de instrumentos, limitar o conhecimento das essências ou defender uma forma particular de realismo exige distinguir crença, conhecimento e aceitação de teorias. Atribuição suspensa até pesquisa específica."
    },
    "gosto": {
     "value": null,
@@ -5297,10 +5297,10 @@
     "why": "É indesejável acreditar numa proposição quando não há base alguma para supô-la verdadeira."
    },
    "pessoal": {
-    "value": -1,
-    "status": "reconstruida",
-    "source": "<em>Por que não sou cristão</em> (1927)",
-    "why": "Não há boas razões para crer em Deus."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Por que não sou cristão (1927)",
+    "why": "A referência anterior não estabelece uma posição determinada sobre providência humana efetiva neste recorte. Suspensão de juízo, hipótese condicional, origem divina, crítica de uma prova e ausência de um Deus criador não equivalem automaticamente à mesma resposta; atribuição suspensa até pesquisa específica."
    },
    "depois": {
     "value": -1,
@@ -5351,10 +5351,10 @@
     "why": "Sem base encontrada."
    },
    "meios": {
-    "value": -0.5,
-    "status": "disputada",
-    "source": "<em>Princípios de reconstrução social</em> (1916)",
-    "why": "Pacifista na Primeira Guerra, mas apoiou a guerra contra Hitler."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Princípios de reconstrução social (1916)",
+    "why": "O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica."
    },
    "natureza": {
     "value": null,
@@ -5440,16 +5440,16 @@
     "why": "Defende o engajamento político e a revolução."
    },
    "causa": {
-    "value": -1,
-    "status": "reconstruida",
-    "source": "<em>O Ser e o Nada</em> IV.1",
-    "why": "A liberdade não é efeito de causas; os motivos só têm peso pela escolha."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "O Ser e o Nada IV.1",
+    "why": "A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica."
    },
    "pior": {
-    "value": 0.5,
-    "status": "reconstruida",
-    "source": "<em>Crítica da Razão Dialética</em>",
-    "why": "A escassez e a exploração devem ser superadas."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Crítica da Razão Dialética",
+    "why": "Socorro aos pobres, igualdade de posses, crítica da exploração e utilidade marginal não estabelecem adesão nem oposição ao princípio da diferença institucional de Rawls. O número anterior foi suspenso para este recorte até pesquisa específica."
    },
    "copia": {
     "value": null,
@@ -5484,8 +5484,8 @@
    "pessoal": {
     "value": -1,
     "status": "reconstruida",
-    "source": "<em>O existencialismo é um humanismo</em>",
-    "why": "Ateísmo: não há natureza humana porque não há Deus para concebê-la."
+    "source": "<em>O Existencialismo é um Humanismo</em> (1946)",
+    "why": "Apresenta seu existencialismo como ateu; a rejeição de providência decorre dessa posição efetiva. Não lhe atribui uma resposta a como seria um deus caso existisse."
    },
    "depois": {
     "value": -1,
@@ -5536,10 +5536,10 @@
     "why": "Sem base encontrada."
    },
    "meios": {
-    "value": 1,
-    "status": "explicita",
-    "source": "<em>As mãos sujas</em> (1948); prefácio a <em>Os condenados da terra</em>",
-    "why": "Na peça, Hoederer diz ter as mãos sujas \"até os cotovelos\" e defende que a política exige isso; a violência anticolonial como resposta à violência colonial."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "As mãos sujas (1948); prefácio a Os condenados da terra",
+    "why": "O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica."
    },
    "natureza": {
     "value": null,
@@ -5625,16 +5625,16 @@
     "why": "A condição das mulheres exige mudar as instituições."
    },
    "causa": {
-    "value": -0.5,
-    "status": "reconstruida",
-    "source": "<em>O Segundo Sexo</em> I, \"Os dados da biologia\"; MA I",
-    "why": "Os fatos da biologia não fixam um destino: \"ninguém nasce mulher, torna-se\". O alvo é o determinismo biológico e social, não a causalidade em geral; por isso -0,5."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "O Segundo Sexo I, \"Os dados da biologia\"; MA I",
+    "why": "A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica."
    },
    "pior": {
-    "value": 0.5,
-    "status": "reconstruida",
+    "value": null,
+    "status": "nao-documentada",
     "source": "MA III",
-    "why": "Querer a própria liberdade obriga a querer a dos oprimidos e a tomar o lado deles contra o opressor. Ela fala de opressão, não de distribuição de bens; por isso +0,5."
+    "why": "Socorro aos pobres, igualdade de posses, crítica da exploração e utilidade marginal não estabelecem adesão nem oposição ao princípio da diferença institucional de Rawls. O número anterior foi suspenso para este recorte até pesquisa específica."
    },
    "copia": {
     "value": null,
@@ -5721,10 +5721,10 @@
     "why": "A dependência econômica é a base da opressão; só a independência abre caminho para a liberdade."
    },
    "meios": {
-    "value": 0.5,
-    "status": "disputada",
-    "source": "<em>Por uma moral da ambiguidade</em> III",
-    "why": "A violência às vezes é inevitável contra a opressão, mas nunca é justificada de antemão."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Por uma moral da ambiguidade III",
+    "why": "O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica."
    },
    "natureza": {
     "value": null,
@@ -5810,16 +5810,16 @@
     "why": "Elogia a fundação de novas repúblicas, mas lamenta a perda da tradição e critica a revolução social."
    },
    "causa": {
-    "value": -0.5,
-    "status": "reconstruida",
-    "source": "\"O que é a Liberdade?\" (1961); <em>A Condição Humana</em> V",
-    "why": "Agir é começar algo novo, que interrompe os processos automáticos como um \"milagre\"; a natalidade traz o imprevisível. Ela fala da ação, não da causalidade física; por isso -0,5."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "\"O que é a Liberdade?\" (1961); A Condição Humana V",
+    "why": "A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica."
    },
    "pior": {
-    "value": -0.5,
-    "status": "explicita",
-    "source": "<em>Sobre a Revolução</em> 2",
-    "why": "Pôr a pobreza no centro da política arruinou a Revolução Francesa."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Sobre a Revolução 2",
+    "why": "Socorro aos pobres, igualdade de posses, crítica da exploração e utilidade marginal não estabelecem adesão nem oposição ao princípio da diferença institucional de Rawls. O número anterior foi suspenso para este recorte até pesquisa específica."
    },
    "copia": {
     "value": null,
@@ -5906,10 +5906,10 @@
     "why": "Sem base encontrada."
    },
    "meios": {
-    "value": -0.5,
-    "status": "explicita",
-    "source": "<em>Sobre a violência</em> (1970)",
-    "why": "A violência pode ser justificável, nunca legítima, e destrói o poder em vez de criá-lo."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Sobre a violência (1970)",
+    "why": "O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica."
    },
    "natureza": {
     "value": null,
@@ -6037,10 +6037,10 @@
     "why": "Sem base encontrada."
    },
    "pessoal": {
-    "value": -1,
-    "status": "reconstruida",
-    "source": "<em>O mito de Sísifo</em>",
-    "why": "O absurdo nasce do silêncio do mundo; recusa o \"salto\" religioso."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "O mito de Sísifo",
+    "why": "A referência anterior não estabelece uma posição determinada sobre providência humana efetiva neste recorte. Suspensão de juízo, hipótese condicional, origem divina, crítica de uma prova e ausência de um Deus criador não equivalem automaticamente à mesma resposta; atribuição suspensa até pesquisa específica."
    },
    "depois": {
     "value": -1,
@@ -6091,10 +6091,10 @@
     "why": "Sem base encontrada."
    },
    "meios": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>O homem revoltado</em> (1951); <em>Os justos</em> (1949); \"Nem vítimas nem carrascos\" (1946)",
-    "why": "Os fins não justificam o assassinato; na peça, Kaliayev recusa lançar a bomba por causa das crianças."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "O homem revoltado (1951); Os justos (1949); \"Nem vítimas nem carrascos\" (1946)",
+    "why": "O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica."
    },
    "natureza": {
     "value": null,
@@ -6187,9 +6187,9 @@
    },
    "pior": {
     "value": -1,
-    "status": "explicita",
-    "source": "\"Man's Rights\" (1963)",
-    "why": "Ninguém tem direito ao fruto do trabalho de outra pessoa."
+    "status": "reconstruida",
+    "source": "“Man’s Rights”; excertos em <em>The Virtue of Selfishness</em> e Ayn Rand Institute, verbete Property Rights",
+    "why": "A defesa dos direitos individuais de propriedade não os condiciona a maximizar as perspectivas dos menos favorecidos. É aplicação reconstruída ao princípio institucional, não oposição a ajudar alguém voluntariamente."
    },
    "copia": {
     "value": null,
@@ -6206,14 +6206,14 @@
    "gosto": {
     "value": 1,
     "status": "explicita",
-    "source": "<em>O Manifesto Romântico</em> (1969)",
-    "why": "Os juízos estéticos podem ser objetivos."
+    "source": "“Art and Sense of Life”, <em>O Manifesto Romântico</em>, p. 42; Ayn Rand Lexicon, Esthetic Judgment",
+    "why": "Distingue preferência pessoal e avaliação estética: esta exige identificar a proposta da obra e avaliar como seus meios a realizam. Não é preciso gostar da obra ou concordar com o artista para avaliá-la."
    },
    "dor": {
-    "value": -1,
-    "status": "reconstruida",
+    "value": null,
+    "status": "nao-documentada",
     "source": "\"Man's Rights\" (1963)",
-    "why": "Só seres racionais têm direitos."
+    "why": "Ausência de fala, contratos, direitos iguais ou proibição absoluta de matar não implica ausência de consideração moral direta pelo sofrimento. A referência anterior não basta para essa conclusão; atribuição suspensa até pesquisa específica."
    },
    "evidencia": {
     "value": 1,
@@ -6282,10 +6282,10 @@
     "why": "Sem base encontrada."
    },
    "natureza": {
-    "value": -1,
-    "status": "explicita",
+    "value": null,
+    "status": "nao-documentada",
     "source": "\"A revolução anti-industrial\" (1971)",
-    "why": "Critica o ambientalismo que põe a natureza acima do ser humano."
+    "why": "O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica."
    }
   }
  },
@@ -6373,8 +6373,8 @@
    "pior": {
     "value": 1,
     "status": "explicita",
-    "source": "TJ §13",
-    "why": "As desigualdades só são justas se beneficiam os menos favorecidos."
+    "source": "<em>Uma Teoria da Justiça</em>, edição revista (1999), §§13, 46",
+    "why": "O princípio da diferença exige o maior benefício possível dos menos favorecidos, respeitadas as prioridades das liberdades, da igualdade justa de oportunidades e da poupança justa. Refere-se à estrutura básica e a bens primários sociais, não a ganhos individuais idênticos de bem-estar."
    },
    "copia": {
     "value": null,
@@ -6395,10 +6395,10 @@
     "why": "Sem base encontrada."
    },
    "dor": {
-    "value": -0.5,
-    "status": "explicita",
-    "source": "TJ §77",
-    "why": "Os animais ficam fora da justiça, mas há deveres de compaixão para com eles."
+    "value": 0.5,
+    "status": "reconstruida",
+    "source": "<em>Uma Teoria da Justiça</em>, edição revista (1999), §77, p. 448",
+    "why": "Reconhece que a capacidade de sentir prazer e dor e as formas de vida animais impõem deveres de compaixão e humanidade, embora fora de sua teoria da justiça. Aproximação limitada ao polo de consideração direta, sem lhe atribuir uma teoria completa do estatuto animal."
    },
    "evidencia": {
     "value": null,
@@ -6741,10 +6741,10 @@
     "why": "Sem base encontrada."
    },
    "pior": {
-    "value": 1,
-    "status": "explicita",
+    "value": null,
+    "status": "nao-documentada",
     "source": "\"Famine, Affluence, and Morality\" (1972)",
-    "why": "Se podemos evitar algo muito ruim sem sacrificar nada comparável, devemos fazê-lo."
+    "why": "Socorro aos pobres, igualdade de posses, crítica da exploração e utilidade marginal não estabelecem adesão nem oposição ao princípio da diferença institucional de Rawls. O número anterior foi suspenso para este recorte até pesquisa específica."
    },
    "copia": {
     "value": null,
@@ -6767,8 +6767,8 @@
    "dor": {
     "value": 1,
     "status": "explicita",
-    "source": "<em>Libertação Animal</em> 1",
-    "why": "Se um ser sofre, não há justificativa para não levar esse sofrimento em conta."
+    "source": "“All Animals Are Equal”, em <em>Animal Rights and Human Obligations</em>, 2ª ed. (1989)",
+    "why": "O sofrimento é fundamento de interesses que devem ser considerados independentemente da espécie. Igual consideração não exige tratamento idêntico nem identifica toda questão sobre a vida com uma questão sobre dor."
    },
    "evidencia": {
     "value": null,
@@ -6777,10 +6777,10 @@
     "why": "Sem base encontrada."
    },
    "pessoal": {
-    "value": -1,
-    "status": "reconstruida",
-    "source": "<em>Ética prática</em>",
-    "why": "Ateísmo."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Ética prática",
+    "why": "A referência anterior não estabelece uma posição determinada sobre providência humana efetiva neste recorte. Suspensão de juízo, hipótese condicional, origem divina, crítica de uma prova e ausência de um Deus criador não equivalem automaticamente à mesma resposta; atribuição suspensa até pesquisa específica."
    },
    "depois": {
     "value": null,
@@ -6838,9 +6838,9 @@
    },
    "natureza": {
     "value": -0.5,
-    "status": "explicita",
-    "source": "<em>Ética prática</em> cap. 10",
-    "why": "Só seres sencientes têm interesses; a natureza importa pelos seres que sentem e pelas gerações futuras."
+    "status": "reconstruida",
+    "source": "<em>Ética Prática</em>, 2ª ed. (1993), cap. 10; SEP <a href=\"https://plato.stanford.edu/entries/ethics-environmental/\">ethics-environmental</a>, seção 4",
+    "why": "Considera interesses de humanos e outros seres sencientes; a leitura adotada não atribui interesses próprios a árvores e ecossistemas. Reconstrução para o cenário, apoiada no verbete; não implica indiferença ambiental. A íntegra da edição não foi conferida nesta revisão."
    }
   }
  },
@@ -6926,10 +6926,10 @@
     "why": "Sem base encontrada."
    },
    "pior": {
-    "value": 0.5,
-    "status": "explicita",
-    "source": "<em>Analectos</em> 16.1",
-    "why": "Não se preocupa com a escassez, mas com a distribuição desigual."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Analectos 16.1",
+    "why": "Socorro aos pobres, igualdade de posses, crítica da exploração e utilidade marginal não estabelecem adesão nem oposição ao princípio da diferença institucional de Rawls. O número anterior foi suspenso para este recorte até pesquisa específica."
    },
    "copia": {
     "value": null,
@@ -6950,10 +6950,10 @@
     "why": "A música Shao é perfeitamente bela e boa: há padrão de juízo."
    },
    "dor": {
-    "value": -0.5,
-    "status": "disputada",
-    "source": "<em>Analectos</em> 10.17, 7.27",
-    "why": "No incêndio do estábulo perguntou só se alguém se feriu, sem falar dos cavalos; mas pescava com anzol e não com rede."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Analectos 10.17, 7.27",
+    "why": "Ausência de fala, contratos, direitos iguais ou proibição absoluta de matar não implica ausência de consideração moral direta pelo sofrimento. A referência anterior não basta para essa conclusão; atribuição suspensa até pesquisa específica."
    },
    "evidencia": {
     "value": null,
@@ -6962,10 +6962,10 @@
     "why": "Sem base encontrada."
    },
    "pessoal": {
-    "value": 0,
-    "status": "disputada",
-    "source": "<em>Analectos</em> 6.22; 7.23; 11.12",
-    "why": "O Céu \"gerou a virtude\" nele, mas recomenda respeitar os espíritos mantendo distância."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Analectos 6.22; 7.23; 11.12",
+    "why": "A referência anterior não estabelece uma posição determinada sobre providência humana efetiva neste recorte. Suspensão de juízo, hipótese condicional, origem divina, crítica de uma prova e ausência de um Deus criador não equivalem automaticamente à mesma resposta; atribuição suspensa até pesquisa específica."
    },
    "depois": {
     "value": 0,
@@ -6986,10 +6986,10 @@
     "why": "Governar pela virtude e pelo ritual, não por leis e castigos; a pessoa exemplar (<em>junzi</em>)."
    },
    "paixoes": {
-    "value": -0.5,
-    "status": "explicita",
-    "source": "<em>Analectos</em> 3.20",
-    "why": "Elogia a ode que tem \"alegria sem excesso e tristeza sem dano\": moderar, não eliminar."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Analectos 3.20",
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": 1,
@@ -7016,10 +7016,10 @@
     "why": "Sem base encontrada."
    },
    "meios": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>Analectos</em> 12.19",
-    "why": "\"Para que matar? Se desejas o bem, o povo será bom.\""
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Analectos 12.19",
+    "why": "O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica."
    },
    "natureza": {
     "value": null,
@@ -7111,10 +7111,10 @@
     "why": "Sem base encontrada."
    },
    "pior": {
-    "value": 0.5,
-    "status": "explicita",
-    "source": "<em>Tao Te Ching</em> 77",
-    "why": "O caminho do céu tira de quem tem demais e dá a quem tem de menos."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Tao Te Ching 77",
+    "why": "Socorro aos pobres, igualdade de posses, crítica da exploração e utilidade marginal não estabelecem adesão nem oposição ao princípio da diferença institucional de Rawls. O número anterior foi suspenso para este recorte até pesquisa específica."
    },
    "copia": {
     "value": null,
@@ -7129,10 +7129,10 @@
     "why": "Debate com conceitos modernos que não se projetam sobre o autor."
    },
    "gosto": {
-    "value": -0.5,
-    "status": "reconstruida",
-    "source": "<em>Tao Te Ching</em> 2, 12",
-    "why": "Quando todos reconhecem o belo como belo, surge o feio: beleza e feiura se definem uma pela outra. As cinco cores cegam o olho. O texto não fala de discutir o gosto; por isso só -0,5."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Tao Te Ching 2, 12",
+    "why": "Negar um belo independente do observador, adotar o prazer como critério ou observar contrastes culturais não basta para concluir que razões nunca qualificam melhor uma avaliação estética. A atribuição negativa anterior foi retirada."
    },
    "dor": {
     "value": null,
@@ -7147,10 +7147,10 @@
     "why": "Sem base encontrada."
    },
    "pessoal": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>Tao Te Ching</em> 5",
-    "why": "\"O céu e a terra não são benevolentes\": tratam todas as coisas como cães de palha."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Tao Te Ching 5",
+    "why": "A referência anterior não estabelece uma posição determinada sobre providência humana efetiva neste recorte. Suspensão de juízo, hipótese condicional, origem divina, crítica de uma prova e ausência de um Deus criador não equivalem automaticamente à mesma resposta; atribuição suspensa até pesquisa específica."
    },
    "depois": {
     "value": null,
@@ -7171,10 +7171,10 @@
     "why": "A virtude mais alta não se pensa virtuosa; pede abandonar \"benevolência e retidão\". Critica o moralismo, mas valoriza o sábio."
    },
    "paixoes": {
-    "value": 0.5,
-    "status": "explicita",
-    "source": "<em>Tao Te Ching</em> 19; 46",
-    "why": "Reduzir os desejos; não há mal maior que não saber se contentar."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Tao Te Ching 19; 46",
+    "why": "O tema agora pergunta especificamente sobre superar a raiva. Afirmações gerais sobre paixões, desejo, ascese, entusiasmo ou afetos inevitáveis não bastam para conservar o número anterior. Atribuição suspensa até pesquisa específica."
    },
    "proximos": {
     "value": -0.5,
@@ -7201,16 +7201,16 @@
     "why": "Sem base encontrada."
    },
    "meios": {
-    "value": -1,
-    "status": "explicita",
-    "source": "<em>Tao Te Ching</em> 30–31",
-    "why": "As armas são instrumentos funestos; a vitória se celebra com ritos de luto."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Tao Te Ching 30–31",
+    "why": "O recorte é matar deliberadamente inocentes como meio político. Defesa da resistência, guerra, mentira ou violência em geral, recusa de crueldade e fala de personagem não bastam para decidir esse limite. Atribuição anterior retirada até pesquisa específica."
    },
    "natureza": {
-    "value": 1,
-    "status": "explicita",
-    "source": "<em>Tao Te Ching</em> 25; 29",
-    "why": "O mundo é um vaso sagrado em que não se deve mexer; quem mexe o estraga."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Tao Te Ching 25; 29",
+    "why": "O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica."
    }
   }
  },
@@ -7290,10 +7290,10 @@
     "why": "Sem base encontrada."
    },
    "causa": {
-    "value": 0.5,
-    "status": "disputada",
+    "value": null,
+    "status": "nao-documentada",
     "source": "SN 12 (originação dependente)",
-    "why": "\"Isto existindo, aquilo vem a ser\": tudo surge por condições, mas não é um determinismo estrito."
+    "why": "A fonte antes citada não estabelece, sem passos adicionais, uma resposta única sobre decisões sob condições exatamente idênticas. Causalidade, condicionamento social, imprevisibilidade e suspensão do juízo não equivalem a uma posição determinada neste contrafactual. Atribuição suspensa até pesquisa específica."
    },
    "pior": {
     "value": null,
@@ -7302,10 +7302,10 @@
     "why": "Sem base encontrada."
    },
    "copia": {
-    "value": 0.5,
-    "status": "disputada",
-    "source": "SN 22.59; Parfit, <em>Reasons and Persons</em>, ap. J",
-    "why": "Não há um eu fixo; Parfit lê o Buda como precursor da sua visão de identidade."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "SN 22.59; Parfit, Reasons and Persons, ap. J",
+    "why": "A crítica a um eu permanente não determina a resposta à transferência da consciência nem à identidade de uma cópia. Atribuição anterior retirada; falta base específica para este cenário."
    },
    "eletrons": {
     "value": null,
@@ -7320,10 +7320,10 @@
     "why": "Sem base encontrada."
    },
    "dor": {
-    "value": 1,
+    "value": 0.5,
     "status": "reconstruida",
-    "source": "Os cinco preceitos; <em>Metta Sutta</em> (Sn 1.8)",
-    "why": "Não matar seres vivos e estender a benevolência a todos os seres."
+    "source": "<em>Dhammapada</em> 129–130",
+    "why": "A consideração da vulnerabilidade e do apreço pela vida dos outros fundamenta não matar nem fazer matar. Aproximação ao critério de sofrimento, sem reduzir todo o ensino budista a uma tese moderna sobre senciência."
    },
    "evidencia": {
     "value": 0.5,
@@ -7332,10 +7332,10 @@
     "why": "Não aceitar por tradição ou autoridade, mas pelo que se conhece por si; ainda assim, confia no ensinamento."
    },
    "pessoal": {
-    "value": -0.5,
-    "status": "reconstruida",
-    "source": "<em>Brahmajāla Sutta</em> (DN 1)",
-    "why": "Os deuses existem, mas também estão no ciclo de renascimentos; Brahmā não é criador."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Brahmajāla Sutta (DN 1)",
+    "why": "A referência anterior não estabelece uma posição determinada sobre providência humana efetiva neste recorte. Suspensão de juízo, hipótese condicional, origem divina, crítica de uma prova e ausência de um Deus criador não equivalem automaticamente à mesma resposta; atribuição suspensa até pesquisa específica."
    },
    "depois": {
     "value": 0.5,
@@ -7358,8 +7358,8 @@
    "paixoes": {
     "value": 1,
     "status": "explicita",
-    "source": "<em>Dhammapada</em> 3–5, 221; SN 56.11",
-    "why": "Extinguir a sede, a raiva e a ilusão é a libertação."
+    "source": "<em>Dhammapada</em> 221–223",
+    "why": "Recomenda abandonar a raiva e vencê-la por sua ausência. Isso não significa eliminar compaixão ou todos os afetos."
    },
    "proximos": {
     "value": -0.5,
@@ -7389,13 +7389,13 @@
     "value": -1,
     "status": "explicita",
     "source": "<em>Dhammapada</em> 129–130",
-    "why": "Todos temem a violência; não matar nem fazer matar."
+    "why": "Recomenda não matar nem fazer matar, considerando o temor da violência e o apreço pela vida dos outros."
    },
    "natureza": {
-    "value": 0.5,
-    "status": "explicita",
-    "source": "<em>Vinaya</em>, Pācittiya 11",
-    "why": "Os monges não devem danificar plantas."
+    "value": null,
+    "status": "nao-documentada",
+    "source": "Vinaya, Pācittiya 11",
+    "why": "O tema separa o valor próprio da natureza dos benefícios a humanos e animais sencientes. Elogiar o natural, admitir seu uso, condenar crueldade ou prescrever uma regra monástica não basta para decidir esse recorte. Atribuição suspensa até pesquisa específica."
    }
   }
  }

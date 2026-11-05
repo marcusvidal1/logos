@@ -1,1 +1,29 @@
-{}
+{
+  "mente": [
+    {
+      "agree": true,
+      "name": "Frank Jackson",
+      "role": "proponente",
+      "note": "Em 1982, argumentou que Mary aprende algo que não estava em toda a informação física disponível. Esta é sua posição naquele artigo; posteriormente abandonou a conclusão contra o fisicalismo.",
+      "evidence": {
+        "title": "Epiphenomenal Qualia (1982)",
+        "locator": "seção I, p. 130",
+        "url": "https://opessoa.fflch.usp.br/sites/opessoa.fflch.usp.br/files/Epiphenomenal-Qualia.pdf#page=5"
+      }
+    }
+  ],
+  "criton": [
+    {
+      "agree": true,
+      "id": "socrates",
+      "name": "Sócrates",
+      "role": "defensor",
+      "note": "O Sócrates apresentado por Platão recusa a fuga e aceita o argumento das Leis. Isso documenta a posição do personagem neste diálogo, sem resolver a relação com a Apologia nem provar uma defesa irrestrita de toda lei injusta pelo Sócrates histórico.",
+      "evidence": {
+        "title": "Platão, Críton",
+        "locator": "50a–54d; tradução inglesa de Benjamin Jowett",
+        "url": "https://classics.mit.edu/Plato/crito.html"
+      }
+    }
+  ]
+}

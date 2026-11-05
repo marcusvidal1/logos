@@ -17,46 +17,14 @@
   "terms": "<em>fisicalismo</em> (ou materialismo) contra <em>dualismo</em> e <em>idealismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Epicuro",
-      "id": "epicuro",
-      "note": "tudo, até a alma, é feito de átomos que se movem no vazio (<em>Carta a Heródoto</em> 39–44, 63–67)."
-     },
-     {
-      "name": "Hobbes",
-      "id": "hobbes",
-      "note": "cada parte do universo é corpo (<em>Leviatã</em> 46)."
-     },
-     {
-      "name": "Marx",
-      "id": "marx",
-      "note": "as ideias vêm da vida material, não o contrário (<em>A Ideologia Alemã</em>)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Platão",
-      "id": "platao",
-      "note": "as Formas e a alma não são corpos (<em>Fédon</em> 78b–80b)."
-     },
-     {
-      "name": "Descartes",
-      "id": "descartes",
-      "note": "mente e corpo são substâncias distintas (<em>Meditações</em> VI)."
-     },
-     {
-      "name": "Agostinho",
-      "id": "agostinho",
-      "note": "Deus e a alma são incorpóreos (<em>Confissões</em> VII)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -70,7 +38,7 @@
   "dir": -1,
   "kind": "dilema",
   "origin": "dilema (histórico: Jackson, 1982)",
-  "scene": "Uma cientista passou a vida num quarto preto e branco estudando tudo o que a física sabe sobre cores. Um dia ela sai e vê o vermelho pela primeira vez.",
+  "scene": "Imagine uma cientista que passou a vida num quarto preto e branco e dispõe de toda a informação física sobre a visão das cores, não apenas da ciência de sua época. Um dia ela sai e vê o vermelho pela primeira vez.",
   "text": "Ao ver o vermelho, ela aprende algo novo, que nenhuma ciência física poderia ter ensinado.",
   "understand": "É o \"quarto de Mary\", experimento mental de Frank Jackson (1982). Se ela aprende algo, a experiência consciente seria mais do que fatos físicos. A melhor razão para concordar: parece óbvio que ver o vermelho traz uma novidade. A melhor razão para discordar: talvez ela só ganhe uma nova <em>habilidade</em> (reconhecer, imaginar), ou talvez, sabendo mesmo <em>toda</em> a física, já soubesse como é. Concordar não obriga você a acreditar em almas; obriga só a duvidar de que a física diga tudo.",
   "examples": null,
@@ -78,46 +46,33 @@
   "terms": "<em>argumento do conhecimento</em>, <em>qualia</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "Quem não concordaria",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [
+   {
     "agree": true,
     "people": [
      {
       "name": "Frank Jackson",
-      "note": "criou o caso para mostrar isso (\"Epiphenomenal Qualia\", 1982), mas mudou de ideia em 1998 (\"Postscript on Qualia\")."
-     },
-     {
-      "name": "Descartes",
-      "id": "descartes",
-      "note": "a mente é outra substância (<em>Meditações</em> VI)."
-     },
-     {
-      "name": "Schopenhauer",
-      "id": "schopenhauer",
-      "note": "a experiência interna revela o que a explicação causal não alcança (MVR I §18)."
-     }
-    ]
-   },
-   {
-    "label": "Quem (talvez) não concordaria",
-    "agree": false,
-    "people": [
-     {
-      "name": "Hobbes",
-      "id": "hobbes",
-      "note": "sensações são movimentos no corpo (<em>Leviatã</em> 1)."
-     },
-     {
-      "name": "Daniel Dennett",
-      "note": "sabendo toda a física, Mary não se surpreenderia (<em>Consciousness Explained</em>, 1991)."
-     },
-     {
-      "name": "David Lewis",
-      "note": "ela ganha uma habilidade, não um fato (\"What Experience Teaches\", 1988)."
+      "role": "proponente",
+      "note": "Em 1982, argumentou que Mary aprende algo que não estava em toda a informação física disponível. Esta é sua posição naquele artigo; posteriormente abandonou a conclusão contra o fisicalismo.",
+      "evidence": {
+       "title": "Epiphenomenal Qualia (1982)",
+       "locator": "seção I, p. 130",
+       "url": "https://opessoa.fflch.usp.br/sites/opessoa.fflch.usp.br/files/Epiphenomenal-Qualia.pdf#page=5"
+      }
      }
     ]
    }
   ],
-  "documentedSides": [],
   "notes": [],
   "refs": "SEP <a href=\"https://plato.stanford.edu/entries/qualia-knowledge/\">qualia-knowledge</a>; IEP <a href=\"https://iep.utm.edu/know-arg/\">know-arg</a>."
  },
@@ -139,46 +94,14 @@
   "terms": "<em>compatibilismo</em>, <em>libertarismo</em> (sobre o livre-arbítrio, não o político), <em>possibilidades alternativas</em>, <em>determinismo radical</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Hume",
-      "id": "hume",
-      "note": "liberdade é o poder de agir ou não conforme a vontade, e é compatível com a necessidade (<em>Investigação</em> VIII.23)."
-     },
-     {
-      "name": "Locke",
-      "id": "locke",
-      "note": "liberdade é o poder de agir conforme se quer (<em>Ensaio</em> II.21.8–27)."
-     },
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "deves, logo podes: a lei moral pressupõe a liberdade (<em>Crítica da Razão Prática</em> 5:30)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Espinosa",
-      "id": "espinosa",
-      "note": "os homens se julgam livres porque ignoram as causas das suas ações (<em>Ética</em> I, apêndice)."
-     },
-     {
-      "name": "Schopenhauer",
-      "id": "schopenhauer",
-      "note": "posso fazer o que quero, mas não querer o que quero (<em>Sobre a Liberdade da Vontade</em>, 3)."
-     },
-     {
-      "name": "Nietzsche",
-      "id": "nietzsche",
-      "note": "a vontade livre é um erro inventado para julgar e punir (<em>Crepúsculo dos Ídolos</em>, \"Os quatro grandes erros\" 7)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -202,46 +125,14 @@
   "terms": "<em>epifenomenismo da vontade</em>, <em>experimentos de Libet</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Espinosa",
-      "id": "espinosa",
-      "note": "os homens têm consciência das suas vontades, mas ignoram as causas delas (<em>Ética</em> II, prop. 35, escólio)."
-     },
-     {
-      "name": "Schopenhauer",
-      "id": "schopenhauer",
-      "note": "a sensação de \"posso fazer o que quero\" não prova a liberdade da vontade (<em>Sobre a Liberdade da Vontade</em>, 2–3)."
-     },
-     {
-      "name": "Nietzsche",
-      "id": "nietzsche",
-      "note": "a vontade livre é uma invenção para julgar e punir (<em>Crepúsculo dos Ídolos</em>, \"Os quatro grandes erros\" 7)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Hume",
-      "id": "hume",
-      "note": "liberdade é poder agir conforme a própria vontade, e isso é real mesmo com causas (<em>Investigação</em> VIII.23)."
-     },
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "a liberdade é condição da moral (<em>Fundamentação</em> III)."
-     },
-     {
-      "name": "Sartre",
-      "id": "sartre",
-      "note": "os motivos só pesam porque escolhemos dar peso a eles (<em>O Ser e o Nada</em> IV.1)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -266,45 +157,14 @@
   "terms": "<em>conhecimento a priori</em>, <em>racionalismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Platão",
-      "id": "platao",
-      "note": "aprender é recordar o que a alma já sabia (<em>Mênon</em> 81–86)."
-     },
-     {
-      "name": "Descartes",
-      "id": "descartes",
-      "note": "as verdades geométricas são conhecidas pela razão (<em>Meditações</em> V)."
-     },
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "7 + 5 = 12 é conhecimento <em>a priori</em> (<em>Crítica da Razão Pura</em> B14–16)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Mill",
-      "id": "mill",
-      "note": "até a matemática vem de generalizações da experiência (<em>Sistema de Lógica</em> II.5–6)."
-     },
-     {
-      "name": "Ayn Rand",
-      "id": "rand",
-      "note": "todo conhecimento começa pela percepção (<em>Introdução à Epistemologia Objetivista</em>)."
-     },
-     {
-      "name": "W. V. O. Quine",
-      "note": "nenhuma crença está imune a ser revista pela experiência (\"Dois Dogmas do Empirismo\", 1951)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -329,46 +189,14 @@
   "terms": "<em>empirismo</em>, <em>inatismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Locke",
-      "id": "locke",
-      "note": "a mente é como papel em branco (<em>Ensaio</em> II.1.2), embora aceite demonstrações na matemática (<em>Ensaio</em> IV.2–3)."
-     },
-     {
-      "name": "Mill",
-      "id": "mill",
-      "note": "até os axiomas vêm da experiência (<em>Sistema de Lógica</em> II.5)."
-     },
-     {
-      "name": "Epicuro",
-      "id": "epicuro",
-      "note": "as sensações são o critério da verdade (DL X.31)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Platão",
-      "id": "platao",
-      "note": "a alma conhece as Formas antes de nascer (<em>Fédon</em> 72e–77a)."
-     },
-     {
-      "name": "Descartes",
-      "id": "descartes",
-      "note": "as ideias de Deus e de si mesmo são inatas (<em>Meditações</em> III)."
-     },
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "todo conhecimento começa com a experiência, mas nem todo vem dela (<em>Crítica da Razão Pura</em> B1)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -393,44 +221,14 @@
   "terms": "<em>realismo</em>, <em>teoria da correspondência</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Aristóteles",
-      "id": "aristoteles",
-      "note": "dizer do que é que é, e do que não é que não é, é verdadeiro (<em>Metafísica</em> IV.7)."
-     },
-     {
-      "name": "Russell",
-      "id": "russell",
-      "note": "uma crença é verdadeira quando corresponde a um fato (<em>Os Problemas da Filosofia</em> 12)."
-     },
-     {
-      "name": "Ayn Rand",
-      "id": "rand",
-      "note": "a existência existe, quer saibamos ou não (<em>A Revolta de Atlas</em>)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Protágoras",
-      "note": "o homem é a medida de todas as coisas (Platão, <em>Teeteto</em> 152a)."
-     },
-     {
-      "name": "Richard Rorty",
-      "note": "não há como comparar nossas crenças com um mundo sem descrição (<em>A Filosofia e o Espelho da Natureza</em>, 1979)."
-     },
-     {
-      "name": "Hobbes",
-      "id": "hobbes",
-      "note": "verdadeiro e falso são atributos da fala, não das coisas (<em>Leviatã</em> 4)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -455,43 +253,14 @@
   "terms": "<em>construtivismo social</em>, <em>genealogia</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Hobbes",
-      "id": "hobbes",
-      "note": "cabe ao soberano julgar quais doutrinas podem ser ensinadas (<em>Leviatã</em> 18)."
-     },
-     {
-      "name": "Protágoras",
-      "note": "o homem é a medida (Platão, <em>Teeteto</em> 152a)."
-     },
-     {
-      "name": "Richard Rorty",
-      "note": "a verdade é o que nossos pares nos deixam afirmar (<em>A Filosofia e o Espelho da Natureza</em>, 1979)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Arendt",
-      "id": "arendt",
-      "note": "os fatos são teimosos, e nenhum poder consegue apagá-los de todo (\"Verdade e Política\", 1967)."
-     },
-     {
-      "name": "Platão",
-      "id": "platao",
-      "note": "contra Trasímaco, a justiça não é o interesse do mais forte (<em>República</em> I)."
-     },
-     {
-      "name": "Paul Boghossian",
-      "note": "a tese de que todo fato é construção social é incoerente (<em>Fear of Knowledge</em>, 2006)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -516,46 +285,14 @@
   "terms": "<em>fundacionismo</em>, <em>ceticismo</em>, <em>falibilismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Descartes",
-      "id": "descartes",
-      "note": "mesmo duvidando de tudo, não posso duvidar de que penso (<em>Meditações</em> II)."
-     },
-     {
-      "name": "Aristóteles",
-      "id": "aristoteles",
-      "note": "o princípio de não contradição é o mais certo de todos (<em>Metafísica</em> IV.3)."
-     },
-     {
-      "name": "Agostinho",
-      "id": "agostinho",
-      "note": "\"se me engano, existo\" (<em>A Cidade de Deus</em> XI.26)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Montaigne",
-      "id": "montaigne",
-      "note": "\"que sei eu?\" (<em>Ensaios</em> II.12)."
-     },
-     {
-      "name": "Hume",
-      "id": "hume",
-      "note": "um ceticismo mitigado, em que a natureza nos faz crer sem que a razão prove (<em>Investigação</em> XII)."
-     },
-     {
-      "name": "Russell",
-      "id": "russell",
-      "note": "o valor da filosofia está na própria incerteza (<em>Os Problemas da Filosofia</em> 15)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -577,44 +314,14 @@
   "terms": "<em>argumento do sonho</em>, <em>ceticismo radical</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Montaigne",
-      "id": "montaigne",
-      "note": "nossos sentidos e nosso juízo mudam o tempo todo (<em>Ensaios</em> II.12)."
-     },
-     {
-      "name": "Zhuangzi",
-      "note": "sonhou que era uma borboleta e não soube mais quem sonhava quem (<em>Zhuangzi</em>, cap. 2)."
-     },
-     {
-      "name": "Barry Stroud",
-      "note": "o desafio cético não tem resposta fácil (<em>The Significance of Philosophical Scepticism</em>, 1984)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Descartes",
-      "id": "descartes",
-      "note": "levantou a dúvida, mas achou que Deus garante que não somos enganados (<em>Meditações</em> VI)."
-     },
-     {
-      "name": "Aristóteles",
-      "id": "aristoteles",
-      "note": "perguntar se estamos acordados é exigir razão para tudo (<em>Metafísica</em> IV.6)."
-     },
-     {
-      "name": "Ayn Rand",
-      "id": "rand",
-      "note": "duvidar da realidade já pressupõe que ela existe (<em>Introdução à Epistemologia Objetivista</em>)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -639,46 +346,14 @@
   "terms": "<em>argumento cosmológico</em>, <em>primeiro motor</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "três das cinco vias partem do movimento, da causa e da contingência (<em>Suma Teológica</em> I, q.2, a.3)."
-     },
-     {
-      "name": "Aristóteles",
-      "id": "aristoteles",
-      "note": "deve existir um primeiro motor imóvel (<em>Metafísica</em> XII.7)."
-     },
-     {
-      "name": "Descartes",
-      "id": "descartes",
-      "note": "a ideia de um ser perfeito exige uma causa perfeita (<em>Meditações</em> III)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Schopenhauer",
-      "id": "schopenhauer",
-      "note": "a prova usa o princípio de causa como um táxi, que se dispensa ao chegar ao destino (<em>Sobre a Quádrupla Raiz do Princípio de Razão Suficiente</em> §20)."
-     },
-     {
-      "name": "Ayn Rand",
-      "id": "rand",
-      "note": "a existência existe e não precisa de criador (<em>A Revolta de Atlas</em>)."
-     },
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "acredita em Deus por razões morais, mas mostra que esta prova não se sustenta (<em>Crítica da Razão Pura</em> A603)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -703,44 +378,14 @@
   "terms": "<em>problema do mal</em>, <em>teodiceia</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Camus",
-      "id": "camus",
-      "note": "em <em>A Peste</em> (1947), o médico Rieux recusa uma criação em que crianças são torturadas."
-     },
-     {
-      "name": "Schopenhauer",
-      "id": "schopenhauer",
-      "note": "o otimismo, diante do sofrimento do mundo, é uma forma de pensar perversa (MVR I §59; II, cap. 46)."
-     },
-     {
-      "name": "J. L. Mackie",
-      "note": "\"Evil and Omnipotence\" (1955)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Agostinho",
-      "id": "agostinho",
-      "note": "o mal não é uma substância criada por Deus, mas a vontade que se afasta dele (<em>Confissões</em> VII.12–16; <em>Do Livre-Arbítrio</em> I)."
-     },
-     {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "Deus permite males para tirar deles bens maiores (<em>Suma Teológica</em> I, q.2, a.3, ad 1)."
-     },
-     {
-      "name": "Leibniz",
-      "note": "este é o melhor dos mundos possíveis (<em>Teodiceia</em>, 1710)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -765,45 +410,14 @@
   "terms": "<em>realismo moral</em>, <em>universalismo</em>, <em>relativismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "a lei natural é a mesma para todos nos primeiros princípios (<em>Suma Teológica</em> I-II, q.94, a.4)."
-     },
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "a lei moral vale para todo ser racional (<em>Fundamentação</em> 4:389)."
-     },
-     {
-      "name": "Platão",
-      "id": "platao",
-      "note": "a Justiça é uma Forma, igual para todos (<em>República</em> VI–VII)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Nietzsche",
-      "id": "nietzsche",
-      "note": "os valores têm história, e não existe uma moral única para todos (<em>Genealogia da Moral</em>, prefácio)."
-     },
-     {
-      "name": "Sartre",
-      "id": "sartre",
-      "note": "não existem valores <em>a priori</em> (<em>O Existencialismo é um Humanismo</em>)."
-     },
-     {
-      "name": "J. L. Mackie",
-      "note": "não existem valores objetivos (<em>Ethics: Inventing Right and Wrong</em>, 1977)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -828,45 +442,14 @@
   "terms": "<em>antirrealismo moral</em>, <em>construtivismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Nietzsche",
-      "id": "nietzsche",
-      "note": "o ser humano é o animal que avalia, e os valores são criados (<em>Zaratustra</em> I, \"Das mil e uma metas\")."
-     },
-     {
-      "name": "Sartre",
-      "id": "sartre",
-      "note": "ao escolher, criamos os valores (<em>O Existencialismo é um Humanismo</em>)."
-     },
-     {
-      "name": "J. L. Mackie",
-      "note": "a moral é inventada, não descoberta (<em>Ethics: Inventing Right and Wrong</em>, 1977)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Platão",
-      "id": "platao",
-      "note": "o Bem existe independente de nós (<em>República</em> VI)."
-     },
-     {
-      "name": "Ayn Rand",
-      "id": "rand",
-      "note": "os valores derivam da natureza objetiva do ser humano (\"A Ética Objetivista\", 1964)."
-     },
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "a lei moral vem da razão, a mesma em todos (<em>Fundamentação</em>)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -888,38 +471,14 @@
   "terms": "<em>consequencialismo</em>, <em>deontologia</em>, <em>doutrina do duplo efeito</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Bentham",
-      "id": "bentham",
-      "note": "o certo é o que produz mais felicidade e menos dor (<em>Introdução aos Princípios da Moral e da Legislação</em> I)."
-     },
-     {
-      "name": "Peter Singer",
-      "id": "singer",
-      "note": "o certo é o que tem as melhores consequências para todos os afetados (<em>Ética Prática</em> 1)."
-     },
-     {
-      "name": "Philippa Foot",
-      "note": "no caso original, o condutor pode desviar, porque é escolher entre matar um ou matar cinco (\"The Problem of Abortion and the Doctrine of the Double Effect\", 1967)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Judith Jarvis Thomson",
-      "note": "revendo o caso, concluiu que quem só passa pela alavanca não deve desviar (\"Turning the Trolley\", 2008)."
-     },
-     {
-      "name": "John Taurek",
-      "note": "o número de pessoas não decide sozinho quem deve ser salvo (\"Should the Numbers Count?\", 1977)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -941,45 +500,14 @@
   "terms": "<em>deontologia</em>, <em>imperativo categórico</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "\"Sobre um suposto direito de mentir por amor à humanidade\" (1797)."
-     },
-     {
-      "name": "Agostinho",
-      "id": "agostinho",
-      "note": "não se deve mentir nem para salvar uma vida (<em>Sobre a Mentira</em>)."
-     },
-     {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "a mentira é má em si (<em>Suma Teológica</em> II-II, q.110, a.3)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Mill",
-      "id": "mill",
-      "note": "esconder uma informação de um malfeitor é uma exceção aceita à regra de não mentir (<em>Utilitarismo</em> 2)."
-     },
-     {
-      "name": "Bentham",
-      "id": "bentham",
-      "note": "nenhum ato é errado em si; o que conta são os efeitos (<em>Introdução aos Princípios da Moral e da Legislação</em> I–II)."
-     },
-     {
-      "name": "Benjamin Constant",
-      "note": "ninguém tem direito a uma verdade que vai prejudicar outros (<em>Des réactions politiques</em>, 1797)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -1004,46 +532,14 @@
   "terms": "<em>hedonismo</em>, <em>eudaimonia</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Epicuro",
-      "id": "epicuro",
-      "note": "o prazer é o começo e o fim da vida feliz (<em>Carta a Meneceu</em> 128)."
-     },
-     {
-      "name": "Bentham",
-      "id": "bentham",
-      "note": "a natureza nos pôs sob dois senhores, a dor e o prazer (<em>Introdução aos Princípios da Moral e da Legislação</em> I.1)."
-     },
-     {
-      "name": "Montaigne",
-      "id": "montaigne",
-      "note": "todas as opiniões do mundo concordam que o prazer é o nosso objetivo (<em>Ensaios</em> I.20)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Aristóteles",
-      "id": "aristoteles",
-      "note": "a vida de prazer é \"vida de gado\"; a felicidade é atividade virtuosa (<em>Ética a Nicômaco</em> I.5)."
-     },
-     {
-      "name": "Sêneca",
-      "id": "seneca",
-      "note": "a virtude é o único bem, e o prazer vem de acréscimo (<em>Sobre a Vida Feliz</em> 9)."
-     },
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "mais que ser feliz, importa ser digno de ser feliz (<em>Fundamentação</em> 4:393)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -1065,43 +561,14 @@
   "terms": "<em>máquina de experiências</em>, <em>hedonismo</em>, <em>viés do status quo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Robert Nozick",
-      "note": "queremos fazer as coisas, não só ter a experiência de fazê-las (<em>Anarquia, Estado e Utopia</em>, 1974, p. 42–45)."
-     },
-     {
-      "name": "Aristóteles",
-      "id": "aristoteles",
-      "note": "a felicidade é agir bem no mundo (<em>Ética a Nicômaco</em> I.7)."
-     },
-     {
-      "name": "Nietzsche",
-      "id": "nietzsche",
-      "note": "uma vida confortável e sem esforço é a do \"último homem\" (<em>Zaratustra</em>, prólogo 5)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Bentham",
-      "id": "bentham",
-      "note": "se prazer e dor são os únicos padrões de valor, a origem do prazer não importa (<em>Introdução aos Princípios da Moral e da Legislação</em> I.1; reconstruído)."
-     },
-     {
-      "name": "Roger Crisp",
-      "note": "a intuição contra a máquina não derruba o hedonismo (\"Hedonism Reconsidered\", 2006)."
-     },
-     {
-      "name": "Felipe De Brigard",
-      "note": "quem já está na máquina tende a ficar (\"If you like it, does it matter if it's real?\", 2010)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -1126,46 +593,14 @@
   "terms": "<em>princípio do dano</em>, <em>paternalismo</em>, <em>liberalismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Mill",
-      "id": "mill",
-      "note": "sobre si mesmo, o indivíduo é soberano (<em>Sobre a Liberdade</em> 1)."
-     },
-     {
-      "name": "Locke",
-      "id": "locke",
-      "note": "o governo nasce do consentimento de pessoas livres e iguais (<em>Segundo Tratado</em> §§4, 95)."
-     },
-     {
-      "name": "Ayn Rand",
-      "id": "rand",
-      "note": "a menor minoria da Terra é o indivíduo (<em>Capitalismo: o Ideal Desconhecido</em>, 1966)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Rousseau",
-      "id": "rousseau",
-      "note": "quem recusar a vontade geral será forçado a ser livre (<em>Contrato Social</em> I.7)."
-     },
-     {
-      "name": "Confúcio",
-      "id": "confucio",
-      "note": "o bom governo forma as pessoas pelo exemplo e pelos ritos (<em>Analectos</em> 2.3)."
-     },
-     {
-      "name": "Platão",
-      "id": "platao",
-      "note": "a cidade deve buscar a felicidade do todo (<em>República</em> IV 420b)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -1190,46 +625,14 @@
   "terms": "<em>comunitarismo</em>, <em>individualismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Aristóteles",
-      "id": "aristoteles",
-      "note": "a cidade vem antes do indivíduo, como o todo vem antes da parte (<em>Política</em> I.2)."
-     },
-     {
-      "name": "Hegel",
-      "id": "hegel",
-      "note": "o indivíduo se realiza como membro do Estado (<em>Filosofia do Direito</em> §258)."
-     },
-     {
-      "name": "Confúcio",
-      "id": "confucio",
-      "note": "cada um se define pelo seu papel, e a piedade filial é a raiz (<em>Analectos</em> 1.2, 12.11)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Kierkegaard",
-      "id": "kierkegaard",
-      "note": "a multidão é a inverdade (<em>O Ponto de Vista da Minha Obra</em>)."
-     },
-     {
-      "name": "Nietzsche",
-      "id": "nietzsche",
-      "note": "critica a moral de rebanho e valoriza o indivíduo excepcional (<em>Além do Bem e do Mal</em> 199, 212)."
-     },
-     {
-      "name": "Ayn Rand",
-      "id": "rand",
-      "note": "a menor minoria da Terra é o indivíduo (<em>Capitalismo: o Ideal Desconhecido</em>, 1966)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -1254,46 +657,14 @@
   "terms": "<em>existencialismo</em>, <em>subjetivismo sobre o sentido da vida</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Sartre",
-      "id": "sartre",
-      "note": "o ser humano não é nada além do que faz de si mesmo (<em>O Existencialismo é um Humanismo</em>)."
-     },
-     {
-      "name": "Camus",
-      "id": "camus",
-      "note": "o mundo não responde, e é preciso viver mesmo assim (<em>O Mito de Sísifo</em>)."
-     },
-     {
-      "name": "Nietzsche",
-      "id": "nietzsche",
-      "note": "queremos ser os que dão leis a si mesmos (<em>A Gaia Ciência</em> §335)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Agostinho",
-      "id": "agostinho",
-      "note": "fomos feitos para Deus (<em>Confissões</em> I.1)."
-     },
-     {
-      "name": "Aristóteles",
-      "id": "aristoteles",
-      "note": "o ser humano tem uma função própria (<em>Ética a Nicômaco</em> I.7)."
-     },
-     {
-      "name": "Marco Aurélio",
-      "id": "marco-aurelio",
-      "note": "levanta-se para fazer o trabalho de um ser humano (<em>Meditações</em> 5.1)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -1318,46 +689,14 @@
   "terms": "<em>teleologia</em>, <em>essencialismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Aristóteles",
-      "id": "aristoteles",
-      "note": "o bem humano é a atividade da razão, a nossa função (<em>Ética a Nicômaco</em> I.7)."
-     },
-     {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "o fim último do ser humano é Deus (<em>Suma Teológica</em> I-II, q.1–3)."
-     },
-     {
-      "name": "Confúcio",
-      "id": "confucio",
-      "note": "aos cinquenta, conheceu o mandato do Céu (<em>Analectos</em> 2.4)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Sartre",
-      "id": "sartre",
-      "note": "a existência precede a essência (<em>O Existencialismo é um Humanismo</em>)."
-     },
-     {
-      "name": "Beauvoir",
-      "id": "beauvoir",
-      "note": "a existência não tem sentido dado; cabe a nós criá-lo (<em>Por uma Moral da Ambiguidade</em> I)."
-     },
-     {
-      "name": "Nietzsche",
-      "id": "nietzsche",
-      "note": "os valores são criados (<em>Zaratustra</em> I, \"Das mil e uma metas\")."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -1382,46 +721,14 @@
   "terms": "<em>teoria crítica</em>, <em>reformismo</em>, <em>quietismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Marx",
-      "id": "marx",
-      "note": "os filósofos só interpretaram o mundo; o que importa é transformá-lo (<em>Teses sobre Feuerbach</em> XI)."
-     },
-     {
-      "name": "Beauvoir",
-      "id": "beauvoir",
-      "note": "a condição das mulheres exige mudar as instituições (<em>O Segundo Sexo</em>, conclusão)."
-     },
-     {
-      "name": "Bentham",
-      "id": "bentham",
-      "note": "propôs reformar o Parlamento, o direito e as prisões (<em>Plan of Parliamentary Reform</em>, 1817)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Hegel",
-      "id": "hegel",
-      "note": "a filosofia chega sempre tarde demais para dizer como o mundo deve ser (<em>Filosofia do Direito</em>, prefácio)."
-     },
-     {
-      "name": "Montaigne",
-      "id": "montaigne",
-      "note": "o mal de mudar as leis costuma ser maior que o ganho (<em>Ensaios</em> I.23)."
-     },
-     {
-      "name": "Burke",
-      "id": "burke",
-      "note": "reforma gradual, e preservar a herança (<em>Reflexões</em>, 1790)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -1446,46 +753,14 @@
   "terms": "<em>conservadorismo</em>, <em>cerca de Chesterton</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Burke",
-      "id": "burke",
-      "note": "a sociedade é uma parceria entre mortos, vivos e quem vai nascer (<em>Reflexões</em>, 1790)."
-     },
-     {
-      "name": "Confúcio",
-      "id": "confucio",
-      "note": "transmito, não invento (<em>Analectos</em> 7.1)."
-     },
-     {
-      "name": "Hume",
-      "id": "hume",
-      "note": "um governo estabelecido tem uma vantagem infinita só por estar estabelecido (\"Ideia de uma República Perfeita\", 1777)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Marx",
-      "id": "marx",
-      "note": "a tradição das gerações mortas pesa como um pesadelo sobre o cérebro dos vivos (<em>O 18 de Brumário</em> I)."
-     },
-     {
-      "name": "Foucault",
-      "id": "foucault",
-      "note": "o que parece natural tem uma história e pode mudar (\"Verdade e Poder\", 1977)."
-     },
-     {
-      "name": "Bentham",
-      "id": "bentham",
-      "note": "propôs reformas radicais do direito herdado (<em>Plan of Parliamentary Reform</em>, 1817)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -1510,46 +785,14 @@
   "terms": "<em>determinismo</em>, <em>compatibilismo</em>, <em>indeterminismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Espinosa",
-      "id": "espinosa",
-      "note": "nada na natureza é contingente (<em>Ética</em> I, prop. 29)."
-     },
-     {
-      "name": "Hume",
-      "id": "hume",
-      "note": "as ações seguem dos motivos como os efeitos das causas (<em>Investigação</em> VIII)."
-     },
-     {
-      "name": "Schopenhauer",
-      "id": "schopenhauer",
-      "note": "toda ação segue necessariamente do caráter e dos motivos (<em>Sobre a Liberdade da Vontade</em> 3)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "William James",
-      "id": "james",
-      "note": "o universo tem possibilidades reais em aberto (\"O Dilema do Determinismo\", 1884)."
-     },
-     {
-      "name": "Kierkegaard",
-      "id": "kierkegaard",
-      "note": "tudo o que vem a existir vem por liberdade, não por necessidade (<em>Migalhas Filosóficas</em>, Interlúdio)."
-     },
-     {
-      "name": "Epicuro",
-      "id": "epicuro",
-      "note": "o desvio dos átomos rompe a cadeia da necessidade (<em>Carta a Meneceu</em> 133–134; Lucrécio II.251–293)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -1571,46 +814,14 @@
   "terms": "<em>posição original</em>, <em>princípio da diferença</em>, <em>prioritarismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Rawls",
-      "id": "rawls",
-      "note": "as desigualdades só são justas se beneficiam os menos favorecidos (<em>Uma Teoria da Justiça</em> §13)."
-     },
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "o Estado pode cobrar impostos para sustentar quem não consegue se manter (<em>Metafísica dos Costumes</em> 6:326)."
-     },
-     {
-      "name": "Confúcio",
-      "id": "confucio",
-      "note": "o problema não é a escassez, mas a distribuição desigual (<em>Analectos</em> 16.1)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Ayn Rand",
-      "id": "rand",
-      "note": "ninguém tem direito ao fruto do trabalho de outro (\"Man's Rights\", 1963)."
-     },
-     {
-      "name": "Hume",
-      "id": "hume",
-      "note": "a igualdade perfeita de posses é impraticável e destrutiva (<em>Investigação sobre os Princípios da Moral</em> III.2)."
-     },
-     {
-      "name": "Burke",
-      "id": "burke",
-      "note": "o governo não deve socorrer os pobres intervindo no mercado (<em>Pensamentos e Detalhes sobre a Escassez</em>, 1795)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -1632,37 +843,14 @@
   "terms": "<em>identidade pessoal</em>, <em>continuidade psicológica</em>, <em>animalismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Locke",
-      "id": "locke",
-      "note": "a pessoa vai até onde vai a consciência, e não o corpo (o príncipe e o sapateiro, <em>Ensaio</em> II.27.15; reconstruído)."
-     },
-     {
-      "name": "Derek Parfit",
-      "note": "o que importa é a continuidade psicológica, não a identidade (<em>Reasons and Persons</em>, 1984, cap. 10–12)."
-     },
-     {
-      "name": "Sydney Shoemaker",
-      "note": "defende o critério psicológico em <em>Personal Identity</em> (com Richard Swinburne, 1984)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Bernard Williams",
-      "note": "imaginar-se no lugar de quem vai ser \"copiado\" mostra que o corpo importa (\"The Self and the Future\", 1970)."
-     },
-     {
-      "name": "Eric Olson",
-      "note": "somos organismos humanos, e um organismo novo não é o mesmo animal (<em>The Human Animal</em>, 1997)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -1689,43 +877,14 @@
   "terms": "<em>realismo científico</em>, <em>instrumentalismo</em>, <em>empirismo construtivo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Epicuro",
-      "id": "epicuro",
-      "note": "os átomos são invisíveis, mas reais, inferidos a partir do que se vê (<em>Carta a Heródoto</em> 38–39)."
-     },
-     {
-      "name": "Descartes",
-      "id": "descartes",
-      "note": "explica tudo por partículas pequenas demais para serem vistas (<em>Princípios</em> IV.201)."
-     },
-     {
-      "name": "Hilary Putnam",
-      "note": "o realismo é a única filosofia que não torna o sucesso da ciência um milagre (<em>Mathematics, Matter and Method</em>, 1975)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "William James",
-      "id": "james",
-      "note": "as teorias são instrumentos, não cópias da realidade (<em>Pragmatismo</em> II)."
-     },
-     {
-      "name": "Pierre Duhem",
-      "note": "a teoria física resume e classifica leis, não explica a realidade (<em>A Teoria Física</em>, 1906)."
-     },
-     {
-      "name": "Bas van Fraassen",
-      "note": "basta que a teoria seja adequada ao que se observa (<em>The Scientific Image</em>, 1980)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -1747,46 +906,14 @@
   "terms": "<em>juízo estético</em>, <em>objetivismo</em> e <em>subjetivismo estético</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Hume",
-      "id": "hume",
-      "note": "há um padrão do gosto, fixado pelo veredito de críticos qualificados (\"Do Padrão do Gosto\", 1757)."
-     },
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "o juízo de gosto pede a concordância de todos, embora não se prove por conceitos (<em>Crítica do Juízo</em> §§7–8)."
-     },
-     {
-      "name": "Platão",
-      "id": "platao",
-      "note": "o Belo em si é o mesmo para todos (<em>Banquete</em> 210e–211b)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Espinosa",
-      "id": "espinosa",
-      "note": "beleza e feiura são modos de imaginar, relativos a quem vê (<em>Ética</em> I, apêndice)."
-     },
-     {
-      "name": "Bentham",
-      "id": "bentham",
-      "note": "o jogo de alfinetes vale tanto quanto a poesia, se der o mesmo prazer (<em>The Rationale of Reward</em>, 1825)."
-     },
-     {
-      "name": "Nietzsche",
-      "id": "nietzsche",
-      "note": "nada é belo em si; o homem projeta a própria imagem nas coisas (<em>Crepúsculo dos Ídolos</em>, \"Incursões\" 19–20)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -1808,46 +935,14 @@
   "terms": "<em>senciência</em>, <em>estatuto moral</em>, <em>deveres indiretos</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Bentham",
-      "id": "bentham",
-      "note": "a questão não é se podem raciocinar, mas se podem sofrer (<em>Introdução aos Princípios da Moral e da Legislação</em> 17)."
-     },
-     {
-      "name": "Peter Singer",
-      "id": "singer",
-      "note": "se um ser sofre, não há justificativa para ignorar esse sofrimento (<em>Libertação Animal</em> 1)."
-     },
-     {
-      "name": "Schopenhauer",
-      "id": "schopenhauer",
-      "note": "a compaixão se estende aos animais (<em>Sobre o Fundamento da Moral</em> §19)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "só há deveres para com seres racionais; a crueldade com animais é errada por embrutecer quem a pratica (<em>Metafísica dos Costumes</em> 6:442–443)."
-     },
-     {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "não há deveres diretos para com os animais (<em>Suma contra os Gentios</em> III.112)."
-     },
-     {
-      "name": "Espinosa",
-      "id": "espinosa",
-      "note": "os animais sentem, mas podemos usá-los como quisermos (<em>Ética</em> IV, prop. 37, escólio 1)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -1872,50 +967,14 @@
   "terms": "<em>ética da crença</em>, <em>evidencialismo</em>, <em>fideísmo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Locke",
-      "id": "locke",
-      "note": "não receber nenhuma proposição com mais segurança do que as provas permitem (<em>Ensaio</em> IV.19.1)."
-     },
-     {
-      "name": "Hume",
-      "id": "hume",
-      "note": "o sábio proporciona a crença à evidência (<em>Investigação sobre o Entendimento Humano</em> X)."
-     },
-     {
-      "name": "Russell",
-      "id": "russell",
-      "note": "é indesejável acreditar numa proposição sem base alguma para supô-la verdadeira (<em>Ensaios Céticos</em>, 1928)."
-     },
-     {
-      "name": "W. K. Clifford",
-      "note": "o exemplo do armador (\"The Ethics of Belief\", 1877)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "William James",
-      "id": "james",
-      "note": "há casos em que a natureza passional pode decidir (\"A Vontade de Crer\", 1896)."
-     },
-     {
-      "name": "Kierkegaard",
-      "id": "kierkegaard",
-      "note": "a fé é a incerteza objetiva vivida com paixão (<em>Pós-escrito Conclusivo</em>)."
-     },
-     {
-      "name": "Agostinho",
-      "id": "agostinho",
-      "note": "crer vem antes de compreender (<em>Sermão</em> 43)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -1937,44 +996,14 @@
   "terms": "<em>a vontade de crer</em>, <em>aposta de Pascal</em>, <em>opção genuína</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "William James",
-      "id": "james",
-      "note": "a opção viva, forçada e importante (\"A Vontade de Crer\", 1896)."
-     },
-     {
-      "name": "Kierkegaard",
-      "id": "kierkegaard",
-      "note": "a fé é um salto, não a conclusão de um argumento (<em>Pós-escrito Conclusivo</em>)."
-     },
-     {
-      "name": "Blaise Pascal",
-      "note": "\"o coração tem razões que a razão desconhece\" (<em>Pensamentos</em>)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Russell",
-      "id": "russell",
-      "note": "não acreditar sem fundamento (<em>Ensaios Céticos</em>)."
-     },
-     {
-      "name": "Locke",
-      "id": "locke",
-      "note": "até a revelação deve ser julgada pela razão (<em>Ensaio</em> IV.18–19)."
-     },
-     {
-      "name": "W. K. Clifford",
-      "note": "é sempre errado acreditar com evidência insuficiente (\"The Ethics of Belief\", 1877)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -2013,46 +1042,14 @@
   "terms": "<em>teísmo</em>, <em>panteísmo</em>, <em>deísmo</em>, <em>providência</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Agostinho",
-      "id": "agostinho",
-      "note": "Deus cuida de cada um como se fosse o único (<em>Confissões</em> III.11)."
-     },
-     {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "a providência alcança cada coisa (<em>Suma Teológica</em> I, q.22)."
-     },
-     {
-      "name": "Platão",
-      "id": "platao",
-      "note": "os deuses cuidam até das coisas pequenas (<em>Leis</em> X 899d–905d)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Espinosa",
-      "id": "espinosa",
-      "note": "Deus não ama nem odeia ninguém (<em>Ética</em> V, prop. 17)."
-     },
-     {
-      "name": "Epicuro",
-      "id": "epicuro",
-      "note": "os deuses são felizes e não se ocupam de nós (<em>Máximas Principais</em> 1)."
-     },
-     {
-      "name": "Lao-Tsé",
-      "id": "laotse",
-      "note": "\"o céu e a terra não são benevolentes\" (<em>Tao Te Ching</em> 5)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -2079,41 +1076,14 @@
   "terms": "<em>oração de pedido</em>, <em>imutabilidade divina</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Espinosa",
-      "id": "espinosa",
-      "note": "a ideia de um Deus que age por fins e atende pedidos é um preconceito (<em>Ética</em> I, apêndice)."
-     },
-     {
-      "name": "Epicuro",
-      "id": "epicuro",
-      "note": "os deuses não se ocupam de nós (<em>Carta a Meneceu</em> 123–124)."
-     },
-     {
-      "name": "Lao-Tsé",
-      "id": "laotse",
-      "note": "o céu e a terra tratam todas as coisas como cães de palha (<em>Tao Te Ching</em> 5)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Agostinho",
-      "id": "agostinho",
-      "note": "as <em>Confissões</em> são escritas como uma conversa com Deus, que ouve (<em>Confissões</em> I.1)."
-     },
-     {
-      "name": "Kierkegaard",
-      "id": "kierkegaard",
-      "note": "cada indivíduo está diante de um Deus pessoal (<em>As Obras do Amor</em>)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -2140,51 +1110,14 @@
   "terms": "<em>imortalidade da alma</em>, <em>ressurreição</em>, <em>renascimento</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Platão",
-      "id": "platao",
-      "note": "a alma é imortal (<em>Fédon</em> 105c–107a)."
-     },
-     {
-      "name": "Agostinho",
-      "id": "agostinho",
-      "note": "alma imortal e ressurreição do corpo (<em>Cidade de Deus</em> XIII, XXII)."
-     },
-     {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "a alma é incorruptível (<em>Suma Teológica</em> I, q.75, a.6)."
-     },
-     {
-      "name": "Locke",
-      "id": "locke",
-      "note": "a pessoa responde no juízo final pelo que fez (<em>Ensaio</em> II.27.26)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Epicuro",
-      "id": "epicuro",
-      "note": "a morte não é nada para nós (<em>Carta a Meneceu</em> 124–125)."
-     },
-     {
-      "name": "Hume",
-      "id": "hume",
-      "note": "os argumentos pela imortalidade não se sustentam (\"Da Imortalidade da Alma\", 1777)."
-     },
-     {
-      "name": "Russell",
-      "id": "russell",
-      "note": "memória e caráter dependem do cérebro (\"Sobrevivemos à Morte?\", 1936)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -2209,51 +1142,14 @@
   "terms": "<em>mortalismo</em>, <em>fisicalismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Epicuro",
-      "id": "epicuro",
-      "note": "quando a morte está, nós não estamos (<em>Carta a Meneceu</em> 125)."
-     },
-     {
-      "name": "Nietzsche",
-      "id": "nietzsche",
-      "note": "a imortalidade pessoal tira da vida o seu centro de gravidade (<em>O Anticristo</em> 43)."
-     },
-     {
-      "name": "Camus",
-      "id": "camus",
-      "note": "recusa a esperança num além (<em>O Mito de Sísifo</em>)."
-     },
-     {
-      "name": "Russell",
-      "id": "russell",
-      "note": "\"Sobrevivemos à Morte?\" (1936)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Platão",
-      "id": "platao",
-      "note": "<em>Fédon</em>."
-     },
-     {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "<em>Suma contra os Gentios</em> IV.79."
-     },
-     {
-      "name": "Kierkegaard",
-      "id": "kierkegaard",
-      "note": "a imortalidade como juízo sobre o indivíduo (<em>Discursos Cristãos</em>)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -2275,46 +1171,14 @@
   "terms": "<em>platonismo</em>, <em>objetos abstratos</em>, <em>nominalismo</em>, <em>conceitualismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Platão",
-      "id": "platao",
-      "note": "o igual em si existe à parte das coisas iguais (<em>Fédon</em> 74a–75d)."
-     },
-     {
-      "name": "Agostinho",
-      "id": "agostinho",
-      "note": "as ideias são formas eternas na mente de Deus (<em>Oitenta e Três Questões</em>, q.46)."
-     },
-     {
-      "name": "Descartes",
-      "id": "descartes",
-      "note": "o triângulo tem uma natureza imutável, exista ou não um triângulo no mundo (<em>Meditações</em> V)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Aristóteles",
-      "id": "aristoteles",
-      "note": "as formas estão nas coisas, e os objetos matemáticos são abstraídos delas (<em>Metafísica</em> XIII.3)."
-     },
-     {
-      "name": "Locke",
-      "id": "locke",
-      "note": "gerais e universais são criaturas do entendimento (<em>Ensaio</em> III.3.11)."
-     },
-     {
-      "name": "Mill",
-      "id": "mill",
-      "note": "a matemática generaliza a experiência (<em>Sistema de Lógica</em> II.5–6)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -2339,51 +1203,14 @@
   "terms": "<em>nominalismo</em>, <em>universais</em>, <em>realismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Hobbes",
-      "id": "hobbes",
-      "note": "não há nada universal além dos nomes (<em>Leviatã</em> 4)."
-     },
-     {
-      "name": "Hume",
-      "id": "hume",
-      "note": "toda ideia abstrata é uma ideia particular usada de modo geral (<em>Tratado</em> 1.1.7)."
-     },
-     {
-      "name": "Diógenes",
-      "id": "diogenes",
-      "note": "\"vejo a mesa, mas não a mesidade\" (Diógenes Laércio VI.53)."
-     },
-     {
-      "name": "Nietzsche",
-      "id": "nietzsche",
-      "note": "não há um \"mundo verdadeiro\" por trás do aparente (<em>Crepúsculo dos Ídolos</em>)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Platão",
-      "id": "platao",
-      "note": "<em>República</em> VI 509d–511e."
-     },
-     {
-      "name": "Agostinho",
-      "id": "agostinho",
-      "note": "as ideias são formas eternas na mente de Deus (<em>Oitenta e Três Questões</em>, q.46)."
-     },
-     {
-      "name": "Descartes",
-      "id": "descartes",
-      "note": "<em>Meditações</em> V."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -2408,51 +1235,14 @@
   "terms": "<em>ética das virtudes</em>, <em>sabedoria prática</em> (<em>phronesis</em>), <em>junzi</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Aristóteles",
-      "id": "aristoteles",
-      "note": "a mediania é definida pelo homem prudente (<em>Ética a Nicômaco</em> II.6)."
-     },
-     {
-      "name": "Confúcio",
-      "id": "confucio",
-      "note": "governar pela virtude e pelo ritual, não por leis e castigos (<em>Analectos</em> 2.3)."
-     },
-     {
-      "name": "Hume",
-      "id": "hume",
-      "note": "as ações só têm mérito como sinais do caráter (<em>Tratado</em> 3.2.1)."
-     },
-     {
-      "name": "Sêneca",
-      "id": "seneca",
-      "note": "os preceitos não bastam sem a disposição do sábio (<em>Cartas</em> 94–95)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "só a boa vontade é boa sem restrição (<em>Fundamentação</em> 4:393)."
-     },
-     {
-      "name": "Bentham",
-      "id": "bentham",
-      "note": "nenhum motivo é bom ou mau em si (<em>Introdução aos Princípios da Moral e da Legislação</em> X)."
-     },
-     {
-      "name": "Peter Singer",
-      "id": "singer",
-      "note": "julga-se pelas consequências (<em>Ética Prática</em> 1)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -2474,40 +1264,14 @@
   "terms": "<em>agir por dever</em>, <em>inclinação</em>, <em>virtude</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "o filantropo sem inclinação (<em>Fundamentação</em> 4:398)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Aristóteles",
-      "id": "aristoteles",
-      "note": "quem sofre ao agir bem ainda não é virtuoso (<em>Ética a Nicômaco</em> II.3)."
-     },
-     {
-      "name": "Hume",
-      "id": "hume",
-      "note": "o mérito está no caráter que motiva a ação (<em>Tratado</em> 3.2.1)."
-     },
-     {
-      "name": "Confúcio",
-      "id": "confucio",
-      "note": "a pessoa exemplar age bem com naturalidade (<em>Analectos</em> 2.4)."
-     },
-     {
-      "name": "Friedrich Schiller",
-      "note": "ironizou Kant num epigrama sobre quem só ajuda os amigos a contragosto (\"Os filósofos\", 1796)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -2529,51 +1293,14 @@
   "terms": "<em>apatheia</em> (extirpação das paixões), <em>metriopatheia</em> (moderação).",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Sêneca",
-      "id": "seneca",
-      "note": "as paixões devem ser extirpadas, não moderadas (<em>Da Ira</em> I.8–12)."
-     },
-     {
-      "name": "Marco Aurélio",
-      "id": "marco-aurelio",
-      "note": "a mansidão é força, e a raiva é indigna do ser racional (<em>Meditações</em> XI.18)."
-     },
-     {
-      "name": "Buda",
-      "id": "buda",
-      "note": "extinguir a raiva é parte da libertação (<em>Dhammapada</em> 3–5)."
-     },
-     {
-      "name": "Schopenhauer",
-      "id": "schopenhauer",
-      "note": "a salvação está em aquietar a vontade (MVR I §68)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Aristóteles",
-      "id": "aristoteles",
-      "note": "sentir raiva na hora e na medida certas é virtude (<em>Ética a Nicômaco</em> IV.5)."
-     },
-     {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "contra os estoicos, as paixões moderadas pela razão são boas (<em>Suma Teológica</em> I-II, q.24, a.2)."
-     },
-     {
-      "name": "Agostinho",
-      "id": "agostinho",
-      "note": "os cidadãos da cidade de Deus sentem medo, dor e indignação (<em>Cidade de Deus</em> XIV.9)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -2598,56 +1325,14 @@
   "terms": "<em>paixões</em>, <em>ataraxia</em>, <em>ascese</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Nietzsche",
-      "id": "nietzsche",
-      "note": "atacar as paixões pela raiz é atacar a vida pela raiz (<em>Crepúsculo dos Ídolos</em>, \"A Moral como Antinatureza\")."
-     },
-     {
-      "name": "Hume",
-      "id": "hume",
-      "note": "a razão é, e deve ser, escrava das paixões (<em>Tratado</em> 2.3.3)."
-     },
-     {
-      "name": "Hegel",
-      "id": "hegel",
-      "note": "nada de grande no mundo foi feito sem paixão (<em>Filosofia da História</em>, introdução)."
-     },
-     {
-      "name": "Rousseau",
-      "id": "rousseau",
-      "note": "querer destruir as paixões é vão e ridículo (<em>Emílio</em> IV)."
-     },
-     {
-      "name": "Mill",
-      "id": "mill",
-      "note": "desejos e impulsos fortes fazem parte de um ser humano completo (<em>Sobre a Liberdade</em> III)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Sêneca",
-      "id": "seneca",
-      "note": "<em>Da Ira</em> I."
-     },
-     {
-      "name": "Buda",
-      "id": "buda",
-      "note": "da sede nascem a tristeza e o medo (<em>Dhammapada</em> 216)."
-     },
-     {
-      "name": "Schopenhauer",
-      "id": "schopenhauer",
-      "note": "MVR I §68."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -2669,50 +1354,14 @@
   "terms": "<em>obrigações especiais</em>, <em>piedade filial</em>, <em>imparcialidade</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Confúcio",
-      "id": "confucio",
-      "note": "<em>Analectos</em> 13.18; a piedade filial é a raiz (1.2)."
-     },
-     {
-      "name": "Burke",
-      "id": "burke",
-      "note": "amar o \"pequeno pelotão\" a que pertencemos é o primeiro princípio dos afetos públicos (<em>Reflexões</em>)."
-     },
-     {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "a ordem da caridade manda ajudar primeiro os mais próximos (<em>Suma Teológica</em> II-II, q.26, a.6–8)."
-     },
-     {
-      "name": "Camus",
-      "id": "camus",
-      "note": "\"acredito na justiça, mas defenderei minha mãe antes da justiça\" (Estocolmo, 1957)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Peter Singer",
-      "id": "singer",
-      "note": "a proximidade não muda o peso moral de ninguém (\"Famine, Affluence, and Morality\", 1972)."
-     },
-     {
-      "name": "Bentham",
-      "id": "bentham",
-      "note": "cada um conta como um (atribuído por Mill, <em>Utilitarismo</em> V)."
-     },
-     {
-      "name": "Mozi",
-      "note": "o amor deve ser imparcial, contra os confucianos (<em>Mozi</em>, \"Amor Universal\")."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -2734,56 +1383,14 @@
   "terms": "<em>imparcialidade</em>, <em>altruísmo eficaz</em>, <em>obrigações especiais</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Peter Singer",
-      "id": "singer",
-      "note": "\"Famine, Affluence, and Morality\" (1972)."
-     },
-     {
-      "name": "Mill",
-      "id": "mill",
-      "note": "o utilitarismo pede a imparcialidade de um espectador benevolente (<em>Utilitarismo</em> II)."
-     },
-     {
-      "name": "Kierkegaard",
-      "id": "kierkegaard",
-      "note": "o próximo é todo ser humano, e o amor preferencial é amor de si (<em>As Obras do Amor</em> II)."
-     },
-     {
-      "name": "Buda",
-      "id": "buda",
-      "note": "amor ilimitado a todos os seres (<em>Metta Sutta</em>)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Confúcio",
-      "id": "confucio",
-      "note": "<em>Analectos</em> 13.18."
-     },
-     {
-      "name": "Hume",
-      "id": "hume",
-      "note": "a generosidade humana é limitada e começa pelos próximos (<em>Tratado</em> 3.2.2)."
-     },
-     {
-      "name": "Ayn Rand",
-      "id": "rand",
-      "note": "ajudar quem amamos antes de estranhos é coerente com os próprios valores (\"A Ética das Emergências\")."
-     },
-     {
-      "name": "Aristóteles",
-      "id": "aristoteles",
-      "note": "os deveres variam com a relação (<em>Ética a Nicômaco</em> IX.2)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -2805,53 +1412,34 @@
   "terms": "<em>obrigação política</em>, <em>desobediência civil</em>, <em>direito de resistência</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "Quem não concordaria",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [
+   {
     "agree": true,
     "people": [
      {
-      "name": "Kant",
-      "id": "kant",
-      "note": "não há direito de resistência ao soberano (<em>Metafísica dos Costumes</em> 6:318–323)."
-     },
-     {
-      "name": "Hobbes",
-      "id": "hobbes",
-      "note": "o soberano não comete injustiça contra os súditos (<em>Leviatã</em> 18)."
-     },
-     {
-      "name": "Montaigne",
-      "id": "montaigne",
-      "note": "as leis mantêm o crédito não por serem justas, mas por serem leis (<em>Ensaios</em> III.13)."
-     }
-    ]
-   },
-   {
-    "label": "Quem (talvez) não concordaria",
-    "agree": false,
-    "people": [
-     {
-      "name": "Locke",
-      "id": "locke",
-      "note": "o povo tem direito de resistir ao governo que viola a confiança recebida (<em>Segundo Tratado</em> XIX)."
-     },
-     {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "leis injustas não obrigam em consciência (<em>Suma Teológica</em> I-II, q.96, a.4)."
-     },
-     {
-      "name": "Agostinho",
-      "id": "agostinho",
-      "note": "\"uma lei injusta não parece ser lei\" (<em>Do Livre-Arbítrio</em> I.5)."
-     },
-     {
-      "name": "Henry David Thoreau",
-      "note": "\"Desobediência Civil\" (1849)."
+      "id": "socrates",
+      "name": "Sócrates",
+      "role": "defensor",
+      "note": "O Sócrates apresentado por Platão recusa a fuga e aceita o argumento das Leis. Isso documenta a posição do personagem neste diálogo, sem resolver a relação com a Apologia nem provar uma defesa irrestrita de toda lei injusta pelo Sócrates histórico.",
+      "evidence": {
+       "title": "Platão, Críton",
+       "locator": "50a–54d; tradução inglesa de Benjamin Jowett",
+       "url": "https://classics.mit.edu/Plato/crito.html"
+      }
      }
     ]
    }
   ],
-  "documentedSides": [],
   "notes": [
    "Sócrates, que é o personagem do caso, não entra como exemplo: na <em>Apologia</em> ele diz que não obedeceria a uma ordem de parar de filosofar, e a tensão entre os dois diálogos é disputada."
   ],
@@ -2875,56 +1463,14 @@
   "terms": "<em>desobediência civil</em>, <em>lei natural</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Locke",
-      "id": "locke",
-      "note": "<em>Segundo Tratado</em> XIX."
-     },
-     {
-      "name": "Diógenes",
-      "id": "diogenes",
-      "note": "\"falsificar a moeda\", recusando as convenções da cidade (Diógenes Laércio VI.20–21)."
-     },
-     {
-      "name": "Hannah Arendt",
-      "id": "arendt",
-      "note": "defende a desobediência civil organizada (\"Desobediência Civil\", 1970)."
-     },
-     {
-      "name": "Simone de Beauvoir",
-      "id": "beauvoir",
-      "note": "assinou o \"Manifesto dos 121\" (1960), em apoio à recusa de lutar na Argélia."
-     },
-     {
-      "name": "Marx",
-      "id": "marx",
-      "note": "os fins dos comunistas só se alcançam pela derrubada da ordem existente (<em>Manifesto Comunista</em> IV)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "<em>Metafísica dos Costumes</em> 6:320."
-     },
-     {
-      "name": "Hobbes",
-      "id": "hobbes",
-      "note": "<em>Leviatã</em> 21."
-     },
-     {
-      "name": "Montaigne",
-      "id": "montaigne",
-      "note": "<em>Ensaios</em> I.23."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -2949,55 +1495,14 @@
   "terms": "<em>teoria da titularidade</em>, <em>redistribuição</em>, <em>princípio da diferença</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Ayn Rand",
-      "id": "rand",
-      "note": "o direito de propriedade é a condição dos outros direitos (<em>Capitalismo: o Ideal Desconhecido</em>)."
-     },
-     {
-      "name": "Burke",
-      "id": "burke",
-      "note": "condena o confisco dos bens da Igreja e defende a herança (<em>Reflexões</em>)."
-     },
-     {
-      "name": "Locke",
-      "id": "locke",
-      "note": "a propriedade nasce do trabalho, e impostos só com consentimento (<em>Segundo Tratado</em> V; XI.140)."
-     },
-     {
-      "name": "Robert Nozick",
-      "note": "o exemplo do jogador (<em>Anarquia, Estado e Utopia</em>, 1974)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Rawls",
-      "id": "rawls",
-      "note": "os talentos e a sorte não são merecidos (<em>Uma Teoria da Justiça</em> §§12–13)."
-     },
-     {
-      "name": "Peter Singer",
-      "id": "singer",
-      "note": "quem vive na abundância deve dar muito mais do que dá (<em>Ética Prática</em> 8)."
-     },
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "o Estado pode tributar os ricos para sustentar quem não consegue se manter (<em>Metafísica dos Costumes</em> 6:326)."
-     },
-     {
-      "name": "Rousseau",
-      "id": "rousseau",
-      "note": "<em>Discurso sobre a Desigualdade</em> II."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -3019,51 +1524,14 @@
   "terms": "<em>imposto sobre herança</em>, <em>igualdade de oportunidades</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Mill",
-      "id": "mill",
-      "note": "propõe limitar o quanto cada um pode receber por herança (<em>Princípios de Economia Política</em> II.2)."
-     },
-     {
-      "name": "Rawls",
-      "id": "rawls",
-      "note": "impostos sobre heranças para corrigir a distribuição (<em>Uma Teoria da Justiça</em> §43)."
-     },
-     {
-      "name": "Marx",
-      "id": "marx",
-      "note": "abolição do direito de herança (<em>Manifesto Comunista</em> II)."
-     },
-     {
-      "name": "Platão",
-      "id": "platao",
-      "note": "nas <em>Leis</em>, a riqueza máxima é limitada a quatro vezes o lote mínimo (<em>Leis</em> V 744d–745a)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Ayn Rand",
-      "id": "rand",
-      "note": "<em>Capitalismo: o Ideal Desconhecido</em>."
-     },
-     {
-      "name": "Burke",
-      "id": "burke",
-      "note": "a herança liga as gerações (<em>Reflexões</em>)."
-     },
-     {
-      "name": "Hume",
-      "id": "hume",
-      "note": "a estabilidade da posse é a base da justiça (<em>Investigação sobre os Princípios da Moral</em> III)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -3088,51 +1556,14 @@
   "terms": "<em>liberdade negativa</em>, <em>liberdade como não dominação</em>, <em>republicanismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Rousseau",
-      "id": "rousseau",
-      "note": "nenhum cidadão tão rico que possa comprar outro, nem tão pobre que precise se vender (<em>Contrato Social</em> II.11)."
-     },
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "o direito inato é a independência do arbítrio de outro (<em>Metafísica dos Costumes</em> 6:237)."
-     },
-     {
-      "name": "Marx",
-      "id": "marx",
-      "note": "o trabalhador é livre para vender sua força de trabalho e obrigado a vendê-la (<em>O Capital</em> I, cap. 6)."
-     },
-     {
-      "name": "Simone de Beauvoir",
-      "id": "beauvoir",
-      "note": "a dependência econômica é a base da opressão das mulheres (<em>O Segundo Sexo</em> II)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Hobbes",
-      "id": "hobbes",
-      "note": "liberdade é ausência de impedimentos externos (<em>Leviatã</em> 21)."
-     },
-     {
-      "name": "Ayn Rand",
-      "id": "rand",
-      "note": "só a força física viola a liberdade (\"Os Direitos do Homem\")."
-     },
-     {
-      "name": "Bentham",
-      "id": "bentham",
-      "note": "uma das origens da liberdade como simples ausência de coerção."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -3154,45 +1585,14 @@
   "terms": "<em>não dominação</em>, <em>liberdade negativa</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Hobbes",
-      "id": "hobbes",
-      "note": "o cidadão de Luca não é mais livre que o de Constantinopla só por viver numa república (<em>Leviatã</em> 21)."
-     },
-     {
-      "name": "Bentham",
-      "id": "bentham",
-      "note": "liberdade como ausência de coerção."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Locke",
-      "id": "locke",
-      "note": "liberdade é não estar sujeito à vontade inconstante e arbitrária de outro homem (<em>Segundo Tratado</em> IV.22)."
-     },
-     {
-      "name": "Mill",
-      "id": "mill",
-      "note": "a esposa sob um marido bom continua sujeita (<em>A Sujeição das Mulheres</em> II)."
-     },
-     {
-      "name": "Espinosa",
-      "id": "espinosa",
-      "note": "distingue quem está \"sob o próprio direito\" de quem está \"sob o direito de outro\" (<em>Tratado Político</em> II.9)."
-     },
-     {
-      "name": "Philip Pettit",
-      "note": "<em>Republicanism</em> (1997)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -3214,56 +1614,14 @@
   "terms": "<em>mãos sujas</em>, <em>violência política</em>, <em>fins e meios</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Maquiavel",
-      "id": "maquiavel",
-      "note": "a crueldade \"bem usada\" (<em>O Príncipe</em> 8); \"o fato acusa, o efeito escusa\" (<em>Discursos</em> I.9)."
-     },
-     {
-      "name": "Sartre",
-      "id": "sartre",
-      "note": "na peça <em>As Mãos Sujas</em> (1948), Hoederer defende que não se faz política sem sujar as mãos \"até os cotovelos\"."
-     },
-     {
-      "name": "Marx",
-      "id": "marx",
-      "note": "a violência é a parteira de toda sociedade velha que traz uma nova no ventre (<em>O Capital</em> I, \"A chamada acumulação primitiva\")."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Camus",
-      "id": "camus",
-      "note": "os fins não justificam o assassinato (<em>O Homem Revoltado</em>, 1951; <em>Os Justos</em>)."
-     },
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "nenhum fim autoriza tratar uma pessoa só como meio (<em>Fundamentação</em> 4:429)."
-     },
-     {
-      "name": "Confúcio",
-      "id": "confucio",
-      "note": "\"Para que matar? Se desejas o bem, o povo será bom\" (<em>Analectos</em> 12.19)."
-     },
-     {
-      "name": "Buda",
-      "id": "buda",
-      "note": "não matar nem fazer matar (<em>Dhammapada</em> 129–130)."
-     },
-     {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "nunca é lícito matar o inocente (<em>Suma Teológica</em> II-II, q.64, a.6)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -3290,56 +1648,14 @@
   "terms": "<em>razão de Estado</em>, <em>mãos sujas</em>, <em>legitimidade</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Camus",
-      "id": "camus",
-      "note": "<em>O Homem Revoltado</em>."
-     },
-     {
-      "name": "Lao-Tsé",
-      "id": "laotse",
-      "note": "as armas são instrumentos funestos, e a vitória se celebra com ritos de luto (<em>Tao Te Ching</em> 30–31)."
-     },
-     {
-      "name": "Sêneca",
-      "id": "seneca",
-      "note": "aconselha a Nero a clemência, não a crueldade (<em>Da Clemência</em> I)."
-     },
-     {
-      "name": "Hannah Arendt",
-      "id": "arendt",
-      "note": "a violência destrói o poder em vez de criá-lo (<em>Sobre a Violência</em>, 1970)."
-     },
-     {
-      "name": "Montaigne",
-      "id": "montaigne",
-      "note": "\"Do Útil e do Honesto\" (<em>Ensaios</em> III.1)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Maquiavel",
-      "id": "maquiavel",
-      "note": "o príncipe precisa aprender a poder não ser bom (<em>O Príncipe</em> 15, 18)."
-     },
-     {
-      "name": "Platão",
-      "id": "platao",
-      "note": "os governantes podem mentir pelo bem da cidade (<em>República</em> III 389b)."
-     },
-     {
-      "name": "Hobbes",
-      "id": "hobbes",
-      "note": "o soberano pode usar todos os meios necessários para a paz (<em>Leviatã</em> 18)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -3361,55 +1677,14 @@
   "terms": "<em>valor intrínseco</em>, <em>antropocentrismo</em>, <em>ecocentrismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Lao-Tsé",
-      "id": "laotse",
-      "note": "o mundo é um vaso sagrado em que não se deve mexer (<em>Tao Te Ching</em> 29)."
-     },
-     {
-      "name": "Rousseau",
-      "id": "rousseau",
-      "note": "tudo é bom ao sair das mãos do Autor das coisas (<em>Emílio</em> I)."
-     },
-     {
-      "name": "Montaigne",
-      "id": "montaigne",
-      "note": "devemos benevolência às outras criaturas, \"até às árvores e plantas\" (<em>Ensaios</em> II.11)."
-     },
-     {
-      "name": "Richard Routley",
-      "note": "\"Is There a Need for a New, an Environmental, Ethic?\" (1973)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Descartes",
-      "id": "descartes",
-      "note": "tornar-nos \"senhores e possuidores da natureza\" (<em>Discurso do Método</em> VI)."
-     },
-     {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "plantas e animais existem para o uso humano (<em>Suma contra os Gentios</em> III.112)."
-     },
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "destruir o belo na natureza viola um dever para consigo, não para com ela (<em>Metafísica dos Costumes</em> 6:443)."
-     },
-     {
-      "name": "Peter Singer",
-      "id": "singer",
-      "note": "a natureza importa pelos seres que sentem (<em>Ética Prática</em> 10)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -3434,56 +1709,14 @@
   "terms": "<em>antropocentrismo</em>, <em>domínio da natureza</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Descartes",
-      "id": "descartes",
-      "note": "<em>Discurso do Método</em> VI."
-     },
-     {
-      "name": "Locke",
-      "id": "locke",
-      "note": "a terra deixada sem cultivo é desperdício (<em>Segundo Tratado</em> V.37)."
-     },
-     {
-      "name": "Aristóteles",
-      "id": "aristoteles",
-      "note": "os animais existem para o ser humano (<em>Política</em> I.8)."
-     },
-     {
-      "name": "Ayn Rand",
-      "id": "rand",
-      "note": "\"A Revolução Anti-Industrial\" (1971)."
-     },
-     {
-      "name": "Espinosa",
-      "id": "espinosa",
-      "note": "podemos usar os animais como convier (<em>Ética</em> IV, prop. 37, escólio 1)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Lao-Tsé",
-      "id": "laotse",
-      "note": "<em>Tao Te Ching</em> 29."
-     },
-     {
-      "name": "Rousseau",
-      "id": "rousseau",
-      "note": "tudo degenera nas mãos do homem (<em>Emílio</em> I)."
-     },
-     {
-      "name": "Buda",
-      "id": "buda",
-      "note": "os monges não devem danificar plantas (<em>Vinaya</em>, Pācittiya 11)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -3508,46 +1741,14 @@
   "terms": "<em>indeterminismo</em>, <em>acaso</em>, <em>determinismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Epicuro",
-      "id": "epicuro",
-      "note": "o desvio dos átomos rompe a cadeia da necessidade (Lucrécio II.216–293)."
-     },
-     {
-      "name": "William James",
-      "id": "james",
-      "note": "o universo tem possibilidades reais em aberto (\"O Dilema do Determinismo\", 1884)."
-     },
-     {
-      "name": "Kierkegaard",
-      "id": "kierkegaard",
-      "note": "o que vem a existir vem por liberdade, não por necessidade (<em>Migalhas Filosóficas</em>)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Espinosa",
-      "id": "espinosa",
-      "note": "nada na natureza é contingente (<em>Ética</em> I, prop. 29)."
-     },
-     {
-      "name": "Hume",
-      "id": "hume",
-      "note": "o acaso é só a nossa ignorância das causas (<em>Investigação sobre o Entendimento Humano</em> VI)."
-     },
-     {
-      "name": "Schopenhauer",
-      "id": "schopenhauer",
-      "note": "toda ação segue necessariamente do caráter e dos motivos (<em>Sobre a Liberdade da Vontade</em>)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -3572,38 +1773,14 @@
   "terms": "<em>prioritarismo</em>, <em>utilitarismo</em>, <em>igualitarismo</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Henry Sidgwick",
-      "note": "o bem de um indivíduo não importa mais que o bem de outro (<em>Os Métodos da Ética</em> III.13)."
-     },
-     {
-      "name": "J. J. C. Smart",
-      "note": "defende o utilitarismo que soma o bem-estar de todos (<em>Utilitarianism: For and Against</em>, 1973)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Rawls",
-      "id": "rawls",
-      "note": "as desigualdades só são justas se beneficiam os menos favorecidos (<em>Uma Teoria da Justiça</em> §13)."
-     },
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "<em>Metafísica dos Costumes</em> 6:326."
-     },
-     {
-      "name": "Derek Parfit",
-      "note": "benefícios importam mais quanto pior estiver a pessoa (\"Equality or Priority?\", 1991)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -3630,33 +1807,14 @@
   "terms": "<em>animalismo</em>, <em>critério psicológico</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Eric Olson",
-      "note": "somos organismos humanos (<em>The Human Animal</em>, 1997)."
-     },
-     {
-      "name": "Bernard Williams",
-      "note": "o corpo importa para a identidade (\"The Self and the Future\", 1970)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Locke",
-      "id": "locke",
-      "note": "a pessoa vai até onde vai a consciência (<em>Ensaio</em> II.27)."
-     },
-     {
-      "name": "Derek Parfit",
-      "note": "o que importa é a continuidade psicológica (<em>Reasons and Persons</em>, 1984)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -3681,40 +1839,14 @@
   "terms": "<em>instrumentalismo</em>, <em>realismo científico</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "William James",
-      "id": "james",
-      "note": "as teorias são instrumentos, não cópias da realidade (<em>Pragmatismo</em> II)."
-     },
-     {
-      "name": "Ernst Mach",
-      "note": "a ciência descreve de modo econômico as relações entre o que se observa (<em>A Mecânica</em>, 1883)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Epicuro",
-      "id": "epicuro",
-      "note": "os átomos são invisíveis, mas reais (<em>Carta a Heródoto</em> 38–39)."
-     },
-     {
-      "name": "Descartes",
-      "id": "descartes",
-      "note": "explica tudo por partículas pequenas demais para serem vistas (<em>Princípios</em> IV.201)."
-     },
-     {
-      "name": "Russell",
-      "id": "russell",
-      "note": "defende a existência das entidades da física."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -3739,51 +1871,14 @@
   "terms": "<em>subjetivismo estético</em>, <em>padrão do gosto</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Espinosa",
-      "id": "espinosa",
-      "note": "beleza e feiura são modos de imaginar (<em>Ética</em> I, apêndice)."
-     },
-     {
-      "name": "Bentham",
-      "id": "bentham",
-      "note": "o jogo de alfinetes vale tanto quanto a poesia, se der o mesmo prazer (<em>The Rationale of Reward</em>)."
-     },
-     {
-      "name": "Nietzsche",
-      "id": "nietzsche",
-      "note": "nada é belo em si (<em>Crepúsculo dos Ídolos</em>, \"Incursões\" 19–20)."
-     },
-     {
-      "name": "Lao-Tsé",
-      "id": "laotse",
-      "note": "quando todos conhecem o belo como belo, já há o feio (<em>Tao Te Ching</em> 2)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Hume",
-      "id": "hume",
-      "note": "há um padrão do gosto (\"Do Padrão do Gosto\", 1757)."
-     },
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "o juízo de gosto pede a concordância de todos (<em>Crítica do Juízo</em> §8)."
-     },
-     {
-      "name": "Platão",
-      "id": "platao",
-      "note": "o Belo em si é o mesmo para todos (<em>Banquete</em> 211b)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],
@@ -3808,51 +1903,14 @@
   "terms": "<em>estatuto moral</em>, <em>deveres indiretos</em>, <em>argumento dos casos marginais</em>.",
   "sides": [
    {
-    "label": "Quem (talvez) concordaria",
+    "label": "Quem concordaria",
     "agree": true,
-    "people": [
-     {
-      "name": "Kant",
-      "id": "kant",
-      "note": "só há deveres para com seres racionais (<em>Metafísica dos Costumes</em> 6:442–443)."
-     },
-     {
-      "name": "Descartes",
-      "id": "descartes",
-      "note": "os animais não têm linguagem nem pensamento (<em>Discurso do Método</em> V)."
-     },
-     {
-      "name": "Tomás de Aquino",
-      "id": "aquino",
-      "note": "não há deveres diretos para com os animais (<em>Suma contra os Gentios</em> III.112)."
-     }
-    ]
+    "people": []
    },
    {
-    "label": "Quem (talvez) não concordaria",
+    "label": "Quem não concordaria",
     "agree": false,
-    "people": [
-     {
-      "name": "Bentham",
-      "id": "bentham",
-      "note": "a questão é se podem sofrer (<em>Introdução aos Princípios da Moral e da Legislação</em> 17)."
-     },
-     {
-      "name": "Peter Singer",
-      "id": "singer",
-      "note": "<em>Libertação Animal</em> 1."
-     },
-     {
-      "name": "Schopenhauer",
-      "id": "schopenhauer",
-      "note": "a compaixão se estende aos animais (<em>Sobre o Fundamento da Moral</em> §19)."
-     },
-     {
-      "name": "Buda",
-      "id": "buda",
-      "note": "amor ilimitado a todos os seres (<em>Metta Sutta</em>)."
-     }
-    ]
+    "people": []
    }
   ],
   "documentedSides": [],

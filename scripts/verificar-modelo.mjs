@@ -50,24 +50,10 @@ try {
       assert.equal(S.decodeAnswers(S.encodeAnswers(answers)), null, "alternativa que a interface não oferece");
     }
   }
-  // Não deixar um lado vazio nem transformar o argumento anônimo em um autor.
-  for (const q of QUESTIONS) for (const side of q.sides) {
-    assert.equal(side.label, side.agree ? "Quem (talvez) concordaria" : "Quem (talvez) não concordaria");
-    if (!side.people.length && !side.explanation) {
-      assert.ok(q.documentedSides.some((s) => s.agree === side.agree), "lado esvaziado só porque a manifestação foi separada");
-      continue;
-    }
-    const html = R.exampleSide(side);
-    assert.ok(html.length > 10);
-    if (!side.people.length) {
-      assert.ok(side.explanation);
-      assert.ok(html.includes(side.explanation));
-      assert.ok(!html.includes('class="avatar"'));
-    }
-  }
+  // O site não lista quem "talvez concordaria": só aparece quem se manifestou de fato, com fonte.
+  for (const q of QUESTIONS) for (const side of q.sides) assert.equal(side.people.length, 0, `${q.id}: lista de quem talvez concordaria`);
   for (const q of QUESTIONS) for (const side of q.documentedSides) for (const p of side.people) {
     assert.ok(p.evidence.title && p.evidence.locator && p.evidence.url.startsWith("https://"));
-    assert.ok(!q.sides.some((s) => s.people.some((other) => (p.id ?? p.name) === (other.id ?? other.name))), "manifestação não se repete como hipótese");
     assert.ok(R.exampleItem(p).includes(p.evidence.url.replace(/&/g, "&amp;")));
   }
   assert.equal(S.decodeAnswers(`v=${S.VERSION}&r=${"3".repeat(31)}`), null);

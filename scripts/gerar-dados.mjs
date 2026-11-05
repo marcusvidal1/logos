@@ -215,21 +215,15 @@ for (const block of perguntasMd.split(/\n### /).slice(1)) {
     notes: [],
     refs: "",
   };
-  for (const line of (deep?.[2] ?? "").trim().split("\n")) {
+  // Só aparece quem defendeu ou criticou a ideia de fato (conteudo/manifestacoes.json, com fonte).
+  // As listas de quem "talvez concordaria" saíram em 04/11/2026: o site não afirma uma posição sem a palavra da pessoa.
+  q.sides = [true, false].map((agree) => ({ label: agree ? "Quem concordaria" : "Quem não concordaria", agree, people: [] }));
+  for (const line of (deep?.[2] ?? "").trim().split("\n").filter(Boolean)) {
     const item = line.replace(/^- /, "");
-    const side = item.match(/^(Concordariam|Discordariam)( \([^)]+\))?: (.+)$/);
-    if (side) {
-      const examples = people(side[3]);
-      if (!examples.length && !side[2]?.includes("sem atribuição verificada"))
-        problems.push(`pergunta ${id}: lado sem autores precisa declarar a ausência de atribuição verificada`);
-      q.sides.push({ label: side[1] === "Concordariam" ? "Quem (talvez) concordaria" : "Quem (talvez) não concordaria", agree: side[1] === "Concordariam", people: examples,
-        ...(!examples.length ? { explanation: inline(side[3]) } : {}),
-      });
-    }
+    if (/^(Concordariam|Discordariam)\b/.test(item)) problems.push(`pergunta ${id}: listas de quem talvez concordaria não entram mais`);
     else if (item.startsWith("Verbetes: ")) q.refs = refs(item.slice("Verbetes: ".length));
     else q.notes.push(refs(item));
   }
-  if (q.sides.length !== 2) problems.push(`pergunta ${id}: ${q.sides.length} lados em vez de 2`);
   const documented = manifestations[id] ?? [];
   const names = new Set();
   for (const p of documented) {
@@ -247,30 +241,11 @@ for (const block of perguntasMd.split(/\n### /).slice(1)) {
     const entries = documented.filter((p) => p.agree === agree);
     if (entries.length) q.documentedSides.push({ agree, people: entries.map(({ agree: _, ...p }) => ({ ...p, note: inline(p.note) })) });
   }
-  // A pessoa aparece uma vez: a manifestação documentada tem seu próprio grupo.
-  for (const side of q.sides) side.people = side.people.filter((p) => !names.has(p.id ?? p.name));
   questions.push({ n: meta.n, q });
 }
 for (const id of Object.keys(manifestations)) if (!summary.has(id)) problems.push(`manifestação sem pergunta: ${id}`);
 questions.sort((a, b) => a.n - b.n);
 if (questions.length !== summary.size) problems.push(`${questions.length} perguntas lidas, ${summary.size} na tabela`);
-
-// Quem a pergunta cita de um lado precisa ter, no dossiê, posição explícita ou
-// reconstruída do mesmo lado. Exceções em que o item mede um recorte da afirmação,
-// explicadas no texto da pergunta:
-const EXCECOES = new Set([
-  "causa-primeira/kant", // rejeita esta prova, mas aceita Deus por razões morais
-  "folha-branco/locke", // ideias vêm da experiência, mas a matemática se demonstra
-]);
-for (const { q } of questions)
-  for (const side of q.sides)
-    for (const p of side.people) {
-      if (!p.id || EXCECOES.has(`${q.id}/${p.id}`)) continue;
-      const d = dossies[p.id].dims[q.dim];
-      const expected = (side.agree ? 1 : -1) * q.dir;
-      if (!["explicita", "reconstruida"].includes(d.status) || d.value * expected <= 0)
-        problems.push(`pergunta ${q.id}: ${p.id} está em "${side.label}", mas o dossiê diz ${d.value} (${d.status})`);
-    }
 
 if (problems.length) {
   console.error(problems.map((p) => `- ${p}`).join("\n"));

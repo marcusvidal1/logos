@@ -72,11 +72,11 @@ const options = [
           <p class="q-context" id="q-sides-note">Os grupos com “talvez” são aproximações do projeto, baseadas em textos dos pensadores. Não são respostas dadas por eles a esta pergunta.</p>
           <div class="q-sides" id="q-documented" hidden>
             <div id="q-documented-agree-group" hidden>
-              <h2>Quem concordaria</h2>
+              <h2>Quem concordou</h2>
               <ul id="q-documented-agree"></ul>
             </div>
             <div id="q-documented-disagree-group" hidden>
-              <h2>Quem não concordaria</h2>
+              <h2>Quem discordou</h2>
               <ul id="q-documented-disagree"></ul>
             </div>
           </div>
@@ -231,15 +231,18 @@ const options = [
     $("q-agree").innerHTML = exampleSide(agree);
     $("q-disagree-label").textContent = disagree.label;
     $("q-disagree").innerHTML = exampleSide(disagree);
-    // Sem nomes ligados à pergunta (beta do modelo por eixo): o "Entenda" mostra a explicação direto
-    const hasPeople = q.documentedSides.length > 0 || q.sides.some((s) => s.people.length || s.explanation);
-    $("q-understand-label").textContent = hasPeople ? "Entenda: ideias e possíveis afinidades" : "Entenda a pergunta";
-    $("q-deep-label").textContent = hasPeople ? "Aprofunde: o que está em jogo, exemplos e leituras" : "Leituras";
-    $("q-sides-note").hidden = !hasPeople;
-    $("q-plain").hidden = hasPeople;
-    $("q-plain").innerHTML = hasPeople ? "" : q.understand;
-    $("q-context").hidden = !hasPeople;
-    $("q-deep").hidden = !hasPeople && !q.refs;
+    // O "Entenda" apresenta a ideia e, quando há fonte, quem a defendeu ou criticou de fato.
+    // Listas de quem "talvez concordaria" não existem mais; o aviso sobre elas só aparece se voltarem.
+    const hasMaybe = q.sides.some((s) => s.people.length || s.explanation);
+    const hasDoc = q.documentedSides.length > 0;
+    const hasDeep = Boolean(q.examples || q.terms || q.notes.length || q.refs);
+    $("q-understand-label").textContent = hasMaybe ? "Entenda: ideias e possíveis afinidades" : hasDoc ? "Entenda: a ideia e quem a defendeu" : "Entenda a pergunta";
+    $("q-deep-label").textContent = hasMaybe ? "Aprofunde: o que está em jogo, exemplos e leituras" : q.examples ? "Aprofunde: exemplos e leituras" : "Leituras";
+    $("q-sides-note").hidden = !hasMaybe;
+    $("q-plain").hidden = hasMaybe;
+    $("q-plain").innerHTML = hasMaybe ? "" : q.understand;
+    $("q-context").hidden = !hasMaybe;
+    $("q-deep").hidden = !hasMaybe && !hasDeep;
     const notes = $("q-notes");
     notes.hidden = !q.notes.length;
     notes.innerHTML = q.notes.map((n) => `<li>${n}</li>`).join("");
