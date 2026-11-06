@@ -27,6 +27,24 @@ import { BETA } from "../data/questions";
       <span class="eyebrow">Beta concluído</span>
       <h1>Obrigado por testar!</h1>
 
+      <div class="beta-result beta-review" id="review" hidden>
+        <span class="eyebrow">Antes do resultado</span>
+        <h2 class="rv-title">Você deu duas opiniões em alguns temas</h2>
+        <p class="rv-lead">
+          Nestes temas, você respondeu de um jeito à ideia geral e de outro ao caso concreto. Isso costuma acontecer quando uma
+          ideia é posta em prática: diante de um caso, muita gente percebe que pensa diferente do que achava.
+        </p>
+        <ul class="r-reasons rv-list" id="rv-list"></ul>
+        <div class="beta-actions" id="rv-start">
+          <button class="btn btn-primary" type="button" id="rv-revise">Revisar tema por tema</button>
+          <button class="btn btn-ghost" type="button" id="rv-cases">Seguir com o que respondi nos casos</button>
+        </div>
+        <div class="beta-actions" id="rv-finish" hidden>
+          <button class="btn btn-primary" type="button" id="rv-done" disabled>Ver o resultado</button>
+          <span class="muted rv-count" id="rv-count"></span>
+        </div>
+      </div>
+
       <div class="beta-result" id="result" hidden>
         <span class="eyebrow">Resultado provisório</span>
         <p class="r-lead">Quem pensa mais parecido com você</p>
@@ -46,17 +64,11 @@ import { BETA } from "../data/questions";
           <h3>Também perto de você</h3>
           <ol class="r-next" id="r-next"></ol>
         </div>
-        <div class="r-group" id="r-contra-group" hidden>
-          <h3>Na teoria e na prática</h3>
-          <p class="r-contra-lead">
-            Nestes temas, a sua resposta à ideia geral e a sua resposta ao caso concreto apontam para lados opostos. Não é erro:
-            muitas vezes concordamos com uma ideia e, diante de um caso, pensamos diferente. Na conta, o caso pesa o dobro.
-          </p>
-          <ul class="r-reasons" id="r-contra"></ul>
-        </div>
+        <p class="muted beta-note" id="r-reviewed" hidden></p>
         <p class="muted beta-note" id="r-none" hidden>Você respondeu poucos temas para comparar com algum filósofo.</p>
       </div>
 
+      <div class="beta-feedback" id="feedback">
       <h2 class="beta-sub">As perguntas ficaram claras?</h2>
       <p class="lead" id="done-text"></p>
       <ol class="beta-unclear" id="unclear" hidden></ol>
@@ -67,6 +79,7 @@ import { BETA } from "../data/questions";
         <span class="beta-copied" id="copied" role="status"></span>
       </div>
       <p class="muted beta-note">O <a href="/teste">teste atual</a> continua funcionando com as perguntas anteriores.</p>
+      </div>
     </section>
   </main>
   <Footer />
@@ -75,7 +88,17 @@ import { BETA } from "../data/questions";
 <script>
   import { BETA } from "../data/questions";
   import { UNCLEAR } from "../lib/score";
-  import { betaProfile, rankBeta, contradictions, type Reason } from "../lib/score-beta";
+  import {
+    betaProfile,
+    rankBeta,
+    contradictions,
+    applyReview,
+    encodeReview,
+    decodeReview,
+    type Reason,
+    type Review,
+    type Contradiction,
+  } from "../lib/score-beta";
 
   const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
   const reasonItem = (r: Reason) =>
@@ -83,22 +106,73 @@ import { BETA } from "../data/questions";
       r.stance.fonte.url ? `<a href="${esc(r.stance.fonte.url)}" target="_blank" rel="noopener">${esc(r.stance.fonte.titulo)}</a>` : esc(r.stance.fonte.titulo)
     }${r.stance.fonte.local ? `, ${esc(r.stance.fonte.local.split(";")[0])}` : ""}${r.stance.tipo === "reconstruida" ? " · leitura reconstruída" : ""}</small></li>`;
 
-  function showResult(answers: number[]) {
+  const verb = (agreed: boolean) => (agreed ? "concordou com" : "discordou de");
+  const CHOICES: [Review[string], string][] = [
+    ["t", "A ideia geral me representa"],
+    ["c", "O caso me representa"],
+    ["m", "Fico mesmo no meio"],
+  ];
+
+  // Etapa de revisão: mostra os temas com duas opiniões; a escolha vai para o endereço (&x=…)
+  function showReview(answers: number[], contra: Contradiction[]) {
+    const box = document.getElementById("review")!;
+    box.hidden = false;
+    document.getElementById("feedback")!.hidden = true;
+    const list = document.getElementById("rv-list")!;
+    list.innerHTML = contra
+      .map(
+        (c) => `<li data-theme="${c.id}"><span>${esc(c.theme)}</span>Na ideia: você ${verb(c.thesis.agreed)} "${esc(c.thesis.text)}"<small>No caso: você ${verb(c.case.agreed)} "${esc(c.case.text)}"</small>
+          <div class="rv-choices" hidden>${CHOICES.map(([v, label]) => `<button type="button" class="rv-choice" data-v="${v}" aria-pressed="false">${label}</button>`).join("")}</div></li>`,
+      )
+      .join("");
+    const review: Review = {};
+    const finish = () => {
+      params.set("x", encodeReview(review));
+      history.replaceState(null, "", `#${params.toString()}`);
+      box.hidden = true;
+      document.getElementById("feedback")!.hidden = false;
+      showResult(answers, review);
+      document.getElementById("done")!.scrollIntoView({ behavior: "smooth" });
+    };
+    document.getElementById("rv-cases")!.addEventListener("click", () => {
+      contra.forEach((c) => (review[c.id] = "c"));
+      finish();
+    });
+    document.getElementById("rv-revise")!.addEventListener("click", () => {
+      document.getElementById("rv-start")!.hidden = true;
+      document.getElementById("rv-finish")!.hidden = false;
+      list.querySelectorAll<HTMLElement>(".rv-choices").forEach((e) => (e.hidden = false));
+      update();
+    });
+    const done = document.getElementById("rv-done") as HTMLButtonElement;
+    const update = () => {
+      const n = Object.keys(review).length;
+      done.disabled = n < contra.length;
+      document.getElementById("rv-count")!.textContent = `${n} de ${contra.length} temas`;
+    };
+    list.addEventListener("click", (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLButtonElement>(".rv-choice");
+      if (!b) return;
+      const li = b.closest<HTMLElement>("li")!;
+      review[li.dataset.theme!] = b.dataset.v as Review[string];
+      li.querySelectorAll(".rv-choice").forEach((o) => o.setAttribute("aria-pressed", String(o === b)));
+      update();
+    });
+    done.addEventListener("click", finish);
+  }
+
+  function showResult(original: number[], review: Review) {
+    const answers = applyReview(original, review);
     const ranked = rankBeta(betaProfile(answers));
     const eligible = ranked.filter((m) => m.eligible);
     document.getElementById("result")!.hidden = false;
-    const contra = contradictions(answers);
-    const verb = (agreed: boolean) => (agreed ? "concordou com" : "discordou de");
-    document.getElementById("r-contra-group")!.hidden = !contra.length;
-    document.getElementById("r-contra")!.innerHTML = contra
-      .map(
-        (c) =>
-          `<li><span>${esc(c.theme)}</span>Você ${verb(c.thesis.agreed)} "${esc(c.thesis.text)}"<small>No caso, ${verb(c.case.agreed)} "${esc(c.case.text)}"</small></li>`,
-      )
-      .join("");
+    const nReviewed = Object.keys(review).length;
+    const reviewed = document.getElementById("r-reviewed")!;
+    reviewed.hidden = !nReviewed;
+    reviewed.textContent = `Nos ${nReviewed === 1 ? "tema" : `${nReviewed} temas`} em que você deu duas opiniões, a conta usou só a que você escolheu.`;
     if (!eligible.length) {
       document.getElementById("r-none")!.hidden = false;
-      document.querySelectorAll<HTMLElement>("#result .r-group:not(#r-contra-group), #result .r-name, #result .r-lead").forEach((e) => (e.hidden = true));
+      document.querySelectorAll<HTMLElement>("#result .r-group, #result .r-name, #result .r-lead").forEach((e) => (e.hidden = true));
       return;
     }
     const [top, ...rest] = eligible;
@@ -130,7 +204,11 @@ import { BETA } from "../data/questions";
     const answers = code.split("").map(Number);
     document.getElementById("intro")!.hidden = true;
     document.getElementById("done")!.hidden = false;
-    showResult(answers);
+    // Com duas opiniões em algum tema e sem revisão no endereço, a revisão vem antes do resultado
+    const contra = contradictions(answers);
+    const saved = decodeReview(params.get("x"));
+    if (contra.length && !saved) showReview(answers, contra);
+    else showResult(answers, saved ?? {});
     const unclear = BETA.questions.map((q, i) => ({ ...q, n: i + 1 })).filter((q) => answers[q.n - 1] === UNCLEAR);
     const dunno = answers.filter((v) => v === 0).length;
     document.getElementById("done-text")!.textContent = unclear.length
@@ -270,9 +348,55 @@ import { BETA } from "../data/questions";
     font-weight: 600;
   }
 
-  .r-contra-lead {
-    font-size: 0.92rem;
+  .rv-title {
+    margin: 0;
+    font-size: clamp(1.3rem, 4vw, 1.6rem);
+  }
+
+  .rv-lead {
     color: var(--ink-2);
+  }
+
+  .beta-feedback {
+    display: grid;
+    gap: 18px;
+    justify-items: start;
+  }
+
+  .beta-feedback[hidden] {
+    display: none;
+  }
+
+  .rv-list :global(.rv-choices) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .rv-list :global(.rv-choices[hidden]) {
+    display: none;
+  }
+
+  .rv-list :global(.rv-choice) {
+    font: inherit;
+    font-size: 0.88rem;
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  .rv-list :global(.rv-choice[aria-pressed="true"]) {
+    background: var(--ink);
+    color: var(--surface);
+    border-color: var(--ink);
+  }
+
+  .rv-count {
+    font-size: 0.9rem;
   }
 
   .r-group {

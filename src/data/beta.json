@@ -1,7 +1,7 @@
 [
  {
   "id": "T-01",
-  "version": "teses-3:E37:p100:39",
+  "version": "teses-4:E37:p100:39",
   "mode": "beta",
   "dim": "E37",
   "branchName": "Religião, morte e sentido da vida",
@@ -33,7 +33,7 @@
  },
  {
   "id": "T-02",
-  "version": "teses-3:E21:p0:81",
+  "version": "teses-4:E21:p0:81",
   "mode": "beta",
   "dim": "E21",
   "branchName": "Ética e vida boa",
@@ -65,7 +65,7 @@
  },
  {
   "id": "T-03",
-  "version": "teses-3:E01:p100:59",
+  "version": "teses-4:E01:p100:59",
   "mode": "beta",
   "dim": "E01",
   "branchName": "Realidade e existência",
@@ -97,7 +97,7 @@
  },
  {
   "id": "T-04",
-  "version": "teses-3:E07:p0:60",
+  "version": "teses-4:E07:p0:60",
   "mode": "beta",
   "dim": "E07",
   "branchName": "Mente, identidade e liberdade",
@@ -129,7 +129,7 @@
  },
  {
   "id": "T-05",
-  "version": "teses-3:E29:p100:96",
+  "version": "teses-4:E29:p100:96",
   "mode": "beta",
   "dim": "E29",
   "branchName": "Política, justiça e sociedade",
@@ -161,7 +161,7 @@
  },
  {
   "id": "T-06",
-  "version": "teses-3:E11:p0:67",
+  "version": "teses-4:E11:p0:67",
   "mode": "beta",
   "dim": "E11",
   "branchName": "Conhecimento e verdade",
@@ -193,7 +193,7 @@
  },
  {
   "id": "T-07",
-  "version": "teses-3:E23:p100:109",
+  "version": "teses-4:E23:p100:109",
   "mode": "beta",
   "dim": "E23",
   "branchName": "Ética e vida boa",
@@ -225,7 +225,7 @@
  },
  {
   "id": "T-08",
-  "version": "teses-3:E39:p0:44",
+  "version": "teses-4:E39:p0:44",
   "mode": "beta",
   "dim": "E39",
   "branchName": "Religião, morte e sentido da vida",
@@ -257,7 +257,7 @@
  },
  {
   "id": "T-09",
-  "version": "teses-3:E10:p100:71",
+  "version": "teses-4:E10:p100:71",
   "mode": "beta",
   "dim": "E10",
   "branchName": "Mente, identidade e liberdade",
@@ -289,7 +289,7 @@
  },
  {
   "id": "T-10",
-  "version": "teses-3:E41:p0:80",
+  "version": "teses-4:E41:p0:80",
   "mode": "beta",
   "dim": "E41",
   "branchName": "Política, justiça e sociedade",
@@ -321,7 +321,7 @@
  },
  {
   "id": "T-11",
-  "version": "teses-3:E35:p100:68",
+  "version": "teses-4:E35:p100:68",
   "mode": "beta",
   "dim": "E35",
   "branchName": "Arte, beleza e interpretação",
@@ -353,7 +353,7 @@
  },
  {
   "id": "T-12",
-  "version": "teses-3:E22:p0:65",
+  "version": "teses-4:E22:p0:65",
   "mode": "beta",
   "dim": "E22",
   "branchName": "Ética e vida boa",
@@ -385,7 +385,7 @@
  },
  {
   "id": "T-13",
-  "version": "teses-3:E05:p100:110",
+  "version": "teses-4:E05:p100:110",
   "mode": "beta",
   "dim": "E05",
   "branchName": "Mente, identidade e liberdade",
@@ -417,7 +417,7 @@
  },
  {
   "id": "T-14",
-  "version": "teses-3:E26:p0:78",
+  "version": "teses-4:E26:p0:78",
   "mode": "beta",
   "dim": "E26",
   "branchName": "Ética e vida boa",
@@ -449,7 +449,7 @@
  },
  {
   "id": "T-15",
-  "version": "teses-3:E13:p100:79",
+  "version": "teses-4:E13:p100:79",
   "mode": "beta",
   "dim": "E13",
   "branchName": "Conhecimento e verdade",
@@ -481,7 +481,7 @@
  },
  {
   "id": "T-16",
-  "version": "teses-3:E38:p0:74",
+  "version": "teses-4:E38:p0:74",
   "mode": "beta",
   "dim": "E38",
   "branchName": "Religião, morte e sentido da vida",
@@ -513,7 +513,7 @@
  },
  {
   "id": "T-17",
-  "version": "teses-3:E34:p100:107",
+  "version": "teses-4:E34:p100:107",
   "mode": "beta",
   "dim": "E34",
   "branchName": "Política, justiça e sociedade",
@@ -545,7 +545,7 @@
  },
  {
   "id": "T-18",
-  "version": "teses-3:E25:p0:69",
+  "version": "teses-4:E25:p0:69",
   "mode": "beta",
   "dim": "E25",
   "branchName": "Ética e vida boa",
@@ -577,7 +577,7 @@
  },
  {
   "id": "T-19",
-  "version": "teses-3:E06:p100:107",
+  "version": "teses-4:E06:p100:107",
   "mode": "beta",
   "dim": "E06",
   "branchName": "Mente, identidade e liberdade",
@@ -609,7 +609,7 @@
  },
  {
   "id": "T-20",
-  "version": "teses-3:E30:p0:97",
+  "version": "teses-4:E30:p0:97",
   "mode": "beta",
   "dim": "E30",
   "branchName": "Política, justiça e sociedade",
@@ -641,7 +641,7 @@
  },
  {
   "id": "T-21",
-  "version": "teses-3:E18:p100:129",
+  "version": "teses-4:E18:p100:129",
   "mode": "beta",
   "dim": "E18",
   "branchName": "Linguagem, lógica e ciência",
@@ -673,7 +673,7 @@
  },
  {
   "id": "T-22",
-  "version": "teses-3:E40:p0:96",
+  "version": "teses-4:E40:p0:96",
   "mode": "beta",
   "dim": "E40",
   "branchName": "Religião, morte e sentido da vida",
@@ -705,7 +705,7 @@
  },
  {
   "id": "T-23",
-  "version": "teses-3:E08:p100:88",
+  "version": "teses-4:E08:p100:88",
   "mode": "beta",
   "dim": "E08",
   "branchName": "Mente, identidade e liberdade",
@@ -737,7 +737,7 @@
  },
  {
   "id": "T-24",
-  "version": "teses-3:E31:p0:116",
+  "version": "teses-4:E31:p0:116",
   "mode": "beta",
   "dim": "E31",
   "branchName": "Política, justiça e sociedade",
@@ -769,7 +769,7 @@
  },
  {
   "id": "T-25",
-  "version": "teses-3:E24:p100:96",
+  "version": "teses-4:E24:p100:96",
   "mode": "beta",
   "dim": "E24",
   "branchName": "Ética e vida boa",
@@ -801,7 +801,7 @@
  },
  {
   "id": "T-26",
-  "version": "teses-3:E27:p0:123",
+  "version": "teses-4:E27:p0:123",
   "mode": "beta",
   "dim": "E27",
   "branchName": "Ética e vida boa",
@@ -833,7 +833,7 @@
  },
  {
   "id": "T-27",
-  "version": "teses-3:E32:p100:77",
+  "version": "teses-4:E32:p100:77",
   "mode": "beta",
   "dim": "E32",
   "branchName": "Política, justiça e sociedade",
@@ -865,7 +865,7 @@
  },
  {
   "id": "T-28",
-  "version": "teses-3:E37:caso:428",
+  "version": "teses-4:E37:caso:426",
   "mode": "beta",
   "dim": "E37",
   "branchName": "Religião, morte e sentido da vida",
@@ -874,7 +874,7 @@
   "kind": "afirmacao",
   "origin": "teses do teste curto",
   "scene": "Imagine que você encontra um relógio no chão de uma trilha. Ninguém acharia que ele surgiu sozinho: as peças se encaixam para marcar as horas, então alguém o fez. Há quem diga que com a natureza é igual: olhos, plantas e planetas se encaixam tão bem que alguém os fez. Outros respondem que a evolução e as leis da física explicam esse encaixe sem um criador.",
-  "text": "A ordem da natureza se explica sem nenhum criador ou realidade divina.",
+  "text": "Não existe nenhum criador nem realidade divina por trás da natureza.",
   "understand": "Cena adaptada de William Paley, Teologia natural (1802), cap. I. O tema: Existe uma realidade divina?",
   "examples": null,
   "options": null,
@@ -897,7 +897,7 @@
  },
  {
   "id": "T-29",
-  "version": "teses-3:E21:caso:239",
+  "version": "teses-4:E21:caso:239",
   "mode": "beta",
   "dim": "E21",
   "branchName": "Ética e vida boa",
@@ -929,7 +929,7 @@
  },
  {
   "id": "T-30",
-  "version": "teses-3:E01:caso:321",
+  "version": "teses-4:E01:caso:321",
   "mode": "beta",
   "dim": "E01",
   "branchName": "Realidade e existência",
@@ -961,7 +961,7 @@
  },
  {
   "id": "T-31",
-  "version": "teses-3:E07:caso:227",
+  "version": "teses-4:E07:caso:227",
   "mode": "beta",
   "dim": "E07",
   "branchName": "Mente, identidade e liberdade",
@@ -993,7 +993,7 @@
  },
  {
   "id": "T-32",
-  "version": "teses-3:E29:caso:212",
+  "version": "teses-4:E29:caso:212",
   "mode": "beta",
   "dim": "E29",
   "branchName": "Política, justiça e sociedade",
@@ -1025,7 +1025,7 @@
  },
  {
   "id": "T-33",
-  "version": "teses-3:E11:caso:319",
+  "version": "teses-4:E11:caso:319",
   "mode": "beta",
   "dim": "E11",
   "branchName": "Conhecimento e verdade",
@@ -1057,7 +1057,7 @@
  },
  {
   "id": "T-34",
-  "version": "teses-3:E23:caso:236",
+  "version": "teses-4:E23:caso:236",
   "mode": "beta",
   "dim": "E23",
   "branchName": "Ética e vida boa",
@@ -1089,7 +1089,7 @@
  },
  {
   "id": "T-35",
-  "version": "teses-3:E39:caso:265",
+  "version": "teses-4:E39:caso:265",
   "mode": "beta",
   "dim": "E39",
   "branchName": "Religião, morte e sentido da vida",
@@ -1121,7 +1121,7 @@
  },
  {
   "id": "T-36",
-  "version": "teses-3:E10:caso:249",
+  "version": "teses-4:E10:caso:249",
   "mode": "beta",
   "dim": "E10",
   "branchName": "Mente, identidade e liberdade",
@@ -1153,7 +1153,7 @@
  },
  {
   "id": "T-37",
-  "version": "teses-3:E41:caso:461",
+  "version": "teses-4:E41:caso:461",
   "mode": "beta",
   "dim": "E41",
   "branchName": "Política, justiça e sociedade",
@@ -1185,7 +1185,7 @@
  },
  {
   "id": "T-38",
-  "version": "teses-3:E35:caso:307",
+  "version": "teses-4:E35:caso:307",
   "mode": "beta",
   "dim": "E35",
   "branchName": "Arte, beleza e interpretação",
@@ -1217,7 +1217,7 @@
  },
  {
   "id": "T-39",
-  "version": "teses-3:E22:caso:241",
+  "version": "teses-4:E22:caso:241",
   "mode": "beta",
   "dim": "E22",
   "branchName": "Ética e vida boa",
@@ -1249,7 +1249,7 @@
  },
  {
   "id": "T-40",
-  "version": "teses-3:E05:caso:283",
+  "version": "teses-4:E05:caso:283",
   "mode": "beta",
   "dim": "E05",
   "branchName": "Mente, identidade e liberdade",
@@ -1281,7 +1281,7 @@
  },
  {
   "id": "T-41",
-  "version": "teses-3:E26:caso:159",
+  "version": "teses-4:E26:caso:159",
   "mode": "beta",
   "dim": "E26",
   "branchName": "Ética e vida boa",
@@ -1313,7 +1313,7 @@
  },
  {
   "id": "T-42",
-  "version": "teses-3:E13:caso:219",
+  "version": "teses-4:E13:caso:219",
   "mode": "beta",
   "dim": "E13",
   "branchName": "Conhecimento e verdade",
@@ -1345,7 +1345,7 @@
  },
  {
   "id": "T-43",
-  "version": "teses-3:E38:caso:236",
+  "version": "teses-4:E38:caso:236",
   "mode": "beta",
   "dim": "E38",
   "branchName": "Religião, morte e sentido da vida",
@@ -1377,7 +1377,7 @@
  },
  {
   "id": "T-44",
-  "version": "teses-3:E34:caso:266",
+  "version": "teses-4:E34:caso:266",
   "mode": "beta",
   "dim": "E34",
   "branchName": "Política, justiça e sociedade",
@@ -1409,7 +1409,7 @@
  },
  {
   "id": "T-45",
-  "version": "teses-3:E25:caso:153",
+  "version": "teses-4:E25:caso:153",
   "mode": "beta",
   "dim": "E25",
   "branchName": "Ética e vida boa",
@@ -1441,7 +1441,7 @@
  },
  {
   "id": "T-46",
-  "version": "teses-3:E06:caso:207",
+  "version": "teses-4:E06:caso:207",
   "mode": "beta",
   "dim": "E06",
   "branchName": "Mente, identidade e liberdade",
@@ -1473,7 +1473,7 @@
  },
  {
   "id": "T-47",
-  "version": "teses-3:E30:caso:293",
+  "version": "teses-4:E30:caso:293",
   "mode": "beta",
   "dim": "E30",
   "branchName": "Política, justiça e sociedade",
@@ -1505,7 +1505,7 @@
  },
  {
   "id": "T-48",
-  "version": "teses-3:E18:caso:249",
+  "version": "teses-4:E18:caso:249",
   "mode": "beta",
   "dim": "E18",
   "branchName": "Linguagem, lógica e ciência",
@@ -1537,7 +1537,7 @@
  },
  {
   "id": "T-49",
-  "version": "teses-3:E40:caso:224",
+  "version": "teses-4:E40:caso:224",
   "mode": "beta",
   "dim": "E40",
   "branchName": "Religião, morte e sentido da vida",
@@ -1569,7 +1569,7 @@
  },
  {
   "id": "T-50",
-  "version": "teses-3:E08:caso:196",
+  "version": "teses-4:E08:caso:196",
   "mode": "beta",
   "dim": "E08",
   "branchName": "Mente, identidade e liberdade",
@@ -1601,7 +1601,7 @@
  },
  {
   "id": "T-51",
-  "version": "teses-3:E31:caso:249",
+  "version": "teses-4:E31:caso:249",
   "mode": "beta",
   "dim": "E31",
   "branchName": "Política, justiça e sociedade",
@@ -1633,7 +1633,7 @@
  },
  {
   "id": "T-52",
-  "version": "teses-3:E24:caso:205",
+  "version": "teses-4:E24:caso:205",
   "mode": "beta",
   "dim": "E24",
   "branchName": "Ética e vida boa",
@@ -1665,7 +1665,7 @@
  },
  {
   "id": "T-53",
-  "version": "teses-3:E27:caso:200",
+  "version": "teses-4:E27:caso:200",
   "mode": "beta",
   "dim": "E27",
   "branchName": "Ética e vida boa",
@@ -1697,7 +1697,7 @@
  },
  {
   "id": "T-54",
-  "version": "teses-3:E32:caso:247",
+  "version": "teses-4:E32:caso:247",
   "mode": "beta",
   "dim": "E32",
   "branchName": "Política, justiça e sociedade",

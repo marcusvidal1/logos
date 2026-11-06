@@ -6,16 +6,14 @@ import { UNCLEAR, PRIOR_DIMS, PRIOR_MATCH } from "./score";
 
 // Conta do beta do teste curto: mesma base de score.ts (média por frente e ajuste pela cobertura),
 // com duas mudanças:
-// 1. Suspensão: quem responde "não sei" em um tema, sem outra resposta nele, fica no meio (0);
-//    o mesmo vale para o filósofo que suspende ou recusa o tema. Assim, "não sei" contra
+// 1. Suspensão: "não sei" conta como uma resposta do meio (0), somada às outras do tema;
+//    o filósofo que suspende ou recusa o tema também fica no meio. Assim, "não sei" contra
 //    quem tem posição conta como distância 50, e não some da conta.
 // 2. Mínimo para disputar o primeiro lugar: 8 dos 27 temas em comum.
-// 3. O caso concreto (pergunta com cena, na segunda volta) pesa o dobro da tese: o que a pessoa
-//    responde diante de um caso diz mais do que a concordância com uma ideia geral.
-//    Na simulação, peso 2 mantém o acerto (97%); peso 3 cai para 96%.
+// 3. Quando a tese e o caso do mesmo tema apontam para lados opostos, a pessoa revisa antes do
+//    resultado (página do beta) e só a escolha dela entra na conta (applyReview).
 // "Não entendi a pergunta" continua fora da conta: é sobre a pergunta, não sobre o tema.
 export const BETA_MIN_THEMES = 8;
-export const CASE_WEIGHT = 2;
 
 interface Stance {
   v?: number;
@@ -37,25 +35,50 @@ const THEMES = Object.keys(BRANCH);
 export type BetaProfile = Record<string, number | null>;
 
 export function betaProfile(answers: number[]): BetaProfile {
-  const acc: Record<string, { total: number; count: number; dunno: number }> = {};
-  for (const t of THEMES) acc[t] = { total: 0, count: 0, dunno: 0 };
+  const acc: Record<string, { total: number; count: number }> = {};
+  for (const t of THEMES) acc[t] = { total: 0, count: 0 };
   BETA.questions.forEach((q, i) => {
     const v = answers[i];
-    if (v === UNCLEAR || v == null) return;
-    if (v === 0) acc[q.dim].dunno++;
-    else {
-      const w = q.scene ? CASE_WEIGHT : 1;
-      acc[q.dim].total += w * ((v - 3) / 2) * q.dir;
-      acc[q.dim].count += w;
-    }
+    if (v === UNCLEAR || v == null || v < 0) return;
+    // "Não sei" (0) entra como meio, igual a "depende"
+    acc[q.dim].total += v === 0 ? 0 : ((v - 3) / 2) * q.dir;
+    acc[q.dim].count++;
   });
-  return Object.fromEntries(
-    THEMES.map((t) => [t, acc[t].count ? acc[t].total / acc[t].count : acc[t].dunno ? 0 : null]),
-  );
+  return Object.fromEntries(THEMES.map((t) => [t, acc[t].count ? acc[t].total / acc[t].count : null]));
+}
+
+// Escolha da revisão por tema: "t" = a ideia geral, "c" = o caso, "m" = fico no meio
+export type Review = Record<string, "t" | "c" | "m">;
+
+export function encodeReview(r: Review): string {
+  return Object.entries(r).map(([t, v]) => `${t}${v}`).join(".");
+}
+
+export function decodeReview(s: string | null): Review | null {
+  if (s == null) return null;
+  const out: Review = {};
+  for (const part of s.split(".").filter(Boolean)) {
+    const m = /^(E\d\d)([tcm])$/.exec(part);
+    if (m && THEMES.includes(m[1])) out[m[1]] = m[2] as "t" | "c" | "m";
+  }
+  return out;
+}
+
+// Respostas usadas na conta depois da revisão: a resposta não escolhida sai da conta
+export function applyReview(answers: number[], review: Review): number[] {
+  const out = [...answers];
+  BETA.questions.forEach((q, i) => {
+    const r = review[q.dim];
+    if (!r) return;
+    if (r === "m") out[i] = 3;
+    else if ((r === "t") === Boolean(q.scene)) out[i] = UNCLEAR;
+  });
+  return out;
 }
 
 // Teoria e prática: temas em que a resposta à tese e a resposta ao caso apontam para lados opostos
 export interface Contradiction {
+  id: string;
   theme: string;
   thesis: { text: string; agreed: boolean };
   case: { text: string; agreed: boolean };
@@ -74,6 +97,7 @@ export function contradictions(answers: number[]): Contradiction[] {
     const side = (v: number, dir: number) => Math.sign(v - 3) * dir;
     if (side(vt, BETA.questions[ti].dir) === side(vc, BETA.questions[ci].dir)) continue;
     out.push({
+      id: t,
       theme: THESIS[t].name,
       thesis: { text: BETA.questions[ti].text, agreed: vt > 3 },
       case: { text: BETA.questions[ci].text, agreed: vc > 3 },
