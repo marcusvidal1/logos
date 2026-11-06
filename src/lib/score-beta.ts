@@ -183,6 +183,11 @@ export interface BetaMatch {
   agree: Reason[];
   // Onde vocês mais se afastam
   disagree: Reason[];
+  // Contagem mostrada no resultado, só nos temas com posição firme dele: do mesmo lado que você
+  // (distância de no máximo 1/4 da régua) e do lado oposto (mais de metade da régua)
+  same: number;
+  opposed: number;
+  firm: number;
 }
 
 function compareOne(profile: BetaProfile, id: string): Omit<BetaMatch, "philosopher"> {
@@ -211,7 +216,9 @@ function compareOne(profile: BetaProfile, id: string): Omit<BetaMatch, "philosop
   const agree = firm.filter((g) => g.gap <= 0.25).sort((a, b) => a.gap - b.gap || conf(a.t) - conf(b.t)).slice(0, 3).map(reason);
   const disagree = firm.filter((g) => g.gap >= 0.75).sort((a, b) => b.gap - a.gap || conf(a.t) - conf(b.t)).slice(0, 2).map(reason);
   const short = documentedCount(id) < BETA_MIN_DOCUMENTED;
-  return { match, compared: n, eligible: n >= BETA_MIN_THEMES && !short, short, agree, disagree };
+  const same = firm.filter((g) => g.gap <= 0.25).length;
+  const opposed = firm.filter((g) => g.gap > 0.5).length;
+  return { match, compared: n, eligible: n >= BETA_MIN_THEMES && !short, short, agree, disagree, same, opposed, firm: firm.length };
 }
 
 // Calibração: filósofos com poucos temas documentados variam mais de pessoa para pessoa e, só por

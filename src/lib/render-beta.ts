@@ -17,8 +17,9 @@ import {
 
 const OBRAS = obras as Record<string, { titulo: string; autor: string; porque: string; editora: string; ano: string | number; url: string }>;
 const esc = (s: string | number) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-// Quantas em cada 100 respostas dadas ao acaso ficam abaixo da afinidade da pessoa
-const pct = (m: { pct: number }) => Math.min(99, Math.round(m.pct));
+// O número mostrado: em quantos dos temas com posição firme dele vocês estão do mesmo lado.
+// A ordem continua vindo da calibração (z), que não aparece na tela.
+const share = (m: { same: number; firm: number }) => (m.firm ? Math.round((100 * m.same) / m.firm) : 0);
 const at = (v: number) => `${(((v + 1) / 2) * 100).toFixed(1)}%`;
 const short = (branch: string) => branch.split(",")[0].split(" e ")[0];
 
@@ -119,7 +120,7 @@ function hero(m: BetaMatch, tie: BetaMatch | undefined, profile: BetaProfile): s
       <span class="eyebrow">Suas respostas se aproximam de</span>
       <h1>${esc(p.name)}</h1>
       <p class="res-school-tag">Resultado provisório</p>
-      <p class="res-match">Você combina com ${esc(p.name)} mais do que <b>${pct(m)} em cada 100</b> testes respondidos ao acaso, nos ${m.compared} temas comparados · ${esc(p.dates)} · ${esc(p.origin)}</p>
+      <p class="res-match">Vocês concordam em <b>${m.same} de ${m.firm} temas</b> · ${esc(p.dates)} · ${esc(p.origin)}</p>
       ${tie ? `<p class="res-ties">Empatado com <strong>${esc(tie.philosopher.name)}</strong>. Os dois pensam parecido com você na mesma medida.</p>` : ""}
       <p class="lead">${esc(p.bio)}</p>
       ${p.intro ? `<p class="res-intro">${p.intro}</p>` : ""}
@@ -146,10 +147,7 @@ export function betaResultPage(profile: BetaProfile, ranked: BetaMatch[], review
   // concordam com a pessoa na maior parte do que têm (pelo menos 8 temas em comum)
   const alike = ranked
     .filter((m) => m.short && m.compared >= 8)
-    .map((m) => {
-      const g = themeGaps(profile, m.philosopher.id).filter((x) => !x.stance.s);
-      return { m, same: g.filter((x) => x.gap / 2 <= 0.25).length, total: g.length };
-    })
+    .map((m) => ({ m, same: m.same, total: m.firm }))
     .filter((a) => a.total && a.same / a.total >= 0.6)
     .slice(0, 3);
   const nemesis = eligible.at(-1)!;
@@ -181,7 +179,7 @@ export function betaResultPage(profile: BetaProfile, ranked: BetaMatch[], review
       ${apart ? gapCard(apart, name, true) : ""}
     </ul>
     <div class="res-coverage">
-      <p>Comparamos <strong>${top.compared} temas</strong>: só aqueles em que você respondeu e há uma posição de ${esc(name)} documentada na pesquisa, com obra e trecho. A afinidade é um índice do site, não uma medida científica. Para que filósofos com poucos temas documentados não levem vantagem, ela é comparada com testes respondidos ao acaso: o número diz quantos, em cada 100 desses testes, ficam abaixo de você.</p>
+      <p>Comparamos <strong>${top.compared} temas</strong>: só aqueles em que você respondeu e há uma posição de ${esc(name)} documentada na pesquisa, com obra e trecho. Concordar, aqui, quer dizer estar do mesmo lado do tema. A ordem dos filósofos não é só essa contagem: a conta também corrige a vantagem de quem tem poucos temas documentados, que por acaso concorda com mais gente. É um índice do site, não uma medida científica.</p>
       ${
         undocumented.length
           ? `<details class="bres-more"><summary>Em ${undocumented.length} ${undocumented.length === 1 ? "tema" : "temas"} não há posição documentada de ${esc(name)}</summary><p class="muted">${esc(undocumented.join("; "))}.</p></details>`
@@ -197,7 +195,7 @@ export function betaResultPage(profile: BetaProfile, ranked: BetaMatch[], review
     <div class="section-head">
       <span class="eyebrow">Também pensam como você</span>
       <h2>Outros filósofos próximos</h2>
-      <p class="muted">O número: quantos testes respondidos ao acaso, em cada 100, ficam abaixo de você.</p>
+      <p class="muted">Em quantos dos temas comparados vocês estão do mesmo lado.</p>
     </div>
     <ul class="res-close">
       ${close
@@ -207,10 +205,10 @@ export function betaResultPage(profile: BetaProfile, ranked: BetaMatch[], review
           ${avatar(c.philosopher.name, 48)}
           <div>
             <strong>${esc(c.philosopher.name)}</strong>
-            <span class="muted">${esc(c.philosopher.dates)} · ${c.compared} temas comparados</span>
-            <div class="meter"><span style="width:${pct(c)}%"></span></div>
+            <span class="muted">${esc(c.philosopher.dates)}</span>
+            <div class="meter"><span style="width:${share(c)}%"></span></div>
           </div>
-          <b>${pct(c)}</b>
+          <b>${c.same}/${c.firm}</b>
         </li>`,
         )
         .join("")}
@@ -283,8 +281,8 @@ export function betaResultPage(profile: BetaProfile, ranked: BetaMatch[], review
         <div>
           <h3>${esc(nemesis.philosopher.name)}</h3>
           <p class="muted">${esc(nemesis.philosopher.dates)} · ${esc(nemesis.philosopher.origin)}</p>
+          <p class="muted">Vocês discordam em <b>${nemesis.opposed} de ${nemesis.firm} temas</b></p>
         </div>
-        <span class="res-pct">${pct(nemesis)}</span>
       </div>
       <p>${esc(nemesis.philosopher.bio)}</p>
       ${ideasBox(nemesis.philosopher)}
