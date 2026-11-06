@@ -105,7 +105,25 @@ const options = [
           </details>
         </div>
       </details>
+
+      <details class="q-understand q-who" id="q-who" hidden>
+        <summary id="q-who-summary"><span id="q-who-label">Quem defendeu cada lado</span></summary>
+        <div class="q-understand-body q-who-body" id="q-who-body"></div>
+      </details>
     </article>
+
+    <dialog class="q-who-warn" id="q-who-warn" aria-labelledby="q-who-warn-title">
+      <span class="eyebrow">Antes de ver os nomes</span>
+      <h2 id="q-who-warn-title">Os nomes podem influenciar a sua resposta</h2>
+      <p>
+        Saber o que um filósofo conhecido pensou pode mudar o seu julgamento: é comum concordar com quem admiramos e discordar de quem não
+        conhecemos, sem pesar a ideia em si. Se puder, responda primeiro e veja os nomes depois.
+      </p>
+      <div class="q-who-warn-actions">
+        <button type="button" class="btn btn-primary btn-small" id="q-who-back">Voltar à pergunta</button>
+        <button type="button" class="btn btn-ghost btn-small" id="q-who-go">Ver os nomes</button>
+      </div>
+    </dialog>
 
     <nav class="q-nav" aria-label="Navegação do teste">
       <button type="button" class="q-link" id="prev">← Voltar</button>
@@ -123,7 +141,39 @@ const options = [
   import { BETA, MODES, MODE_BY_ID, type BetaQuestion, type ModeId, type Question } from "../data/questions";
   import { AXES, AXIS_BY_ID, DIM_BY_ID, isAxis } from "../data/axes";
   import { UNCLEAR, answerStorageKey, decodeAnswers, encodeAnswers } from "../lib/score";
-  import { exampleItem, exampleSide } from "../lib/render";
+  import { exampleItem, exampleSide, avatar } from "../lib/render";
+  import { PHILOSOPHER_BY_ID } from "../data/philosophers";
+  import betaPos from "../data/beta-posicoes.json";
+  import betaTeses from "../data/beta-teses.json";
+
+  // Beta: quem defendeu cada lado do tema, a partir das posições documentadas na pesquisa
+  type BetaStance = { v?: number; s?: string; tipo: string; fonte: { titulo: string; local: string; url: string } };
+  const POS = betaPos as Record<string, Record<string, BetaStance>>;
+  const TESES = betaTeses as Record<string, { p100: string; p0: string; name: string }>;
+  const escW = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  const POS_THEMES = new Set(Object.values(POS).flatMap((p) => Object.keys(p)));
+  function whoHtml(theme: string): string {
+    const people = Object.entries(POS).filter(([, p]) => p[theme]).map(([id, p]) => ({ id, s: p[theme] }));
+    const item = ({ id, s }: { id: string; s: BetaStance }) => {
+      const name = PHILOSOPHER_BY_ID[id]?.name ?? id;
+      const src = s.fonte.url ? `<a href="${escW(s.fonte.url)}" target="_blank" rel="noopener noreferrer">${escW(s.fonte.titulo)}</a>` : escW(s.fonte.titulo);
+      const local = s.fonte.local ? `, ${escW(s.fonte.local.split(";")[0])}` : "";
+      return `<li class="example">${avatar(name, 30)}<div><strong>${escW(name)}</strong><p>${src}${local}${s.tipo === "reconstruida" ? " · leitura reconstruída" : ""}</p></div></li>`;
+    };
+    const side = (label: string, list: typeof people) =>
+      list.length ? `<div class="q-who-side"><h2>${label}</h2><ul>${list.map(item).join("")}</ul></div>` : "";
+    const t = TESES[theme];
+    const hi = people.filter((p) => typeof p.s.v === "number" && p.s.v >= 50);
+    const lo = people.filter((p) => typeof p.s.v === "number" && p.s.v < 50);
+    const mid = people.filter((p) => typeof p.s.v !== "number");
+    return `
+      <p class="q-context">Entre os 20 filósofos do teste, estes têm posição documentada neste tema, com a obra em que ela aparece. Os dois lados são as duas teses do tema, não exatamente a frase da pergunta.</p>
+      <div class="q-sides">
+        ${side(`“${escW(t.p100)}”`, hi)}
+        ${side(`“${escW(t.p0)}”`, lo)}
+      </div>
+      ${side("Suspendem o juízo", mid)}`;
+  }
 
   // Formato pelo endereço (/teste?modo=ensaio); sem ele, o Diálogo
   const modeParam = new URLSearchParams(location.search).get("modo");
@@ -249,6 +299,11 @@ const options = [
     $("q-refs").innerHTML = q.refs;
     // No beta, a explicação já vem aberta: muita gente responde sem abrir
     understand.open = isBeta;
+    // Quem defendeu cada lado: só no beta, fechado, atrás de um aviso
+    const who = $<HTMLDetailsElement>("q-who");
+    who.hidden = !isBeta || !POS_THEMES.has(q.dim);
+    who.open = false;
+    if (!who.hidden) $("q-who-body").innerHTML = whoHtml(q.dim);
     deep.open = false;
 
     const value = answers[current];
@@ -324,6 +379,22 @@ const options = [
     current = 0;
     save();
     render();
+  });
+  // O aviso aparece na primeira vez que a pessoa abre os nomes nesta visita
+  const whoBox = $<HTMLDetailsElement>("q-who");
+  const warn = $<HTMLDialogElement>("q-who-warn");
+  const WHO_OK = "logos-beta-nomes";
+  const whoOk = () => { try { return sessionStorage.getItem(WHO_OK) === "1"; } catch { return false; } };
+  $("q-who-summary").addEventListener("click", (e) => {
+    if (whoBox.open || whoOk() || typeof warn.showModal !== "function") return;
+    e.preventDefault();
+    warn.showModal();
+  });
+  $("q-who-back").addEventListener("click", () => warn.close());
+  $("q-who-go").addEventListener("click", () => {
+    try { sessionStorage.setItem(WHO_OK, "1"); } catch {}
+    warn.close();
+    whoBox.open = true;
   });
   document.querySelector(".q-ref")!.addEventListener("click", () => {
     understand.open = true;
@@ -734,5 +805,76 @@ const options = [
     .q-keys .q-link {
       font-size: 0.82rem;
     }
+  }
+
+  /* Beta: quem defendeu cada lado, atrás de um aviso */
+  .q-who {
+    margin-top: 12px;
+  }
+
+  .q-who-body :global(.q-who-side) {
+    display: grid;
+    gap: 10px;
+  }
+
+  .q-who-body :global(.q-who-side h2) {
+    font-size: 0.86rem;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--ink-2);
+    font-weight: 600;
+  }
+
+  .q-who-body :global(.q-who-side ul) {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+  }
+
+  .q-who-body :global(.example p) {
+    font-size: 0.8rem;
+  }
+
+  .q-who-body :global(a) {
+    color: var(--primary);
+  }
+
+  .q-who-warn {
+    width: min(460px, calc(100% - 32px));
+    padding: 28px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--ink);
+    box-shadow: var(--shadow);
+  }
+
+  .q-who-warn[open] {
+    display: grid;
+    gap: 14px;
+    justify-items: start;
+  }
+
+  .q-who-warn::backdrop {
+    background: rgb(13 21 36 / 0.45);
+  }
+
+  .q-who-warn h2 {
+    margin: 0;
+    font-size: 1.3rem;
+  }
+
+  .q-who-warn p {
+    margin: 0;
+    color: var(--ink-2);
+  }
+
+  .q-who-warn-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 4px;
   }
 </style>
