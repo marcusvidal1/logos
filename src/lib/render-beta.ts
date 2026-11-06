@@ -142,6 +142,16 @@ export function betaResultPage(profile: BetaProfile, ranked: BetaMatch[], review
   const apart = [...firm].reverse().find((g) => g.gap / 2 >= 0.5);
   const close = rest.slice(0, 6);
   const books = [top, ...rest.slice(0, 2)].filter((m) => OBRAS[m.philosopher.id]);
+  // Filósofos com poucos temas documentados: não disputam o primeiro lugar, mas aparecem quando
+  // concordam com a pessoa na maior parte do que têm (pelo menos 8 temas em comum)
+  const alike = ranked
+    .filter((m) => m.short && m.compared >= 8)
+    .map((m) => {
+      const g = themeGaps(profile, m.philosopher.id).filter((x) => !x.stance.s);
+      return { m, same: g.filter((x) => x.gap / 2 <= 0.25).length, total: g.length };
+    })
+    .filter((a) => a.total && a.same / a.total >= 0.6)
+    .slice(0, 3);
   const nemesis = eligible.at(-1)!;
   const nemesisGaps = themeGaps(profile, nemesis.philosopher.id).filter((g) => !g.stance.s).reverse().slice(0, 2);
   const answered = THEMES_BY_BRANCH.flatMap((b) => b.themes).filter((t) => profile[t] !== null);
@@ -206,6 +216,33 @@ export function betaResultPage(profile: BetaProfile, ranked: BetaMatch[], review
         .join("")}
     </ul>
   </section>
+  ${
+    alike.length
+      ? `${divider}
+  <section class="res-section">
+    <div class="section-head">
+      <span class="eyebrow">Com poucas opiniões registradas</span>
+      <h2>Quem também pensaria como você</h2>
+      <p class="muted">Estes filósofos têm posição documentada em poucos dos 27 temas. Com tão poucos temas a comparação fica instável, por isso eles não disputam o primeiro lugar. Mas, no que deixaram registrado, concordam com você na maior parte.</p>
+    </div>
+    <ul class="res-close">
+      ${alike
+        .map(
+          ({ m, same, total }) => `
+        <li class="card">
+          ${avatar(m.philosopher.name, 48)}
+          <div>
+            <strong>${esc(m.philosopher.name)}</strong>
+            <span class="muted">${esc(m.philosopher.dates)} · concordam em ${same} de ${total} temas</span>
+            ${m.agree[0] ? `<span class="bres-alike">“${esc(m.agree[0].thesis)}”</span>` : ""}
+          </div>
+        </li>`,
+        )
+        .join("")}
+    </ul>
+  </section>`
+      : ""
+  }
 
   ${divider}
 

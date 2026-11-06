@@ -9,11 +9,15 @@ import { UNCLEAR, PRIOR_DIMS, PRIOR_MATCH } from "./score";
 // 1. Suspensão: "não sei" conta como uma resposta do meio (0), somada às outras do tema;
 //    o filósofo que suspende ou recusa o tema também fica no meio. Assim, "não sei" contra
 //    quem tem posição conta como distância 50, e não some da conta.
-// 2. Mínimo para disputar o primeiro lugar: 8 dos 27 temas em comum.
+// 2. Quem disputa o primeiro lugar: filósofos com posição documentada em pelo menos 12 dos 27 temas
+//    (decisão do autor, 06/11/2026, depois da simulação com pessoas comuns: com a linha em 8, perfis
+//    curtos ganhavam por não perder ponto nos temas em que não têm posição) e 8 temas em comum com a
+//    pessoa. Quem tem menos de 12 aparece à parte, como "também pensaria como você".
 // 3. Quando a tese e o caso do mesmo tema apontam para lados opostos, a pessoa revisa antes do
 //    resultado (página do beta) e só a escolha dela entra na conta (applyReview).
 // "Não entendi a pergunta" continua fora da conta: é sobre a pergunta, não sobre o tema.
 export const BETA_MIN_THEMES = 8;
+export const BETA_MIN_DOCUMENTED = 12;
 
 interface Stance {
   v?: number;
@@ -25,6 +29,8 @@ interface Stance {
   porque: string;
 }
 const POS = posicoes as Record<string, Record<string, Stance>>;
+// Temas com posição (sem contar suspensão e recusa) de cada filósofo
+export const documentedCount = (id: string) => Object.values(POS[id] ?? {}).filter((x) => typeof x.v === "number").length;
 
 // Tema → frente, e as duas teses de cada tema (para mostrar a do lado do filósofo)
 const BRANCH: Record<string, string> = {};
@@ -171,6 +177,8 @@ export interface BetaMatch {
   match: number;
   compared: number;
   eligible: boolean;
+  // Tem posição em poucos temas: não disputa o primeiro lugar
+  short: boolean;
   // Onde vocês combinam: posição firme dele, perto da sua
   agree: Reason[];
   // Onde vocês mais se afastam
@@ -202,7 +210,8 @@ function compareOne(profile: BetaProfile, id: string): Omit<BetaMatch, "philosop
   const conf = (t: string) => ({ alta: 0, media: 1, baixa: 2 })[mine[t].c as "alta"] ?? 3;
   const agree = firm.filter((g) => g.gap <= 0.25).sort((a, b) => a.gap - b.gap || conf(a.t) - conf(b.t)).slice(0, 3).map(reason);
   const disagree = firm.filter((g) => g.gap >= 0.75).sort((a, b) => b.gap - a.gap || conf(a.t) - conf(b.t)).slice(0, 2).map(reason);
-  return { match, compared: n, eligible: n >= BETA_MIN_THEMES, agree, disagree };
+  const short = documentedCount(id) < BETA_MIN_DOCUMENTED;
+  return { match, compared: n, eligible: n >= BETA_MIN_THEMES && !short, short, agree, disagree };
 }
 
 // Calibração: filósofos com poucos temas documentados variam mais de pessoa para pessoa e, só por
