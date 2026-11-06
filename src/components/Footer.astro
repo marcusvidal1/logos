@@ -6,24 +6,23 @@ import Logo from "./Logo.astro";
   <div class="wrap site-footer-inner">
     <div class="site-footer-brand">
       <Logo />
-      <p>Um teste para explorar ideias, não um diagnóstico. Um match alto quer dizer que suas respostas se parecem com as posições conhecidas de um filósofo, não que você concorda com tudo o que ele disse.</p>
+      <p>Um teste para explorar ideias, não um diagnóstico. Concordar com um filósofo aqui quer dizer que suas respostas se parecem com as posições documentadas dele, não que você concorda com tudo o que ele disse.</p>
     </div>
     <div class="site-footer-cols">
       <div>
         <h3>Explorar</h3>
-        <a href="/#eixos">As 12 afirmações</a>
-        <a href="/#escolas">Escolas</a>
-        <a href="/teste">Fazer o teste</a>
+        <button class="site-footer-link" type="button" data-open-length>Fazer o teste</button>
+        <a href="/#como-funciona">Como funciona</a>
+        <a href="/#perguntas">Perguntas frequentes</a>
       </div>
       <div>
         <h3>Projeto</h3>
-        <a href="/#perguntas">Perguntas frequentes</a>
-        <a href="/#como-funciona">Metodologia</a>
-        <a href="https://github.com/marcusvidal1/logos">Código no GitHub</a>
+        <a href="/#participe">Participe</a>
+        <a href="/#participe">Sugestões e erros</a>
       </div>
     </div>
     <p class="site-footer-note">
-      Projeto pessoal em fase de teste: perguntas e resultados ainda podem mudar.
+      Projeto pessoal em construção: o teste completo está em desenvolvimento.
       Inspirado no <a href="https://12axes.vercel.app">12 Axes</a>; o <a href="https://knowsoda.com/philosophy">KnowSoda</a> serviu de referência de comparação.
     </p>
   </div>
@@ -92,5 +91,19 @@ import Logo from "./Logo.astro";
 
   .site-footer-note a {
     color: var(--ink-2);
+  }
+
+  .site-footer-link {
+    padding: 0;
+    border: 0;
+    background: none;
+    font: inherit;
+    color: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .site-footer-link:hover {
+    color: var(--ink);
   }
 </style>

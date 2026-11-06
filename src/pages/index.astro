@@ -1,55 +1,230 @@
 ---
-// Página inicial em construção, enquanto a nova versão é testada no /beta.
-// A página inicial antiga está no histórico do git (antes deste commit).
+// Página inicial: apresenta o teste e abre a janela de escolha (Casos, Ideias e casos, Completo)
 import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import { BETA, CASOS } from "../data/questions";
 
 // Constelação em forma de λ, o símbolo do logos
 const main = [[140, 86, 3.4], [162, 128, 2.6], [184, 170, 4.2], [207, 214, 2.8], [233, 262, 3], [262, 312, 2.6], [292, 330, 3.4]];
 const leg = [[164, 226, 2.4], [144, 280, 2.8], [126, 322, 3.2]];
 const faint = [[58, 96, 1.6], [332, 74, 1.4], [96, 300, 1.2], [318, 318, 1.8], [250, 52, 1.2], [40, 214, 1.4], [360, 210, 1.2], [168, 360, 1.4], [296, 146, 1.1], [120, 150, 1.1], [226, 348, 1.2]];
 const line = (pts: number[][]) => pts.map(([x, y]) => `${x},${y}`).join(" ");
+
+const cases = CASOS.questions.length;
+const full = BETA.questions.length;
+
+const discover = [
+  { title: "Seu filósofo", text: "Quem tem as posições mais parecidas com as suas, com uma apresentação curta dele." },
+  { title: "Por que ele", text: "Onde vocês pensam parecido e onde se afastam, com a posição dele e a obra de onde ela vem." },
+  { title: "Quem pensaria igual", text: "Outros filósofos próximos de você, inclusive nomes famosos que concordam com você no que deixaram escrito." },
+  { title: "Livros para começar", text: "Uma obra do seu filósofo e de outros que pensam parecido." },
+  { title: "Seu oposto", text: "O filósofo que mais discorda de você. Todo mundo precisa de um." },
+  { title: "Seu mapa", text: "Uma constelação com o que você pensa em cada área: mente, ética, política, religião e outras." },
+];
+
+const faq = [
+  {
+    q: "O teste é científico?",
+    a: "Não. É uma forma de explorar ideias e conhecer filósofos. Cada posição tem fonte nas obras, mas o resultado é uma interpretação, não uma verdade sobre você.",
+  },
+  {
+    q: "Qual teste eu faço?",
+    a: `O de ${cases} perguntas mostra só os casos concretos e é o mais rápido. O de ${full} pergunta cada tema duas vezes, como ideia geral e como caso, e mostra onde as suas respostas não batem: o resultado fica mais firme. O teste completo, com muito mais temas e filósofos, ainda está em desenvolvimento.`,
+  },
+  {
+    q: "De onde vêm as posições dos filósofos?",
+    a: "De uma pesquisa nas obras de cada um, com o livro e o trecho. Algumas posições o filósofo escreveu com todas as letras; outras são leituras do que ele escreveu, e o resultado diz qual é qual. Quando não há base, o tema fica sem posição para aquele filósofo, em vez de ser adivinhado.",
+  },
+  {
+    q: "Como o resultado é calculado?",
+    a: "Cada resposta mostra de que lado de um tema você está, e o quanto. Comparamos você com cada filósofo só nos temas em que há posição documentada dele. Para ficar em primeiro lugar, o filósofo precisa ter posição em pelo menos 12 dos 27 temas; quem tem menos aparece à parte, quando concorda com você. A conta também corrige a vantagem de quem tem poucos temas, que por acaso concorda com mais gente.",
+  },
+  {
+    q: "Meus dados ficam salvos?",
+    a: "Não pedimos nome, e-mail nem cadastro. Suas respostas ficam só no seu navegador e no link do resultado, que só sai daí se você compartilhar.",
+  },
+];
 ---
 
-<Base title="logos · em construção" description="O logos, um teste de filosofia em português, está em construção.">
-  <main class="soon">
-    <svg viewBox="0 0 400 400" role="img" aria-label="Uma constelação em forma da letra lambda, o símbolo do logos">
-      <circle class="ring" cx="200" cy="200" r="188" />
-      <circle class="ring is-inner" cx="200" cy="200" r="128" />
-      {faint.map(([x, y, r]) => <circle class="faint" cx={x} cy={y} r={r} />)}
-      <g class="sky">
-        <polyline class="link" points={line(main)} />
-        <polyline class="link" points={line([main[2], ...leg])} />
+<Base
+  title="logos · Que filósofo pensa como você?"
+  description={`Responda ${cases} ou ${full} perguntas sobre Deus, liberdade, justiça e o sentido da vida e descubra o filósofo que pensa como você, por que ele e livros para começar.`}
+>
+  <Header />
+  <main>
+    <section class="hero wrap">
+      <div class="hero-text">
+        <span class="eyebrow">Teste de filosofia</span>
+        <h1>Que filósofo pensa <span class="em">como você?</span></h1>
+        <p class="lead">
+          Todo mundo tem uma filosofia, mesmo sem saber o nome dela. Responda a ideias e casos concretos sobre Deus, liberdade, justiça e o
+          sentido da vida, e conheça o pensador que mais concorda com você.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" type="button" data-open-length>Começar o teste <span aria-hidden="true">→</span></button>
+          <a class="btn btn-ghost" href="#como-funciona">Como funciona</a>
+        </div>
+        <ul class="hero-facts">
+          <li>Grátis</li>
+          <li>Sem cadastro</li>
+          <li>{cases} ou {full} perguntas</li>
+          <li>20 filósofos</li>
+        </ul>
+      </div>
+      <svg class="hero-sky" viewBox="0 0 400 400" role="img" aria-label="Uma constelação em forma da letra lambda, o símbolo do logos">
+        <circle class="ring" cx="200" cy="200" r="188" />
+        <circle class="ring is-inner" cx="200" cy="200" r="128" />
+        {faint.map(([x, y, r]) => <circle class="faint" cx={x} cy={y} r={r} />)}
+        <g class="sky">
+          <polyline class="link" points={line(main)} />
+          <polyline class="link" points={line([main[2], ...leg])} />
+          {
+            [...main, ...leg].map(([x, y, r], i) => (
+              <g>
+                <circle class={i === 2 ? "glow is-gold" : "glow"} cx={x} cy={y} r={r * 2.6} />
+                <circle class={i === 2 ? "star is-gold" : "star"} cx={x} cy={y} r={r} />
+              </g>
+            ))
+          }
+        </g>
+      </svg>
+    </section>
+
+    <section class="block wrap">
+      <div class="block-head">
+        <span class="eyebrow">Seu resultado</span>
+        <h2>O que você vai descobrir</h2>
+      </div>
+      <div class="discover">
         {
-          [...main, ...leg].map(([x, y, r], i) => (
-            <g>
-              <circle class={i === 2 ? "glow is-gold" : "glow"} cx={x} cy={y} r={r * 2.6} />
-              <circle class={i === 2 ? "star is-gold" : "star"} cx={x} cy={y} r={r} />
-            </g>
+          discover.map((d, i) => (
+            <article class="card discover-item">
+              <span class="discover-num">{String(i + 1).padStart(2, "0")}</span>
+              <h3>{d.title}</h3>
+              <p>{d.text}</p>
+            </article>
           ))
         }
-      </g>
-    </svg>
-    <p class="word">logos</p>
-    <p class="eyebrow">Em construção</p>
+      </div>
+    </section>
+
+    <section class="block wrap" id="como-funciona">
+      <div class="block-head">
+        <span class="eyebrow">Como funciona</span>
+        <h2>Três passos, nenhum deles é ler Kant</h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Responda</h3>
+          <p>Diga o quanto concorda com cada ideia ou caso. Se não souber, tudo bem: "não sei" também é uma resposta.</p>
+        </li>
+        <li>
+          <h3>Revise</h3>
+          <p>No teste de {full}, se a sua resposta à ideia e ao caso apontarem para lados opostos, você vê onde e escolhe com qual fica.</p>
+        </li>
+        <li>
+          <h3>Descubra</h3>
+          <p>Suas respostas são comparadas com as posições documentadas de 20 filósofos, cada uma com a obra de onde vem.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="block wrap" id="perguntas">
+      <div class="block-head">
+        <span class="eyebrow">Perguntas frequentes</span>
+        <h2>Antes de começar</h2>
+      </div>
+      <div class="faq">
+        {
+          faq.map((f) => (
+            <details class="faq-item">
+              <summary>{f.q}</summary>
+              <p>{f.a}</p>
+            </details>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="block wrap" id="participe">
+      <div class="join">
+        <span class="eyebrow">Participe</span>
+        <h2>O logos é um projeto <span class="em">em construção</span></h2>
+        <p class="lead">
+          Ele nasceu da vontade de apresentar a filosofia a quem nunca estudou. Se você gostou, tem uma sugestão, achou um erro ou quer ajudar
+          na pesquisa dos filósofos, eu adoraria saber.
+        </p>
+        <p class="muted">Em breve, um formulário e um e-mail para falar com o projeto.</p>
+      </div>
+    </section>
   </main>
+  <Footer />
 </Base>
 
 <style>
-  .soon {
-    min-height: 100vh;
-    min-height: 100dvh;
+  .hero {
     display: grid;
-    place-content: center;
-    justify-items: center;
-    gap: 22px;
-    padding: 24px 16px;
-    text-align: center;
+    gap: 32px;
+    align-items: center;
+    padding-top: 40px;
+    padding-bottom: 64px;
   }
 
-  svg {
-    width: min(78vw, 360px);
+  @media (min-width: 860px) {
+    .hero {
+      grid-template-columns: 1.1fr 0.9fr;
+      padding-top: 72px;
+      padding-bottom: 96px;
+    }
+  }
+
+  .hero h1 {
+    font-size: clamp(2.3rem, 6vw, 3.7rem);
+    margin: 14px 0 18px;
+  }
+
+  .hero .lead {
+    max-width: 34em;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+  }
+
+  .hero-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    list-style: none;
+    padding: 0;
+    margin: 24px 0 0;
+    color: var(--ink-3);
+    font-size: 0.88rem;
+  }
+
+  .hero-facts li::before {
+    content: "✦ ";
+    color: var(--gold);
+  }
+
+  /* No celular a constelação vem antes do título, menor */
+  .hero-sky {
+    width: min(100%, 240px);
     height: auto;
+    justify-self: center;
+    order: -1;
     overflow: visible;
+  }
+
+  @media (min-width: 860px) {
+    .hero-sky {
+      width: min(100%, 400px);
+      order: 0;
+    }
   }
 
   .ring {
@@ -112,32 +287,144 @@ const line = (pts: number[][]) => pts.map(([x, y]) => `${x},${y}`).join(" ");
     }
   }
 
-  .word {
-    margin: 0;
+  .block {
+    padding-top: 56px;
+    padding-bottom: 56px;
+    border-top: 1px solid var(--line);
+  }
+
+  .block-head {
+    max-width: 40em;
+    margin-bottom: 32px;
+    display: grid;
+    gap: 12px;
+  }
+
+  .block-head h2 {
+    font-size: clamp(1.6rem, 4vw, 2.3rem);
+  }
+
+  .discover {
+    display: grid;
+    gap: 14px;
+  }
+
+  @media (min-width: 700px) {
+    .discover {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  .discover-item {
+    display: grid;
+    gap: 8px;
+    align-content: start;
+  }
+
+  .discover-num {
     font-family: var(--font-display);
-    font-weight: 700;
-    font-size: clamp(2.2rem, 8vw, 3rem);
-    letter-spacing: -0.03em;
-    color: var(--ink);
-  }
-
-  .eyebrow {
-    margin: 0;
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
+    font-weight: 600;
+    font-size: 0.8rem;
     color: var(--gold);
-    text-transform: uppercase;
-    letter-spacing: 0.16em;
-    font-size: 0.78rem;
-    font-weight: 500;
   }
 
-  .eyebrow::before,
-  .eyebrow::after {
-    content: "";
-    width: 18px;
-    height: 1.5px;
-    background: currentColor;
+  .discover-item h3 {
+    font-size: 1.05rem;
+  }
+
+  .discover-item p {
+    color: var(--ink-2);
+    font-size: 0.93rem;
+  }
+
+  .steps {
+    display: grid;
+    gap: 24px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    counter-reset: step;
+  }
+
+  @media (min-width: 760px) {
+    .steps {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  .steps li {
+    display: grid;
+    gap: 8px;
+    align-content: start;
+  }
+
+  .steps li::before {
+    counter-increment: step;
+    content: counter(step);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--line);
+    font-family: var(--font-display);
+    font-weight: 600;
+    color: var(--primary);
+  }
+
+  .steps h3 {
+    font-size: 1.08rem;
+  }
+
+  .steps p {
+    color: var(--ink-2);
+    font-size: 0.95rem;
+  }
+
+  .faq {
+    display: grid;
+    gap: 10px;
+    max-width: 760px;
+  }
+
+  .faq-item {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 16px 20px;
+    background: var(--surface);
+  }
+
+  .faq-item summary {
+    font-weight: 500;
+    cursor: pointer;
+  }
+
+  .faq-item p {
+    color: var(--ink-2);
+    margin-top: 10px;
+    font-size: 0.95rem;
+  }
+
+  .join {
+    display: grid;
+    gap: 14px;
+    justify-items: start;
+    padding: 32px;
+    border-radius: 24px;
+    background: var(--surface-2);
+  }
+
+  @media (min-width: 860px) {
+    .join {
+      padding: 44px;
+    }
+  }
+
+  .join h2 {
+    font-size: clamp(1.5rem, 3.6vw, 2.1rem);
+  }
+
+  .join .lead {
+    max-width: 38em;
   }
 </style>

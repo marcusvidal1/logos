@@ -1,44 +1,44 @@
 ---
-import { MODE_BY_ID } from "../data/questions";
-
-const { dialogo, ensaio } = MODE_BY_ID;
+// Janela de escolha do teste: abre em qualquer botão com data-open-length
+import { BETA, CASOS } from "../data/questions";
 ---
 
 <dialog class="picker" id="length-picker" aria-labelledby="picker-title">
   <div class="picker-inner">
     <div class="picker-head">
       <div>
-        <span class="eyebrow">Escolha o formato</span>
-        <h2 id="picker-title">Uma conversa rápida ou um <span class="em">exame completo?</span></h2>
+        <span class="eyebrow">Escolha o teste</span>
+        <h2 id="picker-title">Uma conversa rápida ou <span class="em">um exame completo?</span></h2>
       </div>
       <button class="picker-close" type="button" aria-label="Fechar" data-close>×</button>
     </div>
     <ul class="picker-list">
       <li>
-        <a class="picker-opt" href="/teste">
+        <a class="picker-opt" href="/teste?modo=casos">
           <span class="picker-text">
-            <b>Diálogo</b>
-            <span>Como os de Platão: curto, direto, com dilemas clássicos no caminho.</span>
+            <b>Casos</b>
+            <span>Só os experimentos de pensamento: uma situação concreta para cada um dos {CASOS.questions.length} temas.</span>
           </span>
-          <span class="picker-meta">{dialogo.questions.length} perguntas<br />~6 min →</span>
+          <span class="picker-meta">{CASOS.questions.length} perguntas<br />cerca de 6 min →</span>
         </a>
       </li>
       <li>
-        <a class="picker-opt" href="/teste?modo=ensaio">
+        <a class="picker-opt" href="/teste?modo=beta">
           <span class="picker-text">
-            <b>Ensaio</b>
-            <span>O Diálogo e mais {ensaio.questions.length - dialogo.questions.length} perguntas, para separar bem quem pensa parecido.</span>
+            <b>Ideias e casos</b>
+            <span>Cada tema duas vezes, como ideia geral e como caso. Mostra onde as duas respostas não batem e dá um resultado mais firme.</span>
           </span>
-          <span class="picker-meta">{ensaio.questions.length} perguntas<br />~12 min →</span>
+          <span class="picker-meta">{BETA.questions.length} perguntas<br />cerca de 12 min →</span>
         </a>
       </li>
       <li>
         <div class="picker-opt is-soon" aria-disabled="true">
           <span class="picker-text">
-            <b>Tratado</b>
-            <span>Para quem quer discutir com Kant até o fim.</span>
+            <b>Completo</b>
+            <span>Muito mais temas e filósofos. As perguntas se abrem conforme você responde, para achar quem pensa exatamente como você.</span>
+            <span class="picker-lock"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="2" /><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" /></svg>Em desenvolvimento</span>
           </span>
-          <span class="picker-meta">120 perguntas<br />em breve</span>
+          <span class="picker-meta"></span>
         </div>
       </li>
     </ul>
@@ -157,7 +157,27 @@ const { dialogo, ensaio } = MODE_BY_ID;
     color: var(--primary);
   }
 
-  .picker-opt.is-soon {
-    opacity: 0.55;
+  .picker-opt.is-soon .picker-text b,
+  .picker-opt.is-soon .picker-text > span:not(.picker-lock) {
+    color: var(--ink-3);
+  }
+
+  .picker-lock {
+    display: flex;
+    width: max-content;
+    align-items: center;
+    gap: 6px;
+    margin-top: 8px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--surface-2);
+    color: var(--ink-2);
+    font-size: 0.74rem;
+    font-weight: 500;
+  }
+
+  .picker-lock svg {
+    width: 11px;
+    height: 11px;
   }
 </style>
