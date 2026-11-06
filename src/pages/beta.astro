@@ -12,12 +12,12 @@ import { BETA } from "../data/questions";
       <span class="eyebrow">Beta</span>
       <h1>Ajude a testar o novo Diálogo</h1>
       <p class="lead">
-        Estas são as {BETA.questions.length} perguntas da próxima versão do logos, em teste. Antes de usá-las no resultado,
-        queremos saber se elas são claras para quem nunca estudou filosofia.
+        Estas são as {BETA.questions.length} perguntas da próxima versão do logos, em teste: duas frases para cada um dos
+        27 temas, uma de cada lado. Queremos saber se elas são claras para quem nunca estudou filosofia.
       </p>
       <ul class="beta-points">
-        <li>Responda como no teste normal. Quando uma pergunta confundir você, marque <strong>Não entendi a pergunta</strong>.</li>
-        <li>Este beta <strong>não mostra um filósofo no fim</strong>: as posições dos filósofos para as perguntas novas ainda estão sendo conferidas.</li>
+        <li>Diga o quanto você concorda com cada frase. Quando uma pergunta confundir você, marque <strong>Não entendi a pergunta</strong>.</li>
+        <li>No fim, você vê um <strong>resultado provisório</strong>, com 20 filósofos. A conta e a tela ainda estão em teste.</li>
         <li>No fim, você recebe um link com as suas respostas para mandar a quem te convidou.</li>
       </ul>
       <a class="btn btn-primary" href="/teste?modo=beta">Começar o beta <span aria-hidden="true">→</span></a>
@@ -26,6 +26,30 @@ import { BETA } from "../data/questions";
     <section class="beta-done" id="done" hidden>
       <span class="eyebrow">Beta concluído</span>
       <h1>Obrigado por testar!</h1>
+
+      <div class="beta-result" id="result" hidden>
+        <span class="eyebrow">Resultado provisório</span>
+        <p class="r-lead">Quem pensa mais parecido com você</p>
+        <h2 class="r-name"><span id="r-name"></span> <span class="r-pct" id="r-pct"></span></h2>
+        <p class="muted r-dates" id="r-dates"></p>
+        <p class="r-tie" id="r-tie" hidden></p>
+        <p id="r-bio"></p>
+        <div class="r-group" id="r-agree-group">
+          <h3>Onde vocês concordam</h3>
+          <ul class="r-reasons" id="r-agree"></ul>
+        </div>
+        <div class="r-group" id="r-disagree-group">
+          <h3>Onde vocês se afastam</h3>
+          <ul class="r-reasons" id="r-disagree"></ul>
+        </div>
+        <div class="r-group">
+          <h3>Também perto de você</h3>
+          <ol class="r-next" id="r-next"></ol>
+        </div>
+        <p class="muted beta-note" id="r-none" hidden>Você respondeu poucos temas para comparar com algum filósofo.</p>
+      </div>
+
+      <h2 class="beta-sub">As perguntas ficaram claras?</h2>
       <p class="lead" id="done-text"></p>
       <ol class="beta-unclear" id="unclear" hidden></ol>
       <p class="muted beta-note" id="outdated" hidden>As perguntas do beta foram atualizadas depois destas respostas. Os textos acima são os da versão atual, que pode estar diferente da que foi respondida.</p>
@@ -34,7 +58,7 @@ import { BETA } from "../data/questions";
         <a class="btn btn-ghost" href="/teste?modo=beta">Refazer o beta</a>
         <span class="beta-copied" id="copied" role="status"></span>
       </div>
-      <p class="muted beta-note">Quer ver um resultado? O <a href="/teste">teste atual</a> continua funcionando com as perguntas anteriores.</p>
+      <p class="muted beta-note">O <a href="/teste">teste atual</a> continua funcionando com as perguntas anteriores.</p>
     </section>
   </main>
   <Footer />
@@ -43,6 +67,43 @@ import { BETA } from "../data/questions";
 <script>
   import { BETA } from "../data/questions";
   import { UNCLEAR } from "../lib/score";
+  import { betaProfile, rankBeta, type Reason } from "../lib/score-beta";
+
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
+  const reasonItem = (r: Reason) =>
+    `<li><span>${esc(r.theme)}</span>${esc(r.thesis)}<small>${
+      r.stance.fonte.url ? `<a href="${esc(r.stance.fonte.url)}" target="_blank" rel="noopener">${esc(r.stance.fonte.titulo)}</a>` : esc(r.stance.fonte.titulo)
+    }${r.stance.fonte.local ? `, ${esc(r.stance.fonte.local.split(";")[0])}` : ""}${r.stance.tipo === "reconstruida" ? " · leitura reconstruída" : ""}</small></li>`;
+
+  function showResult(answers: number[]) {
+    const ranked = rankBeta(betaProfile(answers));
+    const eligible = ranked.filter((m) => m.eligible);
+    document.getElementById("result")!.hidden = false;
+    if (!eligible.length) {
+      document.getElementById("r-none")!.hidden = false;
+      document.querySelectorAll<HTMLElement>("#result .r-group, #result .r-name, #result .r-lead").forEach((e) => (e.hidden = true));
+      return;
+    }
+    const [top, ...rest] = eligible;
+    const pct = (m: { match: number }) => `${Math.round(m.match)}%`;
+    document.getElementById("r-name")!.textContent = top.philosopher.name;
+    document.getElementById("r-pct")!.textContent = pct(top);
+    document.getElementById("r-dates")!.textContent = top.philosopher.dates;
+    document.getElementById("r-bio")!.textContent = top.philosopher.bio;
+    // Empate na porcentagem mostrada: os dois aparecem juntos
+    const tie = rest[0] && Math.round(rest[0].match) === Math.round(top.match) ? rest[0] : null;
+    const tieEl = document.getElementById("r-tie")!;
+    tieEl.hidden = !tie;
+    if (tie) tieEl.textContent = `Empatado com ${tie.philosopher.name}. Os dois pensam parecido com você na mesma medida.`;
+    document.getElementById("r-agree-group")!.hidden = !top.agree.length;
+    document.getElementById("r-agree")!.innerHTML = top.agree.map(reasonItem).join("");
+    document.getElementById("r-disagree-group")!.hidden = !top.disagree.length;
+    document.getElementById("r-disagree")!.innerHTML = top.disagree.map(reasonItem).join("");
+    document.getElementById("r-next")!.innerHTML = rest
+      .slice(0, 3)
+      .map((m) => `<li><strong>${esc(m.philosopher.name)}</strong> <span>${pct(m)}</span></li>`)
+      .join("");
+  }
 
   // Respostas do beta no endereço (#v=…&r=…), uma por pergunta: 0 não sei, 6 não entendi
   const params = new URLSearchParams(location.hash.slice(1));
@@ -52,6 +113,7 @@ import { BETA } from "../data/questions";
     const answers = code.split("").map(Number);
     document.getElementById("intro")!.hidden = true;
     document.getElementById("done")!.hidden = false;
+    showResult(answers);
     const unclear = BETA.questions.map((q, i) => ({ ...q, n: i + 1 })).filter((q) => answers[q.n - 1] === UNCLEAR);
     const dunno = answers.filter((v) => v === 0).length;
     document.getElementById("done-text")!.textContent = unclear.length
@@ -88,7 +150,8 @@ import { BETA } from "../data/questions";
 <style>
   .beta {
     max-width: 720px;
-    padding: 72px 0 96px;
+    padding-top: 72px;
+    padding-bottom: 96px;
   }
 
   .beta section {
@@ -148,5 +211,95 @@ import { BETA } from "../data/questions";
 
   .beta-note {
     font-size: 0.9rem;
+  }
+
+  .beta-sub {
+    margin: 24px 0 0;
+    font-size: 1.25rem;
+  }
+
+  .beta-result {
+    width: 100%;
+    display: grid;
+    gap: 14px;
+    padding: 24px;
+    border-radius: var(--radius);
+    background: var(--surface-2);
+  }
+
+  .beta-result[hidden],
+  .beta-result [hidden] {
+    display: none;
+  }
+
+  .beta-result p {
+    margin: 0;
+  }
+
+  .r-lead {
+    color: var(--ink-2);
+  }
+
+  .r-name {
+    margin: 0;
+    font-size: clamp(1.8rem, 5vw, 2.4rem);
+  }
+
+  .r-pct {
+    color: var(--accent);
+  }
+
+  .r-tie {
+    font-weight: 600;
+  }
+
+  .r-group {
+    display: grid;
+    gap: 8px;
+  }
+
+  .r-group h3 {
+    margin: 8px 0 0;
+    font-size: 1rem;
+  }
+
+  .r-reasons,
+  .r-next {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 8px;
+  }
+
+  .r-reasons :global(li) {
+    padding: 12px 14px;
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+  }
+
+  .r-reasons :global(span) {
+    display: block;
+    font-size: 0.78rem;
+    color: var(--ink-3);
+  }
+
+  .r-reasons :global(small) {
+    display: block;
+    margin-top: 4px;
+    font-size: 0.8rem;
+    color: var(--ink-3);
+  }
+
+  .r-next :global(li) {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .r-next :global(span) {
+    color: var(--ink-3);
   }
 </style>

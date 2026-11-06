@@ -1,28 +1,92 @@
 [
  {
-  "id": "B30-01",
-  "version": "beta-tom-1:B30-01",
+  "id": "T-01",
+  "version": "teses-1:E37:p100:39",
+  "mode": "beta",
+  "dim": "E37",
+  "branchName": "Religião, morte e sentido da vida",
+  "themeName": "Existência divina",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Existe Deus ou alguma realidade divina.",
+  "understand": "\"Divino\" aqui pode ser o Deus das religiões, uma força impessoal ou a própria natureza entendida como sagrada. A pergunta é só se existe algo assim.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-02",
+  "version": "teses-1:E21:p0:81",
+  "mode": "beta",
+  "dim": "E21",
+  "branchName": "Ética e vida boa",
+  "themeName": "Objetividade da moral",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "O certo e o errado dependem, no fim, das preferências e dos costumes das pessoas.",
+  "understand": "A pergunta é se existem exigências morais que valem para todos, mesmo quando uma sociedade inteira discorda. Quem diz que não existem não precisa aceitar tudo: pode continuar condenando o que acha cruel.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-03",
+  "version": "teses-1:E01:p100:59",
   "mode": "beta",
   "dim": "E01",
   "branchName": "Realidade e existência",
   "themeName": "Constituição da realidade",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "primeira versão do site",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Tudo o que existe é, no fundo, feito de matéria e energia.",
-  "understand": "É a pergunta mais antiga da metafísica: o mundo se resume ao que a física descreve, ou existe algo além disso, como ideias, almas ou espírito? A melhor razão para concordar é o sucesso da ciência: até hoje, cada fenômeno bem explicado foi explicado por causas físicas. A melhor razão para discordar é que algumas coisas, como a experiência de sentir, os números ou o próprio pensamento, parecem não caber nessa descrição. A resposta não diz se você é religioso: há dualistas sem religião e religiosos que tentam conciliar fé e fisicalismo.",
+  "text": "Existe algo real que não é feito de matéria nem de energia.",
+  "understand": "A pergunta é sobre o que existe, não sobre o que a ciência já conseguiu explicar. Dizer que existe algo não físico não obriga ninguém a ser religioso: pode ser a mente ou outra coisa que não se reduz à física.",
   "examples": null,
   "options": null,
   "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
@@ -32,61 +96,29 @@
   "refs": ""
  },
  {
-  "id": "B30-02",
-  "version": "beta-tom-1:B30-02",
-  "mode": "beta",
-  "dim": "E05",
-  "branchName": "Mente, identidade e liberdade",
-  "themeName": "Experiência consciente",
-  "dir": 1,
-  "kind": "dilema",
-  "origin": "primeira versão do site",
-  "scene": "Uma cientista passou a vida num quarto preto e branco estudando tudo o que a física sabe sobre cores. Um dia ela sai e vê o vermelho pela primeira vez.",
-  "text": "Ao ver o vermelho, ela aprende algo novo, que nenhuma ciência física poderia ter ensinado.",
-  "understand": "É o \"quarto de Mary\", experimento mental de Frank Jackson (1982). Se ela aprende algo, a experiência consciente seria mais do que fatos físicos. A melhor razão para concordar: parece óbvio que ver o vermelho traz uma novidade. A melhor razão para discordar: talvez ela só ganhe uma nova <em>habilidade</em> (reconhecer, imaginar), ou talvez, sabendo mesmo <em>toda</em> a física, já soubesse como é. Concordar não obriga você a acreditar em almas; obriga só a duvidar de que a física diga tudo.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": ""
- },
- {
-  "id": "B30-03",
-  "version": "beta-tom-1:B30-03",
+  "id": "T-04",
+  "version": "teses-1:E07:p0:60",
   "mode": "beta",
   "dim": "E07",
   "branchName": "Mente, identidade e liberdade",
   "themeName": "Agência livre",
-  "dir": 1,
+  "dir": -1,
   "kind": "afirmacao",
-  "origin": "primeira versão do site",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Quando faço o que decidi, por minhas próprias razões e sem ninguém me forçar, a escolha é livre de verdade.",
-  "understand": "A pergunta é se existe liberdade de verdade nas nossas escolhas. Para os <strong>compatibilistas</strong> (Hobbes, Locke, Hume, Mill), ser livre é agir pela própria vontade, sem coação, mesmo que essa vontade tenha causas. Para os <strong>libertaristas</strong> (Kant, Sartre, William James), é preciso mais, mas eles também concordariam com esta frase. Quem discorda são os que veem a sensação de liberdade como ilusão. A melhor razão para concordar: é exatamente essa diferença, entre decidir e ser forçado, que usamos para elogiar, culpar e prometer. A melhor razão para discordar: se as minhas razões vieram de causas que eu não escolhi, \"minhas próprias razões\" é só o nome do último elo da corrente. Quem concorda com as duas está perto do compatibilismo.",
+  "text": "Nenhuma decisão humana é realmente livre; ela só parece ser.",
+  "understand": "Aqui não importa como a liberdade funciona, só se ela existe. Há quem diga que somos livres mesmo que tudo tenha uma causa; se tudo tem causa é outra pergunta do teste.",
   "examples": null,
   "options": null,
   "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
@@ -96,221 +128,29 @@
   "refs": ""
  },
  {
-  "id": "B30-04",
-  "version": "beta-tom-1:B30-04",
-  "mode": "beta",
-  "dim": "E11",
-  "branchName": "Conhecimento e verdade",
-  "themeName": "Conhecimento sem observação",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "primeira versão do site",
-  "scene": "",
-  "text": "Algumas verdades, como as da matemática, podem ser conhecidas só pensando, sem observar o mundo.",
-  "understand": "O debate é sobre a fonte do conhecimento. A melhor razão para concordar: certas verdades parecem necessárias e universais, e nenhuma observação mostra que algo <em>tem</em> de ser assim. A melhor razão para discordar: talvez a matemática seja uma generalização muito antiga da experiência, ou uma ferramenta que poderíamos revisar. Concordar não faz de você alguém que despreza a ciência; quase todos os racionalistas também observam o mundo.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": ""
- },
- {
-  "id": "B30-05",
-  "version": "beta-tom-1:B30-05",
-  "mode": "beta",
-  "dim": "E12",
-  "branchName": "Conhecimento e verdade",
-  "themeName": "Objetividade da verdade",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "primeira versão do site",
-  "scene": "",
-  "text": "Existe uma verdade sobre as coisas que não depende do que pessoas ou culturas pensam.",
-  "understand": "Para realistas, a verdade está no mundo; para outros, ela depende de linguagem, cultura ou utilidade. A melhor razão para concordar: sem uma verdade independente, não haveria sentido em dizer que alguém se enganou. A melhor razão para discordar: nunca temos acesso ao mundo fora da nossa linguagem e dos nossos conceitos, então \"a verdade em si\" seria uma ideia vazia.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": ""
- },
- {
-  "id": "B30-06",
-  "version": "beta-tom-1:B30-06",
-  "mode": "beta",
-  "dim": "E18",
-  "branchName": "Linguagem, lógica e ciência",
-  "themeName": "Realismo científico",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "primeira versão do site",
-  "scene": "",
-  "text": "Os elétrons existem de verdade, e não são só um modelo útil para prever o que vemos.",
-  "understand": "É o debate do realismo científico. A melhor razão para concordar: se as melhores teorias acertam tanto, seria um milagre que falassem de coisas inexistentes. A melhor razão para discordar: a história da ciência está cheia de entidades que pareciam reais e foram abandonadas, como o éter, e uma teoria pode funcionar sem descrever o mundo como ele é. Discordar não é negar a ciência: quem discorda confia nas previsões e duvida só que a teoria descreva o que não se vê.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": ""
- },
- {
-  "id": "B30-07",
-  "version": "beta-tom-1:B30-07",
-  "mode": "beta",
-  "dim": "E21",
-  "branchName": "Ética e vida boa",
-  "themeName": "Validade moral",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "primeira versão do site",
-  "scene": "",
-  "text": "Algumas coisas são erradas em qualquer época e em qualquer cultura.",
-  "understand": "A escravidão já era errada antes de ser proibida, ou passou a ser errada quando mudamos de opinião? A melhor razão para concordar: se a moral dependesse só da época, não daria para dizer que uma sociedade <em>progrediu</em> ao abolir a escravidão. A melhor razão para discordar: os valores variam muito entre culturas, e cada uma chama de natural o que aprendeu. Concordar não quer dizer achar que a <em>sua</em> cultura acertou em tudo, só que existe algo em que se pode acertar ou errar.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": ""
- },
- {
-  "id": "B30-08",
-  "version": "beta-tom-1:B30-08",
-  "mode": "beta",
-  "dim": "E22",
-  "branchName": "Ética e vida boa",
-  "themeName": "Consequências e limites",
-  "dir": 1,
-  "kind": "dilema",
-  "origin": "primeira versão do site",
-  "scene": "Um bonde desgovernado vai atropelar cinco pessoas. Você está ao lado de uma alavanca que desvia o bonde para outro trilho, onde há uma pessoa.",
-  "text": "Eu devo puxar a alavanca: uma morte é menos ruim do que cinco.",
-  "understand": "É o dilema do bonde. Philippa Foot criou o caso em 1967, com o condutor do bonde; a versão da alavanca é de Judith Jarvis Thomson (1976). A melhor razão para concordar: cinco vidas contam mais que uma. A melhor razão para discordar: desviar faz de você a causa de uma morte que não aconteceria sem você, e as pessoas não são números que se somam. Concordar com este caso não faz de você utilitarista; muita gente puxa a alavanca e se recusa a empurrar alguém de uma ponte para parar o bonde.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": ""
- },
- {
-  "id": "B30-09",
-  "version": "beta-tom-1:B30-09",
-  "mode": "beta",
-  "dim": "E23",
-  "branchName": "Ética e vida boa",
-  "themeName": "Bem-estar e prazer",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "primeira versão do site",
-  "scene": "",
-  "text": "Uma vida boa é, acima de tudo, uma vida com muito prazer e pouco sofrimento.",
-  "understand": "É o hedonismo. A melhor razão para concordar: caráter, amizade e sucesso parecem importar justamente porque nos fazem bem. A melhor razão para discordar: dá para imaginar uma vida cheia de prazer e vazia de sentido, e uma vida difícil que valeu a pena. Concordar não é defender festa sem fim: o hedonismo de Epicuro é feito de amigos, conversa e coisas simples.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": ""
- },
- {
-  "id": "B30-10",
-  "version": "beta-tom-1:B30-10",
+  "id": "T-05",
+  "version": "teses-1:E29:p100:96",
   "mode": "beta",
   "dim": "E29",
   "branchName": "Política, justiça e sociedade",
   "themeName": "Liberdade política e dano",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "primeira versão do site",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "O Estado só deveria limitar a liberdade de alguém para impedir que essa pessoa prejudique os outros.",
-  "understand": "É o princípio do dano, de John Stuart Mill (<em>Sobre a Liberdade</em>, 1859). Ele exclui leis que protegem a pessoa dela mesma ou que impõem a moral da maioria. A melhor razão para concordar: cada um sabe melhor o que é bom para a própria vida, e o poder de decidir por outros costuma ser abusado. A melhor razão para discordar: ninguém vive isolado, e uma comunidade também forma, educa e protege. Concordar não quer dizer aprovar o que as pessoas fazem com a própria vida, só não querer o Estado decidindo por elas.",
+  "text": "O governo pode, em alguns casos, proibir um adulto de fazer algo só para protegê-lo de si mesmo.",
+  "understand": "Pense em proibir um esporte muito perigoso ou uma droga que só faz mal a quem usa. A pergunta não é se a escolha é boa, e sim se o governo pode proibi-la.",
   "examples": null,
   "options": null,
   "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
@@ -320,29 +160,477 @@
   "refs": ""
  },
  {
-  "id": "B30-11",
-  "version": "beta-tom-1:B30-11",
+  "id": "T-06",
+  "version": "teses-1:E11:p0:67",
+  "mode": "beta",
+  "dim": "E11",
+  "branchName": "Conhecimento e verdade",
+  "themeName": "Conhecimento sem observação",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Todo conhecimento precisa, no fim, ser confirmado pela experiência.",
+  "understand": "Pense em \"dois mais dois são quatro\" ou \"todo solteiro é não casado\". Você precisou conferir no mundo para saber? Para uns, a matemática e a lógica se conhecem pela razão; para outros, até elas dependem da experiência.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-07",
+  "version": "teses-1:E23:p100:109",
+  "mode": "beta",
+  "dim": "E23",
+  "branchName": "Ética e vida boa",
+  "themeName": "Bem-estar e prazer",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Uma vida boa precisa de mais do que se sentir bem: importam também coisas como a verdade e as relações reais.",
+  "understand": "Imagine uma máquina que dá experiências perfeitas pelo resto da vida, mas nada daquilo é real. Você entraria? A pergunta é o que torna uma vida boa para quem a vive.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-08",
+  "version": "teses-1:E39:p0:44",
+  "mode": "beta",
+  "dim": "E39",
+  "branchName": "Religião, morte e sentido da vida",
+  "themeName": "Continuidade após a morte",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "A morte é o fim de toda a nossa experiência.",
+  "understand": "Continuar pode ser a alma seguir para outro lugar ou renascer em outra vida. Não conta ser lembrado pelos outros nem os átomos do corpo continuarem existindo.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-09",
+  "version": "teses-1:E10:p100:71",
+  "mode": "beta",
+  "dim": "E10",
+  "branchName": "Mente, identidade e liberdade",
+  "themeName": "O eu e suas experiências",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Existe um \"eu\" que tem as minhas experiências e que é mais do que elas.",
+  "understand": "Quando você sente frio, existe o frio e existe você, que o sente? Ou \"você\" é o nome do conjunto de sensações, pensamentos e lembranças? Dizer que não há um eu separado não significa que as pessoas não existem.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-10",
+  "version": "teses-1:E41:p0:80",
+  "mode": "beta",
+  "dim": "E41",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Hierarquia por natureza ou nascimento",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Pode haver chefes e autoridades, mas ninguém nasce para mandar ou para obedecer.",
+  "understand": "A pergunta não é se deve haver líderes, cargos ou pais que cuidam dos filhos. É se a natureza ou o nascimento de alguém justifica que ele mande nos outros. Durante muitos séculos, muita gente achou que sim.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-11",
+  "version": "teses-1:E35:p100:68",
+  "mode": "beta",
+  "dim": "E35",
+  "branchName": "Arte, beleza e interpretação",
+  "themeName": "Beleza e gosto",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Algumas coisas são belas em si mesmas, mesmo que ninguém as aprecie.",
+  "understand": "Um pôr do sol seria belo num planeta sem ninguém para vê-lo? Dizer que a beleza depende de nós não significa que todo gosto vale o mesmo: o gosto pode ser educado.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-12",
+  "version": "teses-1:E22:p0:65",
+  "mode": "beta",
+  "dim": "E22",
+  "branchName": "Ética e vida boa",
+  "themeName": "Consequências e limites",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Uma ação é certa ou errada só pelas consequências que ela produz.",
+  "understand": "Seria certo um médico tirar os órgãos de um paciente saudável para salvar cinco? Quem olha só para as consequências precisa explicar por que não. Quem acredita em limites diz que certas coisas não se fazem com ninguém, seja qual for o resultado.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-13",
+  "version": "teses-1:E05:p100:110",
+  "mode": "beta",
+  "dim": "E05",
+  "branchName": "Mente, identidade e liberdade",
+  "themeName": "Experiência consciente",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Mesmo que a ciência soubesse tudo sobre o cérebro, faltaria explicar como é sentir algo, como o gosto do café.",
+  "understand": "Saber tudo sobre o cérebro de alguém bastaria para saber como é ser essa pessoa? Um experimento famoso imagina uma cientista que sabe tudo sobre as cores, mas passou a vida num quarto preto e branco. Quando ela vê o vermelho pela primeira vez, aprende algo novo?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-14",
+  "version": "teses-1:E26:p0:78",
+  "mode": "beta",
+  "dim": "E26",
+  "branchName": "Ética e vida boa",
+  "themeName": "Obrigações especiais",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Moralmente, um desconhecido merece tanto quanto alguém da família ou um amigo.",
+  "understand": "Se você só pudesse ajudar uma de duas pessoas com a mesma necessidade, uma desconhecida e outra seu irmão, a relação faria diferença? A pergunta é se o vínculo, sozinho, pesa.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-15",
+  "version": "teses-1:E13:p100:79",
+  "mode": "beta",
+  "dim": "E13",
+  "branchName": "Conhecimento e verdade",
+  "themeName": "Conhecimento e possibilidade de erro",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Podemos saber algo mesmo sem ter certeza absoluta de que não estamos enganados.",
+  "understand": "Você sabe que deixou a chave em casa, mas existe uma chance mínima de alguém tê-la levado. Isso basta para dizer que você não sabe onde ela está? Nas duas respostas, só se sabe o que é verdade; a pergunta é quanta certeza é preciso ter.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-16",
+  "version": "teses-1:E38:p0:74",
+  "mode": "beta",
+  "dim": "E38",
+  "branchName": "Religião, morte e sentido da vida",
+  "themeName": "Fé e evidência",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Só devemos crer no que as razões e as provas permitem, nem mais nem menos.",
+  "understand": "Crer além das provas não é crer em qualquer coisa nem contra provas claras. A pergunta é se a fé, a revelação ou as necessidades da vida podem justificar uma crença onde a investigação não decide.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-17",
+  "version": "teses-1:E34:p100:107",
+  "mode": "beta",
+  "dim": "E34",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Mudança das instituições",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Quando uma sociedade é injusta na base, pode ser preciso trocar as suas instituições, e não só reformá-las.",
+  "understand": "Não é uma pergunta sobre esquerda e direita nem sobre violência. É sobre o peso da continuidade: as instituições herdadas devem ser corrigidas por partes, ou uma injustiça profunda pode exigir começar de novo?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-18",
+  "version": "teses-1:E25:p0:69",
+  "mode": "beta",
+  "dim": "E25",
+  "branchName": "Ética e vida boa",
+  "themeName": "Raiva e ação justa",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Sentir raiva diante de uma injustiça pode ser certo, na medida justa.",
+  "understand": "Todos condenam a raiva descontrolada. A pergunta é se a raiva na medida certa tem lugar numa vida boa, ou se o ideal é combater a injustiça sem ela, com firmeza e calma.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-19",
+  "version": "teses-1:E06:p100:107",
+  "mode": "beta",
+  "dim": "E06",
+  "branchName": "Mente, identidade e liberdade",
+  "themeName": "Identidade pessoal",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Para eu continuar sendo eu, não bastam as mesmas lembranças e o mesmo jeito: precisa continuar o mesmo ser.",
+  "understand": "Imagine uma máquina que desfaz você aqui e monta uma cópia perfeita em outro planeta, com todas as suas lembranças. Quem acorda lá é você? O \"mesmo ser\" pode ser o corpo ou a alma.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-20",
+  "version": "teses-1:E30:p0:97",
   "mode": "beta",
   "dim": "E30",
   "branchName": "Política, justiça e sociedade",
   "themeName": "Justiça distributiva",
-  "dir": 1,
-  "kind": "dilema",
-  "origin": "primeira versão do site",
-  "scene": "Imagine que você vai nascer de novo, mas não sabe em que país, família, classe ou corpo. Antes disso, pode escolher as regras da sociedade.",
-  "text": "Eu escolheria uma sociedade que protegesse primeiro quem está na pior situação.",
-  "understand": "É o \"véu da ignorância\" de John Rawls (<em>Uma Teoria da Justiça</em>, 1971): sem saber quem você será, escolheria regras justas para qualquer posição. A melhor razão para concordar: ninguém escolhe onde nasce, então ninguém merece começar em desvantagem. A melhor razão para discordar: o que importa é se cada um adquiriu o que tem de forma justa, e não o desenho final da distribuição; além disso, quem escolhe sob o véu pode preferir arriscar. Concordar não quer dizer ser contra o mercado; Rawls aceita desigualdades que melhorem a vida dos mais pobres.",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Uma riqueza total maior pode valer mais do que deixar os mais pobres na melhor situação possível.",
+  "understand": "Imagine escolher entre dois países: um mais rico no total e outro onde os mais pobres vivem melhor. Os dois podem ajudar os pobres; a pergunta é o que tem prioridade.",
   "examples": null,
   "options": null,
   "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
@@ -352,61 +640,29 @@
   "refs": ""
  },
  {
-  "id": "B30-12",
-  "version": "beta-tom-1:B30-12",
+  "id": "T-21",
+  "version": "teses-1:E18:p100:129",
   "mode": "beta",
-  "dim": "E35",
-  "branchName": "Arte e beleza",
-  "themeName": "Razões sobre beleza",
-  "dir": 1,
-  "kind": "dilema",
-  "origin": "primeira versão do site",
-  "scene": "Duas amigas saem do cinema. Uma acha o filme uma obra-prima; a outra, uma bobagem bonita. Elas discutem até a pizza esfriar.",
-  "text": "Numa discussão sobre se uma obra é bela, uma pessoa pode ter razões melhores do que a outra.",
-  "understand": "A pergunta não é se todos devem concordar, mas se há algo a acertar. A melhor razão para concordar: a gente aprende a ver melhor uma obra, e algumas críticas nos fazem perceber o que não tínhamos notado. A melhor razão para discordar: a beleza parece estar em quem olha, e \"melhor\" aqui pode ser só o gosto de quem tem mais prestígio. Concordar não quer dizer que exista uma única resposta certa para cada obra, nem que você tenha de gostar do que os críticos gostam.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": ""
- },
- {
-  "id": "B30-13",
-  "version": "beta-tom-1:B30-13",
-  "mode": "beta",
-  "dim": "E37",
-  "branchName": "Religião, existência e sentido",
-  "themeName": "Existência divina",
+  "dim": "E18",
+  "branchName": "Linguagem, lógica e ciência",
+  "themeName": "Realismo científico",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "redação nova no tom da primeira versão",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Existe um Deus, ou alguma realidade divina, por trás do mundo.",
-  "understand": "É a pergunta mais direta da filosofia da religião, sem passar por nenhum argumento. Vale qualquer ideia de divino: um Deus pessoal, uma razão que ordena a natureza, um princípio do qual tudo vem. A melhor razão para concordar: a existência do mundo, a sua ordem e a experiência religiosa de tanta gente parecem pedir uma explicação que vá além do próprio mundo. A melhor razão para discordar: nada disso obriga a supor algo divino, e o sofrimento no mundo pesa contra um Deus bom. Concordar não quer dizer seguir uma religião; discordar não quer dizer desprezar quem segue.",
+  "text": "Quando uma teoria científica funciona bem, devemos acreditar que existem as coisas invisíveis que ela descreve, como os elétrons.",
+  "understand": "Ninguém viu um elétron, mas a teoria que fala deles funciona. Isso mostra que eles existem, ou só que a teoria é útil? Duvidar disso não é negar a ciência: é discutir o que significa aceitá-la.",
   "examples": null,
   "options": null,
   "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
@@ -416,61 +672,29 @@
   "refs": ""
  },
  {
-  "id": "B30-14",
-  "version": "beta-tom-1:B30-14",
-  "mode": "beta",
-  "dim": "E39",
-  "branchName": "Religião, existência e sentido",
-  "themeName": "Continuidade após a morte",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "primeira versão do site",
-  "scene": "",
-  "text": "Algo de nós continua existindo depois que o corpo morre.",
-  "understand": "É uma das perguntas mais antigas: a morte é o fim da pessoa? A melhor razão para concordar: a experiência de ser alguém, pensar e amar não parece ser o tipo de coisa que simplesmente se apaga; quase todas as culturas acreditaram em alguma continuação. A melhor razão para discordar: tudo o que sabemos da mente mostra que ela depende do cérebro, e quando o cérebro é danificado a memória e o caráter mudam. A resposta não diz qual religião você tem, nem se você tem medo da morte: Epicuro achava que ela acaba com tudo e por isso mesmo não deve ser temida.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": ""
- },
- {
-  "id": "B30-15",
-  "version": "beta-tom-1:B30-15",
+  "id": "T-22",
+  "version": "teses-1:E40:p0:96",
   "mode": "beta",
   "dim": "E40",
-  "branchName": "Religião, existência e sentido",
+  "branchName": "Religião, morte e sentido da vida",
   "themeName": "Sentido da vida",
-  "dir": 1,
+  "dir": -1,
   "kind": "afirmacao",
-  "origin": "primeira versão do site",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "A vida não tem sentido em si mesma: cabe a cada um criar o seu.",
-  "understand": "Para existencialistas, isso é libertador. A melhor razão para concordar: se não há um propósito dado por Deus ou pela natureza, o sentido só pode vir de nós. A melhor razão para discordar: um sentido inventado talvez não tenha força para nos orientar quando as coisas ficam difíceis, e parece que descobrimos o que importa mais do que inventamos. Concordar não é achar que a vida não vale nada; é achar que o valor não vem pronto.",
+  "text": "Para uma vida ter sentido, ela precisa de algo valioso que não dependa só da escolha de cada um.",
+  "understand": "Esse algo valioso pode ser Deus, mas também o conhecimento, o amor ou a justiça, se valerem por si mesmos. Quem diz que o sentido é criado não está dizendo que a vida não tem sentido.",
   "examples": null,
   "options": null,
   "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
@@ -480,29 +704,253 @@
   "refs": ""
  },
  {
-  "id": "B30-16",
-  "version": "beta-tom-1:B30-16",
+  "id": "T-23",
+  "version": "teses-1:E08:p100:88",
+  "mode": "beta",
+  "dim": "E08",
+  "branchName": "Mente, identidade e liberdade",
+  "themeName": "Determinação das decisões",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Com o mesmo passado e as mesmas leis da natureza, eu não poderia ter decidido diferente.",
+  "understand": "Imagine voltar no tempo até o instante exato de uma decisão, com tudo igual. Você poderia escolher outra coisa? Se somos livres é outra pergunta do teste: há quem diga que uma decisão determinada ainda pode ser livre.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-24",
+  "version": "teses-1:E31:p0:116",
+  "mode": "beta",
+  "dim": "E31",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Legitimidade política",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Um governo pode ter o direito de governar pela sabedoria ou pelos bons fins, mesmo sem a autorização dos governados.",
+  "understand": "A pergunta não é como os governos surgiram na história, e sim o que dá a um governo o direito de mandar. Autorizar pode ser votar, consentir ou participar da criação das leis.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-25",
+  "version": "teses-1:E24:p100:96",
+  "mode": "beta",
+  "dim": "E24",
+  "branchName": "Ética e vida boa",
+  "themeName": "Caráter e virtude",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Para saber o que é certo fazer, o melhor guia é perguntar o que faria uma pessoa de bom caráter.",
+  "understand": "Todos concordam que o caráter importa. A pergunta é o que vem primeiro: as virtudes definem o que é certo, ou o que é certo define o que são as virtudes?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-26",
+  "version": "teses-1:E27:p0:123",
+  "mode": "beta",
+  "dim": "E27",
+  "branchName": "Ética e vida boa",
+  "themeName": "Consideração dos animais",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "O sofrimento de um animal, sozinho, não cria um dever com ele; maltratá-lo é errado pelo que isso faz com os seres humanos.",
+  "understand": "Levar em conta não é dar ao animal os mesmos direitos de uma pessoa. A pergunta é se o sofrimento dele importa por si mesmo, ou só pelo que a crueldade revela ou provoca nos humanos.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-27",
+  "version": "teses-1:E32:p100:77",
+  "mode": "beta",
+  "dim": "E32",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Obediência e desobediência",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Uma lei injusta pode deixar de nos obrigar, e desobedecê-la pode ser o certo.",
+  "understand": "Não é escolher entre obedecer a tudo e se revoltar com violência. Pense numa lei que manda denunciar um vizinho inocente: ela ainda obriga, só por ser lei?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-28",
+  "version": "teses-1:E37:p0:51",
+  "mode": "beta",
+  "dim": "E37",
+  "branchName": "Religião, morte e sentido da vida",
+  "themeName": "Existência divina",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Não existe Deus nem nenhuma outra realidade divina.",
+  "understand": "\"Divino\" aqui pode ser o Deus das religiões, uma força impessoal ou a própria natureza entendida como sagrada. A pergunta é só se existe algo assim.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-29",
+  "version": "teses-1:E21:p100:90",
+  "mode": "beta",
+  "dim": "E21",
+  "branchName": "Ética e vida boa",
+  "themeName": "Objetividade da moral",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Algumas coisas são moralmente erradas, não importa o que as pessoas ou as culturas pensem.",
+  "understand": "A pergunta é se existem exigências morais que valem para todos, mesmo quando uma sociedade inteira discorda. Quem diz que não existem não precisa aceitar tudo: pode continuar condenando o que acha cruel.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-30",
+  "version": "teses-1:E01:p0:47",
   "mode": "beta",
   "dim": "E01",
   "branchName": "Realidade e existência",
   "themeName": "Constituição da realidade",
-  "dir": 1,
+  "dir": -1,
   "kind": "afirmacao",
-  "origin": "redação nova no tom da primeira versão",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Existe algo real além do mundo físico, como uma alma, um espírito ou o próprio pensamento.",
-  "understand": "É a mesma pergunta da primeira, feita a partir do que estaria fora da física. Para Platão e Descartes, há uma parte da realidade que não se pesa nem se mede; para Hobbes e Epicuro, tudo é corpo. A melhor razão para concordar: pensar, lembrar e sentir não parecem ter tamanho, peso ou lugar. A melhor razão para discordar: tudo o que a mente faz muda quando o cérebro muda, o que sugere que ela é parte do mundo físico. Concordar não quer dizer acreditar em fantasmas, nem seguir uma religião.",
+  "text": "Tudo o que existe, inclusive a mente, é físico.",
+  "understand": "A pergunta é sobre o que existe, não sobre o que a ciência já conseguiu explicar. Dizer que existe algo não físico não obriga ninguém a ser religioso: pode ser a mente ou outra coisa que não se reduz à física.",
   "examples": null,
   "options": null,
   "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
@@ -512,61 +960,29 @@
   "refs": ""
  },
  {
-  "id": "B30-17",
-  "version": "beta-tom-1:B30-17",
-  "mode": "beta",
-  "dim": "E05",
-  "branchName": "Mente, identidade e liberdade",
-  "themeName": "Experiência consciente",
-  "dir": 1,
-  "kind": "dilema",
-  "origin": "redação nova no tom da primeira versão",
-  "scene": "Um robô fala, ri das suas piadas e diz que sente dor quando é chutado. Por dentro, é só um computador muito bem feito, e ninguém consegue achar diferença entre o comportamento dele e o de uma pessoa.",
-  "text": "Se ele age em tudo como quem sente dor, então ele sente dor de verdade.",
-  "understand": "A pergunta é se sentir é a mesma coisa que funcionar de certo jeito. Se for, um robô que age exatamente como nós também sente; se não for, a experiência seria algo a mais, que a descrição do funcionamento não captura. A melhor razão para concordar: é assim que sabemos que as outras pessoas sentem, pelo que fazem e dizem; não temos outro critério. A melhor razão para discordar: parece possível imaginar tudo funcionando sem ninguém \"por dentro\", e isso mostraria que sentir é outra coisa. Concordar não quer dizer que os robôs de hoje sentem, só que, se um dia agirem em tudo como nós, não haveria motivo para negar.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": ""
- },
- {
-  "id": "B30-18",
-  "version": "beta-tom-1:B30-18",
+  "id": "T-31",
+  "version": "teses-1:E07:p100:60",
   "mode": "beta",
   "dim": "E07",
   "branchName": "Mente, identidade e liberdade",
   "themeName": "Agência livre",
   "dir": 1,
-  "kind": "dilema",
-  "origin": "primeira versão do site",
-  "scene": "Num experimento de 1983, Benjamin Libet pediu que pessoas mexessem o dedo quando quisessem. Ele registrou atividade no cérebro preparando o movimento alguns décimos de segundo antes de elas relatarem que tinham decidido. Os cientistas ainda discutem o que essa atividade significa.",
-  "text": "Se o cérebro se prepara antes de eu perceber que decidi, a sensação de escolher livremente é uma ilusão.",
-  "understand": "A questão é se a sensação de ser o autor das próprias escolhas corresponde ao que acontece. A melhor razão para concordar: se a decisão já está em curso antes da consciência, \"eu escolhi\" parece um comentário feito depois. A melhor razão para discordar: o experimento mede um movimento trivial, sem razões em jogo; o próprio Libet achava que ainda podemos vetar o movimento; e críticos como Alfred Mele mostram que a atividade medida pode ser preparação, não decisão. Concordar não diz que você acha que ninguém é responsável por nada; diz só que desconfia da sensação de liberdade.",
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Pelo menos algumas das nossas decisões são realmente livres.",
+  "understand": "Aqui não importa como a liberdade funciona, só se ela existe. Há quem diga que somos livres mesmo que tudo tenha uma causa; se tudo tem causa é outra pergunta do teste.",
   "examples": null,
   "options": null,
   "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
@@ -576,29 +992,61 @@
   "refs": ""
  },
  {
-  "id": "B30-19",
-  "version": "beta-tom-1:B30-19",
+  "id": "T-32",
+  "version": "teses-1:E29:p0:83",
+  "mode": "beta",
+  "dim": "E29",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Liberdade política e dano",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Se uma escolha só prejudica quem a faz, um adulto bem informado deve poder fazê-la.",
+  "understand": "Pense em proibir um esporte muito perigoso ou uma droga que só faz mal a quem usa. A pergunta não é se a escolha é boa, e sim se o governo pode proibi-la.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-33",
+  "version": "teses-1:E11:p100:81",
   "mode": "beta",
   "dim": "E11",
   "branchName": "Conhecimento e verdade",
   "themeName": "Conhecimento sem observação",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "primeira versão do site",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Nascemos como uma folha em branco: tudo o que sabemos vem da experiência.",
-  "understand": "É a tese da <em>tábula rasa</em>. A pergunta é se a mente já vem com ideias ou estruturas prontas, ou se é toda preenchida pelo que vivemos. A melhor razão para concordar: não há como apontar uma ideia que alguém tenha sem nunca ter vivido nada. A melhor razão para discordar: aprender exige alguma estrutura prévia, como as noções de espaço, tempo e causa, sem a qual a experiência nem se organizaria. Locke, o pai da \"folha em branco\", achava a matemática demonstrável só pensando, a partir das ideias já adquiridas.",
+  "text": "Algumas verdades podem ser conhecidas só pensando, sem precisar observar o mundo.",
+  "understand": "Pense em \"dois mais dois são quatro\" ou \"todo solteiro é não casado\". Você precisou conferir no mundo para saber? Para uns, a matemática e a lógica se conhecem pela razão; para outros, até elas dependem da experiência.",
   "examples": null,
   "options": null,
   "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
@@ -608,93 +1056,29 @@
   "refs": ""
  },
  {
-  "id": "B30-20",
-  "version": "beta-tom-1:B30-20",
+  "id": "T-34",
+  "version": "teses-1:E23:p0:79",
   "mode": "beta",
-  "dim": "E12",
-  "branchName": "Conhecimento e verdade",
-  "themeName": "Objetividade da verdade",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "primeira versão do site",
-  "scene": "",
-  "text": "O que uma sociedade aceita como verdade é definido por quem tem poder, e não existe um ponto de vista neutro acima disso.",
-  "understand": "A melhor razão para concordar: a história mostra \"verdades\" científicas e morais que serviam a quem mandava. A melhor razão para discordar: descobrir a origem de uma ideia não diz se ela é falsa, e a própria denúncia do poder pressupõe que existem fatos sobre o poder. Concordar não é achar que todo conhecimento é mentira; é achar que nenhum está acima da disputa.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": ""
- },
- {
-  "id": "B30-21",
-  "version": "beta-tom-1:B30-21",
-  "mode": "beta",
-  "dim": "E18",
-  "branchName": "Linguagem, lógica e ciência",
-  "themeName": "Realismo científico",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "primeira versão do site",
-  "scene": "",
-  "text": "As teorias científicas são ferramentas para prever o que vai acontecer, não retratos de como o mundo é.",
-  "understand": "A melhor razão para concordar: o que se testa numa teoria são as previsões, e teorias muito diferentes já previram bem as mesmas coisas. A melhor razão para discordar: se as teorias não descrevessem nada, o sucesso delas seria uma coincidência inexplicável. Concordar não é desconfiar da ciência: quem concorda confia nela para prever e construir.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": ""
- },
- {
-  "id": "B30-22",
-  "version": "beta-tom-1:B30-22",
-  "mode": "beta",
-  "dim": "E21",
+  "dim": "E23",
   "branchName": "Ética e vida boa",
-  "themeName": "Validade moral",
-  "dir": 1,
+  "themeName": "Bem-estar e prazer",
+  "dir": -1,
   "kind": "afirmacao",
-  "origin": "primeira versão do site",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Os valores morais são criações humanas, assim como a língua ou a culinária.",
-  "understand": "Se não existe um Deus nem uma natureza que defina o bem, a moral seria algo que inventamos. Isso a tornaria arbitrária, ou apenas humana? A melhor razão para concordar: é difícil dizer onde, no mundo físico, estaria o \"errado\". A melhor razão para discordar: se a moral fosse como a culinária, condenar a crueldade seria só uma questão de gosto. Concordar não quer dizer achar que tudo vale: uma língua também tem regras, e há criações humanas melhores que outras.",
+  "text": "Uma vida é boa para quem a vive na medida em que tem prazer e pouco sofrimento.",
+  "understand": "Imagine uma máquina que dá experiências perfeitas pelo resto da vida, mas nada daquilo é real. Você entraria? A pergunta é o que torna uma vida boa para quem a vive.",
   "examples": null,
   "options": null,
   "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
@@ -704,29 +1088,157 @@
   "refs": ""
  },
  {
-  "id": "B30-23",
-  "version": "beta-tom-1:B30-23",
+  "id": "T-35",
+  "version": "teses-1:E39:p100:62",
+  "mode": "beta",
+  "dim": "E39",
+  "branchName": "Religião, morte e sentido da vida",
+  "themeName": "Continuidade após a morte",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "De alguma forma, a nossa experiência continua depois da morte.",
+  "understand": "Continuar pode ser a alma seguir para outro lugar ou renascer em outra vida. Não conta ser lembrado pelos outros nem os átomos do corpo continuarem existindo.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-36",
+  "version": "teses-1:E10:p0:78",
+  "mode": "beta",
+  "dim": "E10",
+  "branchName": "Mente, identidade e liberdade",
+  "themeName": "O eu e suas experiências",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Não existe um \"eu\" além das experiências: o que chamo de \"eu\" é o fluxo delas.",
+  "understand": "Quando você sente frio, existe o frio e existe você, que o sente? Ou \"você\" é o nome do conjunto de sensações, pensamentos e lembranças? Dizer que não há um eu separado não significa que as pessoas não existem.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-37",
+  "version": "teses-1:E41:p100:87",
+  "mode": "beta",
+  "dim": "E41",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Hierarquia por natureza ou nascimento",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Algumas pessoas, por natureza ou por nascimento, devem mandar, e outras devem obedecer.",
+  "understand": "A pergunta não é se deve haver líderes, cargos ou pais que cuidam dos filhos. É se a natureza ou o nascimento de alguém justifica que ele mande nos outros. Durante muitos séculos, muita gente achou que sim.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-38",
+  "version": "teses-1:E35:p0:73",
+  "mode": "beta",
+  "dim": "E35",
+  "branchName": "Arte, beleza e interpretação",
+  "themeName": "Beleza e gosto",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "A beleza está nos olhos de quem vê: depende de como as coisas nos afetam.",
+  "understand": "Um pôr do sol seria belo num planeta sem ninguém para vê-lo? Dizer que a beleza depende de nós não significa que todo gosto vale o mesmo: o gosto pode ser educado.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-39",
+  "version": "teses-1:E22:p100:71",
   "mode": "beta",
   "dim": "E22",
   "branchName": "Ética e vida boa",
   "themeName": "Consequências e limites",
   "dir": 1,
-  "kind": "dilema",
-  "origin": "primeira versão do site",
-  "scene": "Um assassino bate à sua porta e pergunta onde está o seu amigo, que se escondeu dentro da sua casa.",
-  "text": "Mentir continua sendo errado, mesmo nessa situação.",
-  "understand": "Kant discutiu exatamente esse caso em 1797, respondendo a Benjamin Constant, e manteve que mentir é sempre errado. É um dos exemplos mais discutidos da ética do dever. A melhor razão para concordar: se a regra pode ser quebrada sempre que o resultado parece melhor, ela deixa de ser uma regra. A melhor razão para discordar: ninguém tem direito à verdade que vai usar para matar. Concordar não quer dizer que você entregaria o amigo; Kant mesmo admitia ficar calado ou recusar a resposta. A questão é se a mentira em si se torna certa.",
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Há coisas que não se deve fazer nem para conseguir um resultado melhor.",
+  "understand": "Seria certo um médico tirar os órgãos de um paciente saudável para salvar cinco? Quem olha só para as consequências precisa explicar por que não. Quem acredita em limites diz que certas coisas não se fazem com ninguém, seja qual for o resultado.",
   "examples": null,
   "options": null,
   "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
@@ -736,29 +1248,61 @@
   "refs": ""
  },
  {
-  "id": "B30-24",
-  "version": "beta-tom-1:B30-24",
+  "id": "T-40",
+  "version": "teses-1:E05:p0:83",
   "mode": "beta",
-  "dim": "E23",
+  "dim": "E05",
+  "branchName": "Mente, identidade e liberdade",
+  "themeName": "Experiência consciente",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Sentir algo, como o gosto do café, é um fato físico do cérebro como qualquer outro.",
+  "understand": "Saber tudo sobre o cérebro de alguém bastaria para saber como é ser essa pessoa? Um experimento famoso imagina uma cientista que sabe tudo sobre as cores, mas passou a vida num quarto preto e branco. Quando ela vê o vermelho pela primeira vez, aprende algo novo?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-41",
+  "version": "teses-1:E26:p100:72",
+  "mode": "beta",
+  "dim": "E26",
   "branchName": "Ética e vida boa",
-  "themeName": "Bem-estar e prazer",
+  "themeName": "Obrigações especiais",
   "dir": 1,
-  "kind": "dilema",
-  "origin": "primeira versão do site",
-  "scene": "Cientistas criaram uma máquina que dá uma vida perfeita: sucesso, amor e prazer sem fim. Lá dentro, você não saberia que é tudo simulado.",
-  "text": "Eu recusaria a máquina: prefiro uma vida real, mesmo com menos prazer.",
-  "understand": "É a máquina de experiências de Robert Nozick (1974). Se só o prazer importa, entrar seria óbvio; Nozick achava que quase todos recusariam, porque queremos <em>fazer</em> coisas e <em>ser</em> alguém, não só ter a sensação. A melhor razão para concordar: o que conta é a vida acontecer de verdade. A melhor razão para discordar: quando a pergunta é invertida (você já está na máquina e pode sair), muita gente prefere ficar, o que sugere que a recusa pode ser apego ao conhecido. Concordar não diz que você despreza o prazer, só que ele não é tudo.",
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Devemos mais à nossa família e aos nossos amigos do que a desconhecidos.",
+  "understand": "Se você só pudesse ajudar uma de duas pessoas com a mesma necessidade, uma desconhecida e outra seu irmão, a relação faria diferença? A pergunta é se o vínculo, sozinho, pesa.",
   "examples": null,
   "options": null,
   "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
@@ -768,29 +1312,29 @@
   "refs": ""
  },
  {
-  "id": "B30-25",
-  "version": "beta-tom-1:B30-25",
+  "id": "T-42",
+  "version": "teses-1:E13:p0:82",
   "mode": "beta",
-  "dim": "E29",
-  "branchName": "Política, justiça e sociedade",
-  "themeName": "Liberdade política e dano",
-  "dir": 1,
-  "kind": "dilema",
-  "origin": "redação nova no tom da primeira versão",
-  "scene": "A lei obriga quem dirige a usar cinto de segurança, mesmo quando está sozinho no carro e só ele pode se machucar.",
-  "text": "Essa lei é justa, mesmo protegendo a pessoa só dela mesma.",
-  "understand": "É o paternalismo: o Estado pode limitar a liberdade de um adulto para o próprio bem dele? Mill dizia que não: o único motivo legítimo é impedir dano aos outros. A melhor razão para concordar: a perda de liberdade é pequena, e o ganho, enorme; muita gente agradece depois. A melhor razão para discordar: se o governo pode decidir o que é bom para a minha vida, não há limite claro para onde ele vai parar. Concordar não quer dizer aceitar qualquer proibição; dá para aceitar o cinto e recusar outras.",
+  "dim": "E13",
+  "branchName": "Conhecimento e verdade",
+  "themeName": "Conhecimento e possibilidade de erro",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Só sabemos algo de verdade quando não existe nenhuma chance de estarmos enganados.",
+  "understand": "Você sabe que deixou a chave em casa, mas existe uma chance mínima de alguém tê-la levado. Isso basta para dizer que você não sabe onde ela está? Nas duas respostas, só se sabe o que é verdade; a pergunta é quanta certeza é preciso ter.",
   "examples": null,
   "options": null,
   "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
@@ -800,29 +1344,157 @@
   "refs": ""
  },
  {
-  "id": "B30-26",
-  "version": "beta-tom-1:B30-26",
+  "id": "T-43",
+  "version": "teses-1:E38:p100:86",
+  "mode": "beta",
+  "dim": "E38",
+  "branchName": "Religião, morte e sentido da vida",
+  "themeName": "Fé e evidência",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Em certas questões, como as religiosas, é legítimo crer além do que as provas mostram.",
+  "understand": "Crer além das provas não é crer em qualquer coisa nem contra provas claras. A pergunta é se a fé, a revelação ou as necessidades da vida podem justificar uma crença onde a investigação não decide.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-44",
+  "version": "teses-1:E34:p0:96",
+  "mode": "beta",
+  "dim": "E34",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Mudança das instituições",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "É melhor mudar uma sociedade aos poucos, corrigindo o que está errado sem derrubar o que existe.",
+  "understand": "Não é uma pergunta sobre esquerda e direita nem sobre violência. É sobre o peso da continuidade: as instituições herdadas devem ser corrigidas por partes, ou uma injustiça profunda pode exigir começar de novo?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-45",
+  "version": "teses-1:E25:p100:58",
+  "mode": "beta",
+  "dim": "E25",
+  "branchName": "Ética e vida boa",
+  "themeName": "Raiva e ação justa",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "O ideal é não sentir raiva, mesmo diante de uma injustiça.",
+  "understand": "Todos condenam a raiva descontrolada. A pergunta é se a raiva na medida certa tem lugar numa vida boa, ou se o ideal é combater a injustiça sem ela, com firmeza e calma.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-46",
+  "version": "teses-1:E06:p0:127",
+  "mode": "beta",
+  "dim": "E06",
+  "branchName": "Mente, identidade e liberdade",
+  "themeName": "Identidade pessoal",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Continuar sendo a mesma pessoa é ter lembranças, personalidade e experiências ligadas umas às outras; não precisa de mais nada.",
+  "understand": "Imagine uma máquina que desfaz você aqui e monta uma cópia perfeita em outro planeta, com todas as suas lembranças. Quem acorda lá é você? O \"mesmo ser\" pode ser o corpo ou a alma.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-47",
+  "version": "teses-1:E30:p100:120",
   "mode": "beta",
   "dim": "E30",
   "branchName": "Política, justiça e sociedade",
   "themeName": "Justiça distributiva",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "primeira versão do site",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Melhorar a vida de quem já está bem vale tanto quanto melhorar a de quem está mal, se o ganho for do mesmo tamanho.",
-  "understand": "Quem concorda conta o bem-estar de todos com o mesmo peso e soma; quem discorda dá prioridade a quem está pior. A melhor razão para concordar: um ganho é um ganho, e não é justo que o bem-estar de alguém conte menos só porque a vida dele já é boa. A melhor razão para discordar: o mesmo ganho faz muito mais diferença na vida de quem está mal, e a justiça começa por quem tem menos. Concordar não quer dizer ser indiferente aos pobres; na prática, quase sempre o mesmo dinheiro rende mais bem-estar para eles.",
+  "text": "Uma economia é mais justa quando deixa os mais pobres na melhor situação possível, mesmo que a riqueza total seja menor.",
+  "understand": "Imagine escolher entre dois países: um mais rico no total e outro onde os mais pobres vivem melhor. Os dois podem ajudar os pobres; a pergunta é o que tem prioridade.",
   "examples": null,
   "options": null,
   "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
@@ -832,29 +1504,29 @@
   "refs": ""
  },
  {
-  "id": "B30-27",
-  "version": "beta-tom-1:B30-27",
+  "id": "T-48",
+  "version": "teses-1:E18:p0:138",
   "mode": "beta",
-  "dim": "E35",
-  "branchName": "Arte e beleza",
-  "themeName": "Razões sobre beleza",
-  "dir": 1,
+  "dim": "E18",
+  "branchName": "Linguagem, lógica e ciência",
+  "themeName": "Realismo científico",
+  "dir": -1,
   "kind": "afirmacao",
-  "origin": "primeira versão do site",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Sobre beleza, cada um tem a sua opinião, e nenhuma é melhor que a outra.",
-  "understand": "A melhor razão para concordar: a beleza parece estar em quem olha, e quem diz que o próprio gosto é melhor costuma só ter mais prestígio. A melhor razão para discordar: a gente aprende a ver melhor uma obra, e algumas opiniões vêm de quem prestou mais atenção. Concordar não quer dizer que você não tem gosto; quer dizer que não há como mostrar que o seu é melhor.",
+  "text": "Uma teoria científica pode ser aceita porque acerta o que observamos, sem que seja preciso acreditar no que ela diz sobre o que não se vê.",
+  "understand": "Ninguém viu um elétron, mas a teoria que fala deles funciona. Isso mostra que eles existem, ou só que a teoria é útil? Duvidar disso não é negar a ciência: é discutir o que significa aceitá-la.",
   "examples": null,
   "options": null,
   "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
@@ -864,93 +1536,189 @@
   "refs": ""
  },
  {
-  "id": "B30-28",
-  "version": "beta-tom-1:B30-28",
-  "mode": "beta",
-  "dim": "E37",
-  "branchName": "Religião, existência e sentido",
-  "themeName": "Existência divina",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "primeira versão do site",
-  "scene": "",
-  "text": "Se existisse um Deus bom e todo-poderoso, não haveria tanto sofrimento inútil no mundo.",
-  "understand": "É o problema do mal, que desde Lactâncio (séc. IV) se atribui a Epicuro, embora não esteja nos textos dele. A melhor razão para concordar: um Deus que pode impedir o mal e não impede não seria bom. A melhor razão para discordar: talvez o sofrimento seja o preço de um bem maior, como a liberdade, ou talvez não tenhamos como julgar o que é \"inútil\". Concordar não é necessariamente ser ateu: o argumento atinge um Deus <em>bom e todo-poderoso</em>, não qualquer ideia do divino.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": ""
- },
- {
-  "id": "B30-29",
-  "version": "beta-tom-1:B30-29",
-  "mode": "beta",
-  "dim": "E39",
-  "branchName": "Religião, existência e sentido",
-  "themeName": "Continuidade após a morte",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "primeira versão do site",
-  "scene": "",
-  "text": "Quando o cérebro para de funcionar, a pessoa deixa de existir por completo.",
-  "understand": "A melhor razão para concordar: não há nenhum caso bem documentado de alguém que continuou sem cérebro. A melhor razão para discordar: dizer que a pessoa depende do cérebro enquanto vive não prova que ela não possa continuar de outra forma. Concordar não quer dizer que a vida perde o sentido; para Epicuro e para Camus, saber que ela acaba é o que a torna preciosa.",
-  "examples": null,
-  "options": null,
-  "terms": "",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": ""
- },
- {
-  "id": "B30-30",
-  "version": "beta-tom-1:B30-30",
+  "id": "T-49",
+  "version": "teses-1:E40:p100:84",
   "mode": "beta",
   "dim": "E40",
-  "branchName": "Religião, existência e sentido",
+  "branchName": "Religião, morte e sentido da vida",
   "themeName": "Sentido da vida",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "primeira versão do site",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Cada ser humano nasce com uma natureza e um propósito que precisa descobrir.",
-  "understand": "O ser humano também teria uma função própria, ou é o único ser que precisa decidir para que existe? A melhor razão para concordar: certas coisas, como amizade, conhecimento e saúde, parecem boas para qualquer pessoa, e isso sugere uma natureza comum. A melhor razão para discordar: dizer que alguém nasceu \"para\" algo já foi usado para prender pessoas a papéis que não escolheram. Concordar não quer dizer acreditar num destino escrito, só que há algo a descobrir.",
+  "text": "O sentido da vida é criado por cada pessoa, com as suas escolhas e os seus projetos.",
+  "understand": "Esse algo valioso pode ser Deus, mas também o conhecimento, o amor ou a justiça, se valerem por si mesmos. Quem diz que o sentido é criado não está dizendo que a vida não tem sentido.",
   "examples": null,
   "options": null,
   "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-50",
+  "version": "teses-1:E08:p0:92",
+  "mode": "beta",
+  "dim": "E08",
+  "branchName": "Mente, identidade e liberdade",
+  "themeName": "Determinação das decisões",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Mesmo com o mesmo passado e as mesmas leis da natureza, eu poderia ter decidido outra coisa.",
+  "understand": "Imagine voltar no tempo até o instante exato de uma decisão, com tudo igual. Você poderia escolher outra coisa? Se somos livres é outra pergunta do teste: há quem diga que uma decisão determinada ainda pode ser livre.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-51",
+  "version": "teses-1:E31:p100:85",
+  "mode": "beta",
+  "dim": "E31",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Legitimidade política",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Um governo só tem o direito de governar se, de algum modo, os governados o autorizam.",
+  "understand": "A pergunta não é como os governos surgiram na história, e sim o que dá a um governo o direito de mandar. Autorizar pode ser votar, consentir ou participar da criação das leis.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-52",
+  "version": "teses-1:E24:p0:99",
+  "mode": "beta",
+  "dim": "E24",
+  "branchName": "Ética e vida boa",
+  "themeName": "Caráter e virtude",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "O que é certo fazer vem de regras ou de consequências; ter bom caráter é ter o hábito de segui-las.",
+  "understand": "Todos concordam que o caráter importa. A pergunta é o que vem primeiro: as virtudes definem o que é certo, ou o que é certo define o que são as virtudes?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-53",
+  "version": "teses-1:E27:p100:82",
+  "mode": "beta",
+  "dim": "E27",
+  "branchName": "Ética e vida boa",
+  "themeName": "Consideração dos animais",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Se um animal pode sofrer, isso já é uma razão para levar em conta o que ele sente.",
+  "understand": "Levar em conta não é dar ao animal os mesmos direitos de uma pessoa. A pergunta é se o sofrimento dele importa por si mesmo, ou só pelo que a crueldade revela ou provoca nos humanos.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-54",
+  "version": "teses-1:E32:p0:52",
+  "mode": "beta",
+  "dim": "E32",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Obediência e desobediência",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Mesmo uma lei injusta deve, em regra, ser obedecida.",
+  "understand": "Não é escolher entre obedecer a tudo e se revoltar com violência. Pense numa lei que manda denunciar um vizinho inocente: ela ainda obriga, só por ser lei?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
     "agree": false,
     "people": []
    }

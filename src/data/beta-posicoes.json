@@ -1,0 +1,3463 @@
+{
+ "socrates": {
+  "E37": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Platão — Apologia, personagem Sócrates",
+    "local": "41c–d",
+    "url": "https://classics.mit.edu/Plato/apology.html"
+   },
+   "porque": "O Sócrates da Apologia confia que os deuses não abandonam a pessoa boa, admitindo uma realidade divina."
+  },
+  "E21": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Críton",
+    "local": "49a–d; discussão sobre cometer injustiça, retribuir e opinião da maioria",
+    "url": "https://classics.mit.edu/Plato/crito.html"
+   },
+   "porque": "O Sócrates do Críton sustenta que cometer injustiça é errado mesmo quando a maioria aprova ou quando retribuir favoreceria o próprio agente."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "Xenofonte — Memoráveis, personagem Sócrates",
+    "local": "IV.5.1–12, liberdade e domínio de si na conversa com Eutidemo",
+    "url": "https://monadnock.net/xenophon/mem4-5.html"
+   },
+   "porque": "O Sócrates de Xenofonte distingue escravidão aos prazeres e a capacidade, cultivada pelo domínio de si, de escolher e realizar o melhor."
+  },
+  "E39": {
+   "s": "suspensao",
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Platão — Apologia, personagem Sócrates",
+    "local": "40c–42a",
+    "url": "https://classics.mit.edu/Plato/apology.html"
+   },
+   "porque": "O Sócrates da Apologia considera a morte como ausência de sensação ou passagem para outra vida, sem decidir entre as duas alternativas."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Críton",
+    "local": "49a–d; discussão sobre cometer injustiça, retribuir e opinião da maioria",
+    "url": "https://classics.mit.edu/Plato/crito.html"
+   },
+   "porque": "O Sócrates do Críton recusa cometer injustiça ou retribuir mal com mal mesmo para escapar de uma condenação."
+  },
+  "E26": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Memoráveis",
+    "local": "II.2.1–14, especialmente benefícios parentais, gratidão e comparação com estranhos",
+    "url": "https://monadnock.net/xenophon/mem2-2.html"
+   },
+   "porque": "O Sócrates de Xenofonte defende responsabilidades específicas entre pais e filhos e uma dívida especial de gratidão que não é idêntica ao trato com estranhos."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Platão — Apologia, personagem Sócrates",
+    "local": "38a",
+    "url": "https://classics.mit.edu/Plato/apology.html"
+   },
+   "porque": "A vida examinada possui um valor que não depende apenas de alguém escolher qualquer projeto e considerá-lo satisfatório."
+  },
+  "E31": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Memoráveis",
+    "local": "IV.6.12, definição de realeza e tirania; contraponto Platão, Críton 51d–52d",
+    "url": "https://monadnock.net/xenophon/mem4-6.html"
+   },
+   "porque": "O relato distingue a realeza legal sobre pessoas dispostas da tirania sobre sujeitos contrários, dando peso constitutivo à aceitação."
+  },
+  "E32": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Críton",
+    "local": "49b–54d, sobretudo 50a–51c e 51d–54c",
+    "url": "https://classics.mit.edu/Plato/crito.html"
+   },
+   "porque": "No Críton, a injustiça da sentença não dissolve os compromissos cívicos que tornam injusta a fuga."
+  }
+ },
+ "platao": {
+  "E37": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Timeu",
+    "local": "28a–30c",
+    "url": "https://classics.mit.edu/Plato/timaeus.html"
+   },
+   "porque": "O Timeu apresenta uma inteligência divina que ordena o mundo segundo um modelo, sem reduzir toda realidade aos corpos."
+  },
+  "E21": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "A República",
+    "local": "Livro VI, 507b–509b; Formas e analogia do Sol",
+    "url": "https://classics.mit.edu/Plato/republic.7.vi.html"
+   },
+   "porque": "O Bem é apresentado como fundamento inteligível do conhecimento e da avaliação, não instituído pelas preferências da cidade."
+  },
+  "E01": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Fédon",
+    "local": "78b–81a; argumento da afinidade entre alma e realidade invisível",
+    "url": "https://classics.mit.edu/Plato/phaedo.html"
+   },
+   "porque": "O Fédon distingue o corpo da alma e das realidades inteligíveis, que não são tratadas como corpos."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "A República",
+    "local": "Livro X, mito de Er, escolha das vidas e responsabilidade do escolhedor",
+    "url": "https://classics.mit.edu/Plato/republic.11.x.html"
+   },
+   "porque": "O mito de Er atribui às almas a escolha de suas vidas e a responsabilidade pelo que escolhem."
+  },
+  "E11": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Fédon",
+    "local": "72e–77a; argumento da reminiscência, especialmente a igualdade e a percepção",
+    "url": "https://classics.mit.edu/Plato/phaedo.html"
+   },
+   "porque": "O argumento do Igual em si usa um padrão inteligível que não se justifica pela confirmação de cada objeto sensível."
+  },
+  "E23": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Filebo",
+    "local": "20b–22b e 66a–67b",
+    "url": "https://classics.mit.edu/Plato/philebus.html"
+   },
+   "porque": "No Filebo, uma vida de prazer sem pensamento, memória ou entendimento não basta; a vida boa combina bens que não se reduzem ao prazer."
+  },
+  "E39": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Fédon",
+    "local": "78b–81a; argumento da afinidade entre alma e realidade invisível",
+    "url": "https://classics.mit.edu/Plato/phaedo.html"
+   },
+   "porque": "A alma é apresentada como capaz de separar-se do corpo e continuar sua vida e atividade além da morte corporal."
+  },
+  "E10": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Fédon",
+    "local": "78b–80b, especialmente 79c–80b: alma que examina por si e sua afinidade com o estável",
+    "url": "https://classics.mit.edu/Plato/phaedo.html"
+   },
+   "porque": "A alma que examina por si e governa o corpo é tratada como sujeito das afecções, não como a sucessão delas."
+  },
+  "E41": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "A República",
+    "local": "III, 414b–415d; IV, 428d–429a; V, 454b–455e, diferenças naturais relevantes às funções",
+    "url": "https://www.gutenberg.org/files/1497/1497-h/1497-h.htm"
+   },
+   "porque": "A República justifica funções de comando e obediência por diferenças naturais de aptidão, representadas pelo mito dos metais."
+  },
+  "E35": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Banquete",
+    "local": "210e–211b, conclusão da ascensão ao Belo",
+    "url": "https://classics.mit.edu/Plato/symposium.html"
+   },
+   "porque": "O discurso de Diotima apresenta o Belo em si, que não se torna belo apenas para uma pessoa, em uma ocasião ou sob uma relação."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "A República",
+    "local": "Livro II, 357b–358a; contexto imediato do desafio de Glauco",
+    "url": "https://classics.mit.edu/Plato/republic.3.ii.html"
+   },
+   "porque": "A justiça deve ser amada por si mesma e também por seus efeitos, não recebendo todo seu valor apenas do que produz."
+  },
+  "E05": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Fédon",
+    "local": "78b–81a; argumento da afinidade entre alma e realidade invisível",
+    "url": "https://classics.mit.edu/Plato/phaedo.html"
+   },
+   "porque": "O sujeito que percebe e conhece é uma alma não corpórea; isso aproxima sua compreensão da experiência do polo não inteiramente físico."
+  },
+  "E26": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Leis",
+    "local": "XI, 930e–932a, preâmbulo e lei sobre cuidado dos pais idosos",
+    "url": "https://classics.mit.edu/Plato/laws.11.xi.html"
+   },
+   "porque": "Nas Leis, o cuidado e a honra devidos aos próprios pais recebem uma obrigação própria, não apenas uma afeição privada."
+  },
+  "E13": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "República",
+    "local": "V, 477a–478d; distinção entre conhecimento e opinião",
+    "url": "https://classics.mit.edu/Plato/republic.6.v.html"
+   },
+   "porque": "A República opõe a capacidade infalível de conhecer à opinião; sua projeção no E13 exige interpretar essa distinção como uma exigência forte de fundamento."
+  },
+  "E38": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Fédon",
+    "local": "114d, conclusão do mito escatológico",
+    "url": "https://www.gutenberg.org/files/1658/1658-h/1658-h.htm"
+   },
+   "porque": "O Fédon autoriza a crença arriscada em algo semelhante ao mito do destino da alma, sem assegurar a exatidão do relato."
+  },
+  "E34": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "República; Leis",
+    "local": "República V.473c–e e VI.500d–501c; contraponto Leis VII.797a–799b",
+    "url": "https://classics.mit.edu/Plato/republic.7.vi.html"
+   },
+   "porque": "O programa da República exige substituir as bases da ordem política e educacional, não apenas corrigir detalhes do arranjo vigente."
+  },
+  "E25": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "A República",
+    "local": "IV, 439e–441a, especialmente 440b–d; ira diante do injusto e thymos como auxiliar da razão",
+    "url": "https://www.gutenberg.org/files/1497/1497-h/1497-h.htm"
+   },
+   "porque": "Na República, a ira pode apoiar a razão diante da injustiça, cessando ou se contendo quando a razão assim ordena."
+  },
+  "E06": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Fédon; República",
+    "local": "Fédon 115c–e, distinção entre Sócrates e cadáver; República X.620d–621b, escolhas, esquecimento e renascimento",
+    "url": "https://www.gutenberg.org/files/1658/1658-h/1658-h.htm"
+   },
+   "porque": "A mesma alma é o portador que persiste através da mudança corporal e do esquecimento; semelhança de lembranças não constitui essa permanência."
+  },
+  "E18": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "Timeu",
+    "local": "53c–56c, formas dos elementos, partículas diminutas e explicação das transformações",
+    "url": "https://classics.mit.edu/Plato/timaeus.html"
+   },
+   "porque": "No Timeu, partículas geométricas não vistas individualmente são propostas como constituintes efetivos que explicam as transformações observadas."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "A República",
+    "local": "Livro VI, 507b–509b; Formas e analogia do Sol",
+    "url": "https://classics.mit.edu/Plato/republic.7.vi.html"
+   },
+   "porque": "O Bem fornece um horizonte de valor e orientação da vida que não é criado pela preferência de cada pessoa."
+  },
+  "E31": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Político",
+    "local": "293a–294a e 296a–e, governante conhecedor, consentimento e analogia médica",
+    "url": "https://www.gutenberg.org/files/1738/1738-h/1738-h.htm"
+   },
+   "porque": "No Político, o saber genuíno de governar em benefício dos governados pode justificar autoridade mesmo contra sua vontade."
+  },
+  "E24": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "República",
+    "local": "IV, 443c–444a",
+    "url": "https://classics.mit.edu/Plato/republic.5.iv.html"
+   },
+   "porque": "Na República, a ordenação justa da alma permite caracterizar como justas as ações que a preservam ou produzem."
+  },
+  "E32": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Críton",
+    "local": "49b–54d, sobretudo 50a–51c e 51d–54c",
+    "url": "https://classics.mit.edu/Plato/crito.html"
+   },
+   "porque": "O argumento acolhido no Críton mantém a obrigação de acatar a decisão injusta em razão dos vínculos com as leis."
+  }
+ },
+ "aristoteles": {
+  "E37": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Metafísica",
+    "local": "XII.7, passagem sobre motor imóvel, vida divina e substância separada",
+    "url": "https://classics.mit.edu/Aristotle/metaphysics.12.xii.html"
+   },
+   "porque": "A Metafísica afirma uma substância divina cuja atividade é vida e pensamento, sem a identificar a um criador cristão."
+  },
+  "E21": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ética a Nicômaco",
+    "local": "V.7, 1134b18–1135a5",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.5.v.html"
+   },
+   "porque": "Distingue justiça natural e justiça por convenção, admitindo um fundamento de validade que não depende apenas de ser aceito."
+  },
+  "E01": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Metafísica",
+    "local": "XII.7, passagem sobre motor imóvel, vida divina e substância separada",
+    "url": "https://classics.mit.edu/Aristotle/metaphysics.12.xii.html"
+   },
+   "porque": "A Metafísica admite uma substância eterna sem magnitude e separada das coisas sensíveis; por isso sua realidade não se limita aos corpos."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ética a Nicômaco",
+    "local": "III.1–3 e III.5; ação voluntária, escolha e formação do caráter",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.3.iii.html"
+   },
+   "porque": "A escolha deliberada e as ações voluntárias podem depender de nós, fundamentando responsabilidade por atos e caráter."
+  },
+  "E29": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "Ética a Nicômaco",
+    "local": "X.9, 1179b–1180b",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.10.x.html"
+   },
+   "porque": "A educação por leis deve continuar na vida adulta e pode impor formação de bons hábitos para realizar uma vida virtuosa."
+  },
+  "E11": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Analíticos posteriores",
+    "local": "I.2 e II.19",
+    "url": "https://classics.mit.edu/Aristotle/posterior.html"
+   },
+   "porque": "A ciência demonstrativa se apoia em princípios e conexões necessários, embora a aquisição humana dos princípios comece pela percepção."
+  },
+  "E23": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ética a Nicômaco",
+    "local": "I.5 e I.7–8; modos de vida, atividade virtuosa, prazer e bens externos",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html"
+   },
+   "porque": "A felicidade é atividade de uma vida segundo a virtude, com condições e bens externos, e não somente um estado de prazer."
+  },
+  "E10": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Sobre a alma",
+    "local": "I.4, 408b1–29; II.1–2, 412a–414a; II.5, 417a: sujeito vivo, capacidades e atos",
+    "url": "https://classics.mit.edu/Aristotle/soul.1.i.html"
+   },
+   "porque": "O mesmo vivente sente e pensa por suas capacidades, e não se reduz aos episódios atuais de sentir ou pensar."
+  },
+  "E41": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Política",
+    "local": "I.4–7, especialmente I.5, 1254a–1255a, escravidão natural e governo dos sexos",
+    "url": "https://classics.mit.edu/Aristotle/politics.1.one.html"
+   },
+   "porque": "A Política defende que alguns são por natureza governantes e outros subordinados, incluindo a tese da escravidão natural."
+  },
+  "E35": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Metafísica",
+    "local": "XIII.3, 1078a31–1078b6; cotejo com Poética 7",
+    "url": "https://classics.mit.edu/Aristotle/metaphysics.13.xiii.html"
+   },
+   "porque": "Ordem, simetria e determinação são formas do belo nas coisas, tratadas como demonstráveis e não constituídas apenas pelo agrado de quem vê."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ética a Nicômaco",
+    "local": "II.6, 1107a8–17",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html"
+   },
+   "porque": "Há ações cujo próprio tipo implica erro, como o assassinato, sem que escolher uma medida ou ocasião as torne corretas."
+  },
+  "E26": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ética a Nicômaco",
+    "local": "IX.2, 1164b22–1165a35; tipos de dívida, prioridade aos pais e comparação das relações",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.9.ix.html"
+   },
+   "porque": "O que se deve a pais, irmãos, amigos e benfeitores varia com a relação; a comparação inclui necessidade e tipo de benefício."
+  },
+  "E13": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Analíticos posteriores",
+    "local": "I.2 e II.19",
+    "url": "https://classics.mit.edu/Aristotle/posterior.html"
+   },
+   "porque": "No conhecimento científico demonstrativo, conhecer a causa e a necessidade do que se demonstra ultrapassa a opinião que pode ser de outro modo."
+  },
+  "E34": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Política",
+    "local": "II.8, 1268b26–1269a28, benefícios, hábito e alteração das leis",
+    "url": "https://classics.mit.edu/Aristotle/politics.2.two.html"
+   },
+   "porque": "A mudança legal exige ponderar o ganho contra o enfraquecimento do hábito que sustenta a lei."
+  },
+  "E25": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ética a Nicômaco",
+    "local": "IV.5, 1125b26–1126b10, especialmente censura à falta de ira devida",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.4.iv.html"
+   },
+   "porque": "A mansidão admite raiva com o objeto, a pessoa, a ocasião e a medida corretos; não se irritar quando devido também é censurado."
+  },
+  "E06": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Da geração e corrupção",
+    "local": "I.5, 321b–322a, crescimento, renovação da matéria e forma do vivente",
+    "url": "https://classics.mit.edu/Aristotle/gener_corr.1.i.html"
+   },
+   "porque": "O vivente persiste como indivíduo organizado durante a renovação material; sua identidade não se reduz a ligações entre recordações."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Ética a Nicômaco",
+    "local": "I.5 e I.7–8; modos de vida, atividade virtuosa, prazer e bens externos",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html"
+   },
+   "porque": "A função e a realização próprias da vida humana oferecem um critério de valor anterior à escolha de projetos particulares."
+  },
+  "E08": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Metafísica",
+    "local": "VI.3, 1027a29–1027b16, cadeias causais, condições passadas e acidental",
+    "url": "https://classics.mit.edu/Aristotle/metaphysics.6.vi.html"
+   },
+   "porque": "A análise das cadeias causais não reduz todo acontecimento futuro a uma necessidade já fixada por uma condição passada."
+  },
+  "E31": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Política",
+    "local": "III.6–9, 1279a17–1281a; III.13, mérito e autoridade",
+    "url": "https://classics.mit.edu/Aristotle/politics.3.three.html"
+   },
+   "porque": "A justiça e o interesse comum fundamentam a correção do governo, em vez de a autorização dos governados ser o título decisivo."
+  },
+  "E24": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ética a Nicômaco",
+    "local": "VI.5, VI.7–8 e VI.12–13; deliberação, particulares e virtude",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html"
+   },
+   "porque": "Virtude e sabedoria prática dão ao agente a capacidade de reconhecer o que cabe fazer no caso, em vez de uma regra independente esgotar o juízo."
+  }
+ },
+ "agostinho": {
+  "E37": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Confissões",
+    "local": "I.1.1, invocação e repouso em Deus",
+    "url": "https://www.newadvent.org/fathers/110101.htm"
+   },
+   "porque": "Confissões assume o Deus criador como fundamento e termo da vida humana."
+  },
+  "E21": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Sobre o Livre-Arbítrio",
+    "local": "II.12.33–34, verdade comum e sua relação com a mente",
+    "url": "https://www.augustinus.it/italiano/libero_arbitrio/libero_arbitrio_2_libro.htm"
+   },
+   "porque": "As regras de sabedoria e justiça têm validade superior ao acordo mutável dos indivíduos e orientam o julgamento de suas ações."
+  },
+  "E01": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Sobre a Trindade",
+    "local": "X.10.13–16, especialmente §16",
+    "url": "https://www.newadvent.org/fathers/130110.htm"
+   },
+   "porque": "Sobre a Trindade recusa identificar a mente a um corpo ou a uma composição de corpos."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Sobre a Graça e o Livre-Arbítrio",
+    "local": "Introdução, cap. 1 e caps. 32–33 [XVI–XVII]; contexto adicional 26–29",
+    "url": "https://www.newadvent.org/fathers/1510.htm"
+   },
+   "porque": "Ao defender a necessidade da graça, Agostinho preserva também a vontade e a ação humanas, em vez de eliminá-las."
+  },
+  "E11": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Sobre o Livre-Arbítrio",
+    "local": "II.8.20–24, conhecimento dos números e de suas regras",
+    "url": "https://www.augustinus.it/italiano/libero_arbitrio/libero_arbitrio_2_libro.htm"
+   },
+   "porque": "As regras dos números são reconhecidas pela razão sem observar todos os casos, conservando validade necessária e comum."
+  },
+  "E23": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "A Doutrina Cristã",
+    "local": "I.3–5, §§3–5, uso e fruição",
+    "url": "https://www.newadvent.org/fathers/12021.htm"
+   },
+   "porque": "A fruição que realiza a vida precisa ter por objeto seu bem último, Deus, não bastando qualquer sensação agradável desligada desse objeto."
+  },
+  "E39": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Enchiridion — Manual de fé, esperança e caridade",
+    "local": "Capítulo XXIII na organização consultada, §§84 e 88–91",
+    "url": "https://ccel.org/ccel/augustine/enchiridion/enchiridion.chapter23.html"
+   },
+   "porque": "A ressurreição preserva a vida pessoal além da morte, e não apenas a memória pública de quem morreu."
+  },
+  "E10": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Sobre a Trindade",
+    "local": "X.11.18, memória, inteligência e vontade como uma vida, mente e essência; cotejo com X.10",
+    "url": "https://www.newadvent.org/fathers/130110.htm"
+   },
+   "porque": "Memória, inteligência e vontade são atos de uma mesma vida e essência mental, que não é uma coleção de estados independentes."
+  },
+  "E41": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Gênesis em sentido literal; A cidade de Deus",
+    "local": "De Genesi ad litteram XI.37.50, governo conjugal antes da queda; Cidade de Deus XIX.14–15, servidão por pecado",
+    "url": "https://ocw.mit.edu/courses/21l-460-medieval-literature-medieval-women-writers-spring-2004/34d4293fc75f0dee940eaf001098bce9_hand_out3_augus.pdf"
+   },
+   "porque": "O governo conjugal do marido é admitido na ordem anterior ao pecado; negar a servidão como condição natural não elimina essa forma de subordinação na criação."
+  },
+  "E35": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "A verdadeira religião",
+    "local": "32.59",
+    "url": "https://www.augustinus.it/latino/vera_religione/index.htm"
+   },
+   "porque": "A passagem sustenta que as coisas agradam porque são belas, em vez de se tornarem belas apenas porque agradam."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Sobre a Mentira",
+    "local": "§9, discussão de salvar uma vida; §42, conclusão e tipos de mentira",
+    "url": "https://www.newadvent.org/fathers/1312.htm"
+   },
+   "porque": "A mentira não se torna moralmente permitida só porque se pretende produzir com ela um benefício."
+  },
+  "E05": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Sobre a Trindade",
+    "local": "X.10.13–16, especialmente §16",
+    "url": "https://www.newadvent.org/fathers/130110.htm"
+   },
+   "porque": "A mente que vive, percebe a si mesma e julga não é identificada a um corpo ou a uma composição de corpos."
+  },
+  "E26": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "A doutrina cristã",
+    "local": "I.28.29, igualdade do amor e comparação entre necessidade e relação; I.29–30, alcance do próximo",
+    "url": "https://www.newadvent.org/fathers/12021.htm"
+   },
+   "porque": "O amor universal convive com pretensões diferentes à ajuda por necessidade ou relação e com prioridade prática aos que as circunstâncias aproximam."
+  },
+  "E38": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Da utilidade de crer",
+    "local": "§§2, 23–26 e 33–35, autoridade e crença anterior à compreensão",
+    "url": "https://www.newadvent.org/fathers/1306.htm"
+   },
+   "porque": "A fé na autoridade religiosa pode preceder a compreensão pessoal e preparar a investigação da verdade."
+  },
+  "E25": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "A cidade de Deus",
+    "local": "IX.5, moderação e uso justo das paixões, ira corretiva; contexto final sobre os anjos",
+    "url": "https://www.newadvent.org/fathers/120109.htm"
+   },
+   "porque": "A ira dirigida à correção de quem errou pode servir a um uso justo das paixões, sob o governo da mente e de Deus."
+  },
+  "E06": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "A Cidade de Deus",
+    "local": "XXII.19–20, restauração corporal, proporção e substância; contexto XIII.24, humano composto",
+    "url": "https://www.newadvent.org/fathers/120122.htm"
+   },
+   "porque": "A restauração do ressuscitado concerne ao mesmo indivíduo e seu corpo, não apenas a um sucessor psicologicamente semelhante."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Confissões",
+    "local": "I.1.1, invocação e repouso em Deus",
+    "url": "https://www.newadvent.org/fathers/110101.htm"
+   },
+   "porque": "A orientação última da vida é encontrar seu repouso em Deus, e não instituir qualquer fim apenas por escolha pessoal."
+  },
+  "E31": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Do livre-arbítrio, citação transmitida na Suma Teológica",
+    "local": "Do livre-arbítrio I.6; citação conferida em Suma I–II, q.97, a.1, corpo, transferência da escolha de magistrados",
+    "url": "https://www.newadvent.org/summa/2097.htm"
+   },
+   "porque": "O exemplo do povo corrompido admite atribuir o governo a poucos considerados bons sem conservar a autorização eleitoral popular como condição."
+  },
+  "E24": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Tratados sobre a Primeira Epístola de João",
+    "local": "VII.8",
+    "url": "https://www.newadvent.org/fathers/170207.htm"
+   },
+   "porque": "A raiz da caridade qualifica moralmente os atos: a orientação interior do amor fundamenta o que se pode fazer bem."
+  },
+  "E27": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Dos costumes dos maniqueus",
+    "local": "II.17, §§54 e 59, comunidade de direitos e dor na morte dos animais",
+    "url": "https://www.newadvent.org/fathers/1402.htm"
+   },
+   "porque": "A dor animal é reconhecida, mas não funda, no argumento, uma comunidade moral de direitos que torne sua destruição um mal devido ao próprio animal."
+  },
+  "E32": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "Do livre-arbítrio; A cidade de Deus",
+    "local": "Do livre-arbítrio I.5.11; Cidade de Deus XIX.17",
+    "url": "https://studylib.net/doc/27809410/augustine-free-choice"
+   },
+   "porque": "A exigência de justiça para que algo conte como lei permite reconstruir que seu mero estatuto não basta à força moral; a cooperação civil pela paz continua relevante."
+  }
+ },
+ "aquino": {
+  "E37": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Suma Teológica",
+    "local": "I, questão 2, artigo 3, corpo da resposta e réplicas",
+    "url": "https://www.newadvent.org/summa/1002.htm"
+   },
+   "porque": "A Suma teológica argumenta pela existência de Deus como causa e fundamento da realidade."
+  },
+  "E21": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Suma Teológica",
+    "local": "I–II, q.94, a.2 e a.4, respostas; a.6, contexto sobre erro e costumes",
+    "url": "https://www.newadvent.org/summa/2094.htm"
+   },
+   "porque": "A lei natural contém preceitos racionais comuns cujo valor não é criado por costumes ou por preferências particulares."
+  },
+  "E01": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Suma Teológica",
+    "local": "I, q.75, a.2, resposta e contexto",
+    "url": "https://www.newadvent.org/summa/1075.htm"
+   },
+   "porque": "A Suma Teológica afirma que o princípio intelectual humano é incorpóreo e subsistente."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Suma Teológica",
+    "local": "I, q.83, a.1, resposta e réplicas 2–5",
+    "url": "https://www.newadvent.org/summa/1083.htm"
+   },
+   "porque": "O juízo racional pode se dirigir a alternativas e a causalidade divina não suprime o caráter voluntário da ação."
+  },
+  "E11": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Suma Teológica",
+    "local": "I–II, q.94, a.2 e a.4, respostas; a.6, contexto sobre erro e costumes",
+    "url": "https://www.newadvent.org/summa/2094.htm"
+   },
+   "porque": "Alguns princípios são evidentes a quem entende os termos; depender dos sentidos para adquirir conceitos não exige confirmar empiricamente cada princípio."
+  },
+  "E23": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Suma Teológica",
+    "local": "I–II, q.2, a.6 e a.8, respostas e contexto",
+    "url": "https://www.newadvent.org/summa/2002.htm"
+   },
+   "porque": "O deleite acompanha o bem em que a felicidade consiste, mas não substitui esse bem como sua essência."
+  },
+  "E39": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Suma teológica",
+    "local": "I, q.89, a.1–2 e a.4: conhecimento da alma separada",
+    "url": "https://www.newadvent.org/summa/1089.htm"
+   },
+   "porque": "A alma separada conserva conhecimento de si e atividade intelectual, sustentando continuidade pessoal além da morte corporal."
+  },
+  "E10": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Suma teológica",
+    "local": "I, q.76, a.1, resposta, consciência de que este indivíduo entende/sente; q.75, a.2 e a.4",
+    "url": "https://www.newadvent.org/summa/1076.htm"
+   },
+   "porque": "É este mesmo homem quem entende e sente, por sua alma como forma e princípio, sem se reduzir a uma sequência de atos."
+  },
+  "E41": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Suma teológica",
+    "local": "I, q.92, a.1, ad 2; I, q.96, a.3–4",
+    "url": "https://www.newadvent.org/summa/1092.htm"
+   },
+   "porque": "A Suma justifica sujeição civil/doméstica natural, inclusive da mulher ao homem, distinguindo-a da servidão para proveito do senhor."
+  },
+  "E35": {
+   "v": 75,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Suma Teológica",
+    "local": "I, q.5, a.4, ad 1; q.39, a.8",
+    "url": "https://www.newadvent.org/summa/1005.htm#article4"
+   },
+   "porque": "A beleza se funda na forma e na perfeição do objeto, mas se refere também à faculdade cognitiva que nele se compraz."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Suma Teológica",
+    "local": "II–II, q.110, a.3, resposta e réplicas 4–6",
+    "url": "https://www.newadvent.org/summa/3110.htm"
+   },
+   "porque": "Um fim útil não retira a desordem moral da mentira, embora as circunstâncias possam mudar sua gravidade."
+  },
+  "E26": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Suma teológica",
+    "local": "II–II, q.31, a.3, resposta e ad 1–2; q.26, a.6–8",
+    "url": "https://www.newadvent.org/summa/3031.htm"
+   },
+   "porque": "Em condições semelhantes, vínculos apropriados geram prioridade na beneficência, sem afastar a necessidade maior de um desconhecido."
+  },
+  "E38": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Suma Teológica",
+    "local": "II–II, q.2, a.1, corpo/ad 3, e a.9, corpo/ad 3; q.1, a.4, contexto",
+    "url": "https://www.newadvent.org/summa/3002.htm"
+   },
+   "porque": "A vontade movida pela graça pode determinar o assentimento da fé onde falta a demonstração científica do conteúdo."
+  },
+  "E34": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Suma Teológica",
+    "local": "I–II, q.97, aa.1–2, especialmente a.2, corpo",
+    "url": "https://www.newadvent.org/summa/2097.htm"
+   },
+   "porque": "Alterar a lei tem um custo próprio por reduzir a força do costume, compensável por bem comum manifesto ou urgência."
+  },
+  "E25": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Suma teológica",
+    "local": "II–II, q.158, a.1, resposta/ad 2–3; a.2, resposta; a.8, resposta",
+    "url": "https://www.newadvent.org/summa/3158.htm"
+   },
+   "porque": "A ira zelosa segue a razão para corrigir o vício e manter a justiça; faltar à ira devida pode ser um defeito."
+  },
+  "E06": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Suma Teológica, Suplemento",
+    "local": "q.79, aa.1–2, mesma alma, mesmo corpo e mesmo humano",
+    "url": "https://www.newadvent.org/summa/5079.htm"
+   },
+   "porque": "A ressurreição propriamente dita requer o mesmo humano, pela união da mesma alma e do mesmo corpo."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Suma Teológica",
+    "local": "I–II, q.1, a.8; q.3, a.8",
+    "url": "https://www.newadvent.org/summa/2003.htm#article8"
+   },
+   "porque": "O fim último realiza a natureza racional e se funda em um bem que a escolha individual não cria."
+  },
+  "E08": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Suma Teológica",
+    "local": "I–II, q.10, aa.2–4, especialmente a.4, corpo e ad 3; complemento I, q.83, a.1",
+    "url": "https://www.newadvent.org/summa/2010.htm"
+   },
+   "porque": "O ato voluntário diante de bens particulares não é necessitado por seus moventes naturais, preservando alternativas."
+  },
+  "E31": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Do governo dos príncipes; Suma Teológica",
+    "local": "De regno I.1, §§10–11; Suma I–II, q.90, a.3, e q.97, a.1",
+    "url": "https://isidore.co/aquinas/DeRegno.htm"
+   },
+   "porque": "A autoridade justa é fundada no bem comum e em títulos públicos, admitindo condições em que a escolha popular cede a outros critérios."
+  },
+  "E24": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Suma Teológica",
+    "local": "I–II, q.63, a.4; q.55, a.3",
+    "url": "https://www.newadvent.org/summa/2063.htm#article4"
+   },
+   "porque": "A razão e a regra divina dão medida às virtudes; a avaliação delas pressupõe essa ordem do agir."
+  },
+  "E27": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Suma contra os gentios",
+    "local": "III.112, §§12–13, uso dos animais e razões das proibições de crueldade",
+    "url": "https://isidore.co/aquinas/ContraGentiles3b.htm"
+   },
+   "porque": "As razões dadas contra a crueldade protegem caráter e interesses humanos, em vez de deveres devidos diretamente ao animal."
+  },
+  "E32": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Suma Teológica",
+    "local": "I–II, q.96, a.4, corpo e resposta 3",
+    "url": "https://www.newadvent.org/summa/2096.htm"
+   },
+   "porque": "Leis contrárias ao bem humano não obrigam em consciência por si; as contrárias ao bem divino não devem ser cumpridas."
+  }
+ },
+ "marco-aurelio": {
+  "E37": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Meditações",
+    "local": "II.1–3 e II.11; cooperação, providência e bens morais",
+    "url": "https://classics.mit.edu/Antoninus/meditations.2.two.html"
+   },
+   "porque": "Afirma deuses e providência no governo do todo, apesar de também usar argumentos sob hipóteses alternativas."
+  },
+  "E21": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Meditações",
+    "local": "II.1–3 e II.11; cooperação, providência e bens morais",
+    "url": "https://classics.mit.edu/Antoninus/meditations.2.two.html"
+   },
+   "porque": "A razão comum e a natureza social dão medida ao justo e à cooperação, em vez de a correção resultar da opinião de cada pessoa."
+  },
+  "E01": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "Marco Aurélio — Meditações",
+    "local": "IV.21, hipótese da transformação e difusão das almas; contexto da física estoica",
+    "url": "https://classics.mit.edu/Antoninus/meditations.4.four.html"
+   },
+   "porque": "A transformação e difusão das almas no mundo favorecem uma leitura corpórea de sua física, sem exigir uma alma imaterial separada."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Marco Aurélio — Meditações",
+    "local": "VIII.47–48: poder de rever juízos e atuação deliberada do princípio dirigente",
+    "url": "https://classics.mit.edu/Antoninus/meditations.8.eight.html"
+   },
+   "porque": "A pessoa pode rever seus juízos e agir deliberadamente por seu princípio dirigente, mesmo diante de obstáculos externos."
+  },
+  "E23": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Meditações",
+    "local": "III.4–7",
+    "url": "https://classics.mit.edu/Antoninus/meditations.3.three.html"
+   },
+   "porque": "A vida realizada é orientada pela razão e pelas virtudes, que não se tornam dispensáveis quando prazer ou vantagem aconselham outra escolha."
+  },
+  "E10": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Meditações",
+    "local": "XII.3, corpo, sopro e intelecto; separação do princípio dirigente e das impressões",
+    "url": "https://classics.mit.edu/Antoninus/meditations.12.twelve.html"
+   },
+   "porque": "O princípio dirigente é apresentado como si próprio que examina impressões e se distingue dos conteúdos e preocupações que o afetam."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Meditações",
+    "local": "III.4–7",
+    "url": "https://classics.mit.edu/Antoninus/meditations.3.three.html"
+   },
+   "porque": "Uma vantagem que exija trair a palavra ou degradar a integridade não deve ser tomada como um verdadeiro bem."
+  },
+  "E38": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Meditações",
+    "local": "VIII.49, limitar o juízo ao que a representação informa",
+    "url": "https://classics.mit.edu/Antoninus/meditations.8.eight.html"
+   },
+   "porque": "A disciplina do assentimento manda evitar acréscimos não sustentados ao que a representação permite afirmar."
+  },
+  "E25": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Meditações",
+    "local": "XI.18, especialmente as considerações 7–9, e XI.20",
+    "url": "https://classics.mit.edu/Antoninus/meditations.11.eleven.html"
+   },
+   "porque": "Diante da agressão, deve-se remover os juízos que alimentam a ira e corrigir o outro com firmeza benevolente, sem rancor."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Meditações",
+    "local": "II.1–3 e II.11; cooperação, providência e bens morais",
+    "url": "https://classics.mit.edu/Antoninus/meditations.2.two.html"
+   },
+   "porque": "A vida encontra orientação na razão comum e na tarefa de cooperar no todo, não em qualquer finalidade arbitrariamente inventada."
+  },
+  "E08": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Meditações",
+    "local": "V.8, composição das causas no destino; X.5, entrelaçamento dos acontecimentos",
+    "url": "https://classics.mit.edu/Antoninus/meditations.5.five.html"
+   },
+   "porque": "Os acontecimentos integram o encadeamento de causas do destino, no qual a ação humana está situada."
+  },
+  "E24": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Meditações",
+    "local": "III.4–7",
+    "url": "https://classics.mit.edu/Antoninus/meditations.3.three.html"
+   },
+   "porque": "O princípio dirigente formado por justiça, verdade e temperança orienta o que vale escolher e recusa vantagens que o corrompam."
+  }
+ },
+ "epicuro": {
+  "E37": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Carta a Meneceu",
+    "local": "§§123–125; parágrafos sobre deuses e morte",
+    "url": "https://classics.mit.edu/Epicurus/menoec.html"
+   },
+   "porque": "Afirma a existência de deuses bem-aventurados e incorruptíveis, embora lhes negue governo providencial e punição dos humanos."
+  },
+  "E21": {
+   "v": 75,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Máximas Principais",
+    "local": "27–38, amizade e justiça como vantagem recíproca, especialmente 31–38",
+    "url": "https://classics.mit.edu/Epicurus/princdoc.html"
+   },
+   "porque": "A justiça depende de acordos, mas estes só continuam justos quando atendem à utilidade recíproca e à proteção contra danos."
+  },
+  "E01": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Carta a Heródoto",
+    "local": "§§39–43, corpos, vazio e elementos indivisíveis",
+    "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X"
+   },
+   "porque": "Seu quadro de corpos e vazio aproxima a constituição do mundo do polo físico, sem recorrer a uma substância espiritual independente."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Carta a Meneceu",
+    "local": "§§128–134, preservados no livro X de Diógenes Laércio",
+    "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X"
+   },
+   "porque": "Distingue o que ocorre por necessidade, por acaso e o que depende de nós, preservando ação responsável."
+  },
+  "E23": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Carta a Meneceu",
+    "local": "§§128–134, preservados no livro X de Diógenes Laércio",
+    "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X"
+   },
+   "porque": "O prazer é princípio e fim da vida feliz, incluindo tranquilidade e ausência de dor, com prudência para escolher entre prazeres e sofrimentos."
+  },
+  "E39": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Carta a Meneceu",
+    "local": "§§123–125; parágrafos sobre deuses e morte",
+    "url": "https://classics.mit.edu/Epicurus/menoec.html"
+   },
+   "porque": "A morte é privação de sensação; depois da dissolução, já não existe o sujeito que sentiria bem ou mal."
+  },
+  "E10": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "Carta a Heródoto",
+    "local": "Diógenes Laércio X.63–66: alma corpórea, organismo e produção de sensação",
+    "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X"
+   },
+   "porque": "A sensação é atividade do composto vivo, com alma corpórea que a possibilita, e não esgota o portador físico que a exerce."
+  },
+  "E22": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Máximas Principais",
+    "local": "27–38, amizade e justiça como vantagem recíproca, especialmente 31–38",
+    "url": "https://classics.mit.edu/Epicurus/princdoc.html"
+   },
+   "porque": "A justiça se explica pela proteção recíproca contra danos e a injustiça pelo medo e pela insegurança que produz, não por um mal em si separado disso."
+  },
+  "E05": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Epicuro — Carta a Heródoto, transmitida por Diógenes Laércio",
+    "local": "§§63–67, alma corpórea, sensação e funcionamento conjunto com o corpo",
+    "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X"
+   },
+   "porque": "A sensação resulta do funcionamento conjunto do corpo e de uma alma também corpórea, formada por partículas."
+  },
+  "E26": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Vidas e doutrinas dos filósofos ilustres",
+    "local": "X.120a–121b, o sábio não abandona o amigo e pode morrer por ele; Máximas principais 27–28",
+    "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X"
+   },
+   "porque": "O ideal do sábio inclui não abandonar o amigo e até morrer por ele em certas circunstâncias, reconhecendo uma lealdade prática especial."
+  },
+  "E38": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Carta a Pítocles",
+    "local": "Diógenes Laércio X.85–87, múltiplas explicações e critério dos fenômenos",
+    "url": "https://ericlyonshansen.github.io/Epicurus/Letter_to_Pythocles_Bailey_Lines.html"
+   },
+   "porque": "Quando os fenômenos admitem mais de uma explicação, a tranquilidade não autoriza escolher dogmaticamente uma delas sem base adicional."
+  },
+  "E18": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Carta a Heródoto",
+    "local": "Diógenes Laércio X.39–44 e 54–62, corpos, vazio e raciocínio sobre átomos insensíveis",
+    "url": "https://www.attalus.org/old/diogenes10b.html"
+   },
+   "porque": "A física toma átomos e vazio como constituintes reais inferidos para explicar os fenômenos, além daquilo que se vê diretamente."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "Carta a Meneceu",
+    "local": "§§128–134, preservados no livro X de Diógenes Laércio",
+    "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X"
+   },
+   "porque": "A carta orienta a vida mortal por um fim natural que regula as escolhas, em vez de tornar qualquer projeto escolhido a fonte suficiente de seu valor."
+  },
+  "E08": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Sobre o destino",
+    "local": "X.22–23, desvio atômico e determinação da mente; Carta a Meneceu 133–134 como contexto",
+    "url": "https://epicurustoday.com/02-key-sources/048-cicero-on-fate-rackham/"
+   },
+   "porque": "O desvio atômico é atribuído a Epicuro como recusa da determinação integral da mente pela cadeia necessária de movimentos."
+  },
+  "E24": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Carta a Meneceu",
+    "local": "§§128–134, preservados no livro X de Diógenes Laércio",
+    "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X"
+   },
+   "porque": "Prudência e virtudes se justificam por sua relação inseparável com viver prazerosamente, tendo o prazer como princípio da escolha."
+  }
+ },
+ "descartes": {
+  "E37": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Discurso do Método",
+    "local": "IV, dúvida, cogito, distinção mente/corpo e argumento de Deus pela perfeição",
+    "url": "https://www.gutenberg.org/files/59/59-h/59-h.htm"
+   },
+   "porque": "Argumenta pela existência de Deus como ser perfeito e fundamento da verdade."
+  },
+  "E01": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Meditações",
+    "local": "VI, distinção real entre mente e corpo; PDF p. 30",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf"
+   },
+   "porque": "A Meditação VI distingue realmente a mente pensante não extensa do corpo extenso."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Meditações",
+    "local": "IV, vontade, inclinação pela verdade, indiferença e origem do erro; PDF pp. 20–21, paginação interna 19–20",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf"
+   },
+   "porque": "A vontade é livre, e compreender com clareza pode fortalecer essa liberdade, em vez de exigir indiferença entre alternativas."
+  },
+  "E11": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Meditações",
+    "local": "V, início: naturezas matemáticas, triângulo e figuras não percebidas; PDF p. 24, paginação interna 23",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf"
+   },
+   "porque": "As propriedades necessárias do triângulo e de outras naturezas matemáticas podem ser conhecidas sem terem sido observadas em exemplares."
+  },
+  "E39": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Discurso do método",
+    "local": "V, parágrafos finais sobre alma racional e imortalidade",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1637.pdf"
+   },
+   "porque": "A alma pensante é apresentada como independente do corpo e não perece com sua destruição."
+  },
+  "E10": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Meditações sobre filosofia primeira",
+    "local": "II, AT VII 25–29, coisa pensante e variedade de atos; cotejo com VI, distinção real",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf"
+   },
+   "porque": "Duvidar, compreender, querer, imaginar e sentir são diferentes atos da mesma coisa pensante que existe."
+  },
+  "E35": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Carta a Mersenne de 18 de março de 1630",
+    "local": "AT I, pp. 132–134, especialmente p. 133",
+    "url": "https://publish.iupress.indiana.edu/read/through-the-eyes-of-descartes/section/bbf9198a-0e61-46cb-8992-6c2443d386b9"
+   },
+   "porque": "Belo e agradável exprimem uma relação entre o juízo e o objeto, sem uma medida determinada que pertença ao objeto isoladamente."
+  },
+  "E05": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Meditações",
+    "local": "VI, distinção real entre mente e corpo; PDF p. 30",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf"
+   },
+   "porque": "Sentir e imaginar são modos da mente pensante, realmente distinta do corpo, embora a experiência humana envolva sua união."
+  },
+  "E13": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Discurso do Método",
+    "local": "IV, dúvida, cogito, distinção mente/corpo e argumento de Deus pela perfeição",
+    "url": "https://www.gutenberg.org/files/59/59-h/59-h.htm"
+   },
+   "porque": "A investigação do fundamento do conhecimento suspende o que admite dúvida e procura uma verdade que não possa ser abalada pela hipótese de erro."
+  },
+  "E38": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Princípios da filosofia",
+    "local": "I.25, revelação além do alcance natural do entendimento; contraponto Meditação IV",
+    "url": "https://phil971-2022.colinmclear.net/materials/readings/descartes-principles-I.pdf"
+   },
+   "porque": "A revelação divina autoriza crer em conteúdos que ultrapassam a compreensão natural clara do sujeito."
+  },
+  "E34": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Discurso do método",
+    "local": "II, analogia das cidades e crítica à reforma política por particulares",
+    "url": "https://www.gutenberg.org/files/59/59-h/59-h.htm"
+   },
+   "porque": "A reforma das opiniões individuais não autoriza derrubar a ordem política, cujos defeitos são frequentemente mais toleráveis que a ruptura."
+  },
+  "E25": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "As paixões da alma",
+    "local": "III, artigos 199–203, especialmente artigo 203",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1649.pdf"
+   },
+   "porque": "A cólera pode ajudar a repelir injúrias; o remédio da generosidade é dirigido sobretudo aos excessos que perturbam o julgamento."
+  },
+  "E06": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Carta a Mesland",
+    "local": "09/02/1645, identidade numérica do corpo humano sob mudança da matéria",
+    "url": "https://praxeology.net/descartes-letters.pdf"
+   },
+   "porque": "A identidade humana sob renovação da matéria depende da união com a mesma alma individual."
+  },
+  "E18": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Princípios da filosofia",
+    "local": "IV.201–206, partículas imperceptíveis, hipóteses, certeza moral e certeza metafísica",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1644.pdf"
+   },
+   "porque": "A coerência de muitas explicações fundamenta certeza moral de mecanismos imperceptíveis, para além de sua utilidade de cálculo."
+  }
+ },
+ "espinosa": {
+  "E37": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ética",
+    "local": "I, definições 6–8; II.1–2 e II.7, proposição, corolário e escólio",
+    "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm"
+   },
+   "porque": "Chama Deus à substância absolutamente infinita; sua identificação com a Natureza não é negação de toda realidade divina."
+  },
+  "E21": {
+   "v": 75,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Ética",
+    "local": "IV, prefácio: Deus ou Natureza, causas finais, bem/mal e modelo humano",
+    "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm"
+   },
+   "porque": "Bem e mal não são qualidades absolutas da Natureza, mas o realmente útil à natureza humana permite avaliar racionalmente costumes e desejos."
+  },
+  "E01": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Ética",
+    "local": "I, definições 6–8; II.1–2 e II.7, proposição, corolário e escólio",
+    "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm"
+   },
+   "porque": "Pensamento e extensão são atributos da mesma substância, que não se explica apenas pela extensão; a aproximação é a uma realidade não exclusivamente física."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Ética",
+    "local": "IV.73, demonstração e escólio",
+    "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm"
+   },
+   "porque": "Há uma liberdade humana ligada a agir pela razão, embora não exista uma vontade absoluta fora da determinação causal."
+  },
+  "E11": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ética",
+    "local": "II.40, escólios 1–2, com exemplo do quarto proporcional e II.41–42",
+    "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm"
+   },
+   "porque": "Distingue a razão e o conhecimento intuitivo das regras recebidas e das tentativas em casos, admitindo compreensão que não depende dessas confirmações."
+  },
+  "E23": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Ética",
+    "local": "IV.41, proposição e demonstração; V.42, proposição",
+    "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm"
+   },
+   "porque": "A beatitude consiste na própria atividade virtuosa e no aumento real da potência, e não em um prêmio de sensações agradáveis separado disso."
+  },
+  "E41": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Tratado político",
+    "local": "XI.3–4, especialmente distinção entre subordinação feminina por natureza e por costume",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1675.pdf"
+   },
+   "porque": "O Tratado político funda a exclusão das mulheres do governo em uma desigualdade que apresenta como natural, e não apenas costumeira."
+  },
+  "E35": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ética",
+    "local": "I, apêndice, parágrafos sobre ordem, beleza e imaginação",
+    "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm"
+   },
+   "porque": "A beleza atribuída às coisas depende de como seus efeitos nos afetam e não nomeia uma qualidade que exista nelas independentemente dessa relação."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Ética",
+    "local": "IV.72, proposição e escólio: boa-fé mesmo diante do perigo de morte",
+    "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm"
+   },
+   "porque": "A vida guiada pela razão exige boa-fé mesmo no caso proposto de escapar da morte por uma fraude."
+  },
+  "E13": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Ética",
+    "local": "II.43, proposição, demonstração e escólio",
+    "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm"
+   },
+   "porque": "O conhecimento por ideia adequada traz certeza de sua verdade, em vez de permanecer uma opinião cujo fundamento deixa indecidido o falso."
+  },
+  "E38": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Tratado teológico-político",
+    "local": "XIV, §§39–44 e 62–68; XIII, §§47–49, contexto",
+    "url": "https://www.gutenberg.org/files/991/991-h/991-h.htm"
+   },
+   "porque": "A fé pode ser legítima pelos frutos de justiça e caridade mesmo quando seus dogmas não satisfazem a verdade filosófica."
+  },
+  "E34": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Tratado teológico-político",
+    "local": "XVIII, §§52–70, mudança de forma de Estado e experiências de Roma e Inglaterra",
+    "url": "https://www.gutenberg.org/files/992/992-h/992-h.htm"
+   },
+   "porque": "A troca da forma de governo a que um povo se habituou pode destruir as condições práticas da ordem, mesmo ao remover um tirano."
+  },
+  "E25": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ética",
+    "local": "III, definições dos afetos 36; IV.45, corolário 1; IV.46 e escólio; IV.73, escólio",
+    "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm"
+   },
+   "porque": "A ira ligada ao ódio é contrária à vida racional, que procura responder ao ódio e à ira por amor ou generosidade."
+  },
+  "E06": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Ética",
+    "local": "II, digressão física após prop.13, definição de indivíduo e lemas 4–7; IV.39, escólio, transformação do indivíduo",
+    "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm"
+   },
+   "porque": "A permanência envolve a constituição do mesmo indivíduo corporal, compatível com substituição de partes e variação de estados."
+  },
+  "E18": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Carta 6 a Oldenburg",
+    "local": "Abril de 1662, comentários a Boyle, seções B–C da adaptação, partículas imperceptíveis e explicação mecânica",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1661part1.pdf"
+   },
+   "porque": "Na discussão de Boyle, causas mecânicas e partículas não visíveis são tratadas como reais e capazes de explicar qualidades sensíveis."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Ética",
+    "local": "IV.18, escólio e contexto até IV.20",
+    "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm"
+   },
+   "porque": "O valor da vida ativa se liga à compreensão e ao desenvolvimento real de sua potência, sem depender apenas de preferências ou de um propósito cósmico atribuído à Natureza."
+  },
+  "E08": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ética",
+    "local": "I.28–29, necessidade da determinação das coisas; II.48, vontade determinada por causas",
+    "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm"
+   },
+   "porque": "As coisas e suas operações, incluindo a vontade, seguem a determinação necessária das causas."
+  },
+  "E24": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "Ética",
+    "local": "IV.18, escólio; IV.22, corolário; IV.24",
+    "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm"
+   },
+   "porque": "A preservação racional do ser e o realmente útil fundamentam o valor da virtude e orientam a medida da ação."
+  },
+  "E27": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ética",
+    "local": "IV.37, escólio 1, sentimento animal e uso em proveito humano",
+    "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm"
+   },
+   "porque": "Reconhecer o sentimento dos animais não impede, para o texto, utilizá-los segundo a vantagem humana."
+  },
+  "E32": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Tratado teológico-político",
+    "local": "XX, §§23–24 na numeração do arquivo",
+    "url": "https://www.gutenberg.org/files/992/992-h/992-h.htm"
+   },
+   "porque": "Mesmo ao mostrar que uma lei contraria a razão, o bom cidadão pede revisão e não age contra ela enquanto a autoridade decide."
+  }
+ },
+ "hume": {
+  "E37": {
+   "s": "suspensao",
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Diálogos sobre a religião natural",
+    "local": "Parte XII: Fílon, suspensão de juízo e analogia remota",
+    "url": "https://davidhume.org/texts/d/12"
+   },
+   "porque": "A posição reconstruída a partir de Fílon limita a inferência sobre uma causa da ordem e procura suspensão, sem afirmar uma divindade definida nem sua inexistência."
+  },
+  "E21": {
+   "v": 25,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Tratado da natureza humana",
+    "local": "III.1.1.26–27, SBN 468–470; cotejo com Investigação sobre os princípios da moral IX",
+    "url": "https://davidhume.org/texts/t/3/1/1"
+   },
+   "porque": "Vício e virtude dependem do sentimento avaliativo, embora um ponto de vista humano comum corrija a parcialidade das preferências individuais."
+  },
+  "E01": {
+   "s": "recusa",
+   "tipo": "explicita",
+   "c": "media",
+   "fonte": {
+    "titulo": "Tratado da Natureza Humana",
+    "local": "1.4.5.1–6, SBN 232–234",
+    "url": "https://davidhume.org/texts/t/1/4/5"
+   },
+   "porque": "Hume considera ininteligível a disputa sobre a mente como substância material ou imaterial; essa recusa orienta sua projeção neste eixo."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "An Enquiry concerning Human Understanding",
+    "local": "Seção VIII, parte I, §§22–25, em especial §23; SBN 93–96",
+    "url": "https://davidhume.org/texts/e/8"
+   },
+   "porque": "A liberdade de agir ou não conforme a vontade é compatível com necessidade causal e se distingue da coação."
+  },
+  "E11": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Investigação sobre o Entendimento Humano",
+    "local": "4.1–6, SBN 25–27",
+    "url": "https://davidhume.org/texts/e/4"
+   },
+   "porque": "Relações de ideias, como as da aritmética, são demonstráveis pelo pensamento, mesmo sem depender da existência dos objetos correspondentes."
+  },
+  "E39": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Da imortalidade da alma",
+    "local": "Argumentos metafísicos, morais e físicos; texto de 1755, publicado postumamente em 1777",
+    "url": "https://davidhume.org/texts/is/"
+   },
+   "porque": "O argumento por analogia da dependência entre corpo e mente favorece a dissolução da atividade mental com a destruição dos órgãos, sem provar uma sobrevivência."
+  },
+  "E10": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "media",
+   "fonte": {
+    "titulo": "Tratado da natureza humana",
+    "local": "I.4.6.1–6, SBN 251–255; Apêndice §§10–21, SBN 633–636",
+    "url": "https://davidhume.org/texts/t/1/4/6"
+   },
+   "porque": "A investigação encontra percepções em sucessão, não um eu simples que as sustente; o Apêndice conserva essa crítica, embora deixe a conexão delas sem solução."
+  },
+  "E35": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Of the Standard of Taste",
+    "local": "ST 7 e 16, Mil 229–230 e 235–236; ST 23–25, Mil 240–242",
+    "url": "https://davidhume.org/texts/empl1/st"
+   },
+   "porque": "A beleza existe no sentimento, embora a experiência, a comparação e a formação do crítico permitam distinguir juízos mais adequados."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Tratado da Natureza Humana",
+    "local": "3.2.1.1–5, SBN 477–478",
+    "url": "https://davidhume.org/texts/t/3/2/1"
+   },
+   "porque": "O mérito atribuído à ação depende também dos motivos de que ela é sinal, e a utilidade não esgota as fontes de aprovação moral."
+  },
+  "E26": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Tratado da natureza humana",
+    "local": "III.2.1.3–6, cuidado parental como dever; III.3.3.2–5, benevolência e amizade",
+    "url": "https://davidhume.org/texts/t/3/2/1"
+   },
+   "porque": "O cuidado dos próprios filhos é tratado como dever, e a afeição leal aos amigos recebe mérito que não se reduz a maximizar vantagens agregadas."
+  },
+  "E38": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Investigação sobre o entendimento humano",
+    "local": "X.3–6, sobretudo X.4, SBN 110–111",
+    "url": "https://davidhume.org/texts/e/10"
+   },
+   "porque": "A norma expressa é graduar a crença segundo a força da evidência."
+  },
+  "E34": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ideia de uma república perfeita",
+    "local": "§§1–3, SBN 512–514, vantagem da ordem estabelecida e alterações graduais",
+    "url": "https://davidhume.org/texts/empl2/ipc"
+   },
+   "porque": "A ordem estabelecida tem vantagem por estar estabelecida; melhorias devem preservar seus apoios e evitar perturbação excessiva."
+  },
+  "E25": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Tratado da natureza humana",
+    "local": "III.3.3.7, SBN 605, paixões iradas e seus graus limitados",
+    "url": "https://davidhume.org/texts/t/3/3/3"
+   },
+   "porque": "Nem toda paixão irada é viciosa: sua ausência pode ser fraqueza em certas ocasiões, e graus limitados podem ser moralmente aprovados."
+  },
+  "E06": {
+   "s": "suspensao",
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Tratado da natureza humana",
+    "local": "I.4.6.15–22, memória, causalidade e identidade atribuída; Apêndice §§10–21, especialmente 10 e 20–21, SBN 633–636",
+    "url": "https://davidhume.org/texts/t/app"
+   },
+   "porque": "Ao revisar a identidade pessoal no Apêndice, Hume reconhece não saber resolver a conexão que sustentaria coerentemente sua explicação."
+  },
+  "E40": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "O cético",
+    "local": "Ensaio de 1742; valor dos objetos, paixões e satisfação nos modos de vida",
+    "url": "https://monadnock.net/hume/sceptic.html"
+   },
+   "porque": "Em O cético, o valor vivido dos fins depende do envolvimento e das paixões de quem os busca, não apenas de um valor impessoal do objeto."
+  },
+  "E08": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Investigação sobre o entendimento humano",
+    "local": "VIII, parte I, uniformidade entre motivos e ações e explicação das irregularidades, SBN 82–88",
+    "url": "https://davidhume.org/texts/e/8"
+   },
+   "porque": "A regularidade que liga causas naturais também liga motivos, caráter e circunstâncias às ações."
+  },
+  "E31": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Do contrato original",
+    "local": "Passagens finais sobre consentimento, fidelidade, obrigação política e necessidades da sociedade",
+    "url": "https://davidhume.org/texts/empl2/oc"
+   },
+   "porque": "A obrigação política pode fundar-se no interesse e na necessidade da sociedade sem depender de consentimento ou promessa original."
+  },
+  "E24": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Tratado da Natureza Humana",
+    "local": "3.2.1.1–5, SBN 477–478",
+    "url": "https://davidhume.org/texts/t/3/2/1"
+   },
+   "porque": "O mérito da ação deriva dos motivos e disposições de que ela é sinal, e não de primeiro aplicar uma obrigação moral ao movimento externo."
+  },
+  "E27": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Investigação sobre os princípios da moral",
+    "local": "III.1, §§18–19, humanidade perante criaturas sem poder de reciprocidade e aplicação aos animais, SBN 190–191",
+    "url": "https://davidhume.org/texts/m/3"
+   },
+   "porque": "A falta de reciprocidade de justiça não elimina o dever de humanidade e de tratamento brando dirigido aos animais."
+  },
+  "E32": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Da obediência passiva",
+    "local": "PO §§2–3, Mil 489–490",
+    "url": "https://davidhume.org/texts/empl2/po"
+   },
+   "porque": "Prefere manter estreito o vínculo de obediência e admite rompê-lo apenas como último recurso diante de perigo público extremo."
+  }
+ },
+ "kant": {
+  "E37": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Crítica da Razão Prática",
+    "local": "Livro II, capítulo II, V: existência de Deus como postulado, especialmente qualificação de necessidade e fé racional",
+    "url": "https://www.gutenberg.org/files/5683/5683-h/5683-h.htm"
+   },
+   "porque": "Afirma Deus no âmbito da fé racional prática, sem o apresentar como objeto de conhecimento teórico demonstrado."
+  },
+  "E21": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Fundamentação da Metafísica dos Costumes",
+    "local": "Seção II, distinção entre máxima/lei e fórmula da lei universal",
+    "url": "https://www.gutenberg.org/files/5682/5682-h/5682-h.htm"
+   },
+   "porque": "O dever se funda em uma lei que a razão pode querer universalmente, sem depender de inclinações particulares ou costumes aceitos."
+  },
+  "E01": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Crítica da Razão Prática",
+    "local": "Livro II, capítulo II, V: existência de Deus como postulado, especialmente qualificação de necessidade e fé racional",
+    "url": "https://www.gutenberg.org/files/5683/5683-h/5683-h.htm"
+   },
+   "porque": "A razão prática postula uma causa inteligente distinta da natureza; isso aproxima a posição do polo não físico sem afirmar uma prova teórica da alma imaterial."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Crítica da Razão Prática",
+    "local": "Livro I, capítulo I, problemas V–VI e observação do exemplo do falso testemunho",
+    "url": "https://www.gutenberg.org/files/5683/5683-h/5683-h.htm"
+   },
+   "porque": "A consciência do dever envolve reconhecer a possibilidade de resistir a uma pressão e agir por uma lei que a razão dá a si."
+  },
+  "E29": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Sobre a expressão corrente: isto pode ser correto na teoria, mas nada vale na prática",
+    "local": "Parte II, AA 8:290–291; 1793",
+    "url": ""
+   },
+   "porque": "O governo não pode impor aos cidadãos, como um pai a crianças, o modo de felicidade que julga ser melhor para eles."
+  },
+  "E11": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Crítica da Razão Pura",
+    "local": "Introdução I–II, começo da segunda edição, conhecimento a priori e universalidade",
+    "url": "https://www.gutenberg.org/files/4280/4280-h/4280-h.htm"
+   },
+   "porque": "Distingue começar com a experiência de derivar dela todo conhecimento e admite conhecimento a priori necessário e estritamente universal."
+  },
+  "E23": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Crítica da razão prática",
+    "local": "Analítica, I, Teorema II e observação I (AA 5:22–24); II (AA 5:59–62)",
+    "url": "https://www.gutenberg.org/files/5683/5683-h/5683-h.htm"
+   },
+   "porque": "No recorte prudencial, felicidade e bem-estar dizem respeito ao agrado do conjunto da existência; a bondade moral da vontade é uma questão distinta."
+  },
+  "E39": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Crítica da Razão Prática",
+    "local": "Livro II, capítulo II, IV: imortalidade como postulado",
+    "url": "https://www.gutenberg.org/files/5683/5683-h/5683-h.htm"
+   },
+   "porque": "A imortalidade da pessoa é postulada pela razão prática para o progresso moral, sem uma prova teórica da sobrevivência."
+  },
+  "E10": {
+   "s": "suspensao",
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Crítica da razão pura",
+    "local": "Paralogismos, B407–421, especialmente B420–421; unidade da apercepção e limites de determinação do sujeito",
+    "url": "https://www.gutenberg.org/files/4280/4280-h/4280-h.htm"
+   },
+   "porque": "A unidade do eu penso não permite conhecer teoricamente se o sujeito existe como substância ou acidente, além das representações."
+  },
+  "E41": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Metafísica dos costumes — Doutrina do Direito",
+    "local": "§26, AA 6:279, comando do marido com fundamento em superioridade natural de capacidade; cotejo com §46 e Observação geral D sobre nobreza",
+    "url": "https://persweb.wabash.edu/facstaff/helmang/Akademie-paged-trans/Hastie/Hastie-Law.html"
+   },
+   "porque": "O Direito admite a supremacia conjugal fundada na alegada superioridade natural de capacidade do marido como compatível com a igualdade dos esposos."
+  },
+  "E35": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Crítica da faculdade de julgar",
+    "local": "§§1, 6–9 e 18–22: subjetividade, universalidade e necessidade do juízo de gosto",
+    "url": "https://www.gutenberg.org/files/48433/48433-h/48433-h.htm"
+   },
+   "porque": "O juízo do belo se refere ao sentimento de prazer do sujeito e não é um juízo de conhecimento de uma propriedade objetiva, ainda que reclame validade universal."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Fundamentação da Metafísica dos Costumes",
+    "local": "Seção II; versão consultada pp. 28–30, PDF pp. 16–18; fórmula da humanidade e exemplos",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1785_chapter2.pdf"
+   },
+   "porque": "A ação deve respeitar a humanidade como fim, sem tornar legítimo qualquer meio apenas pelo resultado pretendido."
+  },
+  "E05": {
+   "s": "suspensao",
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Immanuel Kant — Crítica da Razão Pura",
+    "local": "Paralogismos da psicologia racional: conclusão que limita tanto materialismo quanto espiritualismo, B420–421",
+    "url": "https://www.gutenberg.org/files/4280/4280-h/4280-h.htm"
+   },
+   "porque": "A psicologia racional não estabelece a constituição última do sujeito; a alternativa teórica entre materialismo e espiritualismo fica sem decisão demonstrativa."
+  },
+  "E26": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Metafísica dos costumes",
+    "local": "Doutrina do Direito §§28–29, AA 6:280–282, direito dos filhos e dever parental; Doutrina da virtude §25, AA 6:452",
+    "url": "https://persweb.wabash.edu/facstaff/helmang/Akademie-paged-trans/Hastie/Hastie-Law.html"
+   },
+   "porque": "O vínculo parental gera obrigações próprias com os filhos; a universalidade da máxima permite diferenças práticas ligadas às relações."
+  },
+  "E38": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Crítica da razão prática",
+    "local": "Dialética, cap. II, VIII, assentimento por necessidade da razão pura, AA 5:142–146",
+    "url": "https://www.gutenberg.org/files/5683/5683-h/5683-h.htm"
+   },
+   "porque": "A necessidade da razão prática legitima uma fé racional que a especulação teórica não consegue estabelecer."
+  },
+  "E34": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Metafísica dos costumes, Doutrina do direito",
+    "local": "Observação geral A ao §49, AA 6:321–323, reforma, revolução e nova ordem; B, AA 6:327, contexto",
+    "url": "https://persweb.wabash.edu/facstaff/helmang/Akademie-paged-trans/Hastie/Hastie-Law.html"
+   },
+   "porque": "Mesmo quando é necessário corrigir a constituição, a mudança deve proceder por reforma que preserve a continuidade jurídica do poder legislativo."
+  },
+  "E25": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Metafísica dos costumes — Doutrina da virtude",
+    "local": "Introdução XV–XVI na numeração atual, AA 6:407–409; XVI–XVII na tradução Abbott",
+    "url": "https://www.gutenberg.org/files/5684/5684-h/5684-h.htm"
+   },
+   "porque": "A virtude exige superar a cólera enquanto afeto que antecede e dificulta a reflexão, conservando o governo racional de si."
+  },
+  "E06": {
+   "s": "suspensao",
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Crítica da razão pura",
+    "local": "Paralogismos B407–421, especialmente B408, identidade formal da consciência e identidade pessoal",
+    "url": "https://www.gutenberg.org/files/4280/4280-h/4280-h.htm"
+   },
+   "porque": "A identidade formal do eu penso não permite determinar teoricamente a identidade numérica de uma substância pessoal."
+  },
+  "E18": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Crítica da razão pura",
+    "local": "Postulados do pensamento empírico, A225–226/B272–274, matéria magnética inferida por seus efeitos",
+    "url": "https://www.gutenberg.org/files/4280/4280-h/4280-h.htm"
+   },
+   "porque": "Efeitos percebidos podem justificar conhecimento de uma causa física que nossos órgãos não percebem imediatamente."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Crítica da Razão Prática",
+    "local": "Livro II, capítulo II, V: existência de Deus como postulado, especialmente qualificação de necessidade e fé racional",
+    "url": "https://www.gutenberg.org/files/5683/5683-h/5683-h.htm"
+   },
+   "porque": "A orientação prática da existência é medida pela vocação moral e pelo sumo bem, não pelo simples fato de um fim ter sido pessoalmente escolhido."
+  },
+  "E08": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Crítica da razão prática",
+    "local": "Elucidação crítica da Analítica, AA 5:95–100, especialmente 5:99, exemplo do eclipse",
+    "url": "https://www.gutenberg.org/files/5683/5683-h/5683-h.htm"
+   },
+   "porque": "Como fenômeno, a conduta está determinada por condições empíricas completas e poderia ser calculada com a certeza de um eclipse."
+  },
+  "E31": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Metafísica dos costumes, Doutrina do direito",
+    "local": "§§46–47, AA 6:313–315, vontade legisladora unida e contrato originário como ideia",
+    "url": "https://persweb.wabash.edu/facstaff/helmang/Akademie-paged-trans/Hastie/Hastie-Law.html"
+   },
+   "porque": "A fonte legítima da legislação é a vontade unida do povo, representada racionalmente pela ideia do contrato originário."
+  },
+  "E24": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Metafísica dos Costumes — introdução à Doutrina da Virtude",
+    "local": "Introdução IX e XIV, força moral; XIII, crítica à mediania atribuída a Aristóteles",
+    "url": "https://www.gutenberg.org/files/5684/5684-h/5684-h.htm"
+   },
+   "porque": "Virtude é força moral para cumprir o dever; a lei e os deveres fundamentam sua avaliação."
+  },
+  "E27": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Metafísica dos costumes, Doutrina da virtude",
+    "local": "§17, AA 6:443, crueldade, compaixão e deveres relativos aos animais",
+    "url": "https://korpora.org/Kant/aa06/443.html"
+   },
+   "porque": "A crueldade viola diretamente deveres humanos para consigo, e não deveres devidos ao animal em si."
+  },
+  "E32": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Metafísica dos costumes, Doutrina do direito",
+    "local": "Observação geral A após §49, AA 6:319–322",
+    "url": "https://persweb.wabash.edu/facstaff/helmang/Akademie-paged-trans/Hastie/Hastie-Law.html"
+   },
+   "porque": "Medidas injustas da autoridade suprema permitem queixas, mas não resistência ativa que desfaça a condição jurídica."
+  }
+ },
+ "mill": {
+  "E37": {
+   "s": "suspensao",
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Theism, em Three Essays on Religion",
+    "local": "Final de IV e início de V, pp. 36–37, PDF pp. 16–17",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1873d_2.pdf"
+   },
+   "porque": "Theism admite evidência limitada de uma mente ordenadora, mas recomenda ceticismo racional e distingue essa possibilidade de uma crença estabelecida."
+  },
+  "E21": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Utilitarianism",
+    "local": "Capítulos III–IV; cotejo com V, conclusão sobre justiça distributiva e utilidade",
+    "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm"
+   },
+   "porque": "A felicidade geral é oferecida como padrão para julgar regras e preferências, não como simples aprovação de quem julga ou de sua cultura."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "A System of Logic",
+    "local": "VI.2, recortes de §§1–4, causalidade e formação de caráter; PDF pp. 3–9",
+    "url": "https://persweb.wabash.edu/facstaff/helmang/phi109-1516S/phi109-handouts/Mill-hndt-1up.pdf"
+   },
+   "porque": "Ações e desejos têm causas, mas a pessoa pode participar da formação do próprio caráter; necessidade causal não é fatalismo."
+  },
+  "E29": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "On Liberty",
+    "local": "Capítulo I, formulação do princípio e condições; pp. 17–21 da edição consultada",
+    "url": "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm"
+   },
+   "porque": "O bem físico ou moral do próprio adulto capaz não basta para coagi-lo, e assumir um risco informado é distinto de atravessar sem conhecer o perigo."
+  },
+  "E11": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "A System of Logic",
+    "local": "Livro II, cap. V, §4; edição consultada, pp. 258–259",
+    "url": "https://www.gutenberg.org/cache/epub/35420/pg35420-images.html"
+   },
+   "porque": "Sustenta que os axiomas da geometria são generalizações da experiência, em vez de conhecimentos justificados independentemente dela."
+  },
+  "E23": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Utilitarianism",
+    "local": "II, teoria de vida, distinção de qualidade e comparação Sócrates/tolo",
+    "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm"
+   },
+   "porque": "Prazer e ausência de dor são os fins da teoria de vida, ainda que haja diferenças de qualidade entre os prazeres."
+  },
+  "E39": {
+   "s": "suspensao",
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Theism, em Three Essays on Religion",
+    "local": "III, pp. 22–25, e V, pp. 36–37; PDF pp. 2–5 e 16–17",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1873d_2.pdf"
+   },
+   "porque": "Distingue ausência de prova de imortalidade, ausência de prova contrária e esperança, sem fixar uma conclusão sobre continuidade pessoal."
+  },
+  "E10": {
+   "s": "suspensao",
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Exame da filosofia de Sir William Hamilton",
+    "local": "XII, CW IX, pp.193–194; PDF OLL pp.204–205 (numeração exibida: P204–205); contexto editorial sobre nota pp.204–207",
+    "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/240/Mill_0223-09_EBk_v6.0.pdf"
+   },
+   "porque": "Diante da série consciente de si, prefere admitir o fato da unidade sem uma teoria que decida como ele é possível."
+  },
+  "E41": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "A sujeição das mulheres",
+    "local": "I, abertura; crítica a posições sociais impostas pelo nascimento e à naturalização da subordinação",
+    "url": "https://www.gutenberg.org/files/27083/27083-h/27083-h.htm"
+   },
+   "porque": "A sujeição das mulheres rejeita uma posição legal de comando/subordinação fixada pelo sexo e os privilégios impostos pelo nascimento."
+  },
+  "E22": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Utilitarianism",
+    "local": "Capítulo II; edição consultada pp. 5–8, 12–13 e 16–17; PDF pp. 7–10, 14–15 e 18–19",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1863_1.pdf"
+   },
+   "porque": "A felicidade dos afetados é o critério último da correção; motivos e regras importam sem substituir esse padrão."
+  },
+  "E26": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Utilitarismo; Princípios de economia política",
+    "local": "Utilitarismo II, espectador imparcial, utilidade privada e conflitos entre princípios secundários; V, igualdade de consideração; Princípios II.2.§4, deveres com filhos",
+    "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm"
+   },
+   "porque": "A justificação última considera imparcialmente a felicidade de todos, sem dar à felicidade de um parente peso maior apenas pelo vínculo."
+  },
+  "E38": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Teísmo",
+    "local": "V, resultado geral, passagem do sobrenatural da crença para a esperança, pp.36–37 da edição consultada",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1873d_2.pdf"
+   },
+   "porque": "Consolação e imaginação podem sustentar esperança, mas não elevam a crença acima do que a evidência autoriza."
+  },
+  "E34": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "A sujeição das mulheres",
+    "local": "I, abertura, origem da sujeição e discussão do costume; III, acesso às funções públicas",
+    "url": "https://www.gutenberg.org/files/27083/27083-h/27083-h.htm"
+   },
+   "porque": "A subordinação legal das mulheres deve ser substituída por igualdade, e sua duração histórica não justifica manter essa base institucional."
+  },
+  "E25": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Utilitarismo",
+    "local": "V, análise do ressentimento/sentimento de justiça e conclusão anterior ao fim do capítulo",
+    "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm"
+   },
+   "porque": "O ressentimento moralizado pela consideração do bem social pode e deve integrar o sentimento de justiça."
+  },
+  "E30": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "Utilitarismo",
+    "local": "V, parágrafos finais: igualdade distributiva, justiça e utilidade social",
+    "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm"
+   },
+   "porque": "A utilidade geral pode justificar uma distribuição cujo total de bem-estar é maior, sem exigir sempre maximizar a situação do grupo menos favorecido."
+  },
+  "E18": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Sistema de lógica",
+    "local": "III.14, §6, hipóteses sobre causas e teoria ondulatória; notas 166 e 170",
+    "url": "https://www.gutenberg.org/files/27942/27942-h/27942-h.htm"
+   },
+   "porque": "Na ótica, aceitar leis confirmadas e sua representação ondulatória não obriga a acreditar no fluido inobservável usado pela hipótese."
+  },
+  "E40": {
+   "v": 50,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "On Liberty",
+    "local": "III, escolha do plano de vida e exercício de faculdades, pp. 109–111 exibidas",
+    "url": "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm"
+   },
+   "porque": "A vida própria envolve escolher seus planos e desenvolver efetivamente as capacidades humanas, com o valor dos fins também submetido aos interesses dos afetados."
+  },
+  "E08": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Sistema de lógica",
+    "local": "VI.2, §§2–4, motivos, caráter, circunstâncias e formação de si; PDF pp.3–8",
+    "url": "https://persweb.wabash.edu/facstaff/helmang/phi109-1516S/phi109-handouts/Mill-hndt-1up.pdf"
+   },
+   "porque": "Com os motivos presentes e o caráter inteiramente dados, a ação poderia ser inferida sem erro."
+  },
+  "E31": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Sobre a liberdade",
+    "local": "IV, abertura, obrigações sociais sem contrato; I, exceções históricas ao autogoverno",
+    "url": "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm"
+   },
+   "porque": "Obrigações e autoridade podem ser justificadas pelos benefícios e fins da vida social sem contrato, com exceções históricas ao autogoverno."
+  },
+  "E24": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Utilitarianism",
+    "local": "II, motivo/valor do agente e nota B, resposta a J. Llewellyn Davis",
+    "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm"
+   },
+   "porque": "A correção da ação depende da utilidade, enquanto motivo e caráter afetam o mérito do agente sem instituir o critério último."
+  },
+  "E27": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Utilitarismo",
+    "local": "II, definição do padrão moral e extensão a toda a criação senciente",
+    "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm"
+   },
+   "porque": "O padrão moral inclui a felicidade e ausência de dor da criação senciente, além dos seres humanos."
+  }
+ },
+ "kierkegaard": {
+  "E37": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "A doença para a morte",
+    "local": "Introdução; Parte I, A e B",
+    "url": "https://www.religion-online.org/book/the-sickness-unto-death/"
+   },
+   "porque": "A exposição de Anti-Climacus situa o eu diante do poder divino que o estabeleceu."
+  },
+  "E21": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "As obras do amor",
+    "local": "Primeira série, II A–C: deves amar o próximo",
+    "url": ""
+   },
+   "porque": "O dever de amar o próximo obriga além da predileção e da reciprocidade e se funda na exigência cristã, não no costume escolhido."
+  },
+  "E01": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Søren Kierkegaard — Stanford Encyclopedia of Philosophy",
+    "local": "Discussão do eu diante de Deus em A Doença para a Morte, SUD 16 / SKS 11, 132",
+    "url": "https://plato.stanford.edu/entries/kierkegaard/"
+   },
+   "porque": "A compreensão do eu como espírito fundado em Deus não reduz a realidade humana e seu fundamento ao mundo físico."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Søren Kierkegaard — Stanford Encyclopedia of Philosophy",
+    "local": "Discussão do eu como espírito, possibilidade/necessidade e liberdade em A Doença para a Morte",
+    "url": "https://plato.stanford.edu/entries/kierkegaard/"
+   },
+   "porque": "A relação do eu com possibilidades, escolhas e com Deus preserva uma liberdade que precisa ser assumida na existência."
+  },
+  "E23": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Ou–Ou",
+    "local": "II, O equilíbrio entre o estético e o ético na formação da personalidade",
+    "url": ""
+   },
+   "porque": "A voz ética de Ou–Ou exige continuidade e apropriação de si que a sucessão de fruições, por si, não realiza."
+  },
+  "E39": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "A doença para a morte",
+    "local": "Introdução; Parte I, A e B",
+    "url": "https://www.religion-online.org/book/the-sickness-unto-death/"
+   },
+   "porque": "A introdução cristã de A doença para a morte trata a morte corporal como uma passagem, não o encerramento da existência pessoal."
+  },
+  "E10": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "A doença para a morte",
+    "local": "I.A, abertura: eu como relação que se relaciona consigo e com o poder que o constitui; PDF P8–10",
+    "url": "https://www.filedn.eu/lSmbVOH8OJnh8q06rNwVmqS/public.library/2021-02/thesicknessuntodeath.pdf"
+   },
+   "porque": "O eu é uma autorrelação real, fundada no poder que o constitui, e não a mera sucessão de sensações ou disposições."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "As obras do amor",
+    "local": "Primeira série, II A–C: deves amar o próximo",
+    "url": ""
+   },
+   "porque": "O amor ao próximo é um dever que não perde sua exigência por faltar retorno favorável ao agente."
+  },
+  "E38": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Pós-escrito conclusivo não científico",
+    "local": "Parte II, seção II, cap. II, verdade subjetiva e fé; pp.206–208, especialmente 207, da tradução Hong",
+    "url": "https://web.stanford.edu/~jsabol/existentialism/materials/kierkegaard-postscript.pdf"
+   },
+   "porque": "Climacus descreve a fé como compromisso existencial que se mantém na incerteza objetiva, sem esperar prova conclusiva."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "A doença para a morte",
+    "local": "Introdução; Parte I, A e B",
+    "url": "https://www.religion-online.org/book/the-sickness-unto-death/"
+   },
+   "porque": "O eu é uma tarefa a assumir diante de Deus, cujo valor não se reduz aos fins que o indivíduo inventa para si."
+  },
+  "E08": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "Migalhas filosóficas",
+    "local": "Interlúdio, §§1–3, devir, causalidade, necessidade e causa livre",
+    "url": "https://www.religion-online.org/book-chapter/interlude/"
+   },
+   "porque": "Climacus situa o devir histórico em causas livres e recusa que a série de causas intermediárias o torne necessário."
+  }
+ },
+ "nietzsche": {
+  "E37": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Assim falou Zaratustra",
+    "local": "I, Dos ultramundanos",
+    "url": "https://www.gutenberg.org/files/1998/1998-h/1998-h.htm"
+   },
+   "porque": "Os deuses e o além são apresentados como criações humanas de negação ou transfiguração da vida, em vez de realidades divinas independentes."
+  },
+  "E21": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Além do bem e do mal / Genealogia da moral",
+    "local": "Além do bem e do mal §§108 e 260; Genealogia, prefácio §6",
+    "url": "https://www.gutenberg.org/files/4363/4363-h/4363-h.htm"
+   },
+   "porque": "Nega fenômenos morais em si e investiga interpretações e criação de valores, sem tomar a moral herdada como exigência objetiva de todos."
+  },
+  "E01": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "Friedrich Nietzsche — Assim Falou Zaratustra",
+    "local": "Primeira parte, Dos desprezadores do corpo",
+    "url": "https://www.gutenberg.org/files/1998/1998-h/1998-h.htm"
+   },
+   "porque": "A crítica da alma separada e a interpretação corporal dos impulsos aproximam-no do polo físico, sem atribuir-lhe atomismo ou uma física definitiva."
+  },
+  "E07": {
+   "s": "recusa",
+   "tipo": "explicita",
+   "c": "media",
+   "fonte": {
+    "titulo": "Friedrich Nietzsche — Além do Bem e do Mal",
+    "local": "§21: crítica à vontade livre como causa de si e à vontade não livre como mitologia",
+    "url": "https://www.gutenberg.org/files/4363/4363-h/4363-h.htm"
+   },
+   "porque": "Critica tanto a vontade livre como causa de si quanto a vontade não livre tomada como mitologia causal, reformulando a questão em termos de vontades fortes e fracas."
+  },
+  "E23": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "O Anticristo",
+    "local": "§2",
+    "url": "https://www.gutenberg.org/files/19322/19322-h/19322-h.htm"
+   },
+   "porque": "O Anticristo valoriza a potência e seu crescimento, além de seu sentimento, em vez de tomar o contentamento e o conforto como medida suficiente da vida."
+  },
+  "E39": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "O Anticristo",
+    "local": "§43",
+    "url": "https://www.gutenberg.org/files/19322/19322-h/19322-h.htm"
+   },
+   "porque": "O Anticristo recusa a imortalidade pessoal como uma transferência enganosa do valor da vida para um além."
+  },
+  "E10": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Além do bem e do mal",
+    "local": "§§12 e 16–19, crítica do atomismo da alma e do eu como causa gramatical do pensar",
+    "url": "https://www.gutenberg.org/files/4363/4363-h/4363-h.htm"
+   },
+   "porque": "A crítica ao eu como causa do pensar e à alma indivisível permite analisar a subjetividade por uma multiplicidade organizada de impulsos e afetos."
+  },
+  "E41": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "O Anticristo",
+    "local": "§57, ordem de castas, tipos e justificação da desigualdade de direitos",
+    "url": "https://www.gutenberg.org/files/19322/19322-h/19322-h.htm"
+   },
+   "porque": "O Anticristo apresenta a ordem de tipos e de comando como ordem natural que legitima diferenças de direitos e subordinação."
+  },
+  "E35": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Crepúsculo dos ídolos",
+    "local": "Incursões de um extemporâneo, §§19–20",
+    "url": "https://dhspriory.org/kenny/PhilTexts/Nietzsche/TwilightIdols.htm"
+   },
+   "porque": "As avaliações de belo e feio dependem das condições e projeções humanas, não de uma medida de beleza independente delas."
+  },
+  "E05": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "Friedrich Nietzsche — Assim Falou Zaratustra",
+    "local": "Primeira parte, Dos desprezadores do corpo: corpo, alma e espírito",
+    "url": "https://www.gutenberg.org/files/1998/1998-h/1998-h.htm"
+   },
+   "porque": "O papel do corpo e dos impulsos na vida mental, junto da crítica à alma separada, favorece uma aproximação física do sentir."
+  },
+  "E40": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Assim falou Zaratustra / A gaia ciência",
+    "local": "Zaratustra I, Das mil e uma metas; A gaia ciência §335",
+    "url": "https://www.gutenberg.org/files/1998/1998-h/1998-h.htm"
+   },
+   "porque": "Metas e valores são criados por humanos e devem ser assumidos na própria vida, em vez de recebidos de um sentido transcendente pronto."
+  },
+  "E08": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Humano, demasiado humano; Além do bem e do mal",
+    "local": "Humano I.106, cascata e cálculo das ações; Além I.21–22, crítica à reificação de causas e leis",
+    "url": "https://www.gutenberg.org/files/51935/51935-h/51935-h.htm"
+   },
+   "porque": "No argumento de Humano I.106, um conhecimento completo permitiria calcular cada ação como os movimentos de uma cascata."
+  },
+  "E31": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Além do bem e do mal",
+    "local": "IX, §§257–258, justificação da sociedade aristocrática",
+    "url": "https://en.wikisource.org/wiki/Beyond_Good_and_Evil/Chapter_IX"
+   },
+   "porque": "A justificação aristocrática apresentada dispensa a autorização igual dos subordinados e se apoia na elevação de tipos humanos."
+  },
+  "E24": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "Além do bem e do mal / Genealogia da moral",
+    "local": "Além do bem e do mal §§108 e 260; Genealogia, prefácio §6",
+    "url": "https://www.gutenberg.org/files/4363/4363-h/4363-h.htm"
+   },
+   "porque": "Na moral nobre descrita em Além do bem e do mal, o tipo de agente se reconhece como criador de valores, em vez de se medir por uma regra moral universal anterior."
+  }
+ },
+ "marx": {
+  "E37": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Manuscritos Econômico-Filosóficos: Propriedade Privada e Comunismo",
+    "local": "Final, questões sobre criação, ser acima de natureza/humano e superação da mediação ateísta",
+    "url": "https://www.marxists.org/archive/marx/works/1844/manuscripts/comm.htm"
+   },
+   "porque": "A crítica reconduz a religião à produção humana e assume o naturalismo humanista, em vez de um fundamento divino da existência."
+  },
+  "E01": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "O Capital I",
+    "local": "Posfácio de 1873, resposta ao resenhista e parágrafos sobre pesquisa/apresentação e Hegel",
+    "url": "https://www.marxists.org/archive/marx/works/1867-c1/p3.htm"
+   },
+   "porque": "Marx apresenta o ideal como o material refletido e traduzido no pensamento, o que sustenta uma aproximação ao polo físico."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "Karl Marx — O Capital, livro III",
+    "local": "Capítulo 48, passagem sobre regulação consciente da produção e reino da liberdade",
+    "url": "https://www.marxists.org/archive/marx/works/1894-c3/ch48.htm"
+   },
+   "porque": "A regulação consciente da vida comum e o desenvolvimento humano como fim em si permitem uma aproximação de autodireção real, sob condições materiais."
+  },
+  "E41": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "O capital; Manifesto do Partido Comunista",
+    "local": "Capital I.6, parágrafo sobre origem não natural de proprietários e vendedores de força de trabalho; Manifesto II, superação das classes",
+    "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm"
+   },
+   "porque": "A posição de proprietários e assalariados é histórica, não produzida pela natureza; a emancipação proposta supera o domínio de classe."
+  },
+  "E05": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "A Ideologia Alemã",
+    "local": "I.A, Primeiras Premissas e produção de consciência: recortes de abertura e final do primeiro bloco",
+    "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01a.htm"
+   },
+   "porque": "A consciência é tratada como atividade de indivíduos reais em processos materiais de vida, favorecendo uma aproximação ao polo físico."
+  },
+  "E34": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Manifesto do Partido Comunista; discurso de Amsterdã",
+    "local": "Manifesto IV, conclusão; discurso publicado em La Liberté, 15/09/1872, sobre pronunciamento de 08/09",
+    "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch04.htm"
+   },
+   "porque": "O programa comunista visa substituir as relações sociais e políticas que sustentam a dominação de classe."
+  },
+  "E18": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "O capital, livro III",
+    "local": "Cap.48, fórmula trinitária, seção III, aparência das relações econômicas e conexão interna",
+    "url": "https://www.marxists.org/archive/marx/works/1894-c3/ch48.htm"
+   },
+   "porque": "A análise científica visa relações econômicas efetivas encobertas pela aparência imediata, e não só a reprodução dessa aparência."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "O capital, livro III",
+    "local": "Capítulo 48, parágrafos finais sobre o reino da necessidade e o desenvolvimento humano como fim em si",
+    "url": "https://www.marxists.org/archive/marx/works/1894-c3/ch48.htm"
+   },
+   "porque": "O desenvolvimento livre das capacidades humanas é um fim em si, com condições reais de realização que não são criadas por qualquer preferência individual."
+  },
+  "E31": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "A guerra civil na França",
+    "local": "Terceira mensagem, III, Comuna, agentes responsáveis, sufrágio e funções legítimas do poder",
+    "url": "https://www.marxists.org/archive/marx/works/1871/civil-war-france/ch05.htm"
+   },
+   "porque": "O projeto da Comuna devolve funções legítimas a agentes eleitos, responsáveis e revogáveis da própria sociedade."
+  },
+  "E32": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "O julgamento do Comitê Distrital Renano dos Democratas",
+    "local": "Discurso de 08/02/1849, publicado em 25–27/02; crítica à base legal e defesa da recusa fiscal",
+    "url": "https://www.marxists.org/archive/marx/works/1849/02/25.htm"
+   },
+   "porque": "Recusa fazer da base legal um vínculo contra necessidades sociais e defende a recusa fiscal frente à contrarrevolução."
+  }
+ },
+ "sartre": {
+  "E37": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "O existencialismo é um humanismo",
+    "local": "Conferência de 1945, publicada em 1946; passagens sobre cogito, ateísmo, escolha de valores e vida sem sentido a priori",
+    "url": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm"
+   },
+   "porque": "O existencialismo ateu parte da ausência de Deus e de uma essência humana por ele concebida de antemão."
+  },
+  "E21": {
+   "v": 25,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "O existencialismo é um humanismo",
+    "local": "Conferência de 1945, publicada em 1946; passagens sobre cogito, ateísmo, escolha de valores e vida sem sentido a priori",
+    "url": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm"
+   },
+   "porque": "Os valores não estão prontos antes da escolha humana, mas escolher envolve responsabilidade e uma imagem de humanidade, não mero capricho privado."
+  },
+  "E01": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Jean-Paul Sartre — Stanford Encyclopedia of Philosophy",
+    "local": "Seção 4.1: distinção ontológica entre em-si e para-si em O Ser e o Nada",
+    "url": "https://plato.stanford.edu/entries/sartre/"
+   },
+   "porque": "A distinção entre o ser das coisas e a consciência, irredutível a uma coisa entre outras, aproxima sua ontologia do polo não exclusivamente físico."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Jean-Paul Sartre — O Existencialismo é um Humanismo",
+    "local": "Passagens sobre escolha, responsabilidade e ser condenado à liberdade",
+    "url": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm"
+   },
+   "porque": "A existência envolve escolhas e responsabilidade que não podem ser simplesmente anuladas por um destino ou natureza previamente fixados."
+  },
+  "E39": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "O ser e o nada",
+    "local": "IV, capítulo I, II, Minha morte",
+    "url": ""
+   },
+   "porque": "A morte é tratada como aniquilação das possibilidades de minha existência, e não sua passagem para uma biografia espiritual continuada."
+  },
+  "E10": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Jean-Paul Sartre — Stanford Encyclopedia of Philosophy; A transcendência do ego",
+    "local": "SEP §2: consciência pré-reflexiva, ego como objeto constituído e unidade sem ego transcendental; obra primária 1936/37",
+    "url": "https://plato.stanford.edu/entries/sartre/"
+   },
+   "porque": "A consciência pré-reflexiva não requer um ego interior que a produza; o ego é constituído como objeto da reflexão."
+  },
+  "E41": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Prefácio a Os condenados da terra, de Frantz Fanon; O existencialismo é um humanismo",
+    "local": "Prefácio de 1961, crítica da fabricação colonial do subumano; conferência sobre ausência de essência humana que predestine o indivíduo",
+    "url": "https://www.marxists.org/reference/archive/sartre/1961/preface.htm"
+   },
+   "porque": "A hierarquia colonial que apresenta o colonizado como subumano é denunciada como dominação produzida, sem essência que predestine alguém a esse lugar."
+  },
+  "E35": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "O imaginário",
+    "local": "1940; conclusão II, A obra de arte; tradução de 2004, p. 193",
+    "url": "https://livrepository.liverpool.ac.uk/3191017/1/201342776_Nov2024.pdf"
+   },
+   "porque": "A beleza é situada no irreal correlato da consciência imaginante, em vez de pertencer simplesmente à matéria real da obra percebida."
+  },
+  "E05": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Jean-Paul Sartre — Stanford Encyclopedia of Philosophy",
+    "local": "Seções 3 e 4.1: consciência pré-reflexiva e distinção ontológica entre em-si e para-si",
+    "url": "https://plato.stanford.edu/entries/sartre/"
+   },
+   "porque": "A consciência vivida tem um modo de ser irredutível ao das coisas, aproximando sua ontologia do polo não exclusivamente físico."
+  },
+  "E26": {
+   "s": "recusa",
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "O existencialismo é um humanismo",
+    "local": "Caso do estudante entre a mãe e a Resistência, e retomada do caso na discussão de moral concreta",
+    "url": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm"
+   },
+   "porque": "No conflito entre mãe e Resistência, recusa que uma regra moral abstrata determine de antemão qual obrigação deve prevalecer; a decisão concreta tem de ser assumida."
+  },
+  "E34": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Prefácio a Os condenados da terra",
+    "local": "1961, diagnóstico do colonialismo, descolonização e substituição das estruturas existentes",
+    "url": "https://www.marxists.org/reference/archive/sartre/1961/preface.htm"
+   },
+   "porque": "O prefácio de 1961 endossa a descolonização como transformação das estruturas coloniais, em vez de concessões que mantenham sua base."
+  },
+  "E40": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "O existencialismo é um humanismo",
+    "local": "Conferência de 1945, publicada em 1946; passagens sobre cogito, ateísmo, escolha de valores e vida sem sentido a priori",
+    "url": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm"
+   },
+   "porque": "A vida não possui um sentido a priori: cabe ao existente dar-lhe sentido pelas escolhas e compromissos que assume."
+  },
+  "E08": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "O existencialismo é um humanismo",
+    "local": "Trecho sobre abandono, ausência de determinismo e responsabilidade, antes do caso do aluno",
+    "url": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm"
+   },
+   "porque": "A escolha não é integralmente explicável por uma natureza humana já dada; a conferência rejeita o determinismo."
+  },
+  "E32": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Declaração sobre o direito à insubmissão na guerra da Argélia",
+    "local": "Setembro de 1960, parágrafo sobre responsabilidade cívica e duas primeiras conclusões; lista de assinaturas",
+    "url": "https://www.marxists.org/history/france/algerian-war/1960/manifesto-121.htm"
+   },
+   "porque": "Subscreve a declaração que considera justificada a recusa de combater os argelinos e admite a recusa como obrigação contra a submissão injusta."
+  }
+ },
+ "beauvoir": {
+  "E37": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Por uma moral da ambiguidade",
+    "local": "I; III, especialmente Os fins e os meios",
+    "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/"
+   },
+   "porque": "A ética parte da ausência de um absoluto divino que resolva ou julgue de fora os valores da existência humana."
+  },
+  "E21": {
+   "v": 75,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Por uma moral da ambiguidade",
+    "local": "I; III, especialmente Os fins e os meios",
+    "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/"
+   },
+   "porque": "Não há valores absolutos dados de antemão, mas a liberdade assumida exige querer também a liberdade dos outros e permite criticar a opressão."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Simone de Beauvoir — Por uma Moral da Ambiguidade",
+    "local": "I: Ambiguidade e liberdade; passagem da liberdade original à liberdade ética assumida",
+    "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch01.htm"
+   },
+   "porque": "A pessoa se faz por escolhas e pode assumir uma liberdade ética, cuja realização depende também das condições concretas e de outras pessoas."
+  },
+  "E41": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "O segundo sexo",
+    "local": "I, Introdução, mulher como Outro, naturalização da diferença e projeto de liberdade concreta",
+    "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/2nd-sex/introduction.htm"
+   },
+   "porque": "A diferença sexual não legitima a posição de senhor e subordinada; a situação da mulher é examinada como opressão e exigência de liberdade concreta."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Por uma moral da ambiguidade",
+    "local": "I; III, especialmente Os fins e os meios",
+    "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/"
+   },
+   "porque": "Um fim de libertação não legitima tratar indefinidamente pessoas concretas como objetos sacrificáveis a um futuro abstrato."
+  },
+  "E34": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Por uma moral da ambiguidade",
+    "local": "III.2, Liberdade e libertação, opressão como situação humana e rejeição do regime",
+    "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch03.htm"
+   },
+   "porque": "A opressão tem bases humanas e institucionais que podem ser rejeitadas e substituídas pela ação de libertação."
+  },
+  "E40": {
+   "v": 50,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Por uma moral da ambiguidade",
+    "local": "I; III, especialmente Os fins e os meios",
+    "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/"
+   },
+   "porque": "Projetos conferem valor à existência, mas sua justificação exige abertura à liberdade dos outros e não depende apenas da preferência privada."
+  },
+  "E32": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Declaração sobre o direito à insubmissão na guerra da Argélia",
+    "local": "Setembro de 1960, parágrafo sobre responsabilidade cívica e duas primeiras conclusões; lista de assinaturas",
+    "url": "https://www.marxists.org/history/france/algerian-war/1960/manifesto-121.htm"
+   },
+   "porque": "Subscreve a declaração que considera justificada a recusa de combater os argelinos e admite a recusa como obrigação contra a submissão injusta."
+  }
+ },
+ "camus": {
+  "E37": {
+   "s": "suspensao",
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Carnets / Albert Camus — Stanford Encyclopedia of Philosophy",
+    "local": "Entrada de 1/11/1954; SEP §6 sobre não crença e ausência de afirmação segura de inexistência de Deus",
+    "url": "https://plato.stanford.edu/entries/camus/"
+   },
+   "porque": "A não crença é assumida sem uma afirmação segura de inexistência de Deus; sua posição teórica permanece qualificada, sem solução por salto de fé."
+  },
+  "E21": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "O homem revoltado",
+    "local": "I, O homem revoltado; V, O pensamento mediterrâneo, A medida e a desmedida",
+    "url": ""
+   },
+   "porque": "A revolta revela um valor e um limite humanos compartilhados que não podem ser abolidos pela conveniência de um indivíduo ou por uma promessa histórica."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "Albert Camus — O Mito de Sísifo",
+    "local": "A liberdade absurda; liberdade de pensamento e ação, PDF p. 30, índice zero 29",
+    "url": "https://files.blogs.baruch.cuny.edu/wp-content/blogs.dir/2205/files/2012/10/Albert-Camus-An-Absurd-Reasoning.pdf"
+   },
+   "porque": "Afirma conhecer uma liberdade vivida de pensamento e ação, mesmo deixando de lado a solução da liberdade metafísica."
+  },
+  "E39": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Nuptials at Tipasa, em Lyrical and Critical Essays",
+    "local": "Alfred A. Knopf, 1968, p. 76 [N na bibliografia de Aronson]; passagem da morte como porta fechada",
+    "url": "https://plato.stanford.edu/entries/camus/"
+   },
+   "porque": "O ensaísta trata a morte como encerramento e recusa que seja passagem para outra vida, sem pretender uma demonstração científica sobre o além."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "O homem revoltado",
+    "local": "I, O homem revoltado; V, O pensamento mediterrâneo, A medida e a desmedida",
+    "url": ""
+   },
+   "porque": "A medida da revolta impõe limites ao sacrifício de pessoas em nome de uma história ou de uma salvação futura."
+  },
+  "E38": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "O mito de Sísifo",
+    "local": "O raciocínio absurdo, O suicídio filosófico, sobretudo o contraste com Chestov e Kierkegaard, pp.24–29 do PDF",
+    "url": "https://files.blogs.baruch.cuny.edu/wp-content/blogs.dir/2418/files/2013/04/Albert-Camus-The-Myth-of-Sisyphus.pdf"
+   },
+   "porque": "O raciocínio absurdo recusa converter a insuficiência do saber em justificação de um salto religioso e se limita ao que pode conhecer."
+  },
+  "E34": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "O homem revoltado",
+    "local": "V, O pensamento do meio-dia: Revolta e revolução, Medida e desmedida e O pensamento mediterrâneo",
+    "url": "https://www.thetedkarchive.com/library/albert-camus-the-rebel"
+   },
+   "porque": "A política da medida prefere conquistas concretas e ação institucional limitada à reconstrução total da realidade por uma doutrina."
+  },
+  "E40": {
+   "v": 50,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "O mito de Sísifo; O homem revoltado",
+    "local": "Ensaio final de O mito de Sísifo; O homem revoltado I e V",
+    "url": "https://plato.stanford.edu/entries/camus/"
+   },
+   "porque": "A revolta lúcida sustenta uma vida no mundo sem apelo transcendente, e a medida humana compartilhada impede que qualquer projeto privado baste para justificá-la."
+  },
+  "E31": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Nem vítimas nem carrascos",
+    "local": "Artigos V–VI, vontade comum, democracia internacional e parlamento dos povos; politics, julho–agosto de 1947, pp.144–145, PDF pp.16–17",
+    "url": "https://files.libcom.org/files/july-august1947politics.pdf"
+   },
+   "porque": "A lei dotada de autoridade deve expressar a vontade comum mediante representação dos próprios povos."
+  },
+  "E32": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "O homem revoltado",
+    "local": "V, A revolta e a medida, seção Além do niilismo: exemplo dos prisioneiros católicos na Espanha",
+    "url": "https://www.thetedkarchive.com/library/albert-camus-the-rebel"
+   },
+   "porque": "Aprova a recusa de uma exigência coerciva nas prisões espanholas por rejeitar a participação em injustiça e opressão."
+  }
+ },
+ "buda": {
+  "E37": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Brahmajāla Sutta",
+    "local": "DN 1, 2.1–2.6, narrativa da crença em um Brahma criador",
+    "url": "https://thebuddhaswords.net/dn/dn1.html"
+   },
+   "porque": "O discurso descreve seres divinos condicionados e critica a pretensão de um deles de ser criador, sem negar que existam devas."
+  },
+  "E21": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Kālāma Sutta",
+    "local": "AN 3.65 (3.66 na numeração tailandesa indicada), avaliação das qualidades",
+    "url": "https://www.accesstoinsight.org/tipitaka/an/an03/an03.065.than.html"
+   },
+   "porque": "O dano e a avaliação das raízes da ação permitem distinguir condutas hábeis e inábeis para além da autoridade e da mera aceitação de uma tradição."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Buda, segundo o cânone páli — Attakārī Sutta",
+    "local": "AN 6.38: início, esforço e sustentação da ação; tradução de K. Nizamis",
+    "url": "https://accesstoinsight.org/tipitaka/an/an06/an06.038.niza.html"
+   },
+   "porque": "O discurso reconhece iniciar, sustentar e esforçar-se em uma ação, em vez de negar toda participação do agente."
+  },
+  "E23": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Dhammacakkappavattana Sutta",
+    "local": "SN 56.11, extremos, caminho e origem/cessação de dukkha",
+    "url": "https://www.accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html"
+   },
+   "porque": "A realização da vida envolve libertação da ignorância e de dukkha, que pode caracterizar até condições agradáveis, sem se reduzir a acumular prazer e evitar dor sentida."
+  },
+  "E39": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Mahāsaccaka Sutta",
+    "local": "MN 36, passagem da rejeição de prazer não sensual à recordação de vidas, recortes finais",
+    "url": "https://www.accesstoinsight.org/tipitaka/mn/mn.036.than.html"
+   },
+   "porque": "MN 36 atribui ao narrador a lembrança de vidas anteriores e a continuidade por renascimento, sem postular uma alma substancial imutável."
+  },
+  "E10": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Anattalakkhaṇa/Pañcavaggi Sutta e Phagguna Sutta",
+    "local": "SN 22.59, exame dos cinco agregados como não eu; SN 12.12, substituição de quem sente por condições do sentir",
+    "url": "https://www.accesstoinsight.org/tipitaka/sn/sn22/sn22.059.than.html"
+   },
+   "porque": "O exame dos agregados e das condições do sentir dispensa um eu-proprietário das experiências, sem reduzir a prática a inexistência de pessoas."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Dhammapada",
+    "local": "129–132, identificação com a vulnerabilidade alheia",
+    "url": "https://www.accesstoinsight.org/tipitaka/kn/dhp/dhp.10.budd.html"
+   },
+   "porque": "A abstenção de matar, a qualidade da intenção e o exame do dano restringem a ação, sem reduzi-la a produzir o maior saldo agregado."
+  },
+  "E26": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Sigālovāda Sutta",
+    "local": "DN 31, seção das seis direções: deveres recíprocos com pais, filhos, professores, cônjuges e amigos",
+    "url": "https://www.accesstoinsight.org/tipitaka/dn/dn.31.0.nara.html"
+   },
+   "porque": "DN 31 vincula deveres de sustento, lealdade e cuidado a pais, filhos, professores, cônjuges e amigos."
+  },
+  "E34": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Mahāparinibbāna Sutta",
+    "local": "DN 16, I.1–5, especialmente I.4, condições dos Vajjis; contraponto VI.3, regras menores",
+    "url": "https://www.accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html"
+   },
+   "porque": "A preservação das instituições antigas dos Vajjis é recomendada como uma condição de estabilidade da comunidade."
+  },
+  "E25": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Dhammapada",
+    "local": "XVII, versos 221–224",
+    "url": "https://www.accesstoinsight.org/tipitaka/kn/dhp/dhp.17.budd.html"
+   },
+   "porque": "Os versos recomendam abandonar a ira, conter seu surgimento e responder ao irado sem ira."
+  },
+  "E06": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Aññatra Sutta; Mahātaṇhāsaṅkhaya Sutta",
+    "local": "SN 12.46, agente e experienciador, extremos de identidade e alteridade; MN 38, consciência condicionada",
+    "url": "https://www.accesstoinsight.org/tipitaka/sn/sn12/sn12.046.than.html"
+   },
+   "porque": "A continuidade entre ação e experiência é explicada pelo surgimento condicionado, sem identidade absoluta de um portador permanente."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Dhammacakkappavattana Sutta",
+    "local": "SN 56.11, extremos, caminho e origem/cessação de dukkha",
+    "url": "https://www.accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html"
+   },
+   "porque": "A libertação de dukkha e da ignorância oferece uma orientação de vida cuja validade não é instituída por escolher qualquer projeto."
+  },
+  "E27": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Dhammapada",
+    "local": "X, versos 129–132, temor da violência, apreço pela vida e não causar sofrimento",
+    "url": "https://www.accesstoinsight.org/tipitaka/kn/dhp/dhp.10.budd.html"
+   },
+   "porque": "A vulnerabilidade à violência e o apreço pela vida dão razões para não ferir outros seres, sem exigência de racionalidade ou reciprocidade."
+  }
+ },
+ "confucio": {
+  "E37": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Analectos",
+    "local": "III.12–13; VII.23 (VII.22 em Legge); contraste com VII.21 (VII.20 em Legge)",
+    "url": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html"
+   },
+   "porque": "Tian e a relação ritual com espíritos são admitidos no texto, sem uma definição de criador pessoal."
+  },
+  "E21": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Analectos",
+    "local": "III.12–13; VII.23 (VII.22 em Legge); contraste com VII.21 (VII.20 em Legge)",
+    "url": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html"
+   },
+   "porque": "Tian e a retidão dão uma medida para julgar a conduta que não se reduz ao ganho privado ou ao fato de um costume ser praticado."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "Confúcio — Analectos",
+    "local": "XII.1: prática de ren e governo da própria conduta; tradução de James Legge",
+    "url": "https://www.gutenberg.org/cache/epub/3330/pg3330.html"
+   },
+   "porque": "A prática de ren depende do próprio agente e do governo de sua conduta, sustentando uma aproximação de agência ética real."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "Analectos",
+    "local": "XII.19, resposta a Ji Kangzi",
+    "url": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html"
+   },
+   "porque": "A resposta a Ji Kangzi recusa governar matando os sem princípio e situa a retidão acima da busca de uma vantagem imediata."
+  },
+  "E26": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Analectos",
+    "local": "XIII.18, pai/filho e furto da ovelha; XII.11, deveres dos papéis",
+    "url": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html"
+   },
+   "porque": "No caso da ovelha, a retidão entre pai e filho inclui exigência recíproca própria da relação, em vez de denúncia impessoal automática."
+  },
+  "E34": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Analectos",
+    "local": "VII.1 e IX.3; II.23, continuidade com mudanças entre dinastias",
+    "url": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html"
+   },
+   "porque": "A continuidade dos ritos antigos orienta a prática, com mudanças seletivas que preservem seu sentido moral."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Analectos",
+    "local": "II.4; VII.23: amadurecimento da vida e mandamento de Tian",
+    "url": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html"
+   },
+   "porque": "O amadurecimento da vida é ligado a compreender o mandamento de Tian e cultivar a humanidade nos vínculos, não a inventar livremente qualquer valor."
+  },
+  "E31": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "Analectos",
+    "local": "XII.7, XII.11 e XII.17–19; XIII.3, confiança, retificação e papéis",
+    "url": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html"
+   },
+   "porque": "A correção da autoridade é apresentada por virtude, retificação dos papéis e cuidado do povo, sem torná-lo autor formal da autorização."
+  },
+  "E24": {
+   "v": 75,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "fonte": {
+    "titulo": "Analectos",
+    "local": "II.3; III.3; XII.1 e XII.20",
+    "url": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html"
+   },
+   "porque": "Ren dá valor à prática dos ritos, mas também se realiza por sua observância; há prioridade do caráter qualificada pela estrutura normativa de li."
+  }
+ }
+}
