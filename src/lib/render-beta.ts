@@ -69,11 +69,8 @@ function constellation(profile: BetaProfile): string {
   const pt = (a: number, r: number) => [Math.cos(a) * r, Math.sin(a) * r].map((x) => +x.toFixed(1));
   const rad = (v: number) => R * (0.14 + 0.86 * ((v + 1) / 2));
   const rings = [0.25, 0.5, 0.75, 1].map((k) => `<circle class="bres-ring${k === 1 ? " is-outer" : ""}" r="${R * k}"/>`).join("");
-  let lines = "", stars = "", labels = "", ticks = "";
+  let lines = "", stars = "", labels = "";
   THEMES_BY_BRANCH.forEach((b, f) => {
-    const [tx, ty] = pt(start + f * slice, R);
-    const [ix, iy] = pt(start + f * slice, R * 0.9);
-    ticks += `<line class="bres-tick" x1="${ix}" y1="${iy}" x2="${tx}" y2="${ty}"/>`;
     const m = b.themes.length;
     const pts = b.themes.map((t, j) => ({ t, a: angOf(f, j, m), v: profile[t] })).filter((p) => p.v !== null).map((p) => ({ ...p, xy: pt(p.a, rad(p.v!)) }));
     if (pts.length > 1) lines += `<polyline class="bres-link" points="${pts.map((p) => p.xy.join(",")).join(" ")}"/>`;
@@ -86,7 +83,7 @@ function constellation(profile: BetaProfile): string {
   return `
   <figure class="rosa bres-sky">
     <svg viewBox="-262 -196 524 392" role="img" aria-label="Sua constelação nos 27 temas. ${esc(caption)}">
-      ${labels}${rings}${ticks}<g class="rosa-data">${lines}${stars}</g>
+      ${labels}${rings}<g class="rosa-data">${lines}${stars}</g>
     </svg>
     <figcaption><span class="rosa-tag">Sua constelação</span><span>${esc(caption)}</span></figcaption>
   </figure>`;
