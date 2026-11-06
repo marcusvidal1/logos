@@ -65,7 +65,7 @@ import "../styles/result.css";
 </Base>
 
 <script>
-  import { BETA } from "../data/questions";
+  import { BETA, CASES_FROM } from "../data/questions";
   import { UNCLEAR } from "../lib/score";
   import { meandro } from "../lib/render";
   import { betaResultPage } from "../lib/render-beta";
@@ -140,7 +140,7 @@ import "../styles/result.css";
 
   function showResult(original: number[], review: Review) {
     const profile = betaProfile(applyReview(original, review));
-    const ranked = rankBeta(profile);
+    const ranked = rankBeta(profile, isCases);
     $("feedback").hidden = false;
     if (!ranked.some((m) => m.eligible)) {
       $("none").hidden = false;
@@ -151,10 +151,14 @@ import "../styles/result.css";
     document.title = `${ranked[0].philosopher.name} · logos`;
   }
 
+  // Modo de 27 (&m=casos): só os casos; as ideias gerais entram como não respondidas
+  const isCases = params.get("m") === "casos";
+  const size = isCases ? BETA.questions.length - CASES_FROM : BETA.questions.length;
   const code = params.get("r") ?? "";
-  const valid = new RegExp(`^[0-${UNCLEAR}]{${BETA.questions.length}}$`).test(code);
+  const valid = new RegExp(`^[0-${UNCLEAR}]{${size}}$`).test(code);
   if (valid) {
-    const answers = code.split("").map(Number);
+    const given = code.split("").map(Number);
+    const answers = isCases ? [...new Array(CASES_FROM).fill(UNCLEAR), ...given] : given;
     $("intro").hidden = true;
     document.querySelector(".beta-divider")!.innerHTML = meandro();
     // Com duas opiniões em algum tema e sem revisão no endereço, a revisão vem antes do resultado

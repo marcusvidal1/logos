@@ -138,7 +138,7 @@ const options = [
 </Base>
 
 <script>
-  import { BETA, MODES, MODE_BY_ID, type BetaQuestion, type ModeId, type Question } from "../data/questions";
+  import { BETA, CASOS, MODES, MODE_BY_ID, type BetaQuestion, type ModeId, type Question } from "../data/questions";
   import { AXES, AXIS_BY_ID, DIM_BY_ID, isAxis } from "../data/axes";
   import { UNCLEAR, answerStorageKey, decodeAnswers, encodeAnswers } from "../lib/score";
   import { exampleItem, exampleSide, avatar } from "../lib/render";
@@ -184,8 +184,9 @@ const options = [
   // Formato pelo endereço (/teste?modo=ensaio); sem ele, o Diálogo
   const modeParam = new URLSearchParams(location.search).get("modo");
   // O beta testa a compreensão das perguntas novas: sem rosa de progresso e sem resultado
-  const isBeta = modeParam === "beta";
-  const mode = isBeta ? BETA : (MODE_BY_ID[modeParam as ModeId] ?? MODES[0]);
+  const isCases = modeParam === "casos";
+  const isBeta = modeParam === "beta" || isCases;
+  const mode = isCases ? CASOS : isBeta ? BETA : (MODE_BY_ID[modeParam as ModeId] ?? MODES[0]);
   const QUESTIONS: (Question | BetaQuestion)[] = mode.questions;
   // A versão no nome evita retomar respostas dadas às perguntas antigas; cada formato guarda as suas
   const KEY = answerStorageKey(mode.id);
@@ -353,7 +354,7 @@ const options = [
     try {
       localStorage.removeItem(KEY);
     } catch {}
-    location.href = isBeta ? `/beta#${encodeAnswers(answers)}&b=${BETA.version}` : `/resultado#${encodeAnswers(answers)}`;
+    location.href = isBeta ? `/beta#${encodeAnswers(answers)}&b=${BETA.version}${isCases ? "&m=casos" : ""}` : `/resultado#${encodeAnswers(answers)}`;
   }
 
   function go(delta: number) {

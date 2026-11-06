@@ -75,4 +75,7 @@ export interface BetaQuestion extends Omit<Question, "mode" | "dim"> {
 const betaQuestions = beta as BetaQuestion[];
 // Muda sempre que alguma pergunta do beta muda de versão: o link de retorno diz qual versão a pessoa respondeu
 const betaVersion = [...betaQuestions.map((q) => q.version).join("|")].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7).toString(36);
-export const BETA = { id: "beta" as const, name: "Beta do novo Diálogo", questions: betaQuestions, version: betaVersion };
+export const BETA = { id: "beta" as const, name: "Ideias e casos", questions: betaQuestions, version: betaVersion };
+// Modo curto: só os casos concretos, a segunda volta do teste de 54 (uma pergunta por tema)
+export const CASES_FROM = betaQuestions.findIndex((q) => q.scene);
+export const CASOS = { id: "casos" as const, name: "Casos", questions: betaQuestions.slice(CASES_FROM), version: betaVersion };

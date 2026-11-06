@@ -1,4 +1,4 @@
-import { BETA } from "../data/questions";
+import { BETA, CASES_FROM } from "../data/questions";
 import { PHILOSOPHERS, type Philosopher } from "../data/philosophers";
 import posicoes from "../data/beta-posicoes.json";
 import teses from "../data/beta-teses.json";
@@ -229,7 +229,9 @@ function compareOne(profile: BetaProfile, id: string): Omit<BetaMatch, "philosop
 // ao acaso, Beauvoir caía de 12% para menos de 10% dos primeiros lugares; acerto 97% → 99%.
 // Recalcula sozinha quando as posições da pesquisa mudam.
 const CAL_RUNS = 1500;
-let CAL: Record<string, { mean: number; sd: number; sorted: number[] }> | null = null;
+type Calibration = Record<string, { mean: number; sd: number; sorted: number[] }>;
+// Uma régua para cada modo: no de 27 (só casos), as respostas ao acaso também são só nos casos
+const CAL: Partial<Record<"full" | "cases", Calibration>> = {};
 
 function rng(seed: number) {
   return () => {
@@ -240,17 +242,18 @@ function rng(seed: number) {
   };
 }
 
-function calibration() {
-  if (CAL) return CAL;
+function calibration(cases: boolean) {
+  const key = cases ? "cases" : "full";
+  if (CAL[key]) return CAL[key]!;
   const rand = rng(20261106);
   const ids = PHILOSOPHERS.filter((p) => POS[p.id]).map((p) => p.id);
   const runs: Record<string, number[]> = Object.fromEntries(ids.map((id) => [id, []]));
   for (let i = 0; i < CAL_RUNS; i++) {
-    const answers = BETA.questions.map(() => 1 + Math.floor(rand() * 5));
+    const answers = BETA.questions.map((_, j) => (cases && j < CASES_FROM ? UNCLEAR : 1 + Math.floor(rand() * 5)));
     const profile = betaProfile(answers);
     for (const id of ids) runs[id].push(compareOne(profile, id).match);
   }
-  CAL = Object.fromEntries(
+  CAL[key] = Object.fromEntries(
     ids.map((id) => {
       const xs = runs[id];
       const mean = xs.reduce((s, x) => s + x, 0) / xs.length;
@@ -258,7 +261,7 @@ function calibration() {
       return [id, { mean, sd, sorted: [...xs].sort((a, b) => a - b) }];
     }),
   );
-  return CAL;
+  return CAL[key]!;
 }
 
 export interface RankedMatch extends BetaMatch {
@@ -268,8 +271,8 @@ export interface RankedMatch extends BetaMatch {
   pct: number;
 }
 
-export function rankBeta(profile: BetaProfile): RankedMatch[] {
-  const cal = calibration();
+export function rankBeta(profile: BetaProfile, cases = false): RankedMatch[] {
+  const cal = calibration(cases);
   return PHILOSOPHERS.filter((p) => POS[p.id])
     .map((philosopher) => {
       const m = compareOne(profile, philosopher.id);
