@@ -1,6 +1,7 @@
 import { BETA } from "../data/questions";
 import { PHILOSOPHERS, type Philosopher } from "../data/philosophers";
 import posicoes from "../data/beta-posicoes.json";
+import teses from "../data/beta-teses.json";
 import { UNCLEAR, PRIOR_DIMS, PRIOR_MATCH } from "./score";
 
 // Conta do beta do teste curto: mesma base de score.ts (média por frente e ajuste pela cobertura),
@@ -24,12 +25,8 @@ const POS = posicoes as Record<string, Record<string, Stance>>;
 
 // Tema → frente, e as duas teses de cada tema (para mostrar a do lado do filósofo)
 const BRANCH: Record<string, string> = {};
-const THESIS: Record<string, { p100: string; p0: string; name: string }> = {};
-for (const q of BETA.questions) {
-  BRANCH[q.dim] = q.branchName;
-  THESIS[q.dim] ??= { p100: "", p0: "", name: q.themeName };
-  THESIS[q.dim][q.dir === 1 ? "p100" : "p0"] = q.text;
-}
+for (const q of BETA.questions) BRANCH[q.dim] = q.branchName;
+const THESIS = teses as Record<string, { p100: string; p0: string; name: string }>;
 const THEMES = Object.keys(BRANCH);
 
 // -1..+1 por tema; 0 também quando a pessoa só disse "não sei"; null = não respondeu
