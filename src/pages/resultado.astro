@@ -354,6 +354,42 @@ import "../styles/result.css";
     opacity: 0.18;
   }
 
+  /* A corrente de pensamento do filósofo */
+  .beta-full :global(.bres-current) {
+    display: grid;
+    gap: 12px;
+    padding: 24px;
+    max-width: 720px;
+  }
+
+  .beta-full :global(.bres-current p) {
+    margin: 0;
+  }
+
+  .beta-full :global(.bres-current h3) {
+    margin: 6px 0 0;
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  .beta-full :global(.bres-current ul) {
+    margin: 0;
+    padding-left: 20px;
+    display: grid;
+    gap: 6px;
+    color: var(--ink-2);
+  }
+
+  .beta-full :global(.bres-current-src) {
+    font-size: 0.82rem;
+  }
+
+  .beta-full :global(.bres-current-src a) {
+    color: var(--primary);
+  }
+
   /* O tema mais forte da pessoa: a estrela dourada, como no λ da página inicial */
   .beta-full :global(.bres-star.is-gold circle:last-of-type) {
     fill: var(--gold);

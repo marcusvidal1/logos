@@ -7,6 +7,7 @@ const perguntas = read("perguntas.json");
 const teses = read("teses.json");
 const posicoes = read("posicoes.json");
 const obras = read("obras.json");
+const correntes = read("correntes.json");
 const filosofos = fs.readFileSync(new URL("../src/data/philosophers.ts", import.meta.url), "utf8");
 const ids = new Set([...filosofos.matchAll(/^\s+id: "([^"]+)"/gm)].map((m) => m[1]));
 
@@ -43,6 +44,13 @@ for (const [id, temasDele] of Object.entries(posicoes)) {
 // Obras: uma por filósofo do teste
 for (const id of Object.keys(obras)) if (!posicoes[id]) erro(`obra de ${id}, que não está no teste`);
 for (const id of Object.keys(posicoes)) if (!obras[id]) erro(`${id} sem obra`);
+
+// Correntes: uma por filósofo do teste; sem corrente, sem nome
+for (const id of Object.keys(posicoes)) {
+  const c = correntes[id];
+  if (!c) erro(`${id} sem corrente`);
+  else if ((c.grupo === "sem-escola") !== (c.nome === null) || !c.texto || !c.fonte?.titulo) erro(`${id}: corrente incompleta`);
+}
 
 if (erros.length) {
   console.error(`${erros.length} problema(s):\n- ${erros.join("\n- ")}`);

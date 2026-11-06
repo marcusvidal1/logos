@@ -2,6 +2,7 @@
 // e o perfil por tema. O desenho vem de result.css e das regras em resultado.astro.
 import { PHILOSOPHERS } from "../data/philosophers";
 import obras from "../data/obras.json";
+import correntes from "../data/correntes.json";
 import { avatar, meandro } from "./html";
 import {
   THESIS,
@@ -15,6 +16,7 @@ import {
   type ThemeGap,
 } from "./score";
 
+const CORRENTES = correntes as Record<string, { grupo: "escola" | "fundador" | "sem-escola"; nome: string | null; texto: string; defende: string[] | null; fonte: { titulo: string; url: string } }>;
 const OBRAS = obras as Record<string, { titulo: string; autor: string; porque: string; editora: string; ano: string | number; url: string }>;
 const esc = (s: string | number) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 // O número mostrado: em quantos dos temas com posição firme dele vocês estão do mesmo lado.
@@ -191,16 +193,9 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number):
       ${together.map((g) => gapCard(g, name)).join("")}
       ${apart ? gapCard(apart, name, true) : ""}
     </ul>
-    <div class="res-coverage">
-      <p>Comparamos <strong>${top.compared} temas</strong>: só aqueles em que você respondeu e há uma posição de ${esc(name)} documentada na pesquisa, com obra e trecho. Concordar, aqui, quer dizer estar do mesmo lado do tema. A ordem dos filósofos não é só essa contagem: a conta também corrige a vantagem de quem tem poucos temas documentados, que por acaso concorda com mais gente. É um índice do site, não uma medida científica. A lista de filósofos cresce conforme a pesquisa avança; se você abrir este link no futuro, o resultado pode incluir nomes novos.</p>
-      ${
-        undocumented.length
-          ? `<details class="bres-more"><summary>Em ${undocumented.length} ${undocumented.length === 1 ? "tema" : "temas"} não há posição documentada de ${esc(name)}</summary><p class="muted">${esc(undocumented.join("; "))}.</p></details>`
-          : ""
-      }
-      ${reviewed ? `<p class="muted">Nos ${reviewed === 1 ? "tema" : `${reviewed} temas`} em que você deu duas opiniões, a conta usou só a que você escolheu.</p>` : ""}
-    </div>
   </section>
+
+  ${currentSection(top.philosopher.id, name)}
 
   ${divider}
 
@@ -339,5 +334,46 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number):
           .join("")}
       </div>`,
     ).join("")}
+  </section>
+
+  ${divider}
+
+  <section class="res-section res-closing">
+    <div class="section-head">
+      <span class="eyebrow">Como chegamos a este resultado</span>
+    </div>
+    <div class="res-coverage">
+      <p>Comparamos <strong>${top.compared} temas</strong>: só aqueles em que você respondeu e há uma posição de ${esc(name)} documentada na pesquisa, com obra e trecho. Concordar, aqui, quer dizer estar do mesmo lado do tema. A ordem dos filósofos não é só essa contagem: a conta também corrige a vantagem de quem tem poucos temas documentados, que por acaso concorda com mais gente. É um índice do site, não uma medida científica. A lista de filósofos cresce conforme a pesquisa avança; se você abrir este link no futuro, o resultado pode incluir nomes novos.</p>
+      ${
+        undocumented.length
+          ? `<details class="bres-more"><summary>Em ${undocumented.length} ${undocumented.length === 1 ? "tema" : "temas"} não há posição documentada de ${esc(name)}</summary><p class="muted">${esc(undocumented.join("; "))}.</p></details>`
+          : ""
+      }
+      ${reviewed ? `<p class="muted">Nos ${reviewed === 1 ? "tema" : `${reviewed} temas`} em que você deu duas opiniões, a conta usou só a que você escolheu.</p>` : ""}
+    </div>
+  </section>`;
+}
+
+// A corrente de pensamento do filósofo: o nome, a relação dele com ela e, quando a pesquisa trouxer,
+// o que ela defende. Quem não tem corrente definida não ganha uma: o texto diz por quê.
+function currentSection(id: string, name: string): string {
+  const c = CORRENTES[id];
+  if (!c) return "";
+  const role = c.grupo === "escola" ? `${name} fez parte desta corrente` : c.grupo === "fundador" ? `Corrente que nasceu com ${name}` : "";
+  const source = c.fonte.url ? `<a href="${esc(c.fonte.url)}" target="_blank" rel="noopener noreferrer">${esc(c.fonte.titulo)}</a>` : esc(c.fonte.titulo);
+  return `
+  ${divider}
+
+  <section class="res-section">
+    <div class="section-head">
+      <span class="eyebrow">Corrente de pensamento</span>
+      <h2>${c.nome ? esc(c.nome) : "Sem corrente definida"}</h2>
+      ${role ? `<p class="muted">${esc(role)}</p>` : ""}
+    </div>
+    <div class="card bres-current">
+      <p>${esc(c.texto)}</p>
+      ${c.defende?.length ? `<h3>O que defende</h3><ul>${c.defende.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>` : ""}
+      <p class="muted bres-current-src">Fonte: ${source}</p>
+    </div>
   </section>`;
 }
