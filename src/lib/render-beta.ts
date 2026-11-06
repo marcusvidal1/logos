@@ -10,14 +10,15 @@ import {
   positionOf,
   stanceOf,
   themeGaps,
-  type BetaMatch,
+  type RankedMatch as BetaMatch,
   type BetaProfile,
   type ThemeGap,
 } from "./score-beta";
 
 const OBRAS = obras as Record<string, { titulo: string; autor: string; porque: string; editora: string; ano: string | number; url: string }>;
 const esc = (s: string | number) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const pct = (m: { match: number }) => Math.round(m.match);
+// Quantas em cada 100 respostas dadas ao acaso ficam abaixo da afinidade da pessoa
+const pct = (m: { pct: number }) => Math.min(99, Math.round(m.pct));
 const at = (v: number) => `${(((v + 1) / 2) * 100).toFixed(1)}%`;
 const short = (branch: string) => branch.split(",")[0].split(" e ")[0];
 
@@ -118,8 +119,8 @@ function hero(m: BetaMatch, tie: BetaMatch | undefined, profile: BetaProfile): s
       <span class="eyebrow">Suas respostas se aproximam de</span>
       <h1>${esc(p.name)}</h1>
       <p class="res-school-tag">Resultado provisório</p>
-      <p class="res-match"><b>${pct(m)}%</b> de afinidade nos ${m.compared} temas comparados · ${esc(p.dates)} · ${esc(p.origin)}</p>
-      ${tie ? `<p class="res-ties">Empatado com <strong>${esc(tie.philosopher.name)}</strong>, também com ${pct(tie)}%. Os dois pensam parecido com você na mesma medida.</p>` : ""}
+      <p class="res-match">Você combina com ${esc(p.name)} mais do que <b>${pct(m)} em cada 100</b> testes respondidos ao acaso, nos ${m.compared} temas comparados · ${esc(p.dates)} · ${esc(p.origin)}</p>
+      ${tie ? `<p class="res-ties">Empatado com <strong>${esc(tie.philosopher.name)}</strong>. Os dois pensam parecido com você na mesma medida.</p>` : ""}
       <p class="lead">${esc(p.bio)}</p>
       ${p.intro ? `<p class="res-intro">${p.intro}</p>` : ""}
       ${ideasBox(p)}
@@ -133,7 +134,7 @@ const divider = `<div class="res-divider">${meandro()}</div>`;
 export function betaResultPage(profile: BetaProfile, ranked: BetaMatch[], reviewed: number): string {
   const eligible = ranked.filter((m) => m.eligible);
   const [top, ...rest] = eligible;
-  const tie = rest[0] && pct(rest[0]) === pct(top) ? rest[0] : undefined;
+  const tie = rest[0] && Math.abs(rest[0].z - top.z) < 0.05 ? rest[0] : undefined;
   const name = top.philosopher.name;
   const gaps = themeGaps(profile, top.philosopher.id);
   const firm = gaps.filter((g) => !g.stance.s);
@@ -170,7 +171,7 @@ export function betaResultPage(profile: BetaProfile, ranked: BetaMatch[], review
       ${apart ? gapCard(apart, name, true) : ""}
     </ul>
     <div class="res-coverage">
-      <p>Comparamos <strong>${top.compared} temas</strong>: só aqueles em que você respondeu e há uma posição de ${esc(name)} documentada na pesquisa, com obra e trecho. A afinidade é um índice do site, não uma medida científica: ela resume a distância entre as suas respostas e essas posições.</p>
+      <p>Comparamos <strong>${top.compared} temas</strong>: só aqueles em que você respondeu e há uma posição de ${esc(name)} documentada na pesquisa, com obra e trecho. A afinidade é um índice do site, não uma medida científica. Para que filósofos com poucos temas documentados não levem vantagem, ela é comparada com testes respondidos ao acaso: o número diz quantos, em cada 100 desses testes, ficam abaixo de você.</p>
       ${
         undocumented.length
           ? `<details class="bres-more"><summary>Em ${undocumented.length} ${undocumented.length === 1 ? "tema" : "temas"} não há posição documentada de ${esc(name)}</summary><p class="muted">${esc(undocumented.join("; "))}.</p></details>`
@@ -186,6 +187,7 @@ export function betaResultPage(profile: BetaProfile, ranked: BetaMatch[], review
     <div class="section-head">
       <span class="eyebrow">Também pensam como você</span>
       <h2>Outros filósofos próximos</h2>
+      <p class="muted">O número: quantos testes respondidos ao acaso, em cada 100, ficam abaixo de você.</p>
     </div>
     <ul class="res-close">
       ${close
@@ -198,7 +200,7 @@ export function betaResultPage(profile: BetaProfile, ranked: BetaMatch[], review
             <span class="muted">${esc(c.philosopher.dates)} · ${c.compared} temas comparados</span>
             <div class="meter"><span style="width:${pct(c)}%"></span></div>
           </div>
-          <b>${pct(c)}%</b>
+          <b>${pct(c)}</b>
         </li>`,
         )
         .join("")}
@@ -245,7 +247,7 @@ export function betaResultPage(profile: BetaProfile, ranked: BetaMatch[], review
           <h3>${esc(nemesis.philosopher.name)}</h3>
           <p class="muted">${esc(nemesis.philosopher.dates)} · ${esc(nemesis.philosopher.origin)}</p>
         </div>
-        <span class="res-pct">${pct(nemesis)}%</span>
+        <span class="res-pct">${pct(nemesis)}</span>
       </div>
       <p>${esc(nemesis.philosopher.bio)}</p>
       ${ideasBox(nemesis.philosopher)}

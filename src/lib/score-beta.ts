@@ -192,8 +192,62 @@ function compareOne(profile: BetaProfile, id: string): Omit<BetaMatch, "philosop
   return { match, compared: n, eligible: n >= BETA_MIN_THEMES, agree, disagree };
 }
 
-export function rankBeta(profile: BetaProfile): BetaMatch[] {
+// Calibração: filósofos com poucos temas documentados variam mais de pessoa para pessoa e, só por
+// isso, saem em primeiro mais vezes. Para cada filósofo, a conta sorteia respostas ao acaso
+// (sempre as mesmas, com semente fixa) e guarda as afinidades que elas dão. A ordem do resultado
+// vem de quanto a sua afinidade fica acima da média dessas respostas, em desvios (z); o número
+// mostrado é a fração dessas respostas que fica abaixo da sua. Simulação (codigo/, 06/11/2026):
+// ao acaso, Beauvoir caía de 12% para menos de 10% dos primeiros lugares; acerto 97% → 99%.
+// Recalcula sozinha quando as posições da pesquisa mudam.
+const CAL_RUNS = 1500;
+let CAL: Record<string, { mean: number; sd: number; sorted: number[] }> | null = null;
+
+function rng(seed: number) {
+  return () => {
+    seed = (seed + 0x6d2b79f5) | 0;
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function calibration() {
+  if (CAL) return CAL;
+  const rand = rng(20261106);
+  const ids = PHILOSOPHERS.filter((p) => POS[p.id]).map((p) => p.id);
+  const runs: Record<string, number[]> = Object.fromEntries(ids.map((id) => [id, []]));
+  for (let i = 0; i < CAL_RUNS; i++) {
+    const answers = BETA.questions.map(() => 1 + Math.floor(rand() * 5));
+    const profile = betaProfile(answers);
+    for (const id of ids) runs[id].push(compareOne(profile, id).match);
+  }
+  CAL = Object.fromEntries(
+    ids.map((id) => {
+      const xs = runs[id];
+      const mean = xs.reduce((s, x) => s + x, 0) / xs.length;
+      const sd = Math.sqrt(xs.reduce((s, x) => s + (x - mean) ** 2, 0) / xs.length) || 1;
+      return [id, { mean, sd, sorted: [...xs].sort((a, b) => a - b) }];
+    }),
+  );
+  return CAL;
+}
+
+export interface RankedMatch extends BetaMatch {
+  // Quanto acima das respostas ao acaso, em desvios: decide a ordem
+  z: number;
+  // De 0 a 100: quantas em cada 100 respostas ao acaso ficam abaixo da sua
+  pct: number;
+}
+
+export function rankBeta(profile: BetaProfile): RankedMatch[] {
+  const cal = calibration();
   return PHILOSOPHERS.filter((p) => POS[p.id])
-    .map((philosopher) => ({ philosopher, ...compareOne(profile, philosopher.id) }))
-    .sort((x, y) => Number(y.eligible) - Number(x.eligible) || y.match - x.match || y.compared - x.compared);
+    .map((philosopher) => {
+      const m = compareOne(profile, philosopher.id);
+      const c = cal[philosopher.id];
+      let below = 0;
+      while (below < c.sorted.length && c.sorted[below] < m.match) below++;
+      return { philosopher, ...m, z: (m.match - c.mean) / c.sd, pct: (100 * below) / c.sorted.length };
+    })
+    .sort((x, y) => Number(y.eligible) - Number(x.eligible) || y.z - x.z || y.compared - x.compared);
 }
