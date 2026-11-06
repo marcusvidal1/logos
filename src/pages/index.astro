@@ -219,19 +219,17 @@ const faq = [
     color: var(--gold);
   }
 
-  /* No celular a constelação vem antes do título, menor */
+  /* No celular a constelação vem depois do texto, menor */
   .hero-sky {
     width: min(100%, 240px);
     height: auto;
     justify-self: center;
-    order: -1;
     overflow: visible;
   }
 
   @media (min-width: 860px) {
     .hero-sky {
       width: min(100%, 400px);
-      order: 0;
     }
   }
 
