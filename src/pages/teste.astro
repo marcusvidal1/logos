@@ -160,8 +160,14 @@ const options = [
       const local = s.fonte.local ? `, ${escW(s.fonte.local.split(";")[0])}` : "";
       return `<li class="example">${avatar(name, 30)}<div><strong>${escW(name)}</strong><p>${src}${local}${s.tipo === "reconstruida" ? " · leitura reconstruída" : ""}</p></div></li>`;
     };
-    const side = (label: string, list: typeof people) =>
-      list.length ? `<div class="q-who-side"><h2>${label}</h2><ul>${list.map(item).join("")}</ul></div>` : "";
+    // Três nomes por vez; o resto se vê arrastando para o lado
+    const side = (label: string, list: typeof people) => {
+      if (!list.length) return "";
+      const pages: (typeof people)[] = [];
+      for (let i = 0; i < list.length; i += 3) pages.push(list.slice(i, i + 3));
+      const more = pages.length > 1 ? `<p class="q-who-more">${list.length} nomes · arraste para o lado</p>` : "";
+      return `<div class="q-who-side"><h2>${label}</h2><div class="q-who-track">${pages.map((p) => `<ul class="q-who-page">${p.map(item).join("")}</ul>`).join("")}</div>${more}</div>`;
+    };
     const t = TESES[theme];
     const hi = people.filter((p) => typeof p.s.v === "number" && p.s.v >= 50);
     const lo = people.filter((p) => typeof p.s.v === "number" && p.s.v < 50);
@@ -876,5 +882,43 @@ const options = [
     flex-wrap: wrap;
     gap: 10px;
     margin-top: 4px;
+  }
+
+  .q-who-body :global(.q-who-track) {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+
+  .q-who-body :global(.q-who-track::-webkit-scrollbar) {
+    display: none;
+  }
+
+  .q-who-body :global(.q-who-page) {
+    flex: 0 0 88%;
+    scroll-snap-align: start;
+  }
+
+  .q-who-body :global(.q-who-page:only-child) {
+    flex-basis: 100%;
+  }
+
+  .q-who-body :global(.q-who-more) {
+    margin: 0;
+    font-size: 0.78rem;
+    color: var(--ink-3);
+  }
+
+  /* Sem a faixa de foco ao tocar; o contorno fica só para quem navega pelo teclado */
+  .q-who summary:focus {
+    outline: none;
+  }
+
+  .q-who summary:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 4px;
+    border-radius: 6px;
   }
 </style>
