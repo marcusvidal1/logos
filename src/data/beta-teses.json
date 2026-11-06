@@ -1,136 +1,217 @@
 {
  "E37": {
   "name": "Existência divina",
+  "entry": "Existe uma realidade divina?",
+  "branch": "Religião, morte e sentido da vida",
+  "branchId": "R08",
   "p100": "Existe Deus ou alguma realidade divina.",
   "p0": "Não existe Deus nem nenhuma outra realidade divina."
  },
  "E21": {
   "name": "Objetividade da moral",
+  "entry": "Objetividade e fundamento das exigências morais",
+  "branch": "Ética e vida boa",
+  "branchId": "R05",
   "p100": "Algumas coisas são moralmente erradas, não importa o que as pessoas ou as culturas pensem.",
   "p0": "O certo e o errado dependem, no fim, das preferências e dos costumes das pessoas."
  },
  "E01": {
   "name": "Constituição da realidade",
+  "entry": "Tudo o que existe é físico?",
+  "branch": "Realidade e existência",
+  "branchId": "R01",
   "p100": "Existe algo real que não é feito de matéria nem de energia.",
   "p0": "Tudo o que existe, inclusive a mente, é físico."
  },
  "E07": {
   "name": "Agência livre",
+  "entry": "Há decisões que tomamos livremente?",
+  "branch": "Mente, identidade e liberdade",
+  "branchId": "R02",
   "p100": "Pelo menos algumas das nossas decisões são realmente livres.",
   "p0": "Nenhuma decisão humana é realmente livre; ela só parece ser."
  },
  "E29": {
   "name": "Liberdade política e dano",
+  "entry": "Quando podemos limitar escolhas de adultos?",
+  "branch": "Política, justiça e sociedade",
+  "branchId": "R06",
   "p100": "O governo pode, em alguns casos, proibir um adulto de fazer algo só para protegê-lo de si mesmo.",
   "p0": "Se uma escolha só prejudica quem a faz, um adulto bem informado deve poder fazê-la."
  },
  "E11": {
   "name": "Conhecimento sem observação",
+  "entry": "Podemos conhecer algumas verdades sem confirmá-las pela observação?",
+  "branch": "Conhecimento e verdade",
+  "branchId": "R03",
   "p100": "Algumas verdades podem ser conhecidas só pensando, sem precisar observar o mundo.",
   "p0": "Todo conhecimento precisa, no fim, ser confirmado pela experiência."
  },
  "E23": {
   "name": "Bem-estar e prazer",
+  "entry": "Uma vida boa depende apenas de experiências agradáveis?",
+  "branch": "Ética e vida boa",
+  "branchId": "R05",
   "p100": "Uma vida boa precisa de mais do que se sentir bem: importam também coisas como a verdade e as relações reais.",
   "p0": "Uma vida é boa para quem a vive na medida em que tem prazer e pouco sofrimento."
  },
  "E39": {
   "name": "Continuidade após a morte",
+  "entry": "A morte encerra toda continuidade da experiência?",
+  "branch": "Religião, morte e sentido da vida",
+  "branchId": "R08",
   "p100": "De alguma forma, a nossa experiência continua depois da morte.",
   "p0": "A morte é o fim de toda a nossa experiência."
  },
  "E10": {
   "name": "O eu e suas experiências",
+  "entry": "Existe um eu além do fluxo de experiências?",
+  "branch": "Mente, identidade e liberdade",
+  "branchId": "R02",
   "p100": "Existe um \"eu\" que tem as minhas experiências e que é mais do que elas.",
   "p0": "Não existe um \"eu\" além das experiências: o que chamo de \"eu\" é o fluxo delas."
  },
  "E41": {
   "name": "Hierarquia por natureza ou nascimento",
+  "entry": "Há pessoas que, por natureza ou nascimento, devem mandar, e outras que devem obedecer?",
+  "branch": "Política, justiça e sociedade",
+  "branchId": "R06",
   "p100": "Algumas pessoas, por natureza ou por nascimento, devem mandar, e outras devem obedecer.",
   "p0": "Pode haver chefes e autoridades, mas ninguém nasce para mandar ou para obedecer."
  },
  "E35": {
   "name": "Beleza e gosto",
+  "entry": "Dependência da beleza em relação à sensibilidade",
+  "branch": "Arte, beleza e interpretação",
+  "branchId": "R07",
   "p100": "Algumas coisas são belas em si mesmas, mesmo que ninguém as aprecie.",
   "p0": "A beleza está nos olhos de quem vê: depende de como as coisas nos afetam."
  },
  "E22": {
   "name": "Consequências e limites",
+  "entry": "Um resultado melhor pode justificar qualquer ação?",
+  "branch": "Ética e vida boa",
+  "branchId": "R05",
   "p100": "Há coisas que não se deve fazer nem para conseguir um resultado melhor.",
   "p0": "Uma ação é certa ou errada só pelas consequências que ela produz."
  },
  "E05": {
   "name": "Experiência consciente",
+  "entry": "Uma explicação física completa esgotaria a experiência de sentir?",
+  "branch": "Mente, identidade e liberdade",
+  "branchId": "R02",
   "p100": "Mesmo que a ciência soubesse tudo sobre o cérebro, faltaria explicar como é sentir algo, como o gosto do café.",
   "p0": "Sentir algo, como o gosto do café, é um fato físico do cérebro como qualquer outro."
  },
  "E26": {
   "name": "Obrigações especiais",
+  "entry": "Devemos mais aos próximos do que aos desconhecidos?",
+  "branch": "Ética e vida boa",
+  "branchId": "R05",
   "p100": "Devemos mais à nossa família e aos nossos amigos do que a desconhecidos.",
   "p0": "Moralmente, um desconhecido merece tanto quanto alguém da família ou um amigo."
  },
  "E13": {
   "name": "Conhecimento e possibilidade de erro",
+  "entry": "Falibilidade e requisitos do conhecimento",
+  "branch": "Conhecimento e verdade",
+  "branchId": "R03",
   "p100": "Podemos saber algo mesmo sem ter certeza absoluta de que não estamos enganados.",
   "p0": "Só sabemos algo de verdade quando não existe nenhuma chance de estarmos enganados."
  },
  "E38": {
   "name": "Fé e evidência",
+  "entry": "É legítimo crer além do que as evidências decidem?",
+  "branch": "Religião, morte e sentido da vida",
+  "branchId": "R08",
   "p100": "Em certas questões, como as religiosas, é legítimo crer além do que as provas mostram.",
   "p0": "Só devemos crer no que as razões e as provas permitem, nem mais nem menos."
  },
  "E34": {
   "name": "Mudança das instituições",
+  "entry": "Quando vale transformar instituições herdadas?",
+  "branch": "Política, justiça e sociedade",
+  "branchId": "R06",
   "p100": "Quando uma sociedade é injusta na base, pode ser preciso trocar as suas instituições, e não só reformá-las.",
   "p0": "É melhor mudar uma sociedade aos poucos, corrigindo o que está errado sem derrubar o que existe."
  },
  "E25": {
   "name": "Raiva e ação justa",
+  "entry": "É melhor superar a raiva ou senti-la na medida adequada?",
+  "branch": "Ética e vida boa",
+  "branchId": "R05",
   "p100": "O ideal é não sentir raiva, mesmo diante de uma injustiça.",
   "p0": "Sentir raiva diante de uma injustiça pode ser certo, na medida justa."
  },
  "E06": {
   "name": "Identidade pessoal",
+  "entry": "O que precisaria continuar para você continuar sendo você?",
+  "branch": "Mente, identidade e liberdade",
+  "branchId": "R02",
   "p100": "Para eu continuar sendo eu, não bastam as mesmas lembranças e o mesmo jeito: precisa continuar o mesmo ser.",
   "p0": "Continuar sendo a mesma pessoa é ter lembranças, personalidade e experiências ligadas umas às outras; não precisa de mais nada."
  },
  "E30": {
   "name": "Justiça distributiva",
+  "entry": "O que torna justa uma organização econômica?",
+  "branch": "Política, justiça e sociedade",
+  "branchId": "R06",
   "p100": "Uma economia é mais justa quando deixa os mais pobres na melhor situação possível, mesmo que a riqueza total seja menor.",
   "p0": "Uma riqueza total maior pode valer mais do que deixar os mais pobres na melhor situação possível."
  },
  "E18": {
   "name": "Realismo científico",
+  "entry": "Aceitar uma teoria exige acreditar em suas entidades inobserváveis?",
+  "branch": "Linguagem, lógica e ciência",
+  "branchId": "R04",
   "p100": "Quando uma teoria científica funciona bem, devemos acreditar que existem as coisas invisíveis que ela descreve, como os elétrons.",
   "p0": "Uma teoria científica pode ser aceita porque acerta o que observamos, sem que seja preciso acreditar no que ela diz sobre o que não se vê."
  },
  "E40": {
   "name": "Sentido da vida",
+  "entry": "O sentido precisa ser criado por nós?",
+  "branch": "Religião, morte e sentido da vida",
+  "branchId": "R08",
   "p100": "O sentido da vida é criado por cada pessoa, com as suas escolhas e os seus projetos.",
   "p0": "Para uma vida ter sentido, ela precisa de algo valioso que não dependa só da escolha de cada um."
  },
  "E08": {
   "name": "Determinação das decisões",
+  "entry": "Com o mesmo passado e as mesmas leis, outra decisão seria possível?",
+  "branch": "Mente, identidade e liberdade",
+  "branchId": "R02",
   "p100": "Com o mesmo passado e as mesmas leis da natureza, eu não poderia ter decidido diferente.",
   "p0": "Mesmo com o mesmo passado e as mesmas leis da natureza, eu poderia ter decidido outra coisa."
  },
  "E31": {
   "name": "Legitimidade política",
+  "entry": "O que dá a um governo o direito de governar?",
+  "branch": "Política, justiça e sociedade",
+  "branchId": "R06",
   "p100": "Um governo só tem o direito de governar se, de algum modo, os governados o autorizam.",
   "p0": "Um governo pode ter o direito de governar pela sabedoria ou pelos bons fins, mesmo sem a autorização dos governados."
  },
  "E24": {
   "name": "Caráter e virtude",
+  "entry": "Prioridade justificativa da virtude",
+  "branch": "Ética e vida boa",
+  "branchId": "R05",
   "p100": "Para saber o que é certo fazer, o melhor guia é perguntar o que faria uma pessoa de bom caráter.",
   "p0": "O que é certo fazer vem de regras ou de consequências; ter bom caráter é ter o hábito de segui-las."
  },
  "E27": {
   "name": "Consideração dos animais",
+  "entry": "A capacidade de sofrer já dá uma razão moral para proteger um ser?",
+  "branch": "Ética e vida boa",
+  "branchId": "R05",
   "p100": "Se um animal pode sofrer, isso já é uma razão para levar em conta o que ele sente.",
   "p0": "O sofrimento de um animal, sozinho, não cria um dever com ele; maltratá-lo é errado pelo que isso faz com os seres humanos."
  },
  "E32": {
   "name": "Obediência e desobediência",
+  "entry": "Uma lei injusta ainda nos obriga?",
+  "branch": "Política, justiça e sociedade",
+  "branchId": "R06",
   "p100": "Uma lei injusta pode deixar de nos obrigar, e desobedecê-la pode ser o certo.",
   "p0": "Mesmo uma lei injusta deve, em regra, ser obedecida."
  }

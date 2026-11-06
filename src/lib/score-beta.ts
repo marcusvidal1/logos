@@ -28,8 +28,21 @@ const POS = posicoes as Record<string, Record<string, Stance>>;
 // Tema → frente, e as duas teses de cada tema (para mostrar a do lado do filósofo)
 const BRANCH: Record<string, string> = {};
 for (const q of BETA.questions) BRANCH[q.dim] = q.branchName;
-const THESIS = teses as Record<string, { p100: string; p0: string; name: string }>;
-const THEMES = Object.keys(BRANCH);
+export interface ThemeInfo {
+  p100: string;
+  p0: string;
+  name: string;
+  entry: string;
+  branch: string;
+  branchId: string;
+}
+export const THESIS = teses as Record<string, ThemeInfo>;
+export const THEMES = Object.keys(BRANCH);
+// Os temas na ordem das frentes (R01 a R08), para o perfil e a rosa
+export const THEMES_BY_BRANCH = [...new Set(THEMES.map((t) => THESIS[t].branchId))].sort().map((id) => {
+  const themes = THEMES.filter((t) => THESIS[t].branchId === id).sort();
+  return { branch: THESIS[themes[0]].branch, themes };
+});
 
 // -1..+1 por tema; 0 também quando a pessoa só disse "não sei"; null = não respondeu
 export type BetaProfile = Record<string, number | null>;
@@ -107,6 +120,32 @@ export function contradictions(answers: number[]): Contradiction[] {
 }
 
 const stanceValue = (s: Stance) => (typeof s.v === "number" ? s.v / 50 - 1 : 0);
+export type { Stance };
+
+// Posição de um filósofo num tema, de -1 a +1 (suspensão = 0); null = sem posição documentada
+export function positionOf(id: string, theme: string): number | null {
+  const s = POS[id]?.[theme];
+  return s ? stanceValue(s) : null;
+}
+export const stanceOf = (id: string, theme: string): Stance | undefined => POS[id]?.[theme];
+
+export interface ThemeGap {
+  theme: string;
+  you: number;
+  them: number;
+  gap: number;
+  stance: Stance;
+}
+
+// Temas comparados com um filósofo, do mais parecido ao mais diferente
+export function themeGaps(profile: BetaProfile, id: string): ThemeGap[] {
+  return THEMES.filter((t) => profile[t] !== null && POS[id]?.[t])
+    .map((t) => {
+      const them = stanceValue(POS[id][t]);
+      return { theme: t, you: profile[t]!, them, gap: Math.abs(profile[t]! - them), stance: POS[id][t] };
+    })
+    .sort((a, b) => a.gap - b.gap);
+}
 
 export interface Reason {
   theme: string;

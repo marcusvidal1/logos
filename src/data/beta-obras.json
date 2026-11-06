@@ -1,0 +1,162 @@
+{
+ "socrates": {
+  "titulo": "Apologia de Sócrates",
+  "autor": "Platão",
+  "porque": "O discurso de defesa concentra o exame da vida, o cuidado da alma e a relação entre integridade e morte, em uma situação concreta.",
+  "editora": "L&PM",
+  "ano": "",
+  "url": "https://www.lpm.com.br/site/imprimir.asp?CategoriaID=526091&ID=522542&Template=..%2Flivros%2Flayout_produto.asp"
+ },
+ "platao": {
+  "titulo": "O banquete",
+  "autor": "Platão",
+  "porque": "Os discursos sobre o amor oferecem acesso à investigação dialógica e ao percurso até o Belo em si, central ao E35.",
+  "editora": "Editora UFC",
+  "ano": 2024,
+  "url": "https://editora.ufc.br/pt/catalogo/filosofia/o-banquete/"
+ },
+ "aristoteles": {
+  "titulo": "Ética a Nicômaco",
+  "autor": "Aristóteles",
+  "porque": "A investigação de felicidade, hábitos, virtude e deliberação apresenta a articulação entre vida boa e ação da qual dependem vários temas do perfil.",
+  "editora": "Edipro",
+  "ano": "",
+  "url": "https://edipro.com.br/livro/etica-a-nicomaco/"
+ },
+ "agostinho": {
+  "titulo": "Confissões de santo Agostinho",
+  "autor": "Agostinho de Hipona",
+  "porque": "O exame narrativo de desejo, memória, conversão e busca de Deus permite acompanhar os problemas em experiência concreta antes de tratados sistemáticos.",
+  "editora": "Penguin-Companhia",
+  "ano": "",
+  "url": "https://www.companhiadasletras.com.br/livro/9788582850473/confissoes-de-santo-agostinho"
+ },
+ "aquino": {
+  "titulo": "A prudência: a virtude da decisão certa",
+  "autor": "Tomás de Aquino",
+  "porque": "O recorte sobre prudência dá acesso à razão prática e à decisão em um volume curto, em vez de exigir a Suma inteira como primeiro contato.",
+  "editora": "WMF Martins Fontes",
+  "ano": "",
+  "url": "https://www.martinsfontespaulista.com.br/a-prudencia-730235/p"
+ },
+ "marco-aurelio": {
+  "titulo": "Meditações",
+  "autor": "Marco Aurélio",
+  "porque": "As notas breves articulam juízo, ação e pertencimento ao todo, permitindo observar a aplicação estoica a dificuldades cotidianas.",
+  "editora": "Edipro",
+  "ano": "",
+  "url": "https://edipro.com.br/livro/meditacoes/"
+ },
+ "epicuro": {
+  "titulo": "Carta sobre a felicidade (a Meneceu)",
+  "autor": "Epicuro",
+  "porque": "A carta apresenta em sequência compacta deuses, morte, desejos e prazer, quatro problemas diretamente relacionados ao perfil.",
+  "editora": "Editora Unesp",
+  "ano": "",
+  "url": "https://editoraunesp.com.br/catalogo/9788571393974,carta-sobre-a-felicidade-a-meneceu"
+ },
+ "descartes": {
+  "titulo": "Discurso do método",
+  "autor": "René Descartes",
+  "porque": "O percurso em primeira pessoa apresenta dúvida, método e busca de fundamento, como entrada anterior à forma mais concentrada das Meditações.",
+  "editora": "L&PM",
+  "ano": "",
+  "url": "https://www.lpm.com.br/site/default.asp?CategoriaID=526091&ID=608263&Template=..%2Flivros%2Flayout_produto.asp"
+ },
+ "espinosa": {
+  "titulo": "Tratado da emenda do intelecto",
+  "autor": "Baruch Espinosa",
+  "porque": "A busca inicial de um bem duradouro liga orientação da vida e reforma do conhecimento antes da exposição geométrica da Ética.",
+  "editora": "Editora da Unicamp",
+  "ano": 2015,
+  "url": "https://loja.editoraunicamp.com.br/DynamicItems/Catalog/96fa6719-44d3-486f-a46f-0237d354d6c420pp_Tratado_da_emenda_W65.pdf"
+ },
+ "hume": {
+  "titulo": "Investigações sobre o entendimento humano e sobre os princípios da moral",
+  "autor": "David Hume",
+  "porque": "O volume reúne a investigação do conhecimento e a da moral, permitindo acompanhar separadamente causalidade, limites da razão e sentimento moral.",
+  "editora": "Editora Unesp",
+  "ano": "",
+  "url": "https://editoraunesp.com.br/catalogo/9788571395268,investigacoes-sobre-o-entendimento-humano-e-sobre-os-principios-da-moral"
+ },
+ "kant": {
+  "titulo": "À paz perpétua",
+  "autor": "Immanuel Kant",
+  "porque": "O ensaio aborda guerra, instituições e direito em um problema concreto, oferecendo uma entrada curta antes das Críticas.",
+  "editora": "L&PM",
+  "ano": "",
+  "url": "https://www.lpm.com.br/site/default.asp?CategoriaID=526091&ID=744906&Template=..%2Flivros%2Flayout_produto.asp"
+ },
+ "mill": {
+  "titulo": "Sobre a liberdade / A sujeição das mulheres",
+  "autor": "John Stuart Mill",
+  "porque": "A defesa da liberdade e a crítica da sujeição apresentam o problema dos limites da coerção e sua aplicação social em argumentos desenvolvidos.",
+  "editora": "Penguin-Companhia",
+  "ano": "",
+  "url": "https://www.companhiadasletras.com.br/livro/9788582850466/sobre-a-liberdade-a-sujeicao-das-mulheres"
+ },
+ "kierkegaard": {
+  "titulo": "Temor e tremor",
+  "autor": "Søren Kierkegaard, sob o pseudônimo Johannes de Silentio",
+  "porque": "O problema de Abraão torna concreta a tensão entre fé, exigência ética e singularidade, com a construção indireta característica dessa obra.",
+  "editora": "Relógio D'Água",
+  "ano": "",
+  "url": "https://www.relogiodagua.pt/produto/temor-e-tremor/"
+ },
+ "nietzsche": {
+  "titulo": "Crepúsculo dos ídolos",
+  "autor": "Friedrich Nietzsche",
+  "porque": "O texto breve e polêmico reúne críticas a pressupostos morais e metafísicos, permitindo reconhecer problemas centrais do autor sem começar por um sistema extenso.",
+  "editora": "Companhia de Bolso",
+  "ano": "",
+  "url": "https://www.companhiadasletras.com.br/livro/9788535928587/crepusculo-dos-idolos"
+ },
+ "marx": {
+  "titulo": "Manifesto Comunista",
+  "autor": "Karl Marx e Friedrich Engels",
+  "porque": "O panfleto permite entrar pela análise histórica das classes e da sociedade burguesa num texto curto de intervenção.",
+  "editora": "Boitempo",
+  "ano": "",
+  "url": "https://www.boitempoeditorial.com.br/produto/manifesto-comunista-152683"
+ },
+ "sartre": {
+  "titulo": "O existencialismo é um humanismo",
+  "autor": "Jean-Paul Sartre",
+  "porque": "A conferência apresenta escolha, responsabilidade e existência antes da essência de forma dirigida a objeções públicas.",
+  "editora": "Vozes",
+  "ano": "",
+  "url": "https://bookinfometadados.com.br/books/view/9788532640123"
+ },
+ "beauvoir": {
+  "titulo": "Por uma moral da ambiguidade: seguido de Pirro e Cineias",
+  "autor": "Simone de Beauvoir",
+  "porque": "Os ensaios tornam explícita a relação entre projetos, liberdade própria e liberdade alheia, central para distinguir criação de valores e arbitrariedade.",
+  "editora": "Nova Fronteira",
+  "ano": 2025,
+  "url": "https://www.novafronteira.com.br/por-uma-moral-da-ambiguidade"
+ },
+ "camus": {
+  "titulo": "O mito de Sísifo",
+  "autor": "Albert Camus",
+  "porque": "O ensaio trata diretamente do absurdo, dos limites da explicação e da resposta de viver, sem depender de atribuir ao autor as falas de um protagonista de romance.",
+  "editora": "BestBolso / Grupo Editorial Record",
+  "ano": "",
+  "url": "https://www.record.com.br/products/o-mito-de-sisifo-edicao-de-bolso"
+ },
+ "buda": {
+  "titulo": "Dhammapada: a senda da virtude",
+  "autor": "Tradição budista páli; ensinamentos atribuídos ao Buda",
+  "porque": "Os versos oferecem entrada concentrada em intenção, sofrimento, cultivo e orientação da vida, sem exigir a leitura inicial de uma coleção canônica inteira.",
+  "editora": "Palas Athena",
+  "ano": "",
+  "url": "https://www.palasathena.org.br/editora/lista-de-preco-palas-athena-2025.pdf"
+ },
+ "confucio": {
+  "titulo": "Os Analectos",
+  "autor": "Compilação de ditos e diálogos de Confúcio e de sua escola",
+  "porque": "As unidades breves ligam aprendizado, relações, ritos e cultivo do caráter; a edição comentada explicita dificuldades de contexto e de tradução.",
+  "editora": "Editora Unesp",
+  "ano": 2012,
+  "url": "https://editoraunesp.com.br/catalogo/9788539302277,os-analectos"
+ }
+}

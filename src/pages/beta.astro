@@ -3,83 +3,66 @@ import Base from "../layouts/Base.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import { BETA } from "../data/questions";
+import "../styles/result.css";
 ---
 
 <Base title="Beta do novo Diálogo · logos" description="Ajude a testar as perguntas da próxima versão do logos.">
   <Header />
-  <main class="wrap beta">
-    <section class="beta-intro" id="intro">
+  <main class="wrap">
+    <section class="beta beta-intro" id="intro">
       <span class="eyebrow">Beta</span>
       <h1>Ajude a testar o novo Diálogo</h1>
       <p class="lead">
-        Estas são as {BETA.questions.length} perguntas da próxima versão do logos, em teste: duas frases para cada um dos
-        27 temas, uma de cada lado. Queremos saber se elas são claras para quem nunca estudou filosofia.
+        Estas são as {BETA.questions.length} perguntas da próxima versão do logos, em teste: para cada um dos 27 temas, uma ideia
+        geral e um caso concreto. Queremos saber se elas são claras para quem nunca estudou filosofia.
       </p>
       <ul class="beta-points">
         <li>Diga o quanto você concorda com cada frase. Quando uma pergunta confundir você, marque <strong>Não entendi a pergunta</strong>.</li>
         <li>No fim, você vê um <strong>resultado provisório</strong>, com 20 filósofos. A conta e a tela ainda estão em teste.</li>
-        <li>No fim, você recebe um link com as suas respostas para mandar a quem te convidou.</li>
+        <li>Você recebe um link com as suas respostas para mandar a quem te convidou.</li>
       </ul>
       <a class="btn btn-primary" href="/teste?modo=beta">Começar o beta <span aria-hidden="true">→</span></a>
     </section>
 
-    <section class="beta-done" id="done" hidden>
-      <span class="eyebrow">Beta concluído</span>
-      <h1>Obrigado por testar!</h1>
-
-      <div class="beta-result beta-review" id="review" hidden>
-        <span class="eyebrow">Antes do resultado</span>
-        <h2 class="rv-title">Você deu duas opiniões em alguns temas</h2>
-        <p class="rv-lead">
-          Nestes temas, você respondeu de um jeito à ideia geral e de outro ao caso concreto. Isso costuma acontecer quando uma
-          ideia é posta em prática: diante de um caso, muita gente percebe que pensa diferente do que achava.
-        </p>
-        <ul class="r-reasons rv-list" id="rv-list"></ul>
-        <div class="beta-actions" id="rv-start">
-          <button class="btn btn-primary" type="button" id="rv-revise">Revisar tema por tema</button>
-          <button class="btn btn-ghost" type="button" id="rv-cases">Seguir com o que respondi nos casos</button>
-        </div>
-        <div class="beta-actions" id="rv-finish" hidden>
-          <button class="btn btn-primary" type="button" id="rv-done" disabled>Ver o resultado</button>
-          <span class="muted rv-count" id="rv-count"></span>
-        </div>
+    <section class="beta" id="review" hidden>
+      <span class="eyebrow">Antes do resultado</span>
+      <h1>Você deu duas opiniões em alguns temas</h1>
+      <p class="lead">
+        Nestes temas, você respondeu de um jeito à ideia geral e de outro ao caso concreto. Isso costuma acontecer quando uma ideia é
+        posta em prática: diante de um caso, muita gente percebe que pensa diferente do que achava.
+      </p>
+      <ul class="beta-list rv-list" id="rv-list"></ul>
+      <div class="beta-actions" id="rv-start">
+        <button class="btn btn-primary" type="button" id="rv-revise">Revisar tema por tema</button>
+        <button class="btn btn-ghost" type="button" id="rv-cases">Seguir com o que respondi nos casos</button>
       </div>
-
-      <div class="beta-result" id="result" hidden>
-        <span class="eyebrow">Resultado provisório</span>
-        <p class="r-lead">Quem pensa mais parecido com você</p>
-        <h2 class="r-name"><span id="r-name"></span> <span class="r-pct" id="r-pct"></span></h2>
-        <p class="muted r-dates" id="r-dates"></p>
-        <p class="r-tie" id="r-tie" hidden></p>
-        <p id="r-bio"></p>
-        <div class="r-group" id="r-agree-group">
-          <h3>Onde vocês concordam</h3>
-          <ul class="r-reasons" id="r-agree"></ul>
-        </div>
-        <div class="r-group" id="r-disagree-group">
-          <h3>Onde vocês se afastam</h3>
-          <ul class="r-reasons" id="r-disagree"></ul>
-        </div>
-        <div class="r-group">
-          <h3>Também perto de você</h3>
-          <ol class="r-next" id="r-next"></ol>
-        </div>
-        <p class="muted beta-note" id="r-reviewed" hidden></p>
-        <p class="muted beta-note" id="r-none" hidden>Você respondeu poucos temas para comparar com algum filósofo.</p>
+      <div class="beta-actions" id="rv-finish" hidden>
+        <button class="btn btn-primary" type="button" id="rv-done" disabled>Ver o resultado</button>
+        <span class="muted" id="rv-count"></span>
       </div>
+    </section>
 
-      <div class="beta-feedback" id="feedback">
-      <h2 class="beta-sub">As perguntas ficaram claras?</h2>
+    <div class="beta-full" id="full" hidden></div>
+
+    <section class="beta beta-none" id="none" hidden>
+      <span class="eyebrow">Resultado provisório</span>
+      <h1>Poucos temas para comparar</h1>
+      <p class="lead">Você respondeu poucos temas para comparar com algum filósofo. Refaça o beta respondendo as que puder.</p>
+    </section>
+
+    <section class="beta beta-feedback" id="feedback" hidden>
+      <div class="res-divider beta-divider" aria-hidden="true"></div>
+      <span class="eyebrow">Beta</span>
+      <h2>As perguntas ficaram claras?</h2>
       <p class="lead" id="done-text"></p>
-      <ol class="beta-unclear" id="unclear" hidden></ol>
-      <p class="muted beta-note" id="outdated" hidden>As perguntas do beta foram atualizadas depois destas respostas. Os textos acima são os da versão atual, que pode estar diferente da que foi respondida.</p>
+      <ol class="beta-list" id="unclear" hidden></ol>
+      <p class="muted beta-note" id="outdated" hidden>As perguntas do beta foram atualizadas depois destas respostas. Os textos são os da versão atual, que pode estar diferente da que foi respondida.</p>
       <div class="beta-actions">
         <button class="btn btn-primary" type="button" id="share">Mandar o retorno</button>
         <a class="btn btn-ghost" href="/teste?modo=beta">Refazer o beta</a>
         <span class="beta-copied" id="copied" role="status"></span>
       </div>
       <p class="muted beta-note">O <a href="/teste">teste atual</a> continua funcionando com as perguntas anteriores.</p>
-      </div>
     </section>
   </main>
   <Footer />
@@ -88,6 +71,8 @@ import { BETA } from "../data/questions";
 <script>
   import { BETA } from "../data/questions";
   import { UNCLEAR } from "../lib/score";
+  import { meandro } from "../lib/render";
+  import { betaResultPage } from "../lib/render-beta";
   import {
     betaProfile,
     rankBeta,
@@ -95,17 +80,12 @@ import { BETA } from "../data/questions";
     applyReview,
     encodeReview,
     decodeReview,
-    type Reason,
     type Review,
     type Contradiction,
   } from "../lib/score-beta";
 
   const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
-  const reasonItem = (r: Reason) =>
-    `<li><span>${esc(r.theme)}</span>${esc(r.thesis)}<small>${
-      r.stance.fonte.url ? `<a href="${esc(r.stance.fonte.url)}" target="_blank" rel="noopener">${esc(r.stance.fonte.titulo)}</a>` : esc(r.stance.fonte.titulo)
-    }${r.stance.fonte.local ? `, ${esc(r.stance.fonte.local.split(";")[0])}` : ""}${r.stance.tipo === "reconstruida" ? " · leitura reconstruída" : ""}</small></li>`;
-
+  const $ = (id: string) => document.getElementById(id)!;
   const verb = (agreed: boolean) => (agreed ? "concordou com" : "discordou de");
   const CHOICES: [Review[string], string][] = [
     ["t", "A ideia geral me representa"],
@@ -113,15 +93,17 @@ import { BETA } from "../data/questions";
     ["m", "Fico mesmo no meio"],
   ];
 
-  // Etapa de revisão: mostra os temas com duas opiniões; a escolha vai para o endereço (&x=…)
+  // Respostas do beta no endereço (#v=…&r=…), uma por pergunta: 0 não sei, 6 não entendi;
+  // &x=… guarda a escolha da revisão dos temas com duas opiniões
+  const params = new URLSearchParams(location.hash.slice(1));
+
+  // Etapa de revisão: mostra os temas com duas opiniões; a escolha vai para o endereço
   function showReview(answers: number[], contra: Contradiction[]) {
-    const box = document.getElementById("review")!;
-    box.hidden = false;
-    document.getElementById("feedback")!.hidden = true;
-    const list = document.getElementById("rv-list")!;
+    $("review").hidden = false;
+    const list = $("rv-list");
     list.innerHTML = contra
       .map(
-        (c) => `<li data-theme="${c.id}"><span>${esc(c.theme)}</span>Na ideia: você ${verb(c.thesis.agreed)} "${esc(c.thesis.text)}"<small>No caso: você ${verb(c.case.agreed)} "${esc(c.case.text)}"</small>
+        (c) => `<li data-theme="${c.id}"><span>${esc(c.theme)}</span>Na ideia geral, você ${verb(c.thesis.agreed)} "${esc(c.thesis.text)}"<small>No caso, você ${verb(c.case.agreed)} "${esc(c.case.text)}"</small>
           <div class="rv-choices" hidden>${CHOICES.map(([v, label]) => `<button type="button" class="rv-choice" data-v="${v}" aria-pressed="false">${label}</button>`).join("")}</div></li>`,
       )
       .join("");
@@ -129,27 +111,26 @@ import { BETA } from "../data/questions";
     const finish = () => {
       params.set("x", encodeReview(review));
       history.replaceState(null, "", `#${params.toString()}`);
-      box.hidden = true;
-      document.getElementById("feedback")!.hidden = false;
+      $("review").hidden = true;
       showResult(answers, review);
-      document.getElementById("done")!.scrollIntoView({ behavior: "smooth" });
+      window.scrollTo({ top: 0 });
     };
-    document.getElementById("rv-cases")!.addEventListener("click", () => {
-      contra.forEach((c) => (review[c.id] = "c"));
-      finish();
-    });
-    document.getElementById("rv-revise")!.addEventListener("click", () => {
-      document.getElementById("rv-start")!.hidden = true;
-      document.getElementById("rv-finish")!.hidden = false;
-      list.querySelectorAll<HTMLElement>(".rv-choices").forEach((e) => (e.hidden = false));
-      update();
-    });
-    const done = document.getElementById("rv-done") as HTMLButtonElement;
+    const done = $("rv-done") as HTMLButtonElement;
     const update = () => {
       const n = Object.keys(review).length;
       done.disabled = n < contra.length;
-      document.getElementById("rv-count")!.textContent = `${n} de ${contra.length} temas`;
+      $("rv-count").textContent = `${n} de ${contra.length} temas`;
     };
+    $("rv-cases").addEventListener("click", () => {
+      contra.forEach((c) => (review[c.id] = "c"));
+      finish();
+    });
+    $("rv-revise").addEventListener("click", () => {
+      $("rv-start").hidden = true;
+      $("rv-finish").hidden = false;
+      list.querySelectorAll<HTMLElement>(".rv-choices").forEach((e) => (e.hidden = false));
+      update();
+    });
     list.addEventListener("click", (e) => {
       const b = (e.target as HTMLElement).closest<HTMLButtonElement>(".rv-choice");
       if (!b) return;
@@ -162,66 +143,43 @@ import { BETA } from "../data/questions";
   }
 
   function showResult(original: number[], review: Review) {
-    const answers = applyReview(original, review);
-    const ranked = rankBeta(betaProfile(answers));
-    const eligible = ranked.filter((m) => m.eligible);
-    document.getElementById("result")!.hidden = false;
-    const nReviewed = Object.keys(review).length;
-    const reviewed = document.getElementById("r-reviewed")!;
-    reviewed.hidden = !nReviewed;
-    reviewed.textContent = `Nos ${nReviewed === 1 ? "tema" : `${nReviewed} temas`} em que você deu duas opiniões, a conta usou só a que você escolheu.`;
-    if (!eligible.length) {
-      document.getElementById("r-none")!.hidden = false;
-      document.querySelectorAll<HTMLElement>("#result .r-group, #result .r-name, #result .r-lead").forEach((e) => (e.hidden = true));
+    const profile = betaProfile(applyReview(original, review));
+    const ranked = rankBeta(profile);
+    $("feedback").hidden = false;
+    if (!ranked.some((m) => m.eligible)) {
+      $("none").hidden = false;
       return;
     }
-    const [top, ...rest] = eligible;
-    const pct = (m: { match: number }) => `${Math.round(m.match)}%`;
-    document.getElementById("r-name")!.textContent = top.philosopher.name;
-    document.getElementById("r-pct")!.textContent = pct(top);
-    document.getElementById("r-dates")!.textContent = top.philosopher.dates;
-    document.getElementById("r-bio")!.textContent = top.philosopher.bio;
-    // Empate na porcentagem mostrada: os dois aparecem juntos
-    const tie = rest[0] && Math.round(rest[0].match) === Math.round(top.match) ? rest[0] : null;
-    const tieEl = document.getElementById("r-tie")!;
-    tieEl.hidden = !tie;
-    if (tie) tieEl.textContent = `Empatado com ${tie.philosopher.name}. Os dois pensam parecido com você na mesma medida.`;
-    document.getElementById("r-agree-group")!.hidden = !top.agree.length;
-    document.getElementById("r-agree")!.innerHTML = top.agree.map(reasonItem).join("");
-    document.getElementById("r-disagree-group")!.hidden = !top.disagree.length;
-    document.getElementById("r-disagree")!.innerHTML = top.disagree.map(reasonItem).join("");
-    document.getElementById("r-next")!.innerHTML = rest
-      .slice(0, 3)
-      .map((m) => `<li><strong>${esc(m.philosopher.name)}</strong> <span>${pct(m)}</span></li>`)
-      .join("");
+    $("full").innerHTML = betaResultPage(profile, ranked, Object.keys(review).length);
+    $("full").hidden = false;
+    document.title = `${ranked[0].philosopher.name} · beta · logos`;
   }
 
-  // Respostas do beta no endereço (#v=…&r=…), uma por pergunta: 0 não sei, 6 não entendi
-  const params = new URLSearchParams(location.hash.slice(1));
   const code = params.get("r") ?? "";
   const valid = new RegExp(`^[0-${UNCLEAR}]{${BETA.questions.length}}$`).test(code);
   if (valid) {
     const answers = code.split("").map(Number);
-    document.getElementById("intro")!.hidden = true;
-    document.getElementById("done")!.hidden = false;
+    $("intro").hidden = true;
+    document.querySelector(".beta-divider")!.innerHTML = meandro();
     // Com duas opiniões em algum tema e sem revisão no endereço, a revisão vem antes do resultado
     const contra = contradictions(answers);
     const saved = decodeReview(params.get("x"));
     if (contra.length && !saved) showReview(answers, contra);
     else showResult(answers, saved ?? {});
+
     const unclear = BETA.questions.map((q, i) => ({ ...q, n: i + 1 })).filter((q) => answers[q.n - 1] === UNCLEAR);
     const dunno = answers.filter((v) => v === 0).length;
-    document.getElementById("done-text")!.textContent = unclear.length
+    $("done-text").textContent = unclear.length
       ? `Você marcou ${unclear.length === 1 ? "uma pergunta" : `${unclear.length} perguntas`} como "não entendi". Ao mandar o retorno, conte o que confundiu:`
       : `Você entendeu todas as perguntas${dunno ? ` (e respondeu "não sei" em ${dunno})` : ""}. Se alguma pareceu estranha mesmo assim, conte ao mandar o retorno.`;
     // Respondido numa versão anterior das perguntas: o texto mostrado pode não ser o que a pessoa leu
-    document.getElementById("outdated")!.hidden = params.get("b") === BETA.version;
-    const list = document.getElementById("unclear")!;
+    $("outdated").hidden = params.get("b") === BETA.version;
+    const list = $("unclear");
     list.hidden = !unclear.length;
     list.innerHTML = unclear.map((q) => `<li><span>Pergunta ${q.n} · ${q.themeName}</span>${q.text}</li>`).join("");
 
-    const status = document.getElementById("copied")!;
-    document.getElementById("share")!.addEventListener("click", async () => {
+    const status = $("copied");
+    $("share").addEventListener("click", async () => {
       const text = unclear.length
         ? `Fiz o beta do novo Diálogo do logos. Não entendi ${unclear.length === 1 ? "1 pergunta" : `${unclear.length} perguntas`}:`
         : "Fiz o beta do novo Diálogo do logos e entendi todas as perguntas.";
@@ -246,21 +204,30 @@ import { BETA } from "../data/questions";
   .beta {
     max-width: 720px;
     padding-top: 72px;
-    padding-bottom: 96px;
-  }
-
-  .beta section {
+    padding-bottom: 72px;
     display: grid;
     gap: 18px;
     justify-items: start;
   }
 
-  .beta section[hidden] {
+  .beta[hidden],
+  .beta-full[hidden],
+  .beta [hidden] {
     display: none;
   }
 
-  .beta h1 {
+  .beta h1,
+  .beta h2 {
     margin: 0;
+  }
+
+  .beta-feedback {
+    padding-top: 0;
+  }
+
+  .beta-divider {
+    justify-self: stretch;
+    padding: 0 0 24px;
   }
 
   .beta-points {
@@ -271,7 +238,8 @@ import { BETA } from "../data/questions";
     color: var(--ink-2);
   }
 
-  .beta-unclear {
+  .beta-list {
+    width: 100%;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -280,16 +248,52 @@ import { BETA } from "../data/questions";
   }
 
   /* Itens criados pelo script, fora do escopo do Astro */
-  .beta-unclear :global(li) {
-    padding: 14px 16px;
+  .beta-list :global(li) {
+    padding: 16px 18px;
     border-radius: var(--radius-sm);
     background: var(--surface-2);
   }
 
-  .beta-unclear :global(span) {
+  .beta-list :global(span) {
     display: block;
     font-size: 0.78rem;
     color: var(--ink-3);
+    margin-bottom: 2px;
+  }
+
+  .beta-list :global(small) {
+    display: block;
+    margin-top: 6px;
+    font-size: 0.88rem;
+    color: var(--ink-2);
+  }
+
+  .rv-list :global(.rv-choices) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+  }
+
+  .rv-list :global(.rv-choices[hidden]) {
+    display: none;
+  }
+
+  .rv-list :global(.rv-choice) {
+    font: inherit;
+    font-size: 0.88rem;
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  .rv-list :global(.rv-choice[aria-pressed="true"]) {
+    background: var(--ink);
+    color: var(--surface);
+    border-color: var(--ink);
   }
 
   .beta-actions {
@@ -308,144 +312,83 @@ import { BETA } from "../data/questions";
     font-size: 0.9rem;
   }
 
-  .beta-sub {
-    margin: 24px 0 0;
-    font-size: 1.25rem;
-  }
-
-  .beta-result {
-    width: 100%;
+  /* Resultado do beta: o desenho vem de result.css; aqui só o que é novo */
+  .beta-full :global(.bres-poles) {
     display: grid;
-    gap: 14px;
-    padding: 24px;
-    border-radius: var(--radius);
-    background: var(--surface-2);
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    font-size: 0.74rem;
+    line-height: 1.35;
+    color: var(--ink-3);
   }
 
-  .beta-result[hidden],
-  .beta-result [hidden] {
-    display: none;
+  .beta-full :global(.bres-poles span:last-child) {
+    text-align: right;
   }
 
-  .beta-result p {
-    margin: 0;
-  }
-
-  .r-lead {
-    color: var(--ink-2);
-  }
-
-  .r-name {
-    margin: 0;
-    font-size: clamp(1.8rem, 5vw, 2.4rem);
-  }
-
-  .r-pct {
-    color: var(--accent);
-  }
-
-  .r-tie {
-    font-weight: 600;
-  }
-
-  .rv-title {
-    margin: 0;
-    font-size: clamp(1.3rem, 4vw, 1.6rem);
-  }
-
-  .rv-lead {
-    color: var(--ink-2);
-  }
-
-  .beta-feedback {
-    display: grid;
-    gap: 18px;
-    justify-items: start;
-  }
-
-  .beta-feedback[hidden] {
-    display: none;
-  }
-
-  .rv-list :global(.rv-choices) {
+  .beta-full :global(.bres-keys) {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 12px;
+    gap: 16px;
+    font-size: 0.82rem;
+    color: var(--ink-2);
   }
 
-  .rv-list :global(.rv-choices[hidden]) {
-    display: none;
+  .beta-full :global(.bres-keys-center) {
+    justify-content: center;
+    margin-top: 4px;
   }
 
-  .rv-list :global(.rv-choice) {
-    font: inherit;
-    font-size: 0.88rem;
-    padding: 8px 14px;
-    border-radius: 999px;
-    border: 1px solid var(--line);
+  .beta-full :global(.bres-keys > span) {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .beta-full :global(.bres-keys .key) {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--primary);
+  }
+
+  .beta-full :global(.bres-keys .key.is-them) {
     background: transparent;
-    color: var(--ink);
+    border: 2.5px solid var(--gold);
+  }
+
+  .beta-full :global(.scale-fill) {
+    background: color-mix(in srgb, var(--primary) 35%, transparent);
+  }
+
+  .beta-full :global(.bres-them) {
+    fill: none;
+    stroke: var(--gold);
+    stroke-width: 2.5;
+  }
+
+  .beta-full :global(.res-why .res-axis-q),
+  .beta-full :global(.res-axis .res-axis-q) {
+    margin-bottom: 4px;
+  }
+
+  .beta-full :global(.res-why li),
+  .beta-full :global(.res-axis) {
+    gap: 10px;
+  }
+
+  .beta-full :global(.book p:last-child) {
+    font-size: 0.92rem;
+    color: var(--ink-2);
+  }
+
+  .beta-full :global(.bres-more summary) {
     cursor: pointer;
-  }
-
-  .rv-list :global(.rv-choice[aria-pressed="true"]) {
-    background: var(--ink);
-    color: var(--surface);
-    border-color: var(--ink);
-  }
-
-  .rv-count {
+    color: var(--ink-2);
     font-size: 0.9rem;
   }
 
-  .r-group {
-    display: grid;
-    gap: 8px;
-  }
-
-  .r-group h3 {
-    margin: 8px 0 0;
-    font-size: 1rem;
-  }
-
-  .r-reasons,
-  .r-next {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    display: grid;
-    gap: 8px;
-  }
-
-  .r-reasons :global(li) {
-    padding: 12px 14px;
-    border-radius: var(--radius-sm);
-    background: var(--surface);
-  }
-
-  .r-reasons :global(span) {
-    display: block;
-    font-size: 0.78rem;
-    color: var(--ink-3);
-  }
-
-  .r-reasons :global(small) {
-    display: block;
-    margin-top: 4px;
-    font-size: 0.8rem;
-    color: var(--ink-3);
-  }
-
-  .r-next :global(li) {
-    display: flex;
-    justify-content: space-between;
-    gap: 12px;
-    padding: 8px 0;
-    border-bottom: 1px solid var(--line);
-  }
-
-  .r-next :global(span) {
-    color: var(--ink-3);
+  .beta-full :global(.bres-more p) {
+    margin-top: 6px;
   }
 </style>
