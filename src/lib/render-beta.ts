@@ -119,7 +119,6 @@ function hero(m: BetaMatch, tie: BetaMatch | undefined, profile: BetaProfile): s
     <div class="res-hero-text">
       <span class="eyebrow">Suas respostas se aproximam de</span>
       <h1>${esc(p.name)}</h1>
-      <p class="res-school-tag">Resultado provisório</p>
       <p class="res-match">Vocês concordam em <b>${m.same} de ${m.firm} temas</b> · ${esc(p.dates)} · ${esc(p.origin)}</p>
       ${tie ? `<p class="res-ties">Empatado com <strong>${esc(tie.philosopher.name)}</strong>. Os dois pensam parecido com você na mesma medida.</p>` : ""}
       <p class="lead">${esc(p.bio)}</p>

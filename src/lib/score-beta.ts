@@ -15,7 +15,7 @@ import { UNCLEAR, PRIOR_DIMS, PRIOR_MATCH } from "./score";
 //    pessoa. Quem tem menos de 12 aparece à parte, como "também pensaria como você".
 // 3. Quando a tese e o caso do mesmo tema apontam para lados opostos, a pessoa revisa antes do
 //    resultado (página do beta) e só a escolha dela entra na conta (applyReview).
-// "Não entendi a pergunta" continua fora da conta: é sobre a pergunta, não sobre o tema.
+// "Pular" (UNCLEAR) fica fora da conta: a pessoa preferiu não responder aquela pergunta.
 export const BETA_MIN_THEMES = 8;
 export const BETA_MIN_DOCUMENTED = 12;
 
