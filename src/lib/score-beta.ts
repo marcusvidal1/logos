@@ -48,17 +48,29 @@ export const THEMES_BY_BRANCH = [...new Set(THEMES.map((t) => THESIS[t].branchId
 // -1..+1 por tema; 0 também quando a pessoa só disse "não sei"; null = não respondeu
 export type BetaProfile = Record<string, number | null>;
 
+// A escala, como as pessoas a usam (decisão do autor, 06/11/2026): "concordo" e "discordo" já são
+// uma opinião quase completa (3/4 do caminho); "totalmente" é raro e diz que o tema importa para a
+// pessoa, então leva até a ponta e dá peso 1,5 ao tema na comparação. Simulação com pessoas que
+// quase só usam concordo/discordo: acerto 89% (concordo = metade do caminho) → 95%.
+const SCALE: Record<number, number> = { 1: -1, 2: -0.75, 3: 0, 4: 0.75, 5: 1 };
+export const STRONG_WEIGHT = 1.5;
+const WEIGHTS = new WeakMap<BetaProfile, Record<string, number>>();
+export const themeWeight = (profile: BetaProfile, theme: string) => WEIGHTS.get(profile)?.[theme] ?? 1;
+
 export function betaProfile(answers: number[]): BetaProfile {
-  const acc: Record<string, { total: number; count: number }> = {};
-  for (const t of THEMES) acc[t] = { total: 0, count: 0 };
+  const acc: Record<string, { total: number; count: number; strong: boolean }> = {};
+  for (const t of THEMES) acc[t] = { total: 0, count: 0, strong: false };
   BETA.questions.forEach((q, i) => {
     const v = answers[i];
     if (v === UNCLEAR || v == null || v < 0) return;
     // "Não sei" (0) entra como meio, igual a "depende"
-    acc[q.dim].total += v === 0 ? 0 : ((v - 3) / 2) * q.dir;
+    acc[q.dim].total += v === 0 ? 0 : (SCALE[v] ?? 0) * q.dir;
     acc[q.dim].count++;
+    if (v === 1 || v === 5) acc[q.dim].strong = true;
   });
-  return Object.fromEntries(THEMES.map((t) => [t, acc[t].count ? acc[t].total / acc[t].count : null]));
+  const profile: BetaProfile = Object.fromEntries(THEMES.map((t) => [t, acc[t].count ? acc[t].total / acc[t].count : null]));
+  WEIGHTS.set(profile, Object.fromEntries(THEMES.map((t) => [t, acc[t].strong ? STRONG_WEIGHT : 1])));
+  return profile;
 }
 
 // Escolha da revisão por tema: "t" = a ideia geral, "c" = o caso, "m" = fico no meio
@@ -168,14 +180,15 @@ export interface BetaMatch {
 function compareOne(profile: BetaProfile, id: string): Omit<BetaMatch, "philosopher"> {
   const mine = POS[id] ?? {};
   const compared = THEMES.filter((t) => profile[t] !== null && mine[t]);
+  // Dentro de cada frente, o tema em que a pessoa respondeu "totalmente" pesa mais
   const perBranch = new Map<string, number>();
-  for (const t of compared) perBranch.set(BRANCH[t], (perBranch.get(BRANCH[t]) ?? 0) + 1);
+  for (const t of compared) perBranch.set(BRANCH[t], (perBranch.get(BRANCH[t]) ?? 0) + themeWeight(profile, t));
   let dist = 0;
   const gaps: { t: string; gap: number }[] = [];
   for (const t of compared) {
     const gap = Math.abs(profile[t]! - stanceValue(mine[t])) / 2;
     gaps.push({ t, gap });
-    dist += gap / perBranch.get(BRANCH[t])!;
+    dist += (themeWeight(profile, t) * gap) / perBranch.get(BRANCH[t])!;
   }
   const raw = perBranch.size ? 100 * (1 - dist / perBranch.size) : 0;
   const n = compared.length;
