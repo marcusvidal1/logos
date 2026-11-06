@@ -1,0 +1,93 @@
+---
+// Termos de uso do site
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+
+<Base title="Termos de uso · logos" description="O que você pode e o que não pode fazer com o conteúdo do logos.">
+  <Header />
+  <main class="wrap terms">
+    <span class="eyebrow">Termos de uso</span>
+    <h1>O que você pode fazer com o logos</h1>
+    <p class="lead">
+      O logos é um projeto pessoal, feito com muitas horas de pesquisa e escrita. Estes termos existem para que ele continue crescendo
+      com quem quiser colaborar, e não seja copiado.
+    </p>
+
+    <h2>Pode, à vontade</h2>
+    <ul>
+      <li>Fazer os testes quantas vezes quiser, de graça.</li>
+      <li>Compartilhar o link do seu resultado e falar sobre ele, em qualquer lugar.</li>
+      <li>Citar trechos curtos do site, com o crédito "logos" e o link para o site.</li>
+      <li>Usar o logos em sala de aula ou numa conversa, mandando as pessoas para o site.</li>
+    </ul>
+
+    <h2>Não pode sem autorização</h2>
+    <ul>
+      <li>
+        Copiar ou reproduzir as perguntas, os casos, as explicações, as posições dos filósofos, as justificativas e as fontes, no todo ou em
+        grande parte, em outro site, aplicativo, livro ou produto, mesmo com outro visual ou com o texto reescrito.
+      </li>
+      <li>Coletar o conteúdo do site de forma automática, com robôs ou programas.</li>
+      <li>Usar o conteúdo para treinar ou alimentar sistemas de inteligência artificial.</li>
+      <li>Apresentar o logos, ou uma cópia dele, como se fosse seu.</li>
+    </ul>
+
+    <h2>Por quê</h2>
+    <p>
+      O código, os textos e a base de posições dos filósofos, com a seleção, a organização e as justificativas, são obra protegida pela
+      Lei de Direitos Autorais (Lei 9.610/98). Todos os direitos são reservados ao autor, Marcus Vidal.
+    </p>
+
+    <h2>Quer colaborar?</h2>
+    <p>
+      Ótimo: é exatamente isso que o projeto procura. Sugestões, correções, ajuda na pesquisa dos filósofos e ideias são muito bem-vindas.
+      Escreva para <a href="mailto:marcusvidal99@gmail.com?subject=logos">marcusvidal99@gmail.com</a>.
+    </p>
+
+    <p class="muted terms-date">Atualizado em 6 de novembro de 2026.</p>
+  </main>
+  <Footer />
+</Base>
+
+<style>
+  .terms {
+    max-width: 720px;
+    padding-top: 64px;
+    padding-bottom: 72px;
+    display: grid;
+    gap: 16px;
+    justify-items: start;
+  }
+
+  .terms h1 {
+    font-size: clamp(1.9rem, 5vw, 2.6rem);
+  }
+
+  .terms h2 {
+    margin-top: 20px;
+    font-size: 1.25rem;
+  }
+
+  .terms ul {
+    margin: 0;
+    padding-left: 20px;
+    display: grid;
+    gap: 8px;
+    color: var(--ink-2);
+  }
+
+  .terms p {
+    color: var(--ink-2);
+  }
+
+  .terms a {
+    color: var(--primary);
+  }
+
+  .terms-date {
+    margin-top: 16px;
+    font-size: 0.85rem;
+  }
+</style>

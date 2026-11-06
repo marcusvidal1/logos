@@ -38,4 +38,4 @@ A verificação automática do GitHub roda os passos 1 e 2 em todo pull request.
 
 ## Licença das contribuições
 
-Ao abrir um pull request, você concorda que a sua contribuição seja publicada sob as licenças do projeto: [MIT](LICENSE) para código e [CC BY-NC-SA 4.0](LICENSE-CONTEUDO.md) para conteúdo. Envie só o que você escreveu ou tem direito de compartilhar.
+O logos é de todos os direitos reservados (veja [LICENSE](LICENSE)). Ao abrir um pull request ou mandar uma sugestão, você autoriza que ela seja usada no projeto, com crédito quando você quiser. Envie só o que você escreveu ou tem direito de compartilhar.

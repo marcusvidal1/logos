@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "description": "Teste de filosofia: descubra que filósofo pensa como você.",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "repository": {
     "type": "git",
     "url": "https://github.com/marcusvidal1/logos"

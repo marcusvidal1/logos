@@ -79,5 +79,4 @@ Issues e pull requests são bem-vindos, de correções de texto a melhorias no c
 
 ## Licença
 
-- **Código** (tudo fora de `docs/` e dos dados em `src/data/`): [MIT](LICENSE).
-- **Conteúdo** (`docs/` e os dados em `src/data/`: perguntas, teses, posições, textos e metodologia): [CC BY-NC-SA 4.0](LICENSE-CONTEUDO.md). Pode ser reutilizado com crédito, sem uso comercial e com a mesma licença.
+Todos os direitos reservados. O código, as perguntas, as posições dos filósofos e os textos não podem ser copiados nem reutilizados sem autorização: veja [LICENSE](LICENSE) e os [termos de uso](https://logos-filosofia.vercel.app/termos). Quem quiser colaborar é bem-vindo: escreva para marcusvidal99@gmail.com.
