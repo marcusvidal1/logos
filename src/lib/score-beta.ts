@@ -10,8 +10,12 @@ import { UNCLEAR, PRIOR_DIMS, PRIOR_MATCH } from "./score";
 //    o mesmo vale para o filósofo que suspende ou recusa o tema. Assim, "não sei" contra
 //    quem tem posição conta como distância 50, e não some da conta.
 // 2. Mínimo para disputar o primeiro lugar: 8 dos 27 temas em comum.
+// 3. O caso concreto (pergunta com cena, na segunda volta) pesa o dobro da tese: o que a pessoa
+//    responde diante de um caso diz mais do que a concordância com uma ideia geral.
+//    Na simulação, peso 2 mantém o acerto (97%); peso 3 cai para 96%.
 // "Não entendi a pergunta" continua fora da conta: é sobre a pergunta, não sobre o tema.
 export const BETA_MIN_THEMES = 8;
+export const CASE_WEIGHT = 2;
 
 interface Stance {
   v?: number;
@@ -40,13 +44,42 @@ export function betaProfile(answers: number[]): BetaProfile {
     if (v === UNCLEAR || v == null) return;
     if (v === 0) acc[q.dim].dunno++;
     else {
-      acc[q.dim].total += ((v - 3) / 2) * q.dir;
-      acc[q.dim].count++;
+      const w = q.scene ? CASE_WEIGHT : 1;
+      acc[q.dim].total += w * ((v - 3) / 2) * q.dir;
+      acc[q.dim].count += w;
     }
   });
   return Object.fromEntries(
     THEMES.map((t) => [t, acc[t].count ? acc[t].total / acc[t].count : acc[t].dunno ? 0 : null]),
   );
+}
+
+// Teoria e prática: temas em que a resposta à tese e a resposta ao caso apontam para lados opostos
+export interface Contradiction {
+  theme: string;
+  thesis: { text: string; agreed: boolean };
+  case: { text: string; agreed: boolean };
+}
+
+export function contradictions(answers: number[]): Contradiction[] {
+  const out: Contradiction[] = [];
+  for (const t of THEMES) {
+    const idx = BETA.questions.map((q, i) => (q.dim === t ? i : -1)).filter((i) => i >= 0);
+    const ti = idx.find((i) => !BETA.questions[i].scene);
+    const ci = idx.find((i) => BETA.questions[i].scene);
+    if (ti == null || ci == null) continue;
+    const [vt, vc] = [answers[ti], answers[ci]];
+    // Só respostas com lado: concordo ou discordo (com ou sem "totalmente")
+    if (![1, 2, 4, 5].includes(vt) || ![1, 2, 4, 5].includes(vc)) continue;
+    const side = (v: number, dir: number) => Math.sign(v - 3) * dir;
+    if (side(vt, BETA.questions[ti].dir) === side(vc, BETA.questions[ci].dir)) continue;
+    out.push({
+      theme: THESIS[t].name,
+      thesis: { text: BETA.questions[ti].text, agreed: vt > 3 },
+      case: { text: BETA.questions[ci].text, agreed: vc > 3 },
+    });
+  }
+  return out;
 }
 
 const stanceValue = (s: Stance) => (typeof s.v === "number" ? s.v / 50 - 1 : 0);

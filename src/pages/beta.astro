@@ -46,6 +46,14 @@ import { BETA } from "../data/questions";
           <h3>Também perto de você</h3>
           <ol class="r-next" id="r-next"></ol>
         </div>
+        <div class="r-group" id="r-contra-group" hidden>
+          <h3>Na teoria e na prática</h3>
+          <p class="r-contra-lead">
+            Nestes temas, a sua resposta à ideia geral e a sua resposta ao caso concreto apontam para lados opostos. Não é erro:
+            muitas vezes concordamos com uma ideia e, diante de um caso, pensamos diferente. Na conta, o caso pesa o dobro.
+          </p>
+          <ul class="r-reasons" id="r-contra"></ul>
+        </div>
         <p class="muted beta-note" id="r-none" hidden>Você respondeu poucos temas para comparar com algum filósofo.</p>
       </div>
 
@@ -67,7 +75,7 @@ import { BETA } from "../data/questions";
 <script>
   import { BETA } from "../data/questions";
   import { UNCLEAR } from "../lib/score";
-  import { betaProfile, rankBeta, type Reason } from "../lib/score-beta";
+  import { betaProfile, rankBeta, contradictions, type Reason } from "../lib/score-beta";
 
   const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
   const reasonItem = (r: Reason) =>
@@ -79,9 +87,18 @@ import { BETA } from "../data/questions";
     const ranked = rankBeta(betaProfile(answers));
     const eligible = ranked.filter((m) => m.eligible);
     document.getElementById("result")!.hidden = false;
+    const contra = contradictions(answers);
+    const verb = (agreed: boolean) => (agreed ? "concordou com" : "discordou de");
+    document.getElementById("r-contra-group")!.hidden = !contra.length;
+    document.getElementById("r-contra")!.innerHTML = contra
+      .map(
+        (c) =>
+          `<li><span>${esc(c.theme)}</span>Você ${verb(c.thesis.agreed)} "${esc(c.thesis.text)}"<small>No caso, ${verb(c.case.agreed)} "${esc(c.case.text)}"</small></li>`,
+      )
+      .join("");
     if (!eligible.length) {
       document.getElementById("r-none")!.hidden = false;
-      document.querySelectorAll<HTMLElement>("#result .r-group, #result .r-name, #result .r-lead").forEach((e) => (e.hidden = true));
+      document.querySelectorAll<HTMLElement>("#result .r-group:not(#r-contra-group), #result .r-name, #result .r-lead").forEach((e) => (e.hidden = true));
       return;
     }
     const [top, ...rest] = eligible;
@@ -251,6 +268,11 @@ import { BETA } from "../data/questions";
 
   .r-tie {
     font-weight: 600;
+  }
+
+  .r-contra-lead {
+    font-size: 0.92rem;
+    color: var(--ink-2);
   }
 
   .r-group {
