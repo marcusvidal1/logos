@@ -4,6 +4,7 @@ import Base from "../layouts/Base.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import { BETA, CASOS } from "../data/questions";
+import posicoes from "../data/beta-posicoes.json";
 
 // Constelação em forma de λ, o símbolo do logos
 const main = [[140, 86, 3.4], [162, 128, 2.6], [184, 170, 4.2], [207, 214, 2.8], [233, 262, 3], [262, 312, 2.6], [292, 330, 3.4]];
@@ -13,6 +14,8 @@ const line = (pts: number[][]) => pts.map(([x, y]) => `${x},${y}`).join(" ");
 
 const cases = CASOS.questions.length;
 const full = BETA.questions.length;
+// Quantos filósofos o teste compara hoje: cresce sozinho quando a pesquisa acrescenta nomes
+const names = Object.keys(posicoes).length;
 
 const discover = [
   { title: "Seu filósofo", text: "Quem tem as posições mais parecidas com as suas, com uma apresentação curta dele." },
@@ -39,6 +42,10 @@ const faq = [
   {
     q: "Como o resultado é calculado?",
     a: "Cada resposta mostra de que lado de um tema você está, e o quanto. Comparamos você com cada filósofo só nos temas em que há posição documentada dele. Para ficar em primeiro lugar, o filósofo precisa ter posição em pelo menos 12 dos 27 temas; quem tem menos aparece à parte, quando concorda com você. A conta também corrige a vantagem de quem tem poucos temas, que por acaso concorda com mais gente.",
+  },
+  {
+    q: "Vão entrar mais filósofos?",
+    a: `Sim. O teste começa com ${names} nomes conhecidos, e a lista cresce conforme a pesquisa avança: cada filósofo novo entra quando tiver posições documentadas em temas suficientes. Por isso, um resultado antigo pode mudar quando você abrir o link de novo: as suas respostas são as mesmas, mas a comparação passa a incluir os nomes novos.`,
   },
   {
     q: "Meus dados ficam salvos?",
@@ -69,7 +76,7 @@ const faq = [
           <li>Grátis</li>
           <li>Sem cadastro</li>
           <li>{cases} ou {full} perguntas</li>
-          <li>20 filósofos</li>
+          <li>{names} filósofos, e mais a caminho</li>
         </ul>
       </div>
       <svg class="hero-sky" viewBox="0 0 400 400" role="img" aria-label="Uma constelação em forma da letra lambda, o símbolo do logos">
@@ -125,7 +132,7 @@ const faq = [
         </li>
         <li>
           <h3>Descubra</h3>
-          <p>Suas respostas são comparadas com as posições documentadas de 20 filósofos, cada uma com a obra de onde vem.</p>
+          <p>Suas respostas são comparadas com as posições documentadas de {names} filósofos, cada uma com a obra de onde vem. A lista cresce conforme a pesquisa avança.</p>
         </li>
       </ol>
     </section>

@@ -178,7 +178,7 @@ export function betaResultPage(profile: BetaProfile, ranked: BetaMatch[], review
       ${apart ? gapCard(apart, name, true) : ""}
     </ul>
     <div class="res-coverage">
-      <p>Comparamos <strong>${top.compared} temas</strong>: só aqueles em que você respondeu e há uma posição de ${esc(name)} documentada na pesquisa, com obra e trecho. Concordar, aqui, quer dizer estar do mesmo lado do tema. A ordem dos filósofos não é só essa contagem: a conta também corrige a vantagem de quem tem poucos temas documentados, que por acaso concorda com mais gente. É um índice do site, não uma medida científica.</p>
+      <p>Comparamos <strong>${top.compared} temas</strong>: só aqueles em que você respondeu e há uma posição de ${esc(name)} documentada na pesquisa, com obra e trecho. Concordar, aqui, quer dizer estar do mesmo lado do tema. A ordem dos filósofos não é só essa contagem: a conta também corrige a vantagem de quem tem poucos temas documentados, que por acaso concorda com mais gente. É um índice do site, não uma medida científica. A lista de filósofos cresce conforme a pesquisa avança; se você abrir este link no futuro, o resultado pode incluir nomes novos.</p>
       ${
         undocumented.length
           ? `<details class="bres-more"><summary>Em ${undocumented.length} ${undocumented.length === 1 ? "tema" : "temas"} não há posição documentada de ${esc(name)}</summary><p class="muted">${esc(undocumented.join("; "))}.</p></details>`
