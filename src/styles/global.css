@@ -216,16 +216,6 @@ button {
   box-shadow: var(--shadow);
 }
 
-.section {
-  padding: 72px 0;
-}
-
-@media (min-width: 720px) {
-  .section {
-    padding: 104px 0;
-  }
-}
-
 .section-head {
   display: grid;
   gap: 14px;
@@ -248,42 +238,6 @@ button {
   letter-spacing: -0.02em;
   color: var(--primary-ink);
   background: var(--primary);
-}
-
-/* Barra de eixo: dois polos, marcador na posição */
-.bar {
-  position: relative;
-  height: 8px;
-  border-radius: 999px;
-  background: linear-gradient(90deg, var(--left), var(--surface-2) 50%, var(--right));
-  opacity: 0.9;
-}
-
-.bar-dot {
-  position: absolute;
-  top: 50%;
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
-  background: var(--surface);
-  border: 3px solid var(--ink);
-  transform: translate(-50%, -50%);
-}
-
-.bar-split {
-  display: flex;
-  height: 8px;
-  border-radius: 999px;
-  overflow: hidden;
-  background: var(--surface-2);
-}
-
-.bar-split > span:first-child {
-  background: var(--left);
-}
-
-.bar-split > span:last-child {
-  background: var(--right);
 }
 
 .sr-only {
@@ -322,29 +276,11 @@ button {
 
 .rosa-ring,
 .rosa-spoke,
-.rosa-mid {
-  fill: none;
-  stroke: var(--line);
-  stroke-width: 1.2;
-}
-
-.rosa-mid {
-  stroke: var(--ink-3);
-  stroke-dasharray: 4 5;
-  opacity: 0.6;
-}
 
 .rosa-label {
   font-family: var(--font-body);
   font-size: 14px;
   fill: var(--ink-3);
-}
-
-.rosa-shape {
-  fill: color-mix(in srgb, var(--primary) 20%, transparent);
-  stroke: var(--primary);
-  stroke-width: 2.5;
-  stroke-linejoin: round;
 }
 
 .rosa-dot {
@@ -390,31 +326,6 @@ button {
   text-transform: uppercase;
   color: var(--accent);
   font-weight: 600;
-}
-
-.rosa-mini {
-  width: 44px;
-  height: 44px;
-  flex-shrink: 0;
-}
-
-.rosa-mini .rosa-ring {
-  stroke: color-mix(in srgb, var(--ink-3) 45%, transparent);
-}
-
-.rosa-mini .rosa-spoke {
-  stroke: color-mix(in srgb, var(--ink-3) 25%, transparent);
-  stroke-width: 0.8;
-}
-
-.rosa-mini .rosa-mid {
-  stroke-dasharray: 2 3;
-  stroke-width: 0.8;
-}
-
-.rosa-mini .rosa-shape {
-  fill: color-mix(in srgb, var(--primary) 30%, transparent);
-  stroke-width: 1.6;
 }
 
 /* Faixa grega */
