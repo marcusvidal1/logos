@@ -1,20 +1,19 @@
-// Página de resultado do beta: mesmo desenho do resultado antigo (render.ts, result.css),
-// com os dados da pesquisa nova (27 temas, posições com fonte, uma obra por filósofo).
-// Ainda sem escolas: elas vêm da etapa 7 da pesquisa.
+// Página de resultado: o filósofo mais parecido, por que ele, os próximos, livros, quem mais discorda
+// e o perfil por tema. O desenho vem de result.css e das regras em resultado.astro.
 import { PHILOSOPHERS } from "../data/philosophers";
-import obras from "../data/beta-obras.json";
-import { avatar, meandro } from "./render";
+import obras from "../data/obras.json";
+import { avatar, meandro } from "./html";
 import {
   THESIS,
   THEMES_BY_BRANCH,
   positionOf,
   stanceOf,
   themeGaps,
-  type RankedMatch as BetaMatch,
-  type BetaProfile,
+  type RankedMatch as Match,
+  type Profile,
   themeWeight,
   type ThemeGap,
-} from "./score-beta";
+} from "./score";
 
 const OBRAS = obras as Record<string, { titulo: string; autor: string; porque: string; editora: string; ano: string | number; url: string }>;
 const esc = (s: string | number) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -62,7 +61,7 @@ function gapCard(g: ThemeGap, name: string, apart = false): string {
 
 // Constelação: uma estrela por tema, as da mesma frente ligadas. Para fora, mais perto da
 // tese da direita do tema (polo 100); no anel do meio, você ficou no meio ou disse "não sei".
-function constellation(profile: BetaProfile): string {
+function constellation(profile: Profile): string {
   const R = 150;
   // Cada frente ocupa 1/8 do círculo, seja qual for o número de temas; os temas se espalham dentro dela
   const F = THEMES_BY_BRANCH.length;
@@ -127,7 +126,7 @@ function ideasBox(p: { id: string; idea: string; ideaNote?: string; ideaParaphra
   </div>`;
 }
 
-function hero(m: BetaMatch, tie: BetaMatch | undefined, profile: BetaProfile): string {
+function hero(m: Match, tie: Match | undefined, profile: Profile): string {
   const p = m.philosopher;
   return `
   <section class="res-hero">
@@ -146,7 +145,7 @@ function hero(m: BetaMatch, tie: BetaMatch | undefined, profile: BetaProfile): s
 
 const divider = `<div class="res-divider">${meandro()}</div>`;
 
-export function betaResultPage(profile: BetaProfile, ranked: BetaMatch[], reviewed: number): string {
+export function resultPage(profile: Profile, ranked: Match[], reviewed: number): string {
   const eligible = ranked.filter((m) => m.eligible);
   const [top, ...rest] = eligible;
   const tie = rest[0] && Math.abs(rest[0].z - top.z) < 0.05 ? rest[0] : undefined;

@@ -64,20 +64,20 @@ import "../styles/result.css";
 </Base>
 
 <script>
-  import { BETA, CASES_FROM } from "../data/questions";
+  import { IDEIAS, CASES_FROM } from "../data/questions";
   import { UNCLEAR } from "../lib/score";
-  import { meandro } from "../lib/render";
-  import { betaResultPage } from "../lib/render-beta";
+  import { meandro } from "../lib/html";
+  import { resultPage } from "../lib/result";
   import {
-    betaProfile,
-    rankBeta,
+    profileOf,
+    rank,
     contradictions,
     applyReview,
     encodeReview,
     decodeReview,
     type Review,
     type Contradiction,
-  } from "../lib/score-beta";
+  } from "../lib/score";
 
   const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
   const $ = (id: string) => document.getElementById(id)!;
@@ -138,21 +138,21 @@ import "../styles/result.css";
   }
 
   function showResult(original: number[], review: Review) {
-    const profile = betaProfile(applyReview(original, review));
-    const ranked = rankBeta(profile, isCases);
+    const profile = profileOf(applyReview(original, review));
+    const ranked = rank(profile, isCases);
     $("feedback").hidden = false;
     if (!ranked.some((m) => m.eligible)) {
       $("none").hidden = false;
       return;
     }
-    $("full").innerHTML = betaResultPage(profile, ranked, Object.keys(review).length);
+    $("full").innerHTML = resultPage(profile, ranked, Object.keys(review).length);
     $("full").hidden = false;
     document.title = `${ranked[0].philosopher.name} · logos`;
   }
 
   // Modo de 27 (&m=casos): só os casos; as ideias gerais entram como não respondidas
   const isCases = params.get("m") === "casos";
-  const size = isCases ? BETA.questions.length - CASES_FROM : BETA.questions.length;
+  const size = isCases ? IDEIAS.questions.length - CASES_FROM : IDEIAS.questions.length;
   const code = params.get("r") ?? "";
   const valid = new RegExp(`^[0-${UNCLEAR}]{${size}}$`).test(code);
   // Link da primeira versão do site (sem a marca b= do teste novo, ou de outro tamanho)
@@ -277,7 +277,7 @@ import "../styles/result.css";
 
 
 
-  /* Resultado do beta: o desenho vem de result.css; aqui só o que é novo */
+  /* Resultado: o desenho vem de result.css; aqui só o que é específico desta página */
   .beta-full :global(.bres-poles) {
     display: grid;
     grid-template-columns: 1fr 1fr;

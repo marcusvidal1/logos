@@ -1,1920 +1,1730 @@
 [
  {
-  "id": "materia",
-  "mode": "dialogo",
-  "dim": "fisico",
+  "id": "T-01",
+  "version": "teses-4:E37:p100:39",
+  "mode": "beta",
+  "dim": "E37",
+  "branchName": "Religião, morte e sentido da vida",
+  "themeName": "Existência divina",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "afirmação",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Tudo o que existe é, no fundo, feito de matéria e energia.",
-  "understand": "É a pergunta mais antiga da metafísica: o mundo se resume ao que a física descreve, ou existe algo além disso, como ideias, almas ou espírito? A melhor razão para concordar é o sucesso da ciência: até hoje, cada fenômeno bem explicado foi explicado por causas físicas. A melhor razão para discordar é que algumas coisas, como a experiência de sentir, os números ou o próprio pensamento, parecem não caber nessa descrição. A resposta não diz se você é religioso: há dualistas sem religião e religiosos que tentam conciliar fé e fisicalismo.",
-  "examples": {
-   "pro": "Uma pedra, uma árvore e o seu cérebro são feitos das mesmas partículas.",
-   "con": "A dor de bater o dedo na quina da mesa não parece ser só partículas em movimento."
-  },
-  "options": null,
-  "terms": "<em>fisicalismo</em> (ou materialismo) contra <em>dualismo</em> e <em>idealismo</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/physicalism/\">physicalism</a>, SEP <a href=\"https://plato.stanford.edu/entries/dualism/\">dualism</a>."
- },
- {
-  "id": "mente",
-  "mode": "dialogo",
-  "dim": "fisico",
-  "dir": -1,
-  "kind": "dilema",
-  "origin": "dilema (histórico: Jackson, 1982)",
-  "scene": "Imagine uma cientista que passou a vida num quarto preto e branco e dispõe de toda a informação física sobre a visão das cores, não apenas da ciência de sua época. Um dia ela sai e vê o vermelho pela primeira vez.",
-  "text": "Ao ver o vermelho, ela aprende algo novo, que nenhuma ciência física poderia ter ensinado.",
-  "understand": "É o \"quarto de Mary\", experimento mental de Frank Jackson (1982). Se ela aprende algo, a experiência consciente seria mais do que fatos físicos. A melhor razão para concordar: parece óbvio que ver o vermelho traz uma novidade. A melhor razão para discordar: talvez ela só ganhe uma nova <em>habilidade</em> (reconhecer, imaginar), ou talvez, sabendo mesmo <em>toda</em> a física, já soubesse como é. Concordar não obriga você a acreditar em almas; obriga só a duvidar de que a física diga tudo.",
+  "text": "Existe Deus ou alguma realidade divina.",
+  "understand": "\"Divino\" aqui pode ser o Deus das religiões, uma força impessoal ou a própria natureza entendida como sagrada. A pergunta é só se existe algo assim, não qual religião está certa nem se esse divino age no mundo.",
   "examples": null,
   "options": null,
-  "terms": "<em>argumento do conhecimento</em>, <em>qualia</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "name": "Frank Jackson",
-      "role": "proponente",
-      "note": "Em 1982, argumentou que Mary aprende algo que não estava em toda a informação física disponível. Esta é sua posição naquele artigo; posteriormente abandonou a conclusão contra o fisicalismo.",
-      "evidence": {
-       "title": "Epiphenomenal Qualia (1982)",
-       "locator": "seção I, p. 130",
-       "url": "https://opessoa.fflch.usp.br/sites/opessoa.fflch.usp.br/files/Epiphenomenal-Qualia.pdf#page=5"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/qualia-knowledge/\">qualia-knowledge</a>; IEP <a href=\"https://iep.utm.edu/know-arg/\">know-arg</a>."
- },
- {
-  "id": "escolha-propria",
-  "mode": "dialogo",
-  "dim": "livre",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "Quando faço o que decidi, por minhas próprias razões e sem ninguém me forçar, a escolha é livre de verdade.",
-  "understand": "A pergunta é se existe liberdade de verdade nas nossas escolhas. Para os <strong>compatibilistas</strong> (Hobbes, Locke, Hume, Mill), ser livre é agir pela própria vontade, sem coação, mesmo que essa vontade tenha causas. Para os <strong>libertaristas</strong> (Kant, Sartre, William James), é preciso mais, mas eles também concordariam com esta frase. Quem discorda são os que veem a sensação de liberdade como ilusão. A melhor razão para concordar: é exatamente essa diferença, entre decidir e ser forçado, que usamos para elogiar, culpar e prometer. A melhor razão para discordar: se as minhas razões vieram de causas que eu não escolhi, \"minhas próprias razões\" é só o nome do último elo da corrente. Concordar não diz se você acredita que tudo tem causa; isso é a pergunta 25. Quem concorda com as duas está perto do compatibilismo.",
-  "examples": {
-   "pro": "Você pensou, pesou os prós e os contras e decidiu mudar de emprego, sem ninguém mandar nem ameaçar.",
-   "con": "As razões que pesaram vieram da sua criação, do seu temperamento e do que você viveu, e você não escolheu nada disso."
-  },
-  "options": null,
-  "terms": "<em>compatibilismo</em>, <em>libertarismo</em> (sobre o livre-arbítrio, não o político), <em>possibilidades alternativas</em>, <em>determinismo radical</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "Para ir além: se o tempo voltasse e tudo fosse igual, você poderia ter escolhido diferente? Libertaristas dizem que sim; compatibilistas, em geral, que não, e que isso não tira a liberdade. SEP <a href=\"https://plato.stanford.edu/entries/alternative-possibilities/\">alternative-possibilities</a>."
-  ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/freewill/\">freewill</a>, SEP <a href=\"https://plato.stanford.edu/entries/compatibilism/\">compatibilism</a>, SEP <a href=\"https://plato.stanford.edu/entries/incompatibilism-theories/\">incompatibilism-theories</a>."
+  "notes": [],
+  "refs": ""
  },
  {
-  "id": "cerebro",
-  "mode": "dialogo",
-  "dim": "livre",
+  "id": "T-02",
+  "version": "teses-4:E21:p0:81",
+  "mode": "beta",
+  "dim": "E21",
+  "branchName": "Ética e vida boa",
+  "themeName": "Objetividade da moral",
   "dir": -1,
-  "kind": "dilema",
-  "origin": "dilema (histórico: Libet, 1983)",
-  "scene": "Num experimento de 1983, Benjamin Libet pediu que pessoas mexessem o dedo quando quisessem. Ele registrou atividade no cérebro preparando o movimento alguns décimos de segundo antes de elas relatarem que tinham decidido. Os cientistas ainda discutem o que essa atividade significa.",
-  "text": "Se o cérebro se prepara antes de eu perceber que decidi, a sensação de escolher livremente é uma ilusão.",
-  "understand": "A questão é se a sensação de ser o autor das próprias escolhas corresponde ao que acontece. A melhor razão para concordar: se a decisão já está em curso antes da consciência, \"eu escolhi\" parece um comentário feito depois. A melhor razão para discordar: o experimento mede um movimento trivial, sem razões em jogo; o próprio Libet achava que ainda podemos vetar o movimento; e críticos como Alfred Mele mostram que a atividade medida pode ser preparação, não decisão. Concordar não diz que você acha que ninguém é responsável por nada; diz só que desconfia da sensação de liberdade.",
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "O certo e o errado dependem, no fim, das preferências e dos costumes das pessoas.",
+  "understand": "A pergunta é se existem exigências morais que valem para todos, mesmo quando uma sociedade inteira pensa diferente, ou se o certo e o errado são criados pelas pessoas e pelas culturas.",
   "examples": null,
   "options": null,
-  "terms": "<em>epifenomenismo da vontade</em>, <em>experimentos de Libet</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/freewill/\">freewill</a>, SEP <a href=\"https://plato.stanford.edu/entries/compatibilism/\">compatibilism</a>. Leitura crítica: Alfred Mele, <em>Free: Why Science Hasn't Disproved Free Will</em> (2014)."
+  "refs": ""
  },
  {
-  "id": "matematica",
-  "mode": "dialogo",
-  "dim": "razao",
+  "id": "T-03",
+  "version": "teses-4:E01:p100:59",
+  "mode": "beta",
+  "dim": "E01",
+  "branchName": "Realidade e existência",
+  "themeName": "Constituição da realidade",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "afirmação",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Algumas verdades, como as da matemática, podem ser conhecidas só pensando, sem observar o mundo.",
-  "understand": "O debate é sobre a fonte do conhecimento. A melhor razão para concordar: certas verdades parecem necessárias e universais, e nenhuma observação mostra que algo <em>tem</em> de ser assim. A melhor razão para discordar: talvez a matemática seja uma generalização muito antiga da experiência, ou uma ferramenta que poderíamos revisar. Concordar não faz de você alguém que despreza a ciência; quase todos os racionalistas também observam o mundo.",
-  "examples": {
-   "pro": "Você não precisa contar maçãs para saber que 7 + 5 = 12.",
-   "con": "Uma criança só aprende o que é \"sete\" contando coisas."
-  },
-  "options": null,
-  "terms": "<em>conhecimento a priori</em>, <em>racionalismo</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/apriori/\">apriori</a>, SEP <a href=\"https://plato.stanford.edu/entries/rationalism-empiricism/\">rationalism-empiricism</a>."
- },
- {
-  "id": "folha-branco",
-  "mode": "dialogo",
-  "dim": "razao",
-  "dir": -1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "Nascemos como uma folha em branco: tudo o que sabemos vem da experiência.",
-  "understand": "É a tese da <em>tábula rasa</em>. A pergunta é se a mente já vem com ideias ou estruturas prontas, ou se é toda preenchida pelo que vivemos. A melhor razão para concordar: não há como apontar uma ideia que alguém tenha sem nunca ter vivido nada. A melhor razão para discordar: aprender exige alguma estrutura prévia, como as noções de espaço, tempo e causa, sem a qual a experiência nem se organizaria. Atenção: concordar com a origem das ideias não obriga a negar a pergunta 5. Locke, o pai da \"folha em branco\", achava a matemática demonstrável só pensando, a partir das ideias já adquiridas.",
-  "examples": {
-   "pro": "Um recém-nascido não sabe nada sobre o mundo.",
-   "con": "Nas primeiras horas de vida, um bebê já segue com os olhos um desenho de rosto mais do que um desenho embaralhado (Goren, Sarty e Wu, 1975), e com poucos dias prefere a voz da mãe à de outra mulher (DeCasper e Fifer, 1980)."
-  },
-  "options": null,
-  "terms": "<em>empirismo</em>, <em>inatismo</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/innateness-history/\">innateness-history</a>, SEP <a href=\"https://plato.stanford.edu/entries/rationalism-empiricism/\">rationalism-empiricism</a>."
- },
- {
-  "id": "verdade-independente",
-  "mode": "dialogo",
-  "dim": "verdade",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "Existe uma verdade sobre as coisas que não depende do que pessoas ou culturas pensam.",
-  "understand": "Para realistas, a verdade está no mundo; para outros, ela depende de linguagem, cultura ou utilidade. A melhor razão para concordar: sem uma verdade independente, não haveria sentido em dizer que alguém se enganou. A melhor razão para discordar: nunca temos acesso ao mundo fora da nossa linguagem e dos nossos conceitos, então \"a verdade em si\" seria uma ideia vazia. Concordar não quer dizer achar que já sabemos a verdade sobre tudo; dá para ser realista e muito cauteloso ao mesmo tempo (veja o raio 5).",
-  "examples": {
-   "pro": "Se toda a humanidade acreditasse que a Terra é plana, ela continuaria redonda.",
-   "con": "Plutão deixou de ser planeta em 2006 porque a União Astronômica Internacional mudou a definição de \"planeta\"."
-  },
-  "options": null,
-  "terms": "<em>realismo</em>, <em>teoria da correspondência</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/truth/\">truth</a>, SEP <a href=\"https://plato.stanford.edu/entries/truth-correspondence/\">truth-correspondence</a>."
- },
- {
-  "id": "poder-verdade",
-  "mode": "dialogo",
-  "dim": "verdade",
-  "dir": -1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "O que uma sociedade aceita como verdade é definido por quem tem poder, e não existe um ponto de vista neutro acima disso.",
-  "understand": "O item antigo dizia só que a verdade aceita \"depende muito\" do poder, o que quase todo mundo aceita sem tomar posição sobre a verdade em si. A segunda metade (\"não existe um ponto de vista neutro\") liga a frase ao raio. A melhor razão para concordar: a história mostra \"verdades\" científicas e morais que serviam a quem mandava. A melhor razão para discordar: descobrir a origem de uma ideia não diz se ela é falsa, e a própria denúncia do poder pressupõe que existem fatos sobre o poder. Concordar não é achar que todo conhecimento é mentira; é achar que nenhum está acima da disputa. Marx, Nietzsche e Foucault são citados com frequência aqui, mas a posição deles sobre a verdade em si é disputada (veja os dossiês), por isso não aparecem abaixo.",
-  "examples": {
-   "pro": "A homossexualidade constou como doença na classificação da Organização Mundial da Saúde até 1990, quando a Assembleia Mundial da Saúde aprovou retirá-la.",
-   "con": "A Terra girava em torno do Sol mesmo quando Galileu foi condenado, em 1633, por defender isso."
-  },
-  "options": null,
-  "terms": "<em>construtivismo social</em>, <em>genealogia</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/truth/\">truth</a>, SEP <a href=\"https://plato.stanford.edu/entries/foucault/\">foucault</a>."
- },
- {
-  "id": "certeza",
-  "mode": "dialogo",
-  "dim": "certeza",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "Podemos ter certeza absoluta de pelo menos algumas coisas.",
-  "understand": "Os céticos dizem que sempre podemos estar enganados; outros procuram ao menos um ponto firme que resista a qualquer dúvida. A melhor razão para concordar: algumas coisas parecem impossíveis de negar, como \"estou pensando agora\" ou \"algo não pode ser e não ser ao mesmo tempo\". A melhor razão para discordar: até essas certezas dependem do nosso raciocínio, que pode falhar. Discordar não faz de você alguém que não acredita em nada; dá para viver com crenças firmes sem certeza absoluta.",
-  "examples": {
-   "pro": "Mesmo duvidando de tudo, você não pode duvidar de que está duvidando.",
-   "con": "Você já teve certeza de algo que depois descobriu estar errado."
-  },
-  "options": null,
-  "terms": "<em>fundacionismo</em>, <em>ceticismo</em>, <em>falibilismo</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/skepticism/\">skepticism</a>, SEP <a href=\"https://plato.stanford.edu/entries/skepticism-ancient/\">skepticism-ancient</a>."
- },
- {
-  "id": "sonho",
-  "mode": "dialogo",
-  "dim": "certeza",
-  "dir": -1,
-  "kind": "dilema",
-  "origin": "dilema (cenário do site, com base em Descartes)",
-  "scene": "Ontem à noite você sonhou que estava acordado, lendo algo numa tela. No sonho, tudo parecia perfeitamente real.",
-  "text": "É impossível provar que eu não estou sonhando ou vivendo numa simulação agora.",
-  "understand": "Descartes usou o sonho e um gênio maligno para duvidar de tudo; a versão moderna é a hipótese da simulação. A melhor razão para concordar: qualquer prova que eu desse poderia fazer parte do sonho. A melhor razão para discordar: a própria ideia de sonho só faz sentido em contraste com a vigília, e exigir prova de tudo é pedir demais. O cenário é do site; a dúvida do sonho é de Descartes (<em>Meditações</em> I). Concordar não quer dizer que você acha que está sonhando, só que não dá para provar o contrário.",
+  "text": "Existe algo real que não é feito de matéria nem de energia.",
+  "understand": "A pergunta é sobre o que existe, não sobre o que a ciência já conseguiu explicar. \"Físico\" é tudo o que a física descreve, não só o que é sólido. Dizer que existe algo não físico não obriga ninguém a ser religioso.",
   "examples": null,
   "options": null,
-  "terms": "<em>argumento do sonho</em>, <em>ceticismo radical</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/skepticism/\">skepticism</a>, SEP <a href=\"https://plato.stanford.edu/entries/descartes-epistemology/\">descartes-epistemology</a>."
+  "refs": ""
  },
  {
-  "id": "causa-primeira",
-  "mode": "dialogo",
-  "dim": "divino",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "A existência do universo exige uma causa primeira, que podemos chamar de Deus.",
-  "understand": "É o argumento cosmológico: a cadeia de causas não pode recuar ao infinito, então algo teria começado tudo. A melhor razão para concordar: \"por que existe algo, e não nada?\" parece pedir uma resposta que não seja mais uma coisa do mundo. A melhor razão para discordar: se tudo precisa de causa, a causa primeira também precisaria; e talvez o universo simplesmente exista, ou a cadeia seja infinita. Atenção: dá para acreditar em Deus e rejeitar esta prova. Kant fez exatamente isso.",
-  "examples": {
-   "pro": "Cada coisa tem uma causa, que tem outra causa, que tem outra…, e a cadeia parece precisar de um começo.",
-   "con": "Se tudo precisa de uma causa, a causa primeira também precisaria de uma."
-  },
-  "options": null,
-  "terms": "<em>argumento cosmológico</em>, <em>primeiro motor</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/cosmological-argument/\">cosmological-argument</a>."
- },
- {
-  "id": "mal",
-  "mode": "dialogo",
-  "dim": "divino",
+  "id": "T-04",
+  "version": "teses-4:E07:p0:60",
+  "mode": "beta",
+  "dim": "E07",
+  "branchName": "Mente, identidade e liberdade",
+  "themeName": "Agência livre",
   "dir": -1,
   "kind": "afirmacao",
-  "origin": "afirmação",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Se existisse um Deus bom e todo-poderoso, não haveria tanto sofrimento inútil no mundo.",
-  "understand": "É o problema do mal, que desde Lactâncio (séc. IV) se atribui a Epicuro, embora não esteja nos textos dele. A melhor razão para concordar: um Deus que pode impedir o mal e não impede não seria bom. A melhor razão para discordar: talvez o sofrimento seja o preço de um bem maior, como a liberdade, ou talvez não tenhamos como julgar o que é \"inútil\". Concordar não é necessariamente ser ateu: o argumento atinge um Deus <em>bom e todo-poderoso</em>, não qualquer ideia do divino.",
-  "examples": {
-   "pro": "Terremotos e doenças fazem crianças sofrerem sem ter feito nada.",
-   "con": "Talvez um mundo com liberdade e leis naturais estáveis traga junto um sofrimento cujo sentido não conseguimos ver."
-  },
-  "options": null,
-  "terms": "<em>problema do mal</em>, <em>teodiceia</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/evil/\">evil</a>."
- },
- {
-  "id": "errado-sempre",
-  "mode": "dialogo",
-  "dim": "moral",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "Algumas coisas são erradas em qualquer época e em qualquer cultura.",
-  "understand": "A escravidão já era errada antes de ser proibida, ou passou a ser errada quando mudamos de opinião? A melhor razão para concordar: se a moral dependesse só da época, não daria para dizer que uma sociedade <em>progrediu</em> ao abolir a escravidão. A melhor razão para discordar: os valores variam muito entre culturas, e cada uma chama de natural o que aprendeu. Concordar não quer dizer achar que a <em>sua</em> cultura acertou em tudo, só que existe algo em que se pode acertar ou errar.",
-  "examples": {
-   "pro": "Hoje quase todos concordam que a escravidão era errada mesmo quando muitas sociedades a aceitavam.",
-   "con": "Comer certos animais é normal numa cultura e proibido em outra."
-  },
-  "options": null,
-  "terms": "<em>realismo moral</em>, <em>universalismo</em>, <em>relativismo</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/moral-relativism/\">moral-relativism</a>, SEP <a href=\"https://plato.stanford.edu/entries/natural-law-ethics/\">natural-law-ethics</a>."
- },
- {
-  "id": "criacao-humana",
-  "mode": "dialogo",
-  "dim": "moral",
-  "dir": -1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "Os valores morais são criações humanas, assim como a língua ou a culinária.",
-  "understand": "Se não existe um Deus nem uma natureza que defina o bem, a moral seria algo que inventamos. Isso a tornaria arbitrária, ou apenas humana? A melhor razão para concordar: é difícil dizer onde, no mundo físico, estaria o \"errado\". A melhor razão para discordar: se a moral fosse como a culinária, condenar a crueldade seria só uma questão de gosto. Concordar não quer dizer achar que tudo vale: uma língua também tem regras, e há criações humanas melhores que outras.",
-  "examples": {
-   "pro": "Cada povo tem a sua língua, a sua culinária e as suas regras.",
-   "con": "É difícil achar uma cultura que aprove torturar uma criança por diversão."
-  },
-  "options": null,
-  "terms": "<em>antirrealismo moral</em>, <em>construtivismo</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/moral-anti-realism/\">moral-anti-realism</a>, SEP <a href=\"https://plato.stanford.edu/entries/moral-relativism/\">moral-relativism</a>."
- },
- {
-  "id": "bonde",
-  "mode": "dialogo",
-  "dim": "resultado",
-  "dir": 1,
-  "kind": "dilema",
-  "origin": "dilema (histórico: Foot, 1967; Thomson, 1976)",
-  "scene": "Um bonde desgovernado vai atropelar cinco pessoas. Você está ao lado de uma alavanca que desvia o bonde para outro trilho, onde há uma pessoa.",
-  "text": "Eu devo puxar a alavanca: uma morte é menos ruim do que cinco.",
-  "understand": "É o dilema do bonde. Philippa Foot criou o caso em 1967, com o condutor do bonde; a versão da alavanca é de Judith Jarvis Thomson (1976). A melhor razão para concordar: cinco vidas contam mais que uma. A melhor razão para discordar: desviar faz de você a causa de uma morte que não aconteceria sem você, e as pessoas não são números que se somam. Concordar com este caso não faz de você utilitarista; muita gente puxa a alavanca e se recusa a empurrar alguém de uma ponte para parar o bonde.",
+  "text": "Nenhuma decisão humana é realmente livre; ela só parece ser.",
+  "understand": "A pergunta é só se a liberdade existe, não como ela funciona. Agir sem ninguém obrigando nem sempre basta para chamar uma decisão de livre. Se tudo tem uma causa é outra pergunta do teste.",
   "examples": null,
   "options": null,
-  "terms": "<em>consequencialismo</em>, <em>deontologia</em>, <em>doutrina do duplo efeito</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/doing-allowing/\">doing-allowing</a>, SEP <a href=\"https://plato.stanford.edu/entries/double-effect/\">double-effect</a>, SEP <a href=\"https://plato.stanford.edu/entries/consequentialism/\">consequentialism</a>."
+  "refs": ""
  },
  {
-  "id": "mentira",
-  "mode": "dialogo",
-  "dim": "resultado",
-  "dir": -1,
-  "kind": "dilema",
-  "origin": "dilema (histórico: Kant e Constant, 1797)",
-  "scene": "Um assassino bate à sua porta e pergunta onde está o seu amigo, que se escondeu dentro da sua casa.",
-  "text": "Mentir continua sendo errado, mesmo nessa situação.",
-  "understand": "Kant discutiu exatamente esse caso em 1797, respondendo a Benjamin Constant, e manteve que mentir é sempre errado. É um dos exemplos mais discutidos da ética do dever. A melhor razão para concordar: se a regra pode ser quebrada sempre que o resultado parece melhor, ela deixa de ser uma regra. A melhor razão para discordar: ninguém tem direito à verdade que vai usar para matar. Concordar não quer dizer que você entregaria o amigo; Kant mesmo admitia ficar calado ou recusar a resposta. A questão é se a mentira em si se torna certa.",
+  "id": "T-05",
+  "version": "teses-4:E29:p100:96",
+  "mode": "beta",
+  "dim": "E29",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Liberdade política e dano",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "O governo pode, em alguns casos, proibir um adulto de fazer algo só para protegê-lo de si mesmo.",
+  "understand": "A pergunta não é se a escolha é boa ou ruim. É se o governo pode proibi-la quando só a própria pessoa corre risco e ela sabe disso. Proibir para proteger outras pessoas é outra questão.",
   "examples": null,
   "options": null,
-  "terms": "<em>deontologia</em>, <em>imperativo categórico</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/kant-moral/\">kant-moral</a>, SEP <a href=\"https://plato.stanford.edu/entries/lying-definition/\">lying-definition</a>."
+  "refs": ""
  },
  {
-  "id": "vida-prazerosa",
-  "mode": "dialogo",
-  "dim": "prazer",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "Uma vida boa é, acima de tudo, uma vida com muito prazer e pouco sofrimento.",
-  "understand": "É o hedonismo. A melhor razão para concordar: caráter, amizade e sucesso parecem importar justamente porque nos fazem bem. A melhor razão para discordar: dá para imaginar uma vida cheia de prazer e vazia de sentido, e uma vida difícil que valeu a pena. Concordar não é defender festa sem fim: o hedonismo de Epicuro é feito de amigos, conversa e coisas simples.",
-  "examples": {
-   "pro": "Uma vida cheia de alegrias e quase sem dor parece uma vida boa.",
-   "con": "Muita gente admira uma vida difícil dedicada a uma causa, mesmo com pouco prazer."
-  },
-  "options": null,
-  "terms": "<em>hedonismo</em>, <em>eudaimonia</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/hedonism/\">hedonism</a>, SEP <a href=\"https://plato.stanford.edu/entries/well-being/\">well-being</a>."
- },
- {
-  "id": "maquina",
-  "mode": "dialogo",
-  "dim": "prazer",
+  "id": "T-06",
+  "version": "teses-4:E11:p0:67",
+  "mode": "beta",
+  "dim": "E11",
+  "branchName": "Conhecimento e verdade",
+  "themeName": "Conhecimento sem observação",
   "dir": -1,
-  "kind": "dilema",
-  "origin": "dilema (histórico: Nozick, 1974)",
-  "scene": "Cientistas criaram uma máquina que dá uma vida perfeita: sucesso, amor e prazer sem fim. Lá dentro, você não saberia que é tudo simulado.",
-  "text": "Eu recusaria a máquina: prefiro uma vida real, mesmo com menos prazer.",
-  "understand": "É a máquina de experiências de Robert Nozick (1974). Se só o prazer importa, entrar seria óbvio; Nozick achava que quase todos recusariam, porque queremos <em>fazer</em> coisas e <em>ser</em> alguém, não só ter a sensação. A melhor razão para concordar: o que conta é a vida acontecer de verdade. A melhor razão para discordar: quando a pergunta é invertida (você já está na máquina e pode sair), muita gente prefere ficar, o que sugere que a recusa pode ser apego ao conhecido. Concordar não diz que você despreza o prazer, só que ele não é tudo.",
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Todo conhecimento precisa, no fim, ser confirmado pela experiência.",
+  "understand": "\"Experiência\" aqui é o que vem dos sentidos: ver, ouvir, medir. A pergunta é se a matemática e a lógica também dependem disso, ou se podem ser conhecidas só pelo raciocínio. Ter aprendido os números na escola não decide a questão.",
   "examples": null,
   "options": null,
-  "terms": "<em>máquina de experiências</em>, <em>hedonismo</em>, <em>viés do status quo</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/hedonism/\">hedonism</a>; IEP <a href=\"https://iep.utm.edu/experience-machine/\">experience-machine</a>."
+  "refs": ""
  },
  {
-  "id": "dano",
-  "mode": "dialogo",
-  "dim": "individuo",
+  "id": "T-07",
+  "version": "teses-4:E23:p100:109",
+  "mode": "beta",
+  "dim": "E23",
+  "branchName": "Ética e vida boa",
+  "themeName": "Bem-estar e prazer",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "afirmação",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "O Estado só deveria limitar a liberdade de alguém para impedir que essa pessoa prejudique os outros.",
-  "understand": "É o princípio do dano, de John Stuart Mill (<em>Sobre a Liberdade</em>, 1859). Ele exclui leis que protegem a pessoa dela mesma ou que impõem a moral da maioria. A melhor razão para concordar: cada um sabe melhor o que é bom para a própria vida, e o poder de decidir por outros costuma ser abusado. A melhor razão para discordar: ninguém vive isolado, e uma comunidade também forma, educa e protege. Concordar não quer dizer aprovar o que as pessoas fazem com a própria vida, só não querer o Estado decidindo por elas.",
-  "examples": {
-   "pro": "Uma lei proíbe um adulto de fazer algo arriscado que só pode prejudicar a ele mesmo.",
-   "con": "A lei obriga a usar cinto de segurança (Código de Trânsito Brasileiro, art. 65), e isso salva vidas."
-  },
-  "options": null,
-  "terms": "<em>princípio do dano</em>, <em>paternalismo</em>, <em>liberalismo</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/liberalism/\">liberalism</a>, SEP <a href=\"https://plato.stanford.edu/entries/mill-moral-political/\">mill-moral-political</a>."
- },
- {
-  "id": "comunidade",
-  "mode": "dialogo",
-  "dim": "individuo",
-  "dir": -1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "Somos quem somos por causa da comunidade em que crescemos, e não apesar dela.",
-  "understand": "Para uns, o indivíduo vem antes da sociedade; para outros, a ideia de um eu isolado é uma ilusão. A melhor razão para concordar: ninguém inventa sozinho a linguagem nem os valores com que pensa. A melhor razão para discordar: crescer também é aprender a discordar do próprio grupo, e muitas das pessoas que admiramos foram contra ele. Concordar não quer dizer defender que o grupo mande em você; dá para reconhecer a dívida e ainda querer liberdade.",
-  "examples": {
-   "pro": "A língua em que você pensa, os valores que tem e até o seu nome vieram de outras pessoas.",
-   "con": "Muita gente se tornou quem é justamente rompendo com o lugar onde cresceu."
-  },
-  "options": null,
-  "terms": "<em>comunitarismo</em>, <em>individualismo</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/communitarianism/\">communitarianism</a>."
- },
- {
-  "id": "inventar",
-  "mode": "dialogo",
-  "dim": "sentido",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "A vida não tem sentido em si mesma: cabe a cada um criar o seu.",
-  "understand": "Para existencialistas, isso é libertador. A melhor razão para concordar: se não há um propósito dado por Deus ou pela natureza, o sentido só pode vir de nós. A melhor razão para discordar: um sentido inventado talvez não tenha força para nos orientar quando as coisas ficam difíceis, e parece que descobrimos o que importa mais do que inventamos. Concordar não é achar que a vida não vale nada; é achar que o valor não vem pronto.",
-  "examples": {
-   "pro": "Ninguém entregou a você um manual de instruções ao nascer.",
-   "con": "Quase todo mundo sente que algumas vidas são desperdiçadas, como se houvesse algo a acertar."
-  },
-  "options": null,
-  "terms": "<em>existencialismo</em>, <em>subjetivismo sobre o sentido da vida</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/life-meaning/\">life-meaning</a>, SEP <a href=\"https://plato.stanford.edu/entries/existentialism/\">existentialism</a>."
- },
- {
-  "id": "proposito",
-  "mode": "dialogo",
-  "dim": "sentido",
-  "dir": -1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "Cada ser humano nasce com uma natureza e um propósito que precisa descobrir.",
-  "understand": "O ser humano também teria uma função própria, ou é o único ser que precisa decidir para que existe? A melhor razão para concordar: certas coisas, como amizade, conhecimento e saúde, parecem boas para qualquer pessoa, e isso sugere uma natureza comum. A melhor razão para discordar: dizer que alguém nasceu \"para\" algo já foi usado para prender pessoas a papéis que não escolheram. Concordar não quer dizer acreditar num destino escrito, só que há algo a descobrir.",
-  "examples": {
-   "pro": "Uma faca existe para cortar; talvez o ser humano também exista para algo.",
-   "con": "A faca foi feita por alguém com um objetivo, e não é claro que alguém nos fez assim."
-  },
-  "options": null,
-  "terms": "<em>teleologia</em>, <em>essencialismo</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/life-meaning/\">life-meaning</a>, SEP <a href=\"https://plato.stanford.edu/entries/aristotle-ethics/\">aristotle-ethics</a>."
- },
- {
-  "id": "transformar",
-  "mode": "dialogo",
-  "dim": "mudanca",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "Não basta entender o mundo: é preciso transformar as instituições que produzem injustiça.",
-  "understand": "O item antigo dizia que \"a filosofia deve servir\" para transformar o mundo, o que fala do papel da filosofia. A nova versão fala das instituições, que é o tema do raio. A melhor razão para concordar: muitas injustiças só acabaram porque alguém insistiu em mudar leis e costumes. A melhor razão para discordar: instituições guardam um equilíbrio difícil de reconstruir, e mudanças grandes costumam ter efeitos que ninguém previu. Concordar não quer dizer apoiar revolução; reforma também é transformação.",
-  "examples": {
-   "pro": "Filósofos passaram séculos discutindo a justiça enquanto as leis e os governos continuavam mais ou menos como estavam.",
-   "con": "Revoluções que prometiam acabar com a injustiça às vezes produziram injustiças piores."
-  },
-  "options": null,
-  "terms": "<em>teoria crítica</em>, <em>reformismo</em>, <em>quietismo</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/conservatism/\">conservatism</a>, SEP <a href=\"https://plato.stanford.edu/entries/critical-theory/\">critical-theory</a>."
- },
- {
-  "id": "tradicao",
-  "mode": "dialogo",
-  "dim": "mudanca",
-  "dir": -1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "Instituições que duraram séculos guardam uma sabedoria que não devemos descartar com facilidade.",
-  "understand": "Os conservadores confiam na experiência acumulada; os críticos veem nela injustiças acumuladas. A melhor razão para concordar: o que sobreviveu por gerações resolveu problemas que talvez nem lembremos mais. A melhor razão para discordar: durar muito não prova que algo seja bom, e a escravidão também durou séculos. Concordar não quer dizer ser contra toda mudança, só exigir boas razões para ela.",
-  "examples": {
-   "pro": "Chesterton dizia que, antes de derrubar uma cerca, é preciso descobrir por que ela foi colocada ali.",
-   "con": "A escravidão também durou séculos."
-  },
-  "options": null,
-  "terms": "<em>conservadorismo</em>, <em>cerca de Chesterton</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/conservatism/\">conservatism</a>, SEP <a href=\"https://plato.stanford.edu/entries/burke/\">burke</a>."
- },
- {
-  "id": "genes",
-  "mode": "dialogo",
-  "dim": "causa",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "Cada decisão que eu tomo é resultado de causas anteriores que eu não escolhi.",
-  "understand": "Esta é a pergunta do determinismo, separada da pergunta sobre a liberdade (raio 2). O item antigo falava em \"genes, criação e circunstâncias\"; a nova versão diz \"causas anteriores\", que é a tese em debate. A melhor razão para concordar: tudo o mais na natureza tem causas, e não há por que a mente ser exceção. A melhor razão para discordar: escolher parece justamente começar algo novo, que nada antes fixou. Concordar <strong>não</strong> quer dizer achar que você não é livre: quem concorda aqui e também com a pergunta 3 (ou discorda da 4) está perto do compatibilismo, a posição de Hobbes, Hume e Mill.",
-  "examples": {
-   "pro": "Você não escolheu seus pais, seu cérebro, a época em que nasceu nem as coisas que viveu na infância.",
-   "con": "Na leitura mais comum da física quântica, alguns eventos não são fixados por nada que veio antes."
-  },
-  "options": null,
-  "terms": "<em>determinismo</em>, <em>compatibilismo</em>, <em>indeterminismo</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/freewill/\">freewill</a>, SEP <a href=\"https://plato.stanford.edu/entries/compatibilism/\">compatibilism</a>."
- },
- {
-  "id": "veu",
-  "mode": "dialogo",
-  "dim": "pior",
-  "dir": 1,
-  "kind": "dilema",
-  "origin": "dilema (histórico: Rawls, 1971)",
-  "scene": "Imagine que você vai nascer de novo, mas não sabe em que país, família, classe ou corpo. Antes disso, pode escolher as regras da sociedade.",
-  "text": "Eu escolheria uma sociedade que protegesse primeiro quem está na pior situação.",
-  "understand": "É o \"véu da ignorância\" de John Rawls (<em>Uma Teoria da Justiça</em>, 1971): sem saber quem você será, escolheria regras justas para qualquer posição. A melhor razão para concordar: ninguém escolhe onde nasce, então ninguém merece começar em desvantagem. A melhor razão para discordar: o que importa é se cada um adquiriu o que tem de forma justa, e não o desenho final da distribuição; além disso, quem escolhe sob o véu pode preferir arriscar. Concordar não quer dizer ser contra o mercado; Rawls aceita desigualdades que melhorem a vida dos mais pobres.",
+  "text": "Uma vida boa precisa de mais do que se sentir bem: importam também coisas como a verdade e as relações reais.",
+  "understand": "A pergunta é o que torna uma vida boa para quem a vive. \"Sentir-se bem\" inclui todo tipo de prazer, não só o do corpo. Quem diz que só o prazer importa também valoriza amigos e conhecimento, pelo bem-estar que eles trazem.",
   "examples": null,
   "options": null,
-  "terms": "<em>posição original</em>, <em>princípio da diferença</em>, <em>prioritarismo</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/original-position/\">original-position</a>, SEP <a href=\"https://plato.stanford.edu/entries/justice-distributive/\">justice-distributive</a>."
+  "refs": ""
  },
  {
-  "id": "teletransporte",
-  "mode": "dialogo",
-  "dim": "copia",
-  "dir": 1,
-  "kind": "dilema",
-  "origin": "dilema (histórico: Parfit, 1984)",
-  "scene": "Um teletransportador escaneia seu corpo na Terra, destrói o original e monta em Marte uma cópia exata, com as mesmas memórias e a mesma personalidade.",
-  "text": "Quem sai em Marte sou eu, e não uma cópia que tomou o meu lugar.",
-  "understand": "O caso é de Derek Parfit (<em>Reasons and Persons</em>, 1984, cap. 10). A pergunta é o que precisa continuar para você continuar sendo você: o mesmo corpo, ou as mesmas memórias, o mesmo caráter e a mesma continuidade mental. A melhor razão para concordar: tudo o que importa em você chega a Marte, e nada distingue a pessoa de lá de você numa manhã comum. A melhor razão para discordar: se a máquina não destruísse o original, haveria duas pessoas, e você não estaria nas duas; então a cópia é outra pessoa. A resposta não diz se você usaria a máquina: dá para achar que a cópia seria você e ainda ter medo de entrar.",
+  "id": "T-08",
+  "version": "teses-4:E39:p0:44",
+  "mode": "beta",
+  "dim": "E39",
+  "branchName": "Religião, morte e sentido da vida",
+  "themeName": "Continuidade após a morte",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "A morte é o fim de toda a nossa experiência.",
+  "understand": "Continuar pode ser a alma seguir para outro lugar ou renascer em outra vida. Não conta ser lembrado pelos outros nem os átomos do corpo continuarem existindo.",
   "examples": null,
   "options": null,
-  "terms": "<em>identidade pessoal</em>, <em>continuidade psicológica</em>, <em>animalismo</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [
-   "Os dossiês só têm posição reconstruída para Locke; Hume e o Buda são lidos às vezes como precursores de Parfit, mas a leitura é disputada."
-  ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/identity-personal/\">identity-personal</a>."
- },
- {
-  "id": "eletrons",
-  "mode": "dialogo",
-  "dim": "eletrons",
-  "dir": 1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "Os elétrons existem de verdade, e não são só um modelo útil para prever o que vemos.",
-  "understand": "É o debate do realismo científico. A melhor razão para concordar: se as melhores teorias acertam tanto, seria um milagre que falassem de coisas inexistentes. A melhor razão para discordar: a história da ciência está cheia de entidades que pareciam reais e foram abandonadas, como o éter, e uma teoria pode funcionar sem descrever o mundo como ele é. Discordar não é negar a ciência: quem discorda confia nas previsões e duvida só que a teoria descreva o que não se vê.",
-  "examples": {
-   "pro": "Ninguém jamais viu um elétron, mas a teoria que fala deles faz funcionar o celular em que você talvez esteja lendo isto.",
-   "con": "A ciência já teve teorias que funcionavam bem e falavam de coisas que não existiam, como o éter, que a física abandonou no começo do século XX."
-  },
-  "options": null,
-  "terms": "<em>realismo científico</em>, <em>instrumentalismo</em>, <em>empirismo construtivo</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/scientific-realism/\">scientific-realism</a>."
+  "refs": ""
  },
  {
-  "id": "beleza",
-  "mode": "dialogo",
-  "dim": "gosto",
+  "id": "T-09",
+  "version": "teses-4:E10:p100:71",
+  "mode": "beta",
+  "dim": "E10",
+  "branchName": "Mente, identidade e liberdade",
+  "themeName": "O eu e suas experiências",
   "dir": 1,
-  "kind": "dilema",
-  "origin": "dilema (cenário do site)",
-  "scene": "Duas amigas saem do cinema. Uma acha o filme uma obra-prima; a outra, uma bobagem bonita. Elas discutem até a pizza esfriar.",
-  "text": "Numa discussão sobre se uma obra é bela, uma pessoa pode ter razões melhores do que a outra.",
-  "understand": "O cenário é do site. A pergunta não é se todos devem concordar, mas se há algo a acertar. A melhor razão para concordar: a gente aprende a ver melhor uma obra, e algumas críticas nos fazem perceber o que não tínhamos notado. A melhor razão para discordar: a beleza parece estar em quem olha, e \"melhor\" aqui pode ser só o gosto de quem tem mais prestígio. Concordar não quer dizer que exista uma única resposta certa para cada obra, nem que você tenha de gostar do que os críticos gostam.",
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Existe um \"eu\" que tem as minhas experiências e que é mais do que elas.",
+  "understand": "Experiências aqui são sensações, pensamentos e lembranças. A pergunta é se existe alguém que as tem, ou se \"eu\" é o nome do conjunto delas. Dizer que não existe um eu separado não significa que as pessoas não existem.",
   "examples": null,
   "options": null,
-  "terms": "<em>juízo estético</em>, <em>objetivismo</em> e <em>subjetivismo estético</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/aesthetic-judgment/\">aesthetic-judgment</a>."
+  "refs": ""
  },
  {
-  "id": "animais",
-  "mode": "dialogo",
-  "dim": "dor",
-  "dir": 1,
-  "kind": "dilema",
-  "origin": "dilema (cenário do site)",
-  "scene": "Suponha que um polvo sente dor, mas não fala, não faz planos para o futuro e não entende promessas.",
-  "text": "Só o fato de poder sofrer já basta para que o sofrimento dele importe moralmente por si mesmo.",
-  "understand": "O cenário é do site; em 2021, um relatório para o governo britânico (coordenado por Jonathan Birch) concluiu que há boas evidências de que polvos sentem dor. A pergunta é o que faz um ser merecer consideração: sentir, pensar, ter planos, fazer parte das nossas relações? A melhor razão para concordar: a dor é ruim para quem a sente, seja quem for. A melhor razão para discordar: a moral nasce entre seres que podem ter razões e assumir compromissos, e os deveres para com animais seriam, no fundo, deveres de não sermos cruéis. Discordar não é aprovar a crueldade: Kant e Tomás de Aquino condenam maltratar animais, só que por outras razões. Concordar também não quer dizer que um polvo valha o mesmo que uma pessoa.",
+  "id": "T-10",
+  "version": "teses-4:E41:p0:80",
+  "mode": "beta",
+  "dim": "E41",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Hierarquia por natureza ou nascimento",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Pode haver chefes e autoridades, mas ninguém nasce para mandar ou para obedecer.",
+  "understand": "A pergunta não é se deve haver líderes, cargos ou pais que cuidam dos filhos. É se a natureza ou o nascimento de alguém justifica que ele mande nos outros. Mandar por ter estudado ou por ter sido escolhido é outra coisa.",
   "examples": null,
   "options": null,
-  "terms": "<em>senciência</em>, <em>estatuto moral</em>, <em>deveres indiretos</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/moral-animal/\">moral-animal</a>."
+  "refs": ""
  },
  {
-  "id": "evidencia",
-  "mode": "ensaio",
-  "dim": "evidencia",
+  "id": "T-11",
+  "version": "teses-4:E35:p100:68",
+  "mode": "beta",
+  "dim": "E35",
+  "branchName": "Arte, beleza e interpretação",
+  "themeName": "Beleza e gosto",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "afirmação",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Acreditar em algo sem evidência suficiente é um erro, mesmo quando a crença faz bem.",
-  "understand": "É a pergunta da \"ética da crença\": existe um dever de só acreditar no que as provas sustentam? A melhor razão para concordar: crenças guiam ações, e uma crença sem base, mesmo confortável, pode levar a decisões ruins e nos acostuma a aceitar qualquer coisa. A melhor razão para discordar: há crenças que ninguém consegue provar nem refutar e que mudam a vida de quem as tem, como a confiança em alguém ou uma fé religiosa. A resposta não diz se você é religioso: há religiosos que acham que a fé tem razões, e ateus que acham que ninguém vive só do que pode provar.",
-  "examples": {
-   "pro": "Um armador que acredita, sem verificar, que o navio velho vai aguentar a viagem, e o navio afunda, errou já ao acreditar.",
-   "con": "Quem começa um tratamento difícil acreditando que vai melhorar, sem provas de que vai, não parece estar fazendo nada errado."
-  },
+  "text": "Algumas coisas são belas em si mesmas, mesmo que ninguém as aprecie.",
+  "understand": "A pergunta é se a beleza é uma qualidade da coisa ou se depende de como ela afeta quem a aprecia. Dizer que depende de nós não significa que todo gosto vale o mesmo: o gosto pode ser educado.",
+  "examples": null,
   "options": null,
-  "terms": "<em>ética da crença</em>, <em>evidencialismo</em>, <em>fideísmo</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/ethics-belief/\">ethics-belief</a>."
+  "refs": ""
  },
  {
-  "id": "aposta",
-  "mode": "ensaio",
-  "dim": "evidencia",
-  "dir": -1,
-  "kind": "dilema",
-  "origin": "dilema (histórico: James, 1896)",
-  "scene": "Uma pessoa precisa decidir agora se vai orientar a vida por uma fé religiosa. As evidências não decidem a questão para nenhum dos lados, e não decidir também é uma escolha.",
-  "text": "Nesse caso, é legítimo escolher crer por razões do coração.",
-  "understand": "O caso resume o argumento de William James em \"A Vontade de Crer\" (1896), escrito contra Clifford: quando uma opção é viva, forçada e importante, e a razão não decide, esperar por provas também é escolher, só que pelo lado da dúvida. Pascal já tinha feito uma aposta parecida no século XVII. A melhor razão para concordar: quem se recusa a escolher até ter provas pode perder para sempre algo que só se descobre escolhendo. A melhor razão para discordar: se vale para a fé, vale para qualquer crença confortável, e \"razões do coração\" não distinguem uma crença verdadeira de uma falsa. Concordar não quer dizer que você mesmo crê; quer dizer que acha a escolha legítima.",
-  "examples": null,
-  "options": null,
-  "terms": "<em>a vontade de crer</em>, <em>aposta de Pascal</em>, <em>opção genuína</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/james/\">james</a>, SEP <a href=\"https://plato.stanford.edu/entries/pascal-wager/\">pascal-wager</a>, SEP <a href=\"https://plato.stanford.edu/entries/ethics-belief/\">ethics-belief</a>."
- },
- {
-  "id": "divino-pessoal",
-  "mode": "ensaio",
-  "dim": "pessoal",
-  "dir": 1,
-  "kind": "alternativas",
-  "origin": "alternativas",
-  "scene": "",
-  "text": "Se existisse algo divino, ele seria mais parecido com…",
-  "understand": "A pergunta não é se o divino existe (isso é o raio 6), mas como ele seria. Quem é ateu pode responder também: é uma pergunta sobre qual ideia de divino faz mais sentido. A melhor razão para a primeira: um ser perfeito seria também perfeitamente bom, e o bom se importa com os outros. A melhor razão para a terceira: um ser perfeito não precisaria de nada nem mudaria por nossa causa, e se importar com alguém é depender dele. A do meio é a dos estoicos: a providência cuida do todo, e cada um faz parte dele. Nenhuma das três é a de uma religião específica.",
-  "examples": null,
-  "options": [
-   {
-    "label": "alguém que conhece e se importa com cada pessoa",
-    "value": 5
-   },
-   {
-    "label": "uma razão ou ordem que atravessa a natureza e cuida do todo",
-    "value": 3
-   },
-   {
-    "label": "um princípio perfeito que não se ocupa de nós",
-    "value": 1
-   },
-   {
-    "label": "não consigo imaginar nada divino",
-    "value": 0
-   }
-  ],
-  "terms": "<em>teísmo</em>, <em>panteísmo</em>, <em>deísmo</em>, <em>providência</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [
-   "Aristóteles (o primeiro motor pensa só a si mesmo, <em>Metafísica</em> XII.9) seria o exemplo clássico da terceira, mas a leitura é disputada e ele não entra."
-  ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/providence-divine/\">providence-divine</a>, SEP <a href=\"https://plato.stanford.edu/entries/pantheism/\">pantheism</a>."
- },
- {
-  "id": "oracao",
-  "mode": "ensaio",
-  "dim": "pessoal",
+  "id": "T-12",
+  "version": "teses-4:E22:p0:65",
+  "mode": "beta",
+  "dim": "E22",
+  "branchName": "Ética e vida boa",
+  "themeName": "Consequências e limites",
   "dir": -1,
   "kind": "afirmacao",
-  "origin": "afirmação",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Pedir algo ao divino em oração não faz sentido: se ele existe, não muda de ideia por nossa causa.",
-  "understand": "É o problema da oração de pedido: se o divino já sabe tudo e quer o melhor, o que um pedido mudaria? A melhor razão para concordar: um ser perfeito não teria vontades que mudam conforme quem pede. A melhor razão para discordar: pedir faz parte de uma relação, e um Deus que se importa pode ter escolhido agir também por meio dos pedidos. Concordar não é ser contra a religião; muita gente religiosa reza para agradecer ou para mudar a si mesma, não para pedir.",
-  "examples": {
-   "pro": "Se o divino já quer o melhor para todos, pedir seria como tentar convencê-lo de que ele estava errado.",
-   "con": "Pais que já pensam em dar um presente ainda gostam que o filho peça, e o pedido muda a relação entre eles."
-  },
+  "text": "Uma ação é certa ou errada só pelas consequências que ela produz.",
+  "understand": "Consequências são tudo o que a ação causa: quem sai ganhando, quem sofre e quanto. A pergunta é se isso é tudo o que conta, ou se há coisas que não se fazem com ninguém, seja qual for o resultado.",
+  "examples": null,
   "options": null,
-  "terms": "<em>oração de pedido</em>, <em>imutabilidade divina</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
-  "notes": [
-   "Tomás de Aquino é um caso disputado (a oração não muda a vontade de Deus, mas faz parte do que ela dispôs, <em>Suma Teológica</em> II-II, q.83, a.2) e não entra como exemplo."
-  ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/petitionary-prayer/\">petitionary-prayer</a>."
+  "notes": [],
+  "refs": ""
  },
  {
-  "id": "depois",
-  "mode": "ensaio",
-  "dim": "depois",
+  "id": "T-13",
+  "version": "teses-4:E05:p100:110",
+  "mode": "beta",
+  "dim": "E05",
+  "branchName": "Mente, identidade e liberdade",
+  "themeName": "Experiência consciente",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "afirmação",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Algo de nós continua existindo depois que o corpo morre.",
-  "understand": "É uma das perguntas mais antigas: a morte é o fim da pessoa? A melhor razão para concordar: a experiência de ser alguém, pensar e amar não parece ser o tipo de coisa que simplesmente se apaga; quase todas as culturas acreditaram em alguma continuação. A melhor razão para discordar: tudo o que sabemos da mente mostra que ela depende do cérebro, e quando o cérebro é danificado a memória e o caráter mudam. A resposta não diz qual religião você tem, nem se você tem medo da morte: Epicuro achava que ela acaba com tudo e por isso mesmo não deve ser temida.",
-  "examples": {
-   "pro": "Muitas tradições, da Grécia antiga à Índia, descrevem a alma seguindo depois da morte.",
-   "con": "Uma lesão no cérebro pode apagar memórias e mudar a personalidade, o que sugere que a pessoa depende do cérebro."
-  },
-  "options": null,
-  "terms": "<em>imortalidade da alma</em>, <em>ressurreição</em>, <em>renascimento</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/death/\">death</a>, SEP <a href=\"https://plato.stanford.edu/entries/epicurus/\">epicurus</a>."
- },
- {
-  "id": "cerebro-para",
-  "mode": "ensaio",
-  "dim": "depois",
-  "dir": -1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "Quando o cérebro para de funcionar, a pessoa deixa de existir por completo.",
-  "understand": "É a mesma pergunta pelo outro lado. Ela fica perto da pergunta 1 (\"tudo é matéria\"), mas não é igual: há quem ache que tudo é físico e ainda espere uma ressurreição, e há dualistas que acham que a alma não sobrevive. A melhor razão para concordar: não há nenhum caso bem documentado de alguém que continuou sem cérebro. A melhor razão para discordar: dizer que a pessoa depende do cérebro enquanto vive não prova que ela não possa continuar de outra forma. Concordar não quer dizer que a vida perde o sentido; para Epicuro e para Camus, saber que ela acaba é o que a torna preciosa.",
-  "examples": {
-   "pro": "Sob anestesia geral, a consciência some por completo e só volta quando o cérebro volta a funcionar.",
-   "con": "Para quem acredita em ressurreição ou renascimento, a morte do cérebro não é a última palavra."
-  },
-  "options": null,
-  "terms": "<em>mortalismo</em>, <em>fisicalismo</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/death/\">death</a>."
- },
- {
-  "id": "ideias",
-  "mode": "ensaio",
-  "dim": "formas",
-  "dir": 1,
-  "kind": "dilema",
-  "origin": "dilema (cenário do site)",
-  "scene": "Ninguém nunca desenhou um círculo perfeito: todos têm pequenas falhas. Mesmo assim, a geometria demonstra verdades sobre o círculo perfeito.",
-  "text": "O círculo perfeito existe de verdade, mesmo que nenhuma coisa no mundo seja exatamente assim.",
-  "understand": "O cenário é do site, mas a pergunta é a de Platão: do que fala a matemática? A melhor razão para concordar: as verdades da geometria valem antes de qualquer desenho e continuariam valendo sem nenhum, então parecem falar de algo que existe por si. A melhor razão para discordar: \"o círculo perfeito\" pode ser só uma idealização que a nossa mente faz a partir dos círculos imperfeitos, como um mapa que simplifica o terreno. Concordar não quer dizer acreditar num mundo místico; muitos matemáticos de hoje acham que os números existem fora da cabeça deles.",
+  "text": "Mesmo que a ciência soubesse tudo sobre o cérebro, faltaria explicar como é sentir algo, como o gosto do café.",
+  "understand": "A pergunta é se saber tudo o que acontece no cérebro de alguém bastaria para saber como é, para essa pessoa, sentir algo. Quem diz que bastaria não nega que a experiência exista: diz que ela é o próprio funcionamento do cérebro.",
   "examples": null,
   "options": null,
-  "terms": "<em>platonismo</em>, <em>objetos abstratos</em>, <em>nominalismo</em>, <em>conceitualismo</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/platonism/\">platonism</a>, SEP <a href=\"https://plato.stanford.edu/entries/abstract-objects/\">abstract-objects</a>."
+  "refs": ""
  },
  {
-  "id": "so-nomes",
-  "mode": "ensaio",
-  "dim": "formas",
+  "id": "T-14",
+  "version": "teses-4:E26:p0:78",
+  "mode": "beta",
+  "dim": "E26",
+  "branchName": "Ética e vida boa",
+  "themeName": "Obrigações especiais",
   "dir": -1,
   "kind": "afirmacao",
-  "origin": "afirmação",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "\"Justiça\", \"cavalo\" e \"vermelho\" são nomes que damos a coisas parecidas; não existe a justiça em si.",
-  "understand": "É o debate dos universais, discutido desde a Grécia e durante toda a Idade Média. Há três respostas clássicas: os universais existem por si (Platão), existem nas coisas (Aristóteles), ou são só nomes e conceitos (os nominalistas). A melhor razão para concordar: tudo o que encontramos no mundo são cavalos particulares e atos particulares, e \"a justiça\" seria só uma palavra útil. A melhor razão para discordar: se a justiça fosse só um nome, não faria sentido dizer que uma lei é injusta mesmo que todos a aprovem. Concordar não quer dizer que a justiça não importa, só que ela não é uma coisa à parte dos atos justos.",
-  "examples": {
-   "pro": "Diógenes disse a Platão que via a mesa, mas não a \"mesidade\".",
-   "con": "Quando duas pessoas discutem se algo é justo, parece que procuram algo que nenhuma das duas inventou."
-  },
+  "text": "Moralmente, um desconhecido merece tanto quanto alguém da família ou um amigo.",
+  "understand": "A pergunta é se o vínculo, sozinho, dá uma razão para dar prioridade a alguém quando todo o resto é igual. Não se trata de nacionalidade, nem de comparar uma necessidade grande com uma pequena.",
+  "examples": null,
   "options": null,
-  "terms": "<em>nominalismo</em>, <em>universais</em>, <em>realismo</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/nominalism-metaphysics/\">nominalism-metaphysics</a>, SEP <a href=\"https://plato.stanford.edu/entries/properties/\">properties</a>."
+  "refs": ""
  },
  {
-  "id": "sabio",
-  "mode": "ensaio",
-  "dim": "carater",
+  "id": "T-15",
+  "version": "teses-4:E13:p100:79",
+  "mode": "beta",
+  "dim": "E13",
+  "branchName": "Conhecimento e verdade",
+  "themeName": "Conhecimento e possibilidade de erro",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "afirmação",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Para saber o que fazer, a melhor pergunta é \"o que uma pessoa sábia e boa faria aqui?\", e não \"que regra vale aqui?\".",
-  "understand": "É a ética das virtudes contra as éticas de regras e de resultados. A melhor razão para concordar: as situações reais são variadas demais para caber em regras, e o que resolve é o bom juízo de quem tem caráter. A melhor razão para discordar: \"o que o sábio faria\" não ajuda quem não sabe quem é sábio, e pessoas boas discordam; uma regra clara protege contra as nossas próprias desculpas. Concordar não quer dizer desprezar regras: Aristóteles e Confúcio dão muitas, mas acham que só quem tem caráter sabe aplicá-las.",
-  "examples": {
-   "pro": "Um bom médico não segue o protocolo às cegas: sabe quando o caso pede outra coisa.",
-   "con": "Num hospital, um protocolo claro evita que cada médico decida pelo próprio humor."
-  },
-  "options": null,
-  "terms": "<em>ética das virtudes</em>, <em>sabedoria prática</em> (<em>phronesis</em>), <em>junzi</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/ethics-virtue/\">ethics-virtue</a>."
- },
- {
-  "id": "dever-a-contragosto",
-  "mode": "ensaio",
-  "dim": "carater",
-  "dir": -1,
-  "kind": "dilema",
-  "origin": "dilema (histórico: Kant, 1785)",
-  "scene": "Duas pessoas ajudam um estranho do mesmo jeito. Uma ajuda com gosto, porque é generosa. A outra não sente vontade nenhuma, mas ajuda porque acha que é o certo.",
-  "text": "Quem ajudou sem vontade, só por dever, merece pelo menos tanto mérito quanto quem ajudou com gosto.",
-  "understand": "O caso é de Kant (<em>Fundamentação</em>, 1785): um homem que perdeu toda simpatia pelos outros e ainda assim ajuda, só por dever, é o que mostra, segundo ele, o verdadeiro valor moral. Para Aristóteles, o contrário: quem faz o bem sofrendo ainda não é virtuoso, porque o virtuoso gosta de agir bem. A melhor razão para concordar: a generosidade de quem nasceu generoso é sorte; vencer a falta de vontade é mérito. A melhor razão para discordar: preferimos amigos que nos ajudam porque se importam, não porque acham que devem. Concordar não quer dizer que sentimentos não importam, só que não são eles que dão o mérito.",
+  "text": "Podemos saber algo mesmo sem ter certeza absoluta de que não estamos enganados.",
+  "understand": "Nas duas respostas, só se sabe o que é verdade. A pergunta é quanta certeza é preciso ter para chamar uma crença de conhecimento: toda chance de erro precisa estar excluída, ou basta ter boas razões?",
   "examples": null,
   "options": null,
-  "terms": "<em>agir por dever</em>, <em>inclinação</em>, <em>virtude</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/kant-moral/\">kant-moral</a>, SEP <a href=\"https://plato.stanford.edu/entries/ethics-virtue/\">ethics-virtue</a>."
+  "refs": ""
  },
  {
-  "id": "raiva",
-  "mode": "ensaio",
-  "dim": "paixoes",
-  "dir": 1,
-  "kind": "dilema",
-  "origin": "dilema (histórico: Sêneca, *Da ira*)",
-  "scene": "Uma pessoa vê alguém maltratando o pai dela. Ela intervém para proteger o pai, mas sem sentir raiva nenhuma, só porque é o certo.",
-  "text": "Agir assim, sem raiva, é melhor do que agir com raiva.",
-  "understand": "É a objeção que Sêneca responde em <em>Da Ira</em> (I.12): \"o homem bom não vai se irar se vir o pai sendo agredido?\". A resposta dele é que vai proteger o pai, por dever, e que a raiva só atrapalharia. Aristóteles pensa o contrário: há uma raiva certa, na hora e na medida certas, e não senti-la seria um defeito. A melhor razão para concordar: a raiva cega, exagera e costuma ir além do necessário. A melhor razão para discordar: quem não sente nada diante de uma injustiça parece não ter entendido o que está acontecendo. Concordar não quer dizer que você consegue não sentir raiva, só que acha melhor não sentir.",
-  "examples": null,
-  "options": null,
-  "terms": "<em>apatheia</em> (extirpação das paixões), <em>metriopatheia</em> (moderação).",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/stoicism/\">stoicism</a>, SEP <a href=\"https://plato.stanford.edu/entries/emotion/\">emotion</a>."
- },
- {
-  "id": "paixoes",
-  "mode": "ensaio",
-  "dim": "paixoes",
+  "id": "T-16",
+  "version": "teses-4:E38:p0:74",
+  "mode": "beta",
+  "dim": "E38",
+  "branchName": "Religião, morte e sentido da vida",
+  "themeName": "Fé e evidência",
   "dir": -1,
   "kind": "afirmacao",
-  "origin": "afirmação",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Uma vida sem paixões fortes seria uma vida mais pobre, não mais sábia.",
-  "understand": "É a mesma pergunta em geral, sem o caso da raiva. A melhor razão para concordar: amor, entusiasmo e indignação movem quase tudo o que fazemos de grande, e cortá-los seria cortar a própria vida. A melhor razão para discordar: as paixões fortes também são a fonte do sofrimento, do ciúme e da violência, e a calma não é frieza. Concordar não quer dizer que toda paixão é boa; quer dizer que o problema é como lidar com elas, não tê-las.",
-  "examples": {
-   "pro": "Muitas das grandes obras de arte e das grandes causas nasceram de uma paixão.",
-   "con": "Muitas das piores decisões da vida de alguém foram tomadas no calor de uma paixão."
-  },
-  "options": null,
-  "terms": "<em>paixões</em>, <em>ataraxia</em>, <em>ascese</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/emotion/\">emotion</a>."
- },
- {
-  "id": "pai-ovelha",
-  "mode": "ensaio",
-  "dim": "proximos",
-  "dir": 1,
-  "kind": "dilema",
-  "origin": "dilema (histórico: *Analectos* 13.18)",
-  "scene": "O pai de uma pessoa roubou uma ovelha do vizinho. Ela é chamada para testemunhar e sabe o que aconteceu.",
-  "text": "O certo é proteger o pai, mesmo que isso esconda o roubo.",
-  "understand": "O caso está nos <em>Analectos</em> de Confúcio (13.18): um governante se gaba de que, na sua terra, um filho denunciou o pai que roubou uma ovelha; Confúcio responde que, na dele, o pai encobre o filho e o filho encobre o pai, \"e a retidão está nisso\". O <em>Eutífron</em> de Platão discute um caso parecido, o de um filho que acusa o pai. A melhor razão para concordar: as relações de família são a base de toda a vida moral, e uma justiça que obriga a trair o próprio pai destrói o que deveria proteger. A melhor razão para discordar: o vizinho também foi prejudicado, e a justiça deixa de existir se cada um proteger os seus. Concordar não quer dizer aprovar o roubo; quer dizer que denunciar o pai não é o seu papel.",
+  "text": "Só devemos crer no que as razões e as provas permitem, nem mais nem menos.",
+  "understand": "Crer além das provas não é crer em qualquer coisa nem contra provas claras. A pergunta é se a fé, a revelação ou as necessidades da vida podem justificar uma crença onde a investigação não decide.",
   "examples": null,
   "options": null,
-  "terms": "<em>obrigações especiais</em>, <em>piedade filial</em>, <em>imparcialidade</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/confucius/\">confucius</a>, SEP <a href=\"https://plato.stanford.edu/entries/impartiality/\">impartiality</a>."
+  "refs": ""
  },
  {
-  "id": "desconhecido",
-  "mode": "ensaio",
-  "dim": "proximos",
-  "dir": -1,
-  "kind": "dilema",
-  "origin": "dilema (histórico: Singer, 1972)",
-  "scene": "Com o mesmo dinheiro, você pode pagar uma viagem de aniversário para alguém da sua família ou salvar a vida de uma criança desconhecida num país distante.",
-  "text": "Salvar a criança desconhecida é mais importante, e a distância não muda isso.",
-  "understand": "É o argumento de Peter Singer em \"Famine, Affluence, and Morality\" (1972): se você passasse por uma criança se afogando num lago raso, a salvaria mesmo sujando a roupa; a distância não deveria mudar isso. A melhor razão para concordar: uma vida vale mais que uma viagem, seja de quem for. A melhor razão para discordar: uma vida em que ninguém pode preferir os próprios filhos e amigos não seria uma vida humana, e a família não é só mais uma causa entre outras. Concordar não quer dizer que você não ama a sua família; quer dizer que, neste caso, a vida da criança pesa mais.",
-  "examples": null,
-  "options": null,
-  "terms": "<em>imparcialidade</em>, <em>altruísmo eficaz</em>, <em>obrigações especiais</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/impartiality/\">impartiality</a>."
- },
- {
-  "id": "criton",
-  "mode": "ensaio",
-  "dim": "obedecer",
-  "dir": 1,
-  "kind": "dilema",
-  "origin": "dilema (histórico: Platão, *Críton*)",
-  "scene": "Uma pessoa foi condenada injustamente, por um tribunal legítimo. Os amigos organizaram uma fuga segura.",
-  "text": "Ela deve recusar a fuga e cumprir a pena, porque desobedecer abalaria as leis.",
-  "understand": "É a situação de Sócrates no <em>Críton</em> de Platão: condenado à morte, ele recusa a fuga que os amigos prepararam, e imagina as leis de Atenas perguntando se ele quer destruí-las. A melhor razão para concordar: as leis só funcionam se valerem também quando nos prejudicam, e quem aceitou viver sob elas fez uma espécie de acordo. A melhor razão para discordar: uma lei injusta não obriga ninguém, e obedecer a ela é colaborar com a injustiça. Concordar não quer dizer que as leis são sempre justas; quer dizer que a obrigação de obedecer não depende disso.",
-  "examples": null,
-  "options": null,
-  "terms": "<em>obrigação política</em>, <em>desobediência civil</em>, <em>direito de resistência</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [
-   {
-    "agree": true,
-    "people": [
-     {
-      "id": "socrates",
-      "name": "Sócrates",
-      "role": "defensor",
-      "note": "O Sócrates apresentado por Platão recusa a fuga e aceita o argumento das Leis. Isso documenta a posição do personagem neste diálogo, sem resolver a relação com a Apologia nem provar uma defesa irrestrita de toda lei injusta pelo Sócrates histórico.",
-      "evidence": {
-       "title": "Platão, Críton",
-       "locator": "50a–54d; tradução inglesa de Benjamin Jowett",
-       "url": "https://classics.mit.edu/Plato/crito.html"
-      }
-     }
-    ]
-   }
-  ],
-  "notes": [
-   "Sócrates, que é o personagem do caso, não entra como exemplo: na <em>Apologia</em> ele diz que não obedeceria a uma ordem de parar de filosofar, e a tensão entre os dois diálogos é disputada."
-  ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/political-obligation/\">political-obligation</a>, SEP <a href=\"https://plato.stanford.edu/entries/civil-disobedience/\">civil-disobedience</a>."
- },
- {
-  "id": "desobedecer",
-  "mode": "ensaio",
-  "dim": "obedecer",
-  "dir": -1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "Quando uma lei é injusta, desobedecer a ela é o certo, mesmo que isso traga desordem.",
-  "understand": "É a mesma pergunta pelo outro lado. A melhor razão para concordar: quase todos os avanços morais, do fim da escravidão aos direitos civis, passaram por pessoas que desobedeceram a leis injustas. A melhor razão para discordar: cada um acha injusta uma lei diferente, e se todos desobedecem ao que discordam, não sobra lei nenhuma para proteger os mais fracos. Concordar não quer dizer apoiar qualquer violência; a desobediência civil costuma ser pública, pacífica e aceitar a pena.",
-  "examples": {
-   "pro": "Rosa Parks se recusou a ceder o lugar no ônibus, contra a lei de segregação de 1955.",
-   "con": "Quem se recusa a pagar impostos porque discorda do governo também acha que está desobedecendo a uma lei injusta."
-  },
-  "options": null,
-  "terms": "<em>desobediência civil</em>, <em>lei natural</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/civil-disobedience/\">civil-disobedience</a>."
- },
- {
-  "id": "imposto",
-  "mode": "ensaio",
-  "dim": "propriedade",
+  "id": "T-17",
+  "version": "teses-4:E34:p100:107",
+  "mode": "beta",
+  "dim": "E34",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Mudança das instituições",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "afirmação",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Se alguém enriqueceu sem enganar nem prejudicar ninguém, tirar parte dessa riqueza em impostos para ajudar outras pessoas é injusto.",
-  "understand": "A pergunta não é se impostos são úteis, mas se o que alguém ganhou de forma justa é dele por direito. A melhor razão para concordar: se cada troca foi livre e honesta, o resultado também é justo, e tomar parte dele à força é tratar o trabalho de uma pessoa como se fosse de todos. A melhor razão para discordar: ninguém enriquece sozinho; estradas, escolas, leis e até o talento de nascença vêm da sociedade e da sorte. Concordar não quer dizer ser contra todo imposto (muitos defendem impostos para a polícia e os tribunais), só contra os que redistribuem.",
-  "examples": {
-   "pro": "Se milhões de pessoas pagam de bom grado para ver um jogador, ninguém parece ter sido injustiçado pela fortuna dele.",
-   "con": "Quem enriquece usa estradas, escolas e leis que outros pagaram."
-  },
-  "options": null,
-  "terms": "<em>teoria da titularidade</em>, <em>redistribuição</em>, <em>princípio da diferença</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/property/\">property</a>, SEP <a href=\"https://plato.stanford.edu/entries/justice-distributive/\">justice-distributive</a>."
- },
- {
-  "id": "heranca",
-  "mode": "ensaio",
-  "dim": "propriedade",
-  "dir": -1,
-  "kind": "dilema",
-  "origin": "dilema (cenário do site)",
-  "scene": "Duas crianças nascem no mesmo dia. Uma vai herdar uma fortuna; a outra, nada. Nenhuma das duas fez algo para merecer isso.",
-  "text": "Uma sociedade justa deveria limitar heranças muito grandes.",
-  "understand": "O cenário é do site. A herança é o ponto onde o direito de quem deixa os bens e a igualdade de quem começa a vida se chocam. A melhor razão para concordar: quem herda não fez nada para merecer, e grandes heranças fazem a desigualdade passar de geração em geração. A melhor razão para discordar: deixar o que se construiu para os filhos é uma das razões mais fortes para construir, e o dinheiro já foi ganho e tributado. Concordar não quer dizer acabar com toda herança; quase todos os defensores falam de limites ou impostos sobre as muito grandes.",
+  "text": "Quando uma sociedade é injusta na base, pode ser preciso trocar as suas instituições, e não só reformá-las.",
+  "understand": "Não é uma pergunta sobre esquerda e direita nem sobre violência. É sobre o peso da continuidade: as instituições herdadas devem ser corrigidas por partes, ou uma injustiça profunda pode exigir começar de novo?",
   "examples": null,
   "options": null,
-  "terms": "<em>imposto sobre herança</em>, <em>igualdade de oportunidades</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/property/\">property</a>, SEP <a href=\"https://plato.stanford.edu/entries/equal-opportunity/\">equal-opportunity</a>."
+  "refs": ""
  },
  {
-  "id": "salario",
-  "mode": "ensaio",
-  "dim": "dependencia",
+  "id": "T-18",
+  "version": "teses-4:E25:p0:69",
+  "mode": "beta",
+  "dim": "E25",
+  "branchName": "Ética e vida boa",
+  "themeName": "Raiva e ação justa",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Sentir raiva diante de uma injustiça pode ser certo, na medida justa.",
+  "understand": "Todos condenam a raiva descontrolada. A pergunta é se a raiva na medida certa tem lugar numa vida boa, ou se o ideal é combater a injustiça sem ela, com firmeza e calma.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-19",
+  "version": "teses-4:E06:p100:107",
+  "mode": "beta",
+  "dim": "E06",
+  "branchName": "Mente, identidade e liberdade",
+  "themeName": "Identidade pessoal",
   "dir": 1,
   "kind": "afirmacao",
-  "origin": "afirmação",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Quem depende de alguém que pode tirar seu sustento a qualquer momento não é plenamente livre, mesmo que ninguém o obrigue a nada.",
-  "understand": "Há duas ideias de liberdade política. Numa, você é livre quando ninguém interfere no que faz. Na outra, só é livre quem não está à mercê da vontade de outro, mesmo que esse outro nunca interfira. A melhor razão para concordar: quem pode ser demitido, despejado ou abandonado a qualquer hora mede cada palavra, e isso já é uma forma de não ser livre. A melhor razão para discordar: quase todo mundo depende de alguém, e chamar isso de falta de liberdade confunde liberdade com segurança. Concordar não quer dizer ser contra o emprego ou o mercado; quer dizer que a liberdade pede algumas garantias.",
-  "examples": {
-   "pro": "Uma pessoa que pode perder o emprego a qualquer momento costuma calar o que pensa diante do chefe, mesmo que ele nunca a ameace.",
-   "con": "Ninguém a impede de procurar outro emprego, de falar ou de ir embora."
-  },
-  "options": null,
-  "terms": "<em>liberdade negativa</em>, <em>liberdade como não dominação</em>, <em>republicanismo</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/liberty-positive-negative/\">liberty-positive-negative</a>, SEP <a href=\"https://plato.stanford.edu/entries/republicanism/\">republicanism</a>."
- },
- {
-  "id": "senhor-bondoso",
-  "mode": "ensaio",
-  "dim": "dependencia",
-  "dir": -1,
-  "kind": "dilema",
-  "origin": "dilema (histórico: o escravo de um senhor bondoso)",
-  "scene": "Uma pessoa pertence a um senhor que nunca a impede de nada e nunca a castiga. Ele poderia, mas não quer.",
-  "text": "Enquanto o senhor não interfere, essa pessoa é livre.",
-  "understand": "O escravo de um senhor bondoso é um exemplo antigo, usado pelos romanos e retomado hoje por Philip Pettit para mostrar a diferença entre as duas ideias de liberdade. Se liberdade é só ausência de interferência, essa pessoa é livre; se é não estar à mercê de ninguém, não é. A melhor razão para concordar: no dia a dia dela, nada a impede de fazer o que quer. A melhor razão para discordar: ela vive dependendo do humor do senhor, e tudo pode mudar amanhã sem que ela possa fazer nada. Concordar não quer dizer aprovar a escravidão; quer dizer que o mal dela está em outro lugar, e não na falta de liberdade enquanto o senhor não interfere.",
+  "text": "Para eu continuar sendo eu, não bastam as mesmas lembranças e o mesmo jeito: precisa continuar o mesmo ser.",
+  "understand": "A pergunta é o que precisa continuar, ao longo da vida, para você continuar sendo você. Ser parecido não é o mesmo que ser o mesmo: duas coisas podem ser idênticas e ainda assim ser duas. O \"mesmo ser\" pode ser o corpo ou a alma.",
   "examples": null,
   "options": null,
-  "terms": "<em>não dominação</em>, <em>liberdade negativa</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/republicanism/\">republicanism</a>."
+  "refs": ""
  },
  {
-  "id": "atentado",
-  "mode": "ensaio",
-  "dim": "meios",
+  "id": "T-20",
+  "version": "teses-4:E30:p0:97",
+  "mode": "beta",
+  "dim": "E30",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Justiça distributiva",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Uma riqueza total maior pode valer mais do que deixar os mais pobres na melhor situação possível.",
+  "understand": "As duas respostas podem defender ajudar os pobres. A pergunta é o que vem primeiro quando os dois objetivos se chocam: aumentar a riqueza de todos somada ou melhorar ao máximo a vida de quem está pior.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-21",
+  "version": "teses-4:E18:p100:129",
+  "mode": "beta",
+  "dim": "E18",
+  "branchName": "Linguagem, lógica e ciência",
+  "themeName": "Realismo científico",
   "dir": 1,
-  "kind": "dilema",
-  "origin": "dilema (histórico: Camus, *Os justos*)",
-  "scene": "Um grupo luta contra uma ditadura cruel. Uma bomba pode matar o ditador, mas duas crianças estão na mesma carruagem.",
-  "text": "Mesmo assim, a bomba deve ser lançada.",
-  "understand": "O caso vem do atentado de 1905 contra o grão-duque Sérgio, em Moscou, que Camus levou ao teatro em <em>Os Justos</em> (1949): Kaliayev recusa lançar a bomba porque há crianças na carruagem, e os companheiros discutem se ele traiu a causa. É também o centro da briga entre Camus e Sartre sobre a violência revolucionária. A melhor razão para concordar: se a ditadura continuar, muitas outras crianças vão morrer; recusar é manter as mãos limpas à custa dos outros. A melhor razão para discordar: matar inocentes para salvar inocentes transforma a revolta naquilo que ela combate. Concordar não quer dizer gostar da violência, só que às vezes ela é o mal menor.",
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Quando uma teoria científica funciona bem, devemos acreditar que existem as coisas invisíveis que ela descreve, como os elétrons.",
+  "understand": "A pergunta não é se a ciência funciona: as duas respostas aceitam que ela acerta as previsões. É se, além disso, devemos acreditar que existem as coisas que ela descreve e que ninguém observa diretamente.",
   "examples": null,
   "options": null,
-  "terms": "<em>mãos sujas</em>, <em>violência política</em>, <em>fins e meios</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [
-   "Simone de Beauvoir fica entre os dois (<em>Por uma Moral da Ambiguidade</em> III) e, por ser leitura disputada, não entra como exemplo."
-  ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/camus/\">camus</a>, SEP <a href=\"https://plato.stanford.edu/entries/machiavelli/\">machiavelli</a>."
- },
- {
-  "id": "governante-cruel",
-  "mode": "ensaio",
-  "dim": "meios",
-  "dir": -1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "Um governante que precisa mentir e ser cruel para manter o poder já perdeu o direito de governar.",
-  "understand": "É a pergunta de Maquiavel: a política tem uma moral própria? A melhor razão para concordar: um poder que só se mantém pela mentira e pela crueldade já não protege ninguém, e o direito de governar vem justamente de proteger. A melhor razão para discordar: governar é lidar com pessoas que não jogam limpo, e um governante que se recusa a mentir ou punir com dureza pode entregar o país a alguém muito pior. Concordar não quer dizer que todo governante deve ser santo; quer dizer que há um limite que, ultrapassado, tira a legitimidade.",
-  "examples": {
-   "pro": "Governos que mantêm o poder pelo medo e pela propaganda costumam ser lembrados como tiranias, mesmo quando trouxeram ordem.",
-   "con": "Governantes democráticos esconderam informações durante guerras, e muitos historiadores acham que isso salvou vidas."
-  },
-  "options": null,
-  "terms": "<em>razão de Estado</em>, <em>mãos sujas</em>, <em>legitimidade</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/machiavelli/\">machiavelli</a>."
+  "refs": ""
  },
  {
-  "id": "floresta",
-  "mode": "ensaio",
-  "dim": "natureza",
+  "id": "T-22",
+  "version": "teses-4:E40:p0:96",
+  "mode": "beta",
+  "dim": "E40",
+  "branchName": "Religião, morte e sentido da vida",
+  "themeName": "Sentido da vida",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Para uma vida ter sentido, ela precisa de algo valioso que não dependa só da escolha de cada um.",
+  "understand": "Esse algo valioso pode ser Deus, mas também o conhecimento, o amor ou a justiça, se valerem por si mesmos. Quem diz que o sentido é criado não está dizendo que a vida não tem sentido.",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-23",
+  "version": "teses-4:E08:p100:88",
+  "mode": "beta",
+  "dim": "E08",
+  "branchName": "Mente, identidade e liberdade",
+  "themeName": "Determinação das decisões",
   "dir": 1,
-  "kind": "dilema",
-  "origin": "dilema (histórico: Routley, 1973)",
-  "scene": "Uma floresta fica num lugar isolado. Ninguém vai visitá-la, usá-la ou saber dela, e destruí-la não prejudicaria pessoa alguma.",
-  "text": "Mesmo assim, destruí-la seria errado.",
-  "understand": "A ideia vem do argumento do \"último homem\", de Richard Routley (1973): se o último ser humano da Terra destruísse tudo o que é vivo antes de morrer, faria algo errado? Se a resposta for sim, a natureza teria valor por si, e não só pelo que nos dá. A melhor razão para concordar: a intuição de que há algo errado em destruir sem razão continua, mesmo sem ninguém prejudicado. A melhor razão para discordar: \"valor\" é sempre valor para alguém, e uma floresta que ninguém vai ver nem usar só importa pelos seres que vivem nela. Discordar não é ser contra a preservação: quase todas as razões para preservar a natureza também valem para quem discorda.",
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "",
+  "text": "Com o mesmo passado e as mesmas leis da natureza, eu não poderia ter decidido diferente.",
+  "understand": "A pergunta é se tudo o que aconteceu antes, junto com as leis da natureza, já fixa cada decisão. Ser previsível não é o mesmo que ser determinado. Se somos livres é outra pergunta do teste: há quem diga que uma decisão determinada ainda pode ser livre.",
   "examples": null,
   "options": null,
-  "terms": "<em>valor intrínseco</em>, <em>antropocentrismo</em>, <em>ecocentrismo</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/ethics-environmental/\">ethics-environmental</a>."
+  "refs": ""
  },
  {
-  "id": "vocacao",
-  "mode": "ensaio",
-  "dim": "natureza",
+  "id": "T-24",
+  "version": "teses-4:E31:p0:116",
+  "mode": "beta",
+  "dim": "E31",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Legitimidade política",
   "dir": -1,
   "kind": "afirmacao",
-  "origin": "afirmação",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Transformar a natureza para o bem das pessoas é parte do que nos faz humanos.",
-  "understand": "É a pergunta pelo outro lado. A melhor razão para concordar: cultivar, construir e curar é o que permitiu à humanidade viver mais e melhor, e não há vergonha nisso. A melhor razão para discordar: a ideia de que a natureza existe para nós é justamente o que nos levou a destruí-la, e talvez o humano seja também saber deixar as coisas como estão. Concordar não quer dizer aprovar toda destruição; quem concorda pode querer transformar com cuidado.",
-  "examples": {
-   "pro": "A agricultura, a medicina e as cidades nasceram de transformar a natureza.",
-   "con": "Muitas culturas tratam rios, montanhas e florestas como algo a respeitar, e não a usar."
-  },
+  "text": "Um governo pode ter o direito de governar pela sabedoria ou pelos bons fins, mesmo sem a autorização dos governados.",
+  "understand": "A pergunta não é como os governos surgiram na história, e sim o que dá a um governo o direito de mandar. Autorizar pode ser votar, consentir ou participar da criação das leis.",
+  "examples": null,
   "options": null,
-  "terms": "<em>antropocentrismo</em>, <em>domínio da natureza</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/ethics-environmental/\">ethics-environmental</a>."
+  "refs": ""
  },
  {
-  "id": "acaso",
-  "mode": "ensaio",
-  "dim": "causa",
-  "dir": -1,
+  "id": "T-25",
+  "version": "teses-4:E24:p100:96",
+  "mode": "beta",
+  "dim": "E24",
+  "branchName": "Ética e vida boa",
+  "themeName": "Caráter e virtude",
+  "dir": 1,
   "kind": "afirmacao",
-  "origin": "afirmação",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Algumas coisas acontecem sem causa nenhuma, por puro acaso.",
-  "understand": "É a pergunta 25 pelo outro lado. A melhor razão para concordar: na leitura mais comum da física quântica, alguns eventos, como o momento em que um átomo se desintegra, não são fixados por nada. A melhor razão para discordar: quando dizemos que algo foi \"acaso\", em geral só não conhecemos as causas, como no lançamento de um dado. Concordar não quer dizer que as suas escolhas são aleatórias; um acaso no átomo não torna ninguém mais livre.",
-  "examples": {
-   "pro": "Não há como prever quando um átomo de urânio vai se desintegrar, nem em princípio.",
-   "con": "O resultado de um dado parece acaso, mas é fixado pela força do lançamento, pelo ar e pela mesa."
-  },
+  "text": "Para saber o que é certo fazer, o melhor guia é perguntar o que faria uma pessoa de bom caráter.",
+  "understand": "Todos concordam que o caráter importa. A pergunta é o que vem primeiro: as virtudes definem o que é certo, ou o que é certo define o que são as virtudes?",
+  "examples": null,
   "options": null,
-  "terms": "<em>indeterminismo</em>, <em>acaso</em>, <em>determinismo</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/chance-randomness/\">chance-randomness</a>, SEP <a href=\"https://plato.stanford.edu/entries/determinism-causal/\">determinism-causal</a>."
+  "refs": ""
  },
  {
-  "id": "mesmo-ganho",
-  "mode": "ensaio",
-  "dim": "pior",
+  "id": "T-26",
+  "version": "teses-4:E27:p0:123",
+  "mode": "beta",
+  "dim": "E27",
+  "branchName": "Ética e vida boa",
+  "themeName": "Consideração dos animais",
   "dir": -1,
   "kind": "afirmacao",
-  "origin": "afirmação",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "Melhorar a vida de quem já está bem vale tanto quanto melhorar a de quem está mal, se o ganho for do mesmo tamanho.",
-  "understand": "É a pergunta 26 pelo outro lado, sem o véu. Quem concorda conta o bem-estar de todos com o mesmo peso e soma; quem discorda dá prioridade a quem está pior. A melhor razão para concordar: um ganho é um ganho, e não é justo que o bem-estar de alguém conte menos só porque a vida dele já é boa. A melhor razão para discordar: o mesmo ganho faz muito mais diferença na vida de quem está mal, e a justiça começa por quem tem menos. Concordar não quer dizer ser indiferente aos pobres; na prática, quase sempre o mesmo dinheiro rende mais bem-estar para eles.",
-  "examples": {
-   "pro": "Uma hora a mais de vida saudável vale o mesmo para um rico e para um pobre.",
-   "con": "Dar um sapato a quem anda descalço parece mais importante do que dar o décimo par a quem já tem nove."
-  },
+  "text": "O sofrimento de um animal, sozinho, não cria um dever com ele; maltratá-lo é errado pelo que isso faz com os seres humanos.",
+  "understand": "As duas respostas condenam a crueldade. A pergunta é por quê: o sofrimento do animal importa por si mesmo, ou só pelo que a crueldade revela ou provoca nos humanos? Levar o animal em conta não é dar a ele os mesmos direitos de uma pessoa.",
+  "examples": null,
   "options": null,
-  "terms": "<em>prioritarismo</em>, <em>utilitarismo</em>, <em>igualitarismo</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
-    "agree": false,
-    "people": []
-   }
-  ],
-  "documentedSides": [],
-  "notes": [
-   "O catálogo não tem um autor com posição explícita deste lado no dossiê: Bentham é disputado, e Peter Singer, embora utilitarista, prioriza quem está pior na prática."
-  ],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/egalitarianism/\">egalitarianism</a>."
- },
- {
-  "id": "corpo-vivo",
-  "mode": "ensaio",
-  "dim": "copia",
-  "dir": -1,
-  "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "O que faz você ser você é o seu corpo vivo, não as suas memórias.",
-  "understand": "É a pergunta 27 pelo outro lado. Quem concorda acha que somos organismos: um animal humano que nasceu, cresce e um dia morre, mesmo que perca a memória. Quem discorda acha que somos a nossa vida mental: memórias, caráter, continuidade. A melhor razão para concordar: você já foi um bebê que não lembrava de nada e pode um dia ter amnésia, e continua sendo você. A melhor razão para discordar: se o seu cérebro fosse transplantado para outro corpo, parece que você iria junto com ele. Concordar não quer dizer que as memórias não importam, só que não são elas que fazem você ser você.",
-  "examples": {
-   "pro": "Uma pessoa com Alzheimer avançado perdeu as memórias, e a família continua dizendo que é ela.",
-   "con": "Se suas memórias e seu caráter fossem passados inteiros para outro corpo, quem acordasse ali diria ser você."
-  },
-  "options": null,
-  "terms": "<em>animalismo</em>, <em>critério psicológico</em>.",
-  "sides": [
-   {
-    "label": "Quem concordaria",
-    "agree": true,
-    "people": []
-   },
-   {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/identity-personal/\">identity-personal</a>."
+  "refs": ""
  },
  {
-  "id": "ferramentas",
-  "mode": "ensaio",
-  "dim": "eletrons",
-  "dir": -1,
+  "id": "T-27",
+  "version": "teses-4:E32:p100:77",
+  "mode": "beta",
+  "dim": "E32",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Obediência e desobediência",
+  "dir": 1,
   "kind": "afirmacao",
-  "origin": "afirmação",
+  "origin": "teses do teste curto",
   "scene": "",
-  "text": "As teorias científicas são ferramentas para prever o que vai acontecer, não retratos de como o mundo é.",
-  "understand": "É a pergunta 28 pelo outro lado, em geral, e não só sobre elétrons. A melhor razão para concordar: o que se testa numa teoria são as previsões, e teorias muito diferentes já previram bem as mesmas coisas. A melhor razão para discordar: se as teorias não descrevessem nada, o sucesso delas seria uma coincidência inexplicável. Concordar não é desconfiar da ciência: quem concorda confia nela para prever e construir.",
-  "examples": {
-   "pro": "A física de Newton continua sendo usada para lançar satélites, embora não seja mais considerada a descrição correta da gravidade.",
-   "con": "Os átomos já foram tratados como um modelo útil e depois foram observados com microscópios."
-  },
+  "text": "Uma lei injusta pode deixar de nos obrigar, e desobedecê-la pode ser o certo.",
+  "understand": "Não é escolher entre obedecer a tudo e se revoltar com violência. A pergunta é se uma lei continua obrigando só por ser lei, mesmo quando é injusta.",
+  "examples": null,
   "options": null,
-  "terms": "<em>instrumentalismo</em>, <em>realismo científico</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/scientific-realism/\">scientific-realism</a>."
+  "refs": ""
  },
  {
-  "id": "cada-um",
-  "mode": "ensaio",
-  "dim": "gosto",
+  "id": "T-28",
+  "version": "teses-4:E37:caso:426",
+  "mode": "beta",
+  "dim": "E37",
+  "branchName": "Religião, morte e sentido da vida",
+  "themeName": "Existência divina",
   "dir": -1,
   "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "Sobre beleza, cada um tem a sua opinião, e nenhuma é melhor que a outra.",
-  "understand": "É a pergunta 29 pelo outro lado, sem a cena do cinema. A melhor razão para concordar: a beleza parece estar em quem olha, e quem diz que o próprio gosto é melhor costuma só ter mais prestígio. A melhor razão para discordar: a gente aprende a ver melhor uma obra, e algumas opiniões vêm de quem prestou mais atenção. Concordar não quer dizer que você não tem gosto; quer dizer que não há como mostrar que o seu é melhor.",
-  "examples": {
-   "pro": "Músicas que uma geração achava barulho viraram clássicos para a seguinte.",
-   "con": "Quase ninguém acha que o desenho de uma criança de três anos é tão bom quanto um quadro de Rembrandt."
-  },
+  "origin": "teses do teste curto",
+  "scene": "Imagine que você encontra um relógio no chão de uma trilha. Ninguém acharia que ele surgiu sozinho: as peças se encaixam para marcar as horas, então alguém o fez. Há quem diga que com a natureza é igual: olhos, plantas e planetas se encaixam tão bem que alguém os fez. Outros respondem que a evolução e as leis da física explicam esse encaixe sem um criador.",
+  "text": "Não existe nenhum criador nem realidade divina por trás da natureza.",
+  "understand": "Cena adaptada de William Paley, Teologia natural (1802), cap. I. O tema: Existe uma realidade divina?",
+  "examples": null,
   "options": null,
-  "terms": "<em>subjetivismo estético</em>, <em>padrão do gosto</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/aesthetic-judgment/\">aesthetic-judgment</a>."
+  "refs": ""
  },
  {
-  "id": "razao-linguagem",
-  "mode": "ensaio",
-  "dim": "dor",
-  "dir": -1,
+  "id": "T-29",
+  "version": "teses-4:E21:caso:239",
+  "mode": "beta",
+  "dim": "E21",
+  "branchName": "Ética e vida boa",
+  "themeName": "Objetividade da moral",
+  "dir": 1,
   "kind": "afirmacao",
-  "origin": "afirmação",
-  "scene": "",
-  "text": "Só seres capazes de pensar e falar merecem consideração moral por si mesmos.",
-  "understand": "É a pergunta 30 pelo outro lado. A melhor razão para concordar: a moral é uma relação entre seres que podem dar e pedir razões, prometer e assumir responsabilidade, e um animal não pode fazer nada disso. A melhor razão para discordar: bebês e pessoas com deficiências graves também não falam nem raciocinam, e ninguém acha que o sofrimento deles não conta por si. Concordar não é aprovar a crueldade com animais; os defensores dessa ideia quase sempre a condenam, por outras razões.",
-  "examples": {
-   "pro": "Só faz sentido cobrar promessas, deveres e desculpas de quem pode entender o que são.",
-   "con": "Um bebê recém-nascido não pensa nem fala, e o sofrimento dele importa por si."
-  },
+  "origin": "teses do teste curto",
+  "scene": "Numa cultura, esconder de um doente que ele vai morrer é um gesto de carinho. Em outra, é uma traição. As duas querem o bem do doente, e cada uma acha a outra errada.",
+  "text": "Existe uma resposta certa para esse caso, que vale para as duas culturas.",
+  "understand": "Caso criado para o logos. O tema: Objetividade e fundamento das exigências morais",
+  "examples": null,
   "options": null,
-  "terms": "<em>estatuto moral</em>, <em>deveres indiretos</em>, <em>argumento dos casos marginais</em>.",
+  "terms": "",
   "sides": [
    {
-    "label": "Quem concordaria",
+    "label": "",
     "agree": true,
     "people": []
    },
    {
-    "label": "Quem não concordaria",
+    "label": "",
     "agree": false,
     "people": []
    }
   ],
   "documentedSides": [],
   "notes": [],
-  "refs": "SEP <a href=\"https://plato.stanford.edu/entries/moral-animal/\">moral-animal</a>."
+  "refs": ""
+ },
+ {
+  "id": "T-30",
+  "version": "teses-4:E01:caso:321",
+  "mode": "beta",
+  "dim": "E01",
+  "branchName": "Realidade e existência",
+  "themeName": "Constituição da realidade",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Imagine entrar num cérebro ampliado até o tamanho de uma fábrica. Você veria neurônios trocando sinais, mas em nenhum lugar veria a dor ou o azul que a pessoa sente. Por outro lado, dentro de um relógio também não se veem as horas, só engrenagens, e mesmo assim ele marca as horas.",
+  "text": "O pensamento é só o cérebro funcionando.",
+  "understand": "Cena adaptada do moinho de Leibniz, Monadologia (1714), §17. O tema: Tudo o que existe é físico?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-31",
+  "version": "teses-4:E07:caso:227",
+  "mode": "beta",
+  "dim": "E07",
+  "branchName": "Mente, identidade e liberdade",
+  "themeName": "Agência livre",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Você pesa os prós e os contras e decide aceitar um emprego em outra cidade. Mas tudo o que pesou na decisão veio de antes e você não escolheu: o salário, a sua família, o seu jeito de ser.",
+  "text": "Nessa escolha, eu fui livre de verdade.",
+  "understand": "Caso criado para o logos. O tema: Há decisões que tomamos livremente?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-32",
+  "version": "teses-4:E29:caso:212",
+  "mode": "beta",
+  "dim": "E29",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Liberdade política e dano",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Uma pessoa vai atravessar uma ponte que pode cair. Um guarda a avisa do risco, e ela responde que sabe e quer atravessar mesmo assim. Ela é adulta, mas pode morrer.",
+  "text": "Se ela já sabe do risco, ninguém deve impedi-la.",
+  "understand": "Cena adaptada de John Stuart Mill, Sobre a liberdade (1859), cap. V. O tema: Quando podemos limitar escolhas de adultos?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-33",
+  "version": "teses-4:E11:caso:319",
+  "mode": "beta",
+  "dim": "E11",
+  "branchName": "Conhecimento e verdade",
+  "themeName": "Conhecimento sem observação",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Sócrates desenha um quadrado na areia e faz perguntas a um rapaz que nunca estudou geometria. Só respondendo, o rapaz descobre como desenhar um quadrado com o dobro da área. O desenho ajudou, mas de onde veio a resposta: do raciocínio dele ou do que ele viu?",
+  "text": "Ele descobriu uma verdade só pensando, sem precisar observar.",
+  "understand": "Cena adaptada de Platão, Mênon, 82b–85b. O tema: Podemos conhecer algumas verdades sem confirmá-las pela observação?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-34",
+  "version": "teses-4:E23:caso:236",
+  "mode": "beta",
+  "dim": "E23",
+  "branchName": "Ética e vida boa",
+  "themeName": "Bem-estar e prazer",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Uma máquina dá a você, pelo resto da vida, as experiências que quiser: amizades, conquistas, amor. Lá dentro, você nunca saberia que nada daquilo é real, e se sentiria feliz o tempo todo.",
+  "text": "Entrar na máquina seria uma boa escolha para mim.",
+  "understand": "Cena adaptada de Robert Nozick, Anarquia, Estado e utopia (1974), a máquina de experiências. O tema: Uma vida boa depende apenas de experiências agradáveis?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-35",
+  "version": "teses-4:E39:caso:265",
+  "mode": "beta",
+  "dim": "E39",
+  "branchName": "Religião, morte e sentido da vida",
+  "themeName": "Continuidade após a morte",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Quando uma pessoa morre, o cérebro para. Para uns, tudo o que ela sentia acaba ali, como uma luz que se apaga. Para outros, a pessoa continua de alguma forma: a alma segue para outro lugar ou renasce em outra vida.",
+  "text": "Algo da nossa experiência continua depois da morte.",
+  "understand": "Caso criado para o logos. O tema: A morte encerra toda continuidade da experiência?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-36",
+  "version": "teses-4:E10:caso:249",
+  "mode": "beta",
+  "dim": "E10",
+  "branchName": "Mente, identidade e liberdade",
+  "themeName": "O eu e suas experiências",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Um sábio pergunta a um rei: a roda é a carruagem? O eixo? O assento? Nenhuma peça sozinha é, e \"carruagem\" é só o nome do conjunto. Mas uma carruagem não sente nada, e você sente.",
+  "text": "Com o eu é igual: ele é só o nome do conjunto das minhas experiências.",
+  "understand": "Cena adaptada de As perguntas do rei Milinda, o diálogo da carruagem com Nāgasena. O tema: Existe um eu além do fluxo de experiências?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-37",
+  "version": "teses-4:E41:caso:461",
+  "mode": "beta",
+  "dim": "E41",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Hierarquia por natureza ou nascimento",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Em 1831, Dom Pedro II se tornou imperador do Brasil aos 5 anos, só por ser filho de Dom Pedro I. Durante o Império, o trono e muitos títulos de nobreza passavam de pai para filho. Quem defendia isso dizia que um governante criado desde o berço para o cargo fica acima das disputas e dá estabilidade ao país. Quem criticava dizia que ninguém nasce com o direito de mandar nos outros.",
+  "text": "É justo que alguém tenha o direito de governar por ter nascido na família real.",
+  "understand": "Caso criado para o logos, a partir da história do Brasil. O tema: Há pessoas que, por natureza ou nascimento, devem mandar, e outras que devem obedecer?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-38",
+  "version": "teses-4:E35:caso:307",
+  "mode": "beta",
+  "dim": "E35",
+  "branchName": "Arte, beleza e interpretação",
+  "themeName": "Beleza e gosto",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Dois provadores dizem que um vinho tem gosto de couro e de ferro, e todos riem. Quando o barril se esvazia, aparece no fundo uma chave presa a uma correia de couro. O gosto deles era mais apurado. Mas apurado para perceber o vinho, ou para achá-lo belo?",
+  "text": "A beleza de uma obra está em quem a aprecia, não nela.",
+  "understand": "Cena adaptada de David Hume, Do padrão do gosto (1757), que retoma uma história de Dom Quixote. O tema: Dependência da beleza em relação à sensibilidade",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-39",
+  "version": "teses-4:E22:caso:241",
+  "mode": "beta",
+  "dim": "E22",
+  "branchName": "Ética e vida boa",
+  "themeName": "Consequências e limites",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Um bonde sem freio vai atropelar cinco pessoas nos trilhos. Você está ao lado de uma alavanca que desvia o bonde para outro trilho, onde há uma pessoa. Se puxar, uma morre e as cinco vivem.",
+  "text": "Puxar a alavanca seria errado, mesmo salvando cinco.",
+  "understand": "Cena adaptada de Philippa Foot (1967), o problema do bonde. O tema: Um resultado melhor pode justificar qualquer ação?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-40",
+  "version": "teses-4:E05:caso:283",
+  "mode": "beta",
+  "dim": "E05",
+  "branchName": "Mente, identidade e liberdade",
+  "themeName": "Experiência consciente",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Mary é cientista e sabe tudo o que a física diz sobre as cores, mas viveu sempre num quarto preto e branco. Um dia, ela sai e vê um tomate vermelho. Ela aprende algo: agora sabe como é ver o vermelho.",
+  "text": "O que ela aprende é algo que a física já descrevia, só que agora vivido por dentro.",
+  "understand": "Cena adaptada de Frank Jackson, Qualia epifenomenais (1982). O tema: Uma explicação física completa esgotaria a experiência de sentir?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-41",
+  "version": "teses-4:E26:caso:159",
+  "mode": "beta",
+  "dim": "E26",
+  "branchName": "Ética e vida boa",
+  "themeName": "Obrigações especiais",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Uma casa pega fogo e você só pode salvar uma pessoa. Uma é um médico que vai curar milhares de doentes; a outra é o seu irmão.",
+  "text": "Salvar o meu irmão seria o certo.",
+  "understand": "Cena adaptada de William Godwin, Justiça política (1793), II.2. O tema: Devemos mais aos próximos do que aos desconhecidos?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-42",
+  "version": "teses-4:E13:caso:219",
+  "mode": "beta",
+  "dim": "E13",
+  "branchName": "Conhecimento e verdade",
+  "themeName": "Conhecimento e possibilidade de erro",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Agora você tem certeza de que está acordado. Mas, nos sonhos, também tinha essa certeza. Não há nenhum sinal que exclua de vez a chance de estar sonhando.",
+  "text": "Se não posso excluir isso, não sei de verdade que estou acordado.",
+  "understand": "Cena adaptada de Descartes, Meditações (1641), I. O tema: Falibilidade e requisitos do conhecimento",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-43",
+  "version": "teses-4:E38:caso:236",
+  "mode": "beta",
+  "dim": "E38",
+  "branchName": "Religião, morte e sentido da vida",
+  "themeName": "Fé e evidência",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Se Deus existe e você crê, ganha tudo; se não existe, perde pouco. Por isso, dizia Pascal, vale apostar na fé. Por outro lado, crer não parece algo que se escolhe como uma aposta.",
+  "text": "Diante disso, é razoável escolher crer, mesmo sem provas.",
+  "understand": "Cena adaptada de Blaise Pascal, Pensamentos (1670), a aposta. O tema: É legítimo crer além do que as evidências decidem?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-44",
+  "version": "teses-4:E34:caso:266",
+  "mode": "beta",
+  "dim": "E34",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Mudança das instituições",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Para Burke, a sociedade é um acordo entre os vivos, os mortos e os que vão nascer, e por isso não pertence só a quem vive hoje. Paine respondeu que os vivos não devem ser governados pelos mortos.",
+  "text": "Quem vive hoje deve mudar as instituições com cuidado, sem derrubá-las.",
+  "understand": "Edmund Burke, Reflexões sobre a revolução na França (1790); Thomas Paine, Os direitos do homem (1791). O tema: Quando vale transformar instituições herdadas?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-45",
+  "version": "teses-4:E25:caso:153",
+  "mode": "beta",
+  "dim": "E25",
+  "branchName": "Ética e vida boa",
+  "themeName": "Raiva e ação justa",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Alguém ataca os seus pais na sua frente. Você pode defendê-los com toda a força, sentindo raiva ou mantendo a calma.",
+  "text": "Defendê-los sem raiva seria o melhor.",
+  "understand": "Cena adaptada de Sêneca, Sobre a ira, I.12. O tema: É melhor superar a raiva ou senti-la na medida adequada?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-46",
+  "version": "teses-4:E06:caso:207",
+  "mode": "beta",
+  "dim": "E06",
+  "branchName": "Mente, identidade e liberdade",
+  "themeName": "Identidade pessoal",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Uma máquina desfaz o seu corpo na Terra e monta uma cópia perfeita em Marte, com o mesmo corpo, as mesmas lembranças e o mesmo jeito. Quem acorda lá não percebe diferença nenhuma.",
+  "text": "Quem acorda em Marte sou eu.",
+  "understand": "Cena adaptada de Derek Parfit, Razões e pessoas (1984), o teletransporte. O tema: O que precisaria continuar para você continuar sendo você?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-47",
+  "version": "teses-4:E30:caso:293",
+  "mode": "beta",
+  "dim": "E30",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Justiça distributiva",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Você vai escolher as regras de uma sociedade sem saber se vai nascer rico ou pobre. Pode escolher regras que deixam os mais pobres o melhor possível, ou regras que geram mais riqueza no total, com mais desigualdade.",
+  "text": "Eu escolheria as regras que deixam os mais pobres na melhor situação possível.",
+  "understand": "Cena adaptada de John Rawls, Uma teoria da justiça (1971), o véu da ignorância. O tema: O que torna justa uma organização econômica?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-48",
+  "version": "teses-4:E18:caso:249",
+  "mode": "beta",
+  "dim": "E18",
+  "branchName": "Linguagem, lógica e ciência",
+  "themeName": "Realismo científico",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Um cientista explica uma doença por seres pequenos demais para ver. A teoria funciona: prevê quem adoece e como evitar. Anos depois, ainda não há microscópio que mostre esses seres.",
+  "text": "Para usar a teoria, não é preciso acreditar que esses seres existem.",
+  "understand": "Cena adaptada de Grover Maxwell (1962), a história dos crobes. O tema: Aceitar uma teoria exige acreditar em suas entidades inobserváveis?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-49",
+  "version": "teses-4:E40:caso:224",
+  "mode": "beta",
+  "dim": "E40",
+  "branchName": "Religião, morte e sentido da vida",
+  "themeName": "Sentido da vida",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Sísifo foi condenado a rolar uma pedra morro acima para sempre. Imagine que os deuses o façam amar isso, e ele seja feliz a cada subida. A pedra continua não indo a lugar nenhum.",
+  "text": "Se ele ama o que faz, a vida dele tem sentido.",
+  "understand": "Cena adaptada de Richard Taylor, O sentido da vida (1970), a partir do mito grego. O tema: O sentido precisa ser criado por nós?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-50",
+  "version": "teses-4:E08:caso:196",
+  "mode": "beta",
+  "dim": "E08",
+  "branchName": "Mente, identidade e liberdade",
+  "themeName": "Determinação das decisões",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Ontem você voltou para casa pela rua A, e não pela B. Imagine voltar àquele instante exato, com tudo igual: o mesmo cansaço, os mesmos pensamentos, o mesmo mundo.",
+  "text": "Eu poderia ter ido pela outra rua.",
+  "understand": "Cena adaptada de William James, O dilema do determinismo (1884). O tema: Com o mesmo passado e as mesmas leis, outra decisão seria possível?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-51",
+  "version": "teses-4:E31:caso:249",
+  "mode": "beta",
+  "dim": "E31",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Legitimidade política",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Uma pessoa é levada dormindo para um navio e acorda em alto-mar. Ela só poderia sair pulando na água, então fica e obedece ao capitão. O navio, porém, precisa de alguém no comando.",
+  "text": "Se ela não pôde escolher, o capitão não tem o direito de mandar nela.",
+  "understand": "Cena adaptada de David Hume, Do contrato original (1748). O tema: O que dá a um governo o direito de governar?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-52",
+  "version": "teses-4:E24:caso:205",
+  "mode": "beta",
+  "dim": "E24",
+  "branchName": "Ética e vida boa",
+  "themeName": "Caráter e virtude",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Um comerciante nunca engana os clientes, nem as crianças, mas só porque isso é bom para os negócios. Se enganar desse lucro, ele enganaria.",
+  "text": "Ele age certo: o que conta é cumprir a regra, não ter bom caráter.",
+  "understand": "Cena adaptada de Kant, Fundamentação da metafísica dos costumes (1785), I. O tema: Prioridade justificativa da virtude",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-53",
+  "version": "teses-4:E27:caso:200",
+  "mode": "beta",
+  "dim": "E27",
+  "branchName": "Ética e vida boa",
+  "themeName": "Consideração dos animais",
+  "dir": 1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Alguém machuca um cachorro de rua, sozinho, sem ninguém ver. O cachorro não sabe o que é um direito nem pode retribuir nada.",
+  "text": "Isso é errado pelo que o cachorro sofre, mesmo sem afetar nenhum ser humano.",
+  "understand": "Caso criado para o logos, a partir de Jeremy Bentham (1789): a pergunta não é se podem raciocinar, mas se podem sofrer. O tema: A capacidade de sofrer já dá uma razão moral para proteger um ser?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
+ },
+ {
+  "id": "T-54",
+  "version": "teses-4:E32:caso:247",
+  "mode": "beta",
+  "dim": "E32",
+  "branchName": "Política, justiça e sociedade",
+  "themeName": "Obediência e desobediência",
+  "dir": -1,
+  "kind": "afirmacao",
+  "origin": "teses do teste curto",
+  "scene": "Sócrates foi condenado à morte injustamente. Os amigos subornam o guarda para ele fugir, mas ele recusa: diz que viveu a vida toda sob as leis da cidade e não vai desobedecê-las agora.",
+  "text": "Ele fez o certo: mesmo uma sentença injusta deve ser obedecida.",
+  "understand": "Cena adaptada de Platão, Críton. O tema: Uma lei injusta ainda nos obriga?",
+  "examples": null,
+  "options": null,
+  "terms": "",
+  "sides": [
+   {
+    "label": "",
+    "agree": true,
+    "people": []
+   },
+   {
+    "label": "",
+    "agree": false,
+    "people": []
+   }
+  ],
+  "documentedSides": [],
+  "notes": [],
+  "refs": ""
  }
 ]

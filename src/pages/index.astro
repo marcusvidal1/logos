@@ -3,8 +3,8 @@
 import Base from "../layouts/Base.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
-import { BETA, CASOS } from "../data/questions";
-import posicoes from "../data/beta-posicoes.json";
+import { IDEIAS, CASOS } from "../data/questions";
+import posicoes from "../data/posicoes.json";
 
 // Constelação em forma de λ, o símbolo do logos
 const main = [[140, 86, 3.4], [162, 128, 2.6], [184, 170, 4.2], [207, 214, 2.8], [233, 262, 3], [262, 312, 2.6], [292, 330, 3.4]];
@@ -13,7 +13,7 @@ const faint = [[58, 96, 1.6], [332, 74, 1.4], [96, 300, 1.2], [318, 318, 1.8], [
 const line = (pts: number[][]) => pts.map(([x, y]) => `${x},${y}`).join(" ");
 
 const cases = CASOS.questions.length;
-const full = BETA.questions.length;
+const full = IDEIAS.questions.length;
 // Quantos filósofos o teste compara hoje: cresce sozinho quando a pesquisa acrescenta nomes
 const names = Object.keys(posicoes).length;
 
