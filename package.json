@@ -2,7 +2,7 @@
   "name": "logos",
   "private": true,
   "type": "module",
-  "description": "Teste de filosofia: descubra com quais filósofos você pensa parecido.",
+  "description": "Teste de filosofia: descubra que filósofo pensa como você.",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -15,8 +15,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "dados": "node scripts/gerar-dados.mjs",
-    "test": "node scripts/verificar-modelo.mjs"
+    "test": "node scripts/verificar-dados.mjs"
   },
   "dependencies": {
     "@fontsource/poppins": "^5.2.0",

@@ -6,8 +6,9 @@ O conteúdo do logos está licenciado sob a **Creative Commons Atribuição-Não
 
 Isso vale para:
 
-- `conteudo/perguntas.md`: o texto das perguntas, das situações e das explicações;
-- `conteudo/dossies.md`: as posições atribuídas aos filósofos, com as justificativas;
+- `src/data/perguntas.json` e `src/data/teses.json`: o texto das perguntas, dos casos, das teses e das explicações;
+- `src/data/posicoes.json` e `src/data/obras.json`: as posições atribuídas aos filósofos, com as justificativas e as fontes, e os livros recomendados;
+- `src/data/philosophers.ts`: as apresentações dos filósofos;
 - `docs/`: a metodologia e os demais textos;
 - os textos que o site mostra e que vêm desses arquivos.
 
