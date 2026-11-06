@@ -57,42 +57,33 @@ function gapCard(g: ThemeGap, name: string, apart = false): string {
   </li>`;
 }
 
-// Rosa das 8 frentes: a ponta de cada raio é a afinidade com o filósofo naquela frente
-// (só temas em que você respondeu e há posição dele). Frente sem comparação fica no
-// tracejado, com um anel vazio, para não inventar concordância.
-function rosaFronts(profile: BetaProfile, id: string, name: string): string {
+// Constelação: uma estrela por tema, as da mesma frente ligadas. Para fora, mais perto da
+// tese da direita do tema (polo 100); no anel do meio, você ficou no meio ou disse "não sei".
+function constellation(profile: BetaProfile): string {
   const R = 150;
-  const fronts = THEMES_BY_BRANCH.map((b) => {
-    const gs = themeGaps(profile, id).filter((g) => THESIS[g.theme].branch === b.branch);
-    return { label: short(b.branch), v: gs.length ? 1 - gs.reduce((s, g) => s + g.gap / 2, 0) / gs.length : null, n: gs.length };
-  });
-  const n = fronts.length;
+  const all = THEMES_BY_BRANCH.flatMap((b) => b.themes);
+  const n = all.length;
   const ang = (i: number) => (i / n) * Math.PI * 2 - Math.PI / 2;
   const pt = (i: number, r: number) => [Math.cos(ang(i)) * r, Math.sin(ang(i)) * r].map((x) => +x.toFixed(1));
-  const rad = (v: number | null) => R * (0.12 + 0.88 * (v ?? 0.5));
-  const spokes = fronts.map((_, i) => `<line class="rosa-spoke" x1="0" y1="0" x2="${pt(i, R)[0]}" y2="${pt(i, R)[1]}"/>`).join("");
-  const labels = fronts
-    .map((f, i) => {
-      const [x, y] = pt(i, R + 24);
-      const anchor = Math.abs(x) < 4 ? "middle" : x > 0 ? "start" : "end";
-      return `<text class="rosa-label${f.v === null ? " is-empty" : ""}" x="${x}" y="${y}" text-anchor="${anchor}" dominant-baseline="middle">${esc(f.label)}</text>`;
-    })
-    .join("");
-  const points = fronts.map((f, i) => pt(i, rad(f.v)).join(",")).join(" ");
-  const dots = fronts
-    .map((f, i) => {
-      const [x, y] = pt(i, rad(f.v));
-      return `<circle class="rosa-dot${f.v === null ? " is-empty" : ""}" cx="${x}" cy="${y}" r="${f.v === null ? 5 : 4.5}"><title>${esc(f.label)}: ${f.v === null ? "sem posição documentada" : `${Math.round(100 * f.v)}% (${f.n} ${f.n === 1 ? "tema" : "temas"})`}</title></circle>`;
-    })
-    .join("");
-  const caption = `Cada ponta é uma frente. Quanto mais longe do centro, mais você concorda com ${name} ali. Anel vazio: frente sem posição documentada de ${name}.`;
+  const rad = (v: number) => R * (0.14 + 0.86 * ((v + 1) / 2));
+  const rings = [0.25, 0.5, 0.75, 1].map((k) => `<circle class="bres-ring${k === 1 ? " is-outer" : ""}" r="${R * k}"/>`).join("");
+  let k = 0, lines = "", stars = "", labels = "";
+  for (const b of THEMES_BY_BRANCH) {
+    const pts = b.themes.map((t, j) => ({ t, i: k + j, v: profile[t] })).filter((p) => p.v !== null).map((p) => ({ ...p, xy: pt(p.i, rad(p.v!)) }));
+    if (pts.length > 1) lines += `<polyline class="bres-link" points="${pts.map((p) => p.xy.join(",")).join(" ")}"/>`;
+    stars += pts.map((p) => `<g class="bres-star"><circle class="bres-glow" cx="${p.xy[0]}" cy="${p.xy[1]}" r="7"/><circle cx="${p.xy[0]}" cy="${p.xy[1]}" r="3"/><title>${esc(THESIS[p.t].name)}</title></g>`).join("");
+    const [x, y] = pt(k + (b.themes.length - 1) / 2, R + 22);
+    const anchor = Math.abs(x) < 10 ? "middle" : x > 0 ? "start" : "end";
+    labels += `<text class="rosa-label" x="${x}" y="${y}" text-anchor="${anchor}" dominant-baseline="middle">${esc(short(b.branch))}</text>`;
+    k += b.themes.length;
+  }
+  const caption = "Cada estrela é um tema; as da mesma frente se ligam. Para fora: mais perto da frase da direita.";
   return `
-  <figure class="rosa">
-    <svg viewBox="-268 -200 536 400" role="img" aria-label="${esc(caption)}">
-      ${labels}<circle class="rosa-ring" r="${R}"/><circle class="rosa-mid" r="${rad(0.5)}"/>${spokes}
-      <g class="rosa-data"><polygon class="rosa-shape" points="${points}"/>${dots}</g>
+  <figure class="rosa bres-sky">
+    <svg viewBox="-262 -196 524 392" role="img" aria-label="Sua constelação nos 27 temas. ${esc(caption)}">
+      ${labels}${rings}<g class="rosa-data">${lines}${stars}</g>
     </svg>
-    <figcaption><span class="rosa-tag">Você e ${esc(name)}, frente por frente</span><span>${esc(caption)}</span></figcaption>
+    <figcaption><span class="rosa-tag">Sua constelação</span><span>${esc(caption)}</span></figcaption>
   </figure>`;
 }
 
@@ -131,7 +122,7 @@ function hero(m: BetaMatch, tie: BetaMatch | undefined, profile: BetaProfile): s
       ${p.intro ? `<p class="res-intro">${p.intro}</p>` : ""}
       ${ideasBox(p)}
     </div>
-    <div class="res-hero-rosa">${rosaFronts(profile, p.id, p.name)}</div>
+    <div class="res-hero-rosa">${constellation(profile)}</div>
   </section>`;
 }
 

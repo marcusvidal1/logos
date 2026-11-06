@@ -361,6 +361,34 @@ import "../styles/result.css";
     background: color-mix(in srgb, var(--primary) 35%, transparent);
   }
 
+  .beta-full :global(.bres-ring) {
+    fill: none;
+    stroke: var(--line);
+    stroke-width: 1;
+    opacity: 0.6;
+  }
+
+  .beta-full :global(.bres-ring.is-outer) {
+    opacity: 1;
+  }
+
+  .beta-full :global(.bres-link) {
+    fill: none;
+    stroke: var(--primary);
+    stroke-width: 1.5;
+    stroke-linejoin: round;
+    opacity: 0.7;
+  }
+
+  .beta-full :global(.bres-star circle:last-of-type) {
+    fill: var(--ink);
+  }
+
+  .beta-full :global(.bres-glow) {
+    fill: var(--primary);
+    opacity: 0.18;
+  }
+
   .beta-full :global(.rosa-dot.is-empty) {
     fill: var(--bg, var(--surface));
     stroke: var(--ink-3);
