@@ -3064,6 +3064,18 @@
    },
    "porque": "A crítica reconduz a religião à produção humana e assume o naturalismo humanista, em vez de um fundamento divino da existência."
   },
+  "E21": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "The Controversy About Marx and Justice",
+    "local": "Seções Moral Realism e The Conditions of Production; conclusão da crítica à leitura de Wood",
+    "url": "https://www.marxists.org/reference/subject/philosophy/works/us/geras.htm"
+   },
+   "porque": "Na reconstrução de Geras, a crítica marxiana dos títulos de propriedade e dos deveres perante gerações futuras pressupõe padrões morais que podem condenar as convenções e a legalidade vigentes."
+  },
   "E01": {
    "v": 0,
    "tipo": "reconstruida",
@@ -3088,6 +3100,18 @@
    },
    "porque": "A regulação consciente da vida comum e o desenvolvimento humano como fim em si permitem uma aproximação de autodireção real, sob condições materiais."
   },
+  "E23": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "Marx, em Ethics: The Key Thinkers",
+    "local": "Seção Happiness and the human good, pp.9–11 do manuscrito, especialmente p.10; publicação pp.175–196",
+    "url": "https://kar.kent.ac.uk/id/document/15286"
+   },
+   "porque": "Na leitura de Sayers, o bem humano inclui realização ativa das capacidades e vínculos sociais, em vez de consistir somente em prazer, consumo ou ausência de sofrimento."
+  },
   "E41": {
    "v": 0,
    "tipo": "reconstruida",
@@ -3099,6 +3123,18 @@
     "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm"
    },
    "porque": "A posição de proprietários e assalariados é histórica, não produzida pela natureza; a emancipação proposta supera o domínio de classe."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": false,
+   "fonte": {
+    "titulo": "Sobre a liberdade de imprensa",
+    "local": "Parte V, Censura, abertura: crítica à máxima de que o fim justifica os meios; texto de 15/05/1842",
+    "url": "https://www.marxists.org/archive/marx/works/1842/free-press/ch05.htm"
+   },
+   "porque": "No argumento contra a censura de 1842, recusa justificar um fim que exige meios injustificáveis, impondo limite à defesa de uma ação apenas por seu resultado pretendido."
   },
   "E05": {
    "v": 0,
