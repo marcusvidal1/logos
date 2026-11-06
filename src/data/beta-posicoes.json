@@ -3380,6 +3380,18 @@
    },
    "porque": "A pessoa se faz por escolhas e pode assumir uma liberdade ética, cuja realização depende também das condições concretas e de outras pessoas."
   },
+  "E39": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "La Force de l’âge",
+    "local": "p.686 na referência citada; transcrição em Shepherd, Simone de Beauvoir’s Fiction: A Psychoanalytic Rereading, p.164, nota 21",
+    "url": "https://ora.ox.ac.uk/objects/uuid%3Ac0e315bf-104c-4e9d-8239-1a1f97f44462/files/m107567618dcd1ccaea7326911abb72aa"
+   },
+   "porque": "Na passagem autobiográfica citada por Shepherd, a própria morte é descrita como ausência definitiva de toda experiência e aniquilação, não apenas como fim do corpo ou perda de influência."
+  },
   "E41": {
    "v": 0,
    "tipo": "reconstruida",
@@ -3404,6 +3416,18 @@
    },
    "porque": "Um fim de libertação não legitima tratar indefinidamente pessoas concretas como objetos sacrificáveis a um futuro abstrato."
   },
+  "E26": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "Por uma moral da ambiguidade",
+    "local": "III.5, Ambiguidade, parágrafos sobre generosidade, vínculos familiares/de amizade e expectativas que definem linhas privilegiadas de ação",
+    "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch03.htm"
+   },
+   "porque": "Vínculos e expectativas concretas de auxílio podem definir razões preferenciais de ação, limitadas pela abertura à solidariedade universal."
+  },
   "E34": {
    "v": 100,
    "tipo": "reconstruida",
@@ -3416,6 +3440,18 @@
    },
    "porque": "A opressão tem bases humanas e institucionais que podem ser rejeitadas e substituídas pela ação de libertação."
   },
+  "E25": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": false,
+   "fonte": {
+    "titulo": "Aporias of Blame and Punishment in Simone de Beauvoir’s Œil pour Œil",
+    "local": "Seção Understanding and Forgiving, discussão da subjugação e da ira corporal; remete a O segundo sexo, II, A infância, p.343 da tradução Borde/Malovany-Chevallier",
+    "url": "https://www.cambridge.org/core/journals/hypatia/article/aporias-of-blame-and-punishment-in-simone-de-beauvoirs-oeil-pour-oeil/F387EB650B10357501F4D6D103171ED1"
+   },
+   "porque": "Na leitura de Levy sobre O segundo sexo, a ira corporal contra a subjugação pode afirmar legitimamente a agência, sem que isso justifique toda vingança ou punição."
+  },
   "E40": {
    "v": 50,
    "tipo": "reconstruida",
@@ -3427,6 +3463,30 @@
     "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/"
    },
    "porque": "Projetos conferem valor à existência, mas sua justificação exige abertura à liberdade dos outros e não depende apenas da preferência privada."
+  },
+  "E31": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": false,
+   "fonte": {
+    "titulo": "Por uma moral da ambiguidade",
+    "local": "III.5, Ambiguidade, sufrágio, crítica da elite esclarecida e voto como expressão de uma vontade concreta",
+    "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch03.htm"
+   },
+   "porque": "O argumento democrático exige que os próprios governados expressem sua vontade e escolham representantes, recusando que uma elite substitua essa autorização por tutela."
+  },
+  "E24": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "Por uma moral da ambiguidade",
+    "local": "III.3, As antinomias da ação, liberdade como fim que estabelece o valor dos demais fins; III.5, tratar o outro como liberdade",
+    "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch03.htm"
+   },
+   "porque": "A avaliação dos fins e ações parte da exigência de liberdade, pela qual também se julgam disposições e intenções, sem tomar o caráter virtuoso como critério justificativo prévio."
   },
   "E32": {
    "v": 100,
@@ -3757,6 +3817,18 @@
     "url": "https://www.gutenberg.org/cache/epub/3330/pg3330.html"
    },
    "porque": "A prática de ren depende do próprio agente e do governo de sua conduta, sustentando uma aproximação de agência ética real."
+  },
+  "E41": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "Classical Confucian Political Thought: A New Interpretation",
+    "local": "Cap.1, Ruler and Ruled, p.40 e notas 49–50: preferência de Confúcio pelo princípio hereditário, com remissão a Analectos III.1 e XVI.1",
+    "url": "https://assets.press.princeton.edu/chapters/s10639.pdf"
+   },
+   "porque": "El Amine interpreta a defesa confuciana das prerrogativas rituais e dinásticas como reconhecimento de algum título hereditário legítimo de autoridade, sem atribuir inferioridade natural a todos os subordinados."
   },
   "E22": {
    "v": 100,
