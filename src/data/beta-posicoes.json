@@ -36,6 +36,18 @@
    },
    "porque": "O Sócrates de Xenofonte distingue escravidão aos prazeres e a capacidade, cultivada pelo domínio de si, de escolher e realizar o melhor."
   },
+  "E23": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "Górgias",
+    "local": "470d–471a; 472e–479e, felicidade, justiça e correção da alma",
+    "url": "https://www.uvm.edu/~jbailly/courses/a%20Happiness%20and%20Pleasure/GorgiasFromProjectGutenBergWithStephanusAdded.html"
+   },
+   "porque": "O Sócrates do Górgias faz da justiça e da boa condição da alma requisitos da felicidade, além de escapar da dor."
+  },
   "E39": {
    "s": "suspensao",
    "tipo": "reconstruida",
@@ -71,6 +83,18 @@
     "url": "https://monadnock.net/xenophon/mem2-2.html"
    },
    "porque": "O Sócrates de Xenofonte defende responsabilidades específicas entre pais e filhos e uma dívida especial de gratidão que não é idêntica ao trato com estranhos."
+  },
+  "E34": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": false,
+   "fonte": {
+    "titulo": "Memoráveis",
+    "local": "III.5, conversa com Péricles, recuperação das práticas ancestrais, disciplina e Areópago",
+    "url": "https://monadnock.net/xenophon/mem3-5.html"
+   },
+   "porque": "Propõe recuperar práticas institucionais e disciplinares e corrigir Atenas a partir de exemplos existentes."
   },
   "E40": {
    "v": 0,
@@ -2736,6 +2760,18 @@
    },
    "porque": "A relação do eu com possibilidades, escolhas e com Deus preserva uma liberdade que precisa ser assumida na existência."
   },
+  "E11": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "Pós-escrito conclusivo não científico",
+    "local": "Parte II, discussão do sistema lógico/matemático e capítulo Verdade subjetiva, interioridade; seleção em The Essential Kierkegaard",
+    "url": "https://www.thetedkarchive.com/library/howard-v-hong-and-edna-h-hong-the-essential-kierkegaard"
+   },
+   "porque": "Climacus distingue a objetividade da matemática, sem relação com fatos da existência, da confirmação empírica."
+  },
   "E23": {
    "v": 100,
    "tipo": "reconstruida",
@@ -2796,6 +2832,18 @@
    },
    "porque": "Climacus descreve a fé como compromisso existencial que se mantém na incerteza objetiva, sem esperar prova conclusiva."
   },
+  "E34": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "Sobre minha atividade como escritor",
+    "local": "Passagem sobre ordem estabelecida e corretivo, p.18 na tradução citada; obra publicada em 1851",
+    "url": "https://sorenkierkegaard.org/on-my-work-as-author.html"
+   },
+   "porque": "Em 1851, apresenta sua intervenção política como corretivo à ordem estabelecida, sem oposição destinada a remover o governo."
+  },
   "E40": {
    "v": 0,
    "tipo": "reconstruida",
@@ -2819,6 +2867,18 @@
     "url": "https://www.religion-online.org/book-chapter/interlude/"
    },
    "porque": "Climacus situa o devir histórico em causas livres e recusa que a série de causas intermediárias o torne necessário."
+  },
+  "E24": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "As obras do amor",
+    "local": "Primeira série, II.A, o dever de amar e a determinação do amor pelo mandamento",
+    "url": "https://www.thetedkarchive.com/library/howard-v-hong-and-edna-h-hong-the-essential-kierkegaard"
+   },
+   "porque": "O mandamento determina o dever e a forma correta de amar; a formação do caráter responde a essa exigência."
   }
  },
  "nietzsche": {
