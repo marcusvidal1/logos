@@ -61,27 +61,32 @@ function gapCard(g: ThemeGap, name: string, apart = false): string {
 // tese da direita do tema (polo 100); no anel do meio, você ficou no meio ou disse "não sei".
 function constellation(profile: BetaProfile): string {
   const R = 150;
-  const all = THEMES_BY_BRANCH.flatMap((b) => b.themes);
-  const n = all.length;
-  const ang = (i: number) => (i / n) * Math.PI * 2 - Math.PI / 2;
-  const pt = (i: number, r: number) => [Math.cos(ang(i)) * r, Math.sin(ang(i)) * r].map((x) => +x.toFixed(1));
+  // Cada frente ocupa 1/8 do círculo, seja qual for o número de temas; os temas se espalham dentro dela
+  const F = THEMES_BY_BRANCH.length;
+  const slice = (Math.PI * 2) / F;
+  const start = -Math.PI / 2 - slice / 2;
+  const angOf = (f: number, j: number, m: number) => start + f * slice + slice * (m === 1 ? 0.5 : 0.18 + (0.64 * j) / (m - 1));
+  const pt = (a: number, r: number) => [Math.cos(a) * r, Math.sin(a) * r].map((x) => +x.toFixed(1));
   const rad = (v: number) => R * (0.14 + 0.86 * ((v + 1) / 2));
   const rings = [0.25, 0.5, 0.75, 1].map((k) => `<circle class="bres-ring${k === 1 ? " is-outer" : ""}" r="${R * k}"/>`).join("");
-  let k = 0, lines = "", stars = "", labels = "";
-  for (const b of THEMES_BY_BRANCH) {
-    const pts = b.themes.map((t, j) => ({ t, i: k + j, v: profile[t] })).filter((p) => p.v !== null).map((p) => ({ ...p, xy: pt(p.i, rad(p.v!)) }));
+  let lines = "", stars = "", labels = "", ticks = "";
+  THEMES_BY_BRANCH.forEach((b, f) => {
+    const [tx, ty] = pt(start + f * slice, R);
+    const [ix, iy] = pt(start + f * slice, R * 0.9);
+    ticks += `<line class="bres-tick" x1="${ix}" y1="${iy}" x2="${tx}" y2="${ty}"/>`;
+    const m = b.themes.length;
+    const pts = b.themes.map((t, j) => ({ t, a: angOf(f, j, m), v: profile[t] })).filter((p) => p.v !== null).map((p) => ({ ...p, xy: pt(p.a, rad(p.v!)) }));
     if (pts.length > 1) lines += `<polyline class="bres-link" points="${pts.map((p) => p.xy.join(",")).join(" ")}"/>`;
     stars += pts.map((p) => `<g class="bres-star"><circle class="bres-glow" cx="${p.xy[0]}" cy="${p.xy[1]}" r="7"/><circle cx="${p.xy[0]}" cy="${p.xy[1]}" r="3"/><title>${esc(THESIS[p.t].name)}</title></g>`).join("");
-    const [x, y] = pt(k + (b.themes.length - 1) / 2, R + 22);
+    const [x, y] = pt(start + (f + 0.5) * slice, R + 22);
     const anchor = Math.abs(x) < 10 ? "middle" : x > 0 ? "start" : "end";
     labels += `<text class="rosa-label" x="${x}" y="${y}" text-anchor="${anchor}" dominant-baseline="middle">${esc(short(b.branch))}</text>`;
-    k += b.themes.length;
-  }
+  });
   const caption = "Cada estrela é um tema; as da mesma frente se ligam. Para fora: mais perto da frase da direita.";
   return `
   <figure class="rosa bres-sky">
     <svg viewBox="-262 -196 524 392" role="img" aria-label="Sua constelação nos 27 temas. ${esc(caption)}">
-      ${labels}${rings}<g class="rosa-data">${lines}${stars}</g>
+      ${labels}${rings}${ticks}<g class="rosa-data">${lines}${stars}</g>
     </svg>
     <figcaption><span class="rosa-tag">Sua constelação</span><span>${esc(caption)}</span></figcaption>
   </figure>`;
