@@ -361,10 +361,35 @@ import "../styles/result.css";
     background: color-mix(in srgb, var(--primary) 35%, transparent);
   }
 
-  .beta-full :global(.bres-them) {
-    fill: none;
-    stroke: var(--gold);
-    stroke-width: 2.5;
+  .beta-full :global(.rosa-dot.is-empty) {
+    fill: var(--bg, var(--surface));
+    stroke: var(--ink-3);
+    stroke-width: 1.5;
+  }
+
+  .beta-full :global(.rosa-label.is-empty) {
+    opacity: 0.55;
+  }
+
+  .beta-full :global(.bres-ideas) {
+    display: grid;
+    gap: 8px;
+  }
+
+  .beta-full :global(.bres-quote) {
+    margin: 0;
+  }
+
+  .beta-full :global(.bres-ideas ul) {
+    margin: 4px 0 0;
+    padding: 10px 0 0 18px;
+    border-top: 1px solid var(--line);
+    display: grid;
+    gap: 6px;
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 0.9rem;
+    color: var(--ink-2);
   }
 
   .beta-full :global(.res-why .res-axis-q),

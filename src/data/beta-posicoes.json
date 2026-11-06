@@ -4,6 +4,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Platão — Apologia, personagem Sócrates",
     "local": "41c–d",
@@ -15,6 +16,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Críton",
     "local": "49a–d; discussão sobre cometer injustiça, retribuir e opinião da maioria",
@@ -26,6 +28,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": false,
    "fonte": {
     "titulo": "Xenofonte — Memoráveis, personagem Sócrates",
     "local": "IV.5.1–12, liberdade e domínio de si na conversa com Eutidemo",
@@ -37,6 +40,7 @@
    "s": "suspensao",
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Platão — Apologia, personagem Sócrates",
     "local": "40c–42a",
@@ -48,6 +52,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Críton",
     "local": "49a–d; discussão sobre cometer injustiça, retribuir e opinião da maioria",
@@ -59,6 +64,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Memoráveis",
     "local": "II.2.1–14, especialmente benefícios parentais, gratidão e comparação com estranhos",
@@ -70,6 +76,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Platão — Apologia, personagem Sócrates",
     "local": "38a",
@@ -81,6 +88,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Memoráveis",
     "local": "IV.6.12, definição de realeza e tirania; contraponto Platão, Críton 51d–52d",
@@ -92,6 +100,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Críton",
     "local": "49b–54d, sobretudo 50a–51c e 51d–54c",
@@ -105,6 +114,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Timeu",
     "local": "28a–30c",
@@ -116,6 +126,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "A República",
     "local": "Livro VI, 507b–509b; Formas e analogia do Sol",
@@ -127,6 +138,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Fédon",
     "local": "78b–81a; argumento da afinidade entre alma e realidade invisível",
@@ -138,6 +150,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "A República",
     "local": "Livro X, mito de Er, escolha das vidas e responsabilidade do escolhedor",
@@ -149,6 +162,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Fédon",
     "local": "72e–77a; argumento da reminiscência, especialmente a igualdade e a percepção",
@@ -160,6 +174,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Filebo",
     "local": "20b–22b e 66a–67b",
@@ -171,6 +186,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Fédon",
     "local": "78b–81a; argumento da afinidade entre alma e realidade invisível",
@@ -182,6 +198,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Fédon",
     "local": "78b–80b, especialmente 79c–80b: alma que examina por si e sua afinidade com o estável",
@@ -193,6 +210,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "A República",
     "local": "III, 414b–415d; IV, 428d–429a; V, 454b–455e, diferenças naturais relevantes às funções",
@@ -204,6 +222,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Banquete",
     "local": "210e–211b, conclusão da ascensão ao Belo",
@@ -215,6 +234,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "A República",
     "local": "Livro II, 357b–358a; contexto imediato do desafio de Glauco",
@@ -226,6 +246,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Fédon",
     "local": "78b–81a; argumento da afinidade entre alma e realidade invisível",
@@ -237,6 +258,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Leis",
     "local": "XI, 930e–932a, preâmbulo e lei sobre cuidado dos pais idosos",
@@ -248,6 +270,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": true,
    "fonte": {
     "titulo": "República",
     "local": "V, 477a–478d; distinção entre conhecimento e opinião",
@@ -259,6 +282,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Fédon",
     "local": "114d, conclusão do mito escatológico",
@@ -270,6 +294,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "República; Leis",
     "local": "República V.473c–e e VI.500d–501c; contraponto Leis VII.797a–799b",
@@ -281,6 +306,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "A República",
     "local": "IV, 439e–441a, especialmente 440b–d; ira diante do injusto e thymos como auxiliar da razão",
@@ -292,6 +318,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Fédon; República",
     "local": "Fédon 115c–e, distinção entre Sócrates e cadáver; República X.620d–621b, escolhas, esquecimento e renascimento",
@@ -303,6 +330,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": false,
    "fonte": {
     "titulo": "Timeu",
     "local": "53c–56c, formas dos elementos, partículas diminutas e explicação das transformações",
@@ -314,6 +342,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "A República",
     "local": "Livro VI, 507b–509b; Formas e analogia do Sol",
@@ -325,6 +354,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Político",
     "local": "293a–294a e 296a–e, governante conhecedor, consentimento e analogia médica",
@@ -336,6 +366,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "República",
     "local": "IV, 443c–444a",
@@ -347,6 +378,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Críton",
     "local": "49b–54d, sobretudo 50a–51c e 51d–54c",
@@ -360,6 +392,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Metafísica",
     "local": "XII.7, passagem sobre motor imóvel, vida divina e substância separada",
@@ -371,6 +404,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Ética a Nicômaco",
     "local": "V.7, 1134b18–1135a5",
@@ -382,6 +416,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Metafísica",
     "local": "XII.7, passagem sobre motor imóvel, vida divina e substância separada",
@@ -393,6 +428,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Ética a Nicômaco",
     "local": "III.1–3 e III.5; ação voluntária, escolha e formação do caráter",
@@ -404,6 +440,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": false,
    "fonte": {
     "titulo": "Ética a Nicômaco",
     "local": "X.9, 1179b–1180b",
@@ -415,6 +452,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Analíticos posteriores",
     "local": "I.2 e II.19",
@@ -426,6 +464,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Ética a Nicômaco",
     "local": "I.5 e I.7–8; modos de vida, atividade virtuosa, prazer e bens externos",
@@ -437,6 +476,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Sobre a alma",
     "local": "I.4, 408b1–29; II.1–2, 412a–414a; II.5, 417a: sujeito vivo, capacidades e atos",
@@ -448,6 +488,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Política",
     "local": "I.4–7, especialmente I.5, 1254a–1255a, escravidão natural e governo dos sexos",
@@ -459,6 +500,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Metafísica",
     "local": "XIII.3, 1078a31–1078b6; cotejo com Poética 7",
@@ -470,6 +512,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Ética a Nicômaco",
     "local": "II.6, 1107a8–17",
@@ -481,6 +524,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Ética a Nicômaco",
     "local": "IX.2, 1164b22–1165a35; tipos de dívida, prioridade aos pais e comparação das relações",
@@ -492,6 +536,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Analíticos posteriores",
     "local": "I.2 e II.19",
@@ -503,6 +548,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": false,
    "fonte": {
     "titulo": "Política",
     "local": "II.8, 1268b26–1269a28, benefícios, hábito e alteração das leis",
@@ -514,6 +560,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Ética a Nicômaco",
     "local": "IV.5, 1125b26–1126b10, especialmente censura à falta de ira devida",
@@ -525,6 +572,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Da geração e corrupção",
     "local": "I.5, 321b–322a, crescimento, renovação da matéria e forma do vivente",
@@ -536,6 +584,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Ética a Nicômaco",
     "local": "I.5 e I.7–8; modos de vida, atividade virtuosa, prazer e bens externos",
@@ -547,6 +596,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Metafísica",
     "local": "VI.3, 1027a29–1027b16, cadeias causais, condições passadas e acidental",
@@ -558,6 +608,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Política",
     "local": "III.6–9, 1279a17–1281a; III.13, mérito e autoridade",
@@ -569,6 +620,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Ética a Nicômaco",
     "local": "VI.5, VI.7–8 e VI.12–13; deliberação, particulares e virtude",
@@ -582,6 +634,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Confissões",
     "local": "I.1.1, invocação e repouso em Deus",
@@ -593,6 +646,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Sobre o Livre-Arbítrio",
     "local": "II.12.33–34, verdade comum e sua relação com a mente",
@@ -604,6 +658,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Sobre a Trindade",
     "local": "X.10.13–16, especialmente §16",
@@ -615,6 +670,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Sobre a Graça e o Livre-Arbítrio",
     "local": "Introdução, cap. 1 e caps. 32–33 [XVI–XVII]; contexto adicional 26–29",
@@ -626,6 +682,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Sobre o Livre-Arbítrio",
     "local": "II.8.20–24, conhecimento dos números e de suas regras",
@@ -637,6 +694,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "A Doutrina Cristã",
     "local": "I.3–5, §§3–5, uso e fruição",
@@ -648,6 +706,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Enchiridion — Manual de fé, esperança e caridade",
     "local": "Capítulo XXIII na organização consultada, §§84 e 88–91",
@@ -659,6 +718,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Sobre a Trindade",
     "local": "X.11.18, memória, inteligência e vontade como uma vida, mente e essência; cotejo com X.10",
@@ -670,6 +730,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Gênesis em sentido literal; A cidade de Deus",
     "local": "De Genesi ad litteram XI.37.50, governo conjugal antes da queda; Cidade de Deus XIX.14–15, servidão por pecado",
@@ -681,6 +742,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": false,
    "fonte": {
     "titulo": "A verdadeira religião",
     "local": "32.59",
@@ -692,6 +754,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Sobre a Mentira",
     "local": "§9, discussão de salvar uma vida; §42, conclusão e tipos de mentira",
@@ -703,6 +766,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Sobre a Trindade",
     "local": "X.10.13–16, especialmente §16",
@@ -714,6 +778,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "A doutrina cristã",
     "local": "I.28.29, igualdade do amor e comparação entre necessidade e relação; I.29–30, alcance do próximo",
@@ -725,6 +790,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Da utilidade de crer",
     "local": "§§2, 23–26 e 33–35, autoridade e crença anterior à compreensão",
@@ -736,6 +802,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": false,
    "fonte": {
     "titulo": "A cidade de Deus",
     "local": "IX.5, moderação e uso justo das paixões, ira corretiva; contexto final sobre os anjos",
@@ -747,6 +814,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "A Cidade de Deus",
     "local": "XXII.19–20, restauração corporal, proporção e substância; contexto XIII.24, humano composto",
@@ -758,6 +826,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Confissões",
     "local": "I.1.1, invocação e repouso em Deus",
@@ -769,6 +838,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Do livre-arbítrio, citação transmitida na Suma Teológica",
     "local": "Do livre-arbítrio I.6; citação conferida em Suma I–II, q.97, a.1, corpo, transferência da escolha de magistrados",
@@ -780,6 +850,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Tratados sobre a Primeira Epístola de João",
     "local": "VII.8",
@@ -791,6 +862,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Dos costumes dos maniqueus",
     "local": "II.17, §§54 e 59, comunidade de direitos e dor na morte dos animais",
@@ -802,6 +874,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": false,
    "fonte": {
     "titulo": "Do livre-arbítrio; A cidade de Deus",
     "local": "Do livre-arbítrio I.5.11; Cidade de Deus XIX.17",
@@ -815,6 +888,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Suma Teológica",
     "local": "I, questão 2, artigo 3, corpo da resposta e réplicas",
@@ -826,6 +900,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Suma Teológica",
     "local": "I–II, q.94, a.2 e a.4, respostas; a.6, contexto sobre erro e costumes",
@@ -837,6 +912,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Suma Teológica",
     "local": "I, q.75, a.2, resposta e contexto",
@@ -848,6 +924,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Suma Teológica",
     "local": "I, q.83, a.1, resposta e réplicas 2–5",
@@ -859,6 +936,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Suma Teológica",
     "local": "I–II, q.94, a.2 e a.4, respostas; a.6, contexto sobre erro e costumes",
@@ -870,6 +948,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Suma Teológica",
     "local": "I–II, q.2, a.6 e a.8, respostas e contexto",
@@ -881,6 +960,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Suma teológica",
     "local": "I, q.89, a.1–2 e a.4: conhecimento da alma separada",
@@ -892,6 +972,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Suma teológica",
     "local": "I, q.76, a.1, resposta, consciência de que este indivíduo entende/sente; q.75, a.2 e a.4",
@@ -903,6 +984,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Suma teológica",
     "local": "I, q.92, a.1, ad 2; I, q.96, a.3–4",
@@ -914,6 +996,7 @@
    "v": 75,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Suma Teológica",
     "local": "I, q.5, a.4, ad 1; q.39, a.8",
@@ -925,6 +1008,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Suma Teológica",
     "local": "II–II, q.110, a.3, resposta e réplicas 4–6",
@@ -936,6 +1020,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Suma teológica",
     "local": "II–II, q.31, a.3, resposta e ad 1–2; q.26, a.6–8",
@@ -947,6 +1032,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Suma Teológica",
     "local": "II–II, q.2, a.1, corpo/ad 3, e a.9, corpo/ad 3; q.1, a.4, contexto",
@@ -958,6 +1044,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": false,
    "fonte": {
     "titulo": "Suma Teológica",
     "local": "I–II, q.97, aa.1–2, especialmente a.2, corpo",
@@ -969,6 +1056,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Suma teológica",
     "local": "II–II, q.158, a.1, resposta/ad 2–3; a.2, resposta; a.8, resposta",
@@ -980,6 +1068,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Suma Teológica, Suplemento",
     "local": "q.79, aa.1–2, mesma alma, mesmo corpo e mesmo humano",
@@ -991,6 +1080,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Suma Teológica",
     "local": "I–II, q.1, a.8; q.3, a.8",
@@ -1002,6 +1092,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Suma Teológica",
     "local": "I–II, q.10, aa.2–4, especialmente a.4, corpo e ad 3; complemento I, q.83, a.1",
@@ -1013,6 +1104,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Do governo dos príncipes; Suma Teológica",
     "local": "De regno I.1, §§10–11; Suma I–II, q.90, a.3, e q.97, a.1",
@@ -1024,6 +1116,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Suma Teológica",
     "local": "I–II, q.63, a.4; q.55, a.3",
@@ -1035,6 +1128,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": false,
    "fonte": {
     "titulo": "Suma contra os gentios",
     "local": "III.112, §§12–13, uso dos animais e razões das proibições de crueldade",
@@ -1046,6 +1140,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Suma Teológica",
     "local": "I–II, q.96, a.4, corpo e resposta 3",
@@ -1059,6 +1154,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Meditações",
     "local": "II.1–3 e II.11; cooperação, providência e bens morais",
@@ -1070,6 +1166,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Meditações",
     "local": "II.1–3 e II.11; cooperação, providência e bens morais",
@@ -1081,6 +1178,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": false,
    "fonte": {
     "titulo": "Marco Aurélio — Meditações",
     "local": "IV.21, hipótese da transformação e difusão das almas; contexto da física estoica",
@@ -1092,6 +1190,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Marco Aurélio — Meditações",
     "local": "VIII.47–48: poder de rever juízos e atuação deliberada do princípio dirigente",
@@ -1103,6 +1202,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Meditações",
     "local": "III.4–7",
@@ -1114,6 +1214,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Meditações",
     "local": "XII.3, corpo, sopro e intelecto; separação do princípio dirigente e das impressões",
@@ -1125,6 +1226,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Meditações",
     "local": "III.4–7",
@@ -1136,6 +1238,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Meditações",
     "local": "VIII.49, limitar o juízo ao que a representação informa",
@@ -1147,6 +1250,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Meditações",
     "local": "XI.18, especialmente as considerações 7–9, e XI.20",
@@ -1158,6 +1262,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Meditações",
     "local": "II.1–3 e II.11; cooperação, providência e bens morais",
@@ -1169,6 +1274,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Meditações",
     "local": "V.8, composição das causas no destino; X.5, entrelaçamento dos acontecimentos",
@@ -1180,6 +1286,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Meditações",
     "local": "III.4–7",
@@ -1193,6 +1300,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Carta a Meneceu",
     "local": "§§123–125; parágrafos sobre deuses e morte",
@@ -1204,6 +1312,7 @@
    "v": 75,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Máximas Principais",
     "local": "27–38, amizade e justiça como vantagem recíproca, especialmente 31–38",
@@ -1215,6 +1324,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Carta a Heródoto",
     "local": "§§39–43, corpos, vazio e elementos indivisíveis",
@@ -1226,6 +1336,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Carta a Meneceu",
     "local": "§§128–134, preservados no livro X de Diógenes Laércio",
@@ -1237,6 +1348,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Carta a Meneceu",
     "local": "§§128–134, preservados no livro X de Diógenes Laércio",
@@ -1248,6 +1360,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Carta a Meneceu",
     "local": "§§123–125; parágrafos sobre deuses e morte",
@@ -1259,6 +1372,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": false,
    "fonte": {
     "titulo": "Carta a Heródoto",
     "local": "Diógenes Laércio X.63–66: alma corpórea, organismo e produção de sensação",
@@ -1270,6 +1384,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Máximas Principais",
     "local": "27–38, amizade e justiça como vantagem recíproca, especialmente 31–38",
@@ -1281,6 +1396,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Epicuro — Carta a Heródoto, transmitida por Diógenes Laércio",
     "local": "§§63–67, alma corpórea, sensação e funcionamento conjunto com o corpo",
@@ -1292,6 +1408,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Vidas e doutrinas dos filósofos ilustres",
     "local": "X.120a–121b, o sábio não abandona o amigo e pode morrer por ele; Máximas principais 27–28",
@@ -1303,6 +1420,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Carta a Pítocles",
     "local": "Diógenes Laércio X.85–87, múltiplas explicações e critério dos fenômenos",
@@ -1314,6 +1432,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Carta a Heródoto",
     "local": "Diógenes Laércio X.39–44 e 54–62, corpos, vazio e raciocínio sobre átomos insensíveis",
@@ -1325,6 +1444,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": true,
    "fonte": {
     "titulo": "Carta a Meneceu",
     "local": "§§128–134, preservados no livro X de Diógenes Laércio",
@@ -1336,6 +1456,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Sobre o destino",
     "local": "X.22–23, desvio atômico e determinação da mente; Carta a Meneceu 133–134 como contexto",
@@ -1347,6 +1468,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Carta a Meneceu",
     "local": "§§128–134, preservados no livro X de Diógenes Laércio",
@@ -1360,6 +1482,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Discurso do Método",
     "local": "IV, dúvida, cogito, distinção mente/corpo e argumento de Deus pela perfeição",
@@ -1371,6 +1494,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Meditações",
     "local": "VI, distinção real entre mente e corpo; PDF p. 30",
@@ -1382,6 +1506,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Meditações",
     "local": "IV, vontade, inclinação pela verdade, indiferença e origem do erro; PDF pp. 20–21, paginação interna 19–20",
@@ -1393,6 +1518,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Meditações",
     "local": "V, início: naturezas matemáticas, triângulo e figuras não percebidas; PDF p. 24, paginação interna 23",
@@ -1404,6 +1530,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Discurso do método",
     "local": "V, parágrafos finais sobre alma racional e imortalidade",
@@ -1415,6 +1542,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Meditações sobre filosofia primeira",
     "local": "II, AT VII 25–29, coisa pensante e variedade de atos; cotejo com VI, distinção real",
@@ -1426,6 +1554,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": false,
    "fonte": {
     "titulo": "Carta a Mersenne de 18 de março de 1630",
     "local": "AT I, pp. 132–134, especialmente p. 133",
@@ -1437,6 +1566,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Meditações",
     "local": "VI, distinção real entre mente e corpo; PDF p. 30",
@@ -1448,6 +1578,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Discurso do Método",
     "local": "IV, dúvida, cogito, distinção mente/corpo e argumento de Deus pela perfeição",
@@ -1459,6 +1590,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Princípios da filosofia",
     "local": "I.25, revelação além do alcance natural do entendimento; contraponto Meditação IV",
@@ -1470,6 +1602,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Discurso do método",
     "local": "II, analogia das cidades e crítica à reforma política por particulares",
@@ -1481,6 +1614,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "As paixões da alma",
     "local": "III, artigos 199–203, especialmente artigo 203",
@@ -1492,6 +1626,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Carta a Mesland",
     "local": "09/02/1645, identidade numérica do corpo humano sob mudança da matéria",
@@ -1503,6 +1638,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Princípios da filosofia",
     "local": "IV.201–206, partículas imperceptíveis, hipóteses, certeza moral e certeza metafísica",
@@ -1516,6 +1652,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Ética",
     "local": "I, definições 6–8; II.1–2 e II.7, proposição, corolário e escólio",
@@ -1527,6 +1664,7 @@
    "v": 75,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Ética",
     "local": "IV, prefácio: Deus ou Natureza, causas finais, bem/mal e modelo humano",
@@ -1538,6 +1676,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Ética",
     "local": "I, definições 6–8; II.1–2 e II.7, proposição, corolário e escólio",
@@ -1549,6 +1688,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Ética",
     "local": "IV.73, demonstração e escólio",
@@ -1560,6 +1700,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Ética",
     "local": "II.40, escólios 1–2, com exemplo do quarto proporcional e II.41–42",
@@ -1571,6 +1712,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Ética",
     "local": "IV.41, proposição e demonstração; V.42, proposição",
@@ -1582,6 +1724,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": false,
    "fonte": {
     "titulo": "Tratado político",
     "local": "XI.3–4, especialmente distinção entre subordinação feminina por natureza e por costume",
@@ -1593,6 +1736,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": false,
    "fonte": {
     "titulo": "Ética",
     "local": "I, apêndice, parágrafos sobre ordem, beleza e imaginação",
@@ -1604,6 +1748,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Ética",
     "local": "IV.72, proposição e escólio: boa-fé mesmo diante do perigo de morte",
@@ -1615,6 +1760,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Ética",
     "local": "II.43, proposição, demonstração e escólio",
@@ -1626,6 +1772,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Tratado teológico-político",
     "local": "XIV, §§39–44 e 62–68; XIII, §§47–49, contexto",
@@ -1637,6 +1784,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Tratado teológico-político",
     "local": "XVIII, §§52–70, mudança de forma de Estado e experiências de Roma e Inglaterra",
@@ -1648,6 +1796,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Ética",
     "local": "III, definições dos afetos 36; IV.45, corolário 1; IV.46 e escólio; IV.73, escólio",
@@ -1659,6 +1808,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Ética",
     "local": "II, digressão física após prop.13, definição de indivíduo e lemas 4–7; IV.39, escólio, transformação do indivíduo",
@@ -1670,6 +1820,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Carta 6 a Oldenburg",
     "local": "Abril de 1662, comentários a Boyle, seções B–C da adaptação, partículas imperceptíveis e explicação mecânica",
@@ -1681,6 +1832,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Ética",
     "local": "IV.18, escólio e contexto até IV.20",
@@ -1692,6 +1844,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Ética",
     "local": "I.28–29, necessidade da determinação das coisas; II.48, vontade determinada por causas",
@@ -1703,6 +1856,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": true,
    "fonte": {
     "titulo": "Ética",
     "local": "IV.18, escólio; IV.22, corolário; IV.24",
@@ -1714,6 +1868,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": false,
    "fonte": {
     "titulo": "Ética",
     "local": "IV.37, escólio 1, sentimento animal e uso em proveito humano",
@@ -1725,6 +1880,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Tratado teológico-político",
     "local": "XX, §§23–24 na numeração do arquivo",
@@ -1738,6 +1894,7 @@
    "s": "suspensao",
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Diálogos sobre a religião natural",
     "local": "Parte XII: Fílon, suspensão de juízo e analogia remota",
@@ -1749,6 +1906,7 @@
    "v": 25,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Tratado da natureza humana",
     "local": "III.1.1.26–27, SBN 468–470; cotejo com Investigação sobre os princípios da moral IX",
@@ -1760,6 +1918,7 @@
    "s": "recusa",
    "tipo": "explicita",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Tratado da Natureza Humana",
     "local": "1.4.5.1–6, SBN 232–234",
@@ -1771,6 +1930,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "An Enquiry concerning Human Understanding",
     "local": "Seção VIII, parte I, §§22–25, em especial §23; SBN 93–96",
@@ -1782,6 +1942,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Investigação sobre o Entendimento Humano",
     "local": "4.1–6, SBN 25–27",
@@ -1793,6 +1954,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Da imortalidade da alma",
     "local": "Argumentos metafísicos, morais e físicos; texto de 1755, publicado postumamente em 1777",
@@ -1804,6 +1966,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Tratado da natureza humana",
     "local": "I.4.6.1–6, SBN 251–255; Apêndice §§10–21, SBN 633–636",
@@ -1815,6 +1978,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Of the Standard of Taste",
     "local": "ST 7 e 16, Mil 229–230 e 235–236; ST 23–25, Mil 240–242",
@@ -1826,6 +1990,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Tratado da Natureza Humana",
     "local": "3.2.1.1–5, SBN 477–478",
@@ -1837,6 +2002,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Tratado da natureza humana",
     "local": "III.2.1.3–6, cuidado parental como dever; III.3.3.2–5, benevolência e amizade",
@@ -1848,6 +2014,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Investigação sobre o entendimento humano",
     "local": "X.3–6, sobretudo X.4, SBN 110–111",
@@ -1859,6 +2026,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Ideia de uma república perfeita",
     "local": "§§1–3, SBN 512–514, vantagem da ordem estabelecida e alterações graduais",
@@ -1870,6 +2038,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": false,
    "fonte": {
     "titulo": "Tratado da natureza humana",
     "local": "III.3.3.7, SBN 605, paixões iradas e seus graus limitados",
@@ -1881,6 +2050,7 @@
    "s": "suspensao",
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Tratado da natureza humana",
     "local": "I.4.6.15–22, memória, causalidade e identidade atribuída; Apêndice §§10–21, especialmente 10 e 20–21, SBN 633–636",
@@ -1892,6 +2062,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": false,
    "fonte": {
     "titulo": "O cético",
     "local": "Ensaio de 1742; valor dos objetos, paixões e satisfação nos modos de vida",
@@ -1903,6 +2074,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Investigação sobre o entendimento humano",
     "local": "VIII, parte I, uniformidade entre motivos e ações e explicação das irregularidades, SBN 82–88",
@@ -1914,6 +2086,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Do contrato original",
     "local": "Passagens finais sobre consentimento, fidelidade, obrigação política e necessidades da sociedade",
@@ -1925,6 +2098,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Tratado da Natureza Humana",
     "local": "3.2.1.1–5, SBN 477–478",
@@ -1936,6 +2110,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Investigação sobre os princípios da moral",
     "local": "III.1, §§18–19, humanidade perante criaturas sem poder de reciprocidade e aplicação aos animais, SBN 190–191",
@@ -1947,6 +2122,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Da obediência passiva",
     "local": "PO §§2–3, Mil 489–490",
@@ -1960,6 +2136,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Crítica da Razão Prática",
     "local": "Livro II, capítulo II, V: existência de Deus como postulado, especialmente qualificação de necessidade e fé racional",
@@ -1971,6 +2148,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Fundamentação da Metafísica dos Costumes",
     "local": "Seção II, distinção entre máxima/lei e fórmula da lei universal",
@@ -1982,6 +2160,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Crítica da Razão Prática",
     "local": "Livro II, capítulo II, V: existência de Deus como postulado, especialmente qualificação de necessidade e fé racional",
@@ -1993,6 +2172,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Crítica da Razão Prática",
     "local": "Livro I, capítulo I, problemas V–VI e observação do exemplo do falso testemunho",
@@ -2004,6 +2184,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Sobre a expressão corrente: isto pode ser correto na teoria, mas nada vale na prática",
     "local": "Parte II, AA 8:290–291; 1793",
@@ -2015,6 +2196,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Crítica da Razão Pura",
     "local": "Introdução I–II, começo da segunda edição, conhecimento a priori e universalidade",
@@ -2026,6 +2208,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Crítica da razão prática",
     "local": "Analítica, I, Teorema II e observação I (AA 5:22–24); II (AA 5:59–62)",
@@ -2037,6 +2220,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Crítica da Razão Prática",
     "local": "Livro II, capítulo II, IV: imortalidade como postulado",
@@ -2048,6 +2232,7 @@
    "s": "suspensao",
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Crítica da razão pura",
     "local": "Paralogismos, B407–421, especialmente B420–421; unidade da apercepção e limites de determinação do sujeito",
@@ -2059,6 +2244,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Metafísica dos costumes — Doutrina do Direito",
     "local": "§26, AA 6:279, comando do marido com fundamento em superioridade natural de capacidade; cotejo com §46 e Observação geral D sobre nobreza",
@@ -2070,6 +2256,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Crítica da faculdade de julgar",
     "local": "§§1, 6–9 e 18–22: subjetividade, universalidade e necessidade do juízo de gosto",
@@ -2081,6 +2268,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Fundamentação da Metafísica dos Costumes",
     "local": "Seção II; versão consultada pp. 28–30, PDF pp. 16–18; fórmula da humanidade e exemplos",
@@ -2092,6 +2280,7 @@
    "s": "suspensao",
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Immanuel Kant — Crítica da Razão Pura",
     "local": "Paralogismos da psicologia racional: conclusão que limita tanto materialismo quanto espiritualismo, B420–421",
@@ -2103,6 +2292,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Metafísica dos costumes",
     "local": "Doutrina do Direito §§28–29, AA 6:280–282, direito dos filhos e dever parental; Doutrina da virtude §25, AA 6:452",
@@ -2114,6 +2304,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Crítica da razão prática",
     "local": "Dialética, cap. II, VIII, assentimento por necessidade da razão pura, AA 5:142–146",
@@ -2125,6 +2316,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Metafísica dos costumes, Doutrina do direito",
     "local": "Observação geral A ao §49, AA 6:321–323, reforma, revolução e nova ordem; B, AA 6:327, contexto",
@@ -2136,6 +2328,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Metafísica dos costumes — Doutrina da virtude",
     "local": "Introdução XV–XVI na numeração atual, AA 6:407–409; XVI–XVII na tradução Abbott",
@@ -2147,6 +2340,7 @@
    "s": "suspensao",
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Crítica da razão pura",
     "local": "Paralogismos B407–421, especialmente B408, identidade formal da consciência e identidade pessoal",
@@ -2158,6 +2352,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Crítica da razão pura",
     "local": "Postulados do pensamento empírico, A225–226/B272–274, matéria magnética inferida por seus efeitos",
@@ -2169,6 +2364,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Crítica da Razão Prática",
     "local": "Livro II, capítulo II, V: existência de Deus como postulado, especialmente qualificação de necessidade e fé racional",
@@ -2180,6 +2376,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Crítica da razão prática",
     "local": "Elucidação crítica da Analítica, AA 5:95–100, especialmente 5:99, exemplo do eclipse",
@@ -2191,6 +2388,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Metafísica dos costumes, Doutrina do direito",
     "local": "§§46–47, AA 6:313–315, vontade legisladora unida e contrato originário como ideia",
@@ -2202,6 +2400,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Metafísica dos Costumes — introdução à Doutrina da Virtude",
     "local": "Introdução IX e XIV, força moral; XIII, crítica à mediania atribuída a Aristóteles",
@@ -2213,6 +2412,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": false,
    "fonte": {
     "titulo": "Metafísica dos costumes, Doutrina da virtude",
     "local": "§17, AA 6:443, crueldade, compaixão e deveres relativos aos animais",
@@ -2224,6 +2424,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Metafísica dos costumes, Doutrina do direito",
     "local": "Observação geral A após §49, AA 6:319–322",
@@ -2237,6 +2438,7 @@
    "s": "suspensao",
    "tipo": "reconstruida",
    "c": "alta",
+   "central": false,
    "fonte": {
     "titulo": "Theism, em Three Essays on Religion",
     "local": "Final de IV e início de V, pp. 36–37, PDF pp. 16–17",
@@ -2248,6 +2450,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Utilitarianism",
     "local": "Capítulos III–IV; cotejo com V, conclusão sobre justiça distributiva e utilidade",
@@ -2259,6 +2462,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "A System of Logic",
     "local": "VI.2, recortes de §§1–4, causalidade e formação de caráter; PDF pp. 3–9",
@@ -2270,6 +2474,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "On Liberty",
     "local": "Capítulo I, formulação do princípio e condições; pp. 17–21 da edição consultada",
@@ -2281,6 +2486,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "A System of Logic",
     "local": "Livro II, cap. V, §4; edição consultada, pp. 258–259",
@@ -2292,6 +2498,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Utilitarianism",
     "local": "II, teoria de vida, distinção de qualidade e comparação Sócrates/tolo",
@@ -2303,6 +2510,7 @@
    "s": "suspensao",
    "tipo": "reconstruida",
    "c": "alta",
+   "central": false,
    "fonte": {
     "titulo": "Theism, em Three Essays on Religion",
     "local": "III, pp. 22–25, e V, pp. 36–37; PDF pp. 2–5 e 16–17",
@@ -2314,6 +2522,7 @@
    "s": "suspensao",
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Exame da filosofia de Sir William Hamilton",
     "local": "XII, CW IX, pp.193–194; PDF OLL pp.204–205 (numeração exibida: P204–205); contexto editorial sobre nota pp.204–207",
@@ -2325,6 +2534,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "A sujeição das mulheres",
     "local": "I, abertura; crítica a posições sociais impostas pelo nascimento e à naturalização da subordinação",
@@ -2336,6 +2546,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Utilitarianism",
     "local": "Capítulo II; edição consultada pp. 5–8, 12–13 e 16–17; PDF pp. 7–10, 14–15 e 18–19",
@@ -2347,6 +2558,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Utilitarismo; Princípios de economia política",
     "local": "Utilitarismo II, espectador imparcial, utilidade privada e conflitos entre princípios secundários; V, igualdade de consideração; Princípios II.2.§4, deveres com filhos",
@@ -2358,6 +2570,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Teísmo",
     "local": "V, resultado geral, passagem do sobrenatural da crença para a esperança, pp.36–37 da edição consultada",
@@ -2369,6 +2582,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "A sujeição das mulheres",
     "local": "I, abertura, origem da sujeição e discussão do costume; III, acesso às funções públicas",
@@ -2380,6 +2594,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Utilitarismo",
     "local": "V, análise do ressentimento/sentimento de justiça e conclusão anterior ao fim do capítulo",
@@ -2391,6 +2606,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": true,
    "fonte": {
     "titulo": "Utilitarismo",
     "local": "V, parágrafos finais: igualdade distributiva, justiça e utilidade social",
@@ -2402,6 +2618,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Sistema de lógica",
     "local": "III.14, §6, hipóteses sobre causas e teoria ondulatória; notas 166 e 170",
@@ -2413,6 +2630,7 @@
    "v": 50,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "On Liberty",
     "local": "III, escolha do plano de vida e exercício de faculdades, pp. 109–111 exibidas",
@@ -2424,6 +2642,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Sistema de lógica",
     "local": "VI.2, §§2–4, motivos, caráter, circunstâncias e formação de si; PDF pp.3–8",
@@ -2435,6 +2654,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Sobre a liberdade",
     "local": "IV, abertura, obrigações sociais sem contrato; I, exceções históricas ao autogoverno",
@@ -2446,6 +2666,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Utilitarianism",
     "local": "II, motivo/valor do agente e nota B, resposta a J. Llewellyn Davis",
@@ -2457,6 +2678,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Utilitarismo",
     "local": "II, definição do padrão moral e extensão a toda a criação senciente",
@@ -2470,6 +2692,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "A doença para a morte",
     "local": "Introdução; Parte I, A e B",
@@ -2481,6 +2704,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "As obras do amor",
     "local": "Primeira série, II A–C: deves amar o próximo",
@@ -2492,6 +2716,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Søren Kierkegaard — Stanford Encyclopedia of Philosophy",
     "local": "Discussão do eu diante de Deus em A Doença para a Morte, SUD 16 / SKS 11, 132",
@@ -2503,6 +2728,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Søren Kierkegaard — Stanford Encyclopedia of Philosophy",
     "local": "Discussão do eu como espírito, possibilidade/necessidade e liberdade em A Doença para a Morte",
@@ -2514,6 +2740,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Ou–Ou",
     "local": "II, O equilíbrio entre o estético e o ético na formação da personalidade",
@@ -2525,6 +2752,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "A doença para a morte",
     "local": "Introdução; Parte I, A e B",
@@ -2536,6 +2764,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "A doença para a morte",
     "local": "I.A, abertura: eu como relação que se relaciona consigo e com o poder que o constitui; PDF P8–10",
@@ -2547,6 +2776,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "As obras do amor",
     "local": "Primeira série, II A–C: deves amar o próximo",
@@ -2558,6 +2788,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Pós-escrito conclusivo não científico",
     "local": "Parte II, seção II, cap. II, verdade subjetiva e fé; pp.206–208, especialmente 207, da tradução Hong",
@@ -2569,6 +2800,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "A doença para a morte",
     "local": "Introdução; Parte I, A e B",
@@ -2580,6 +2812,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": true,
    "fonte": {
     "titulo": "Migalhas filosóficas",
     "local": "Interlúdio, §§1–3, devir, causalidade, necessidade e causa livre",
@@ -2593,6 +2826,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Assim falou Zaratustra",
     "local": "I, Dos ultramundanos",
@@ -2604,6 +2838,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Além do bem e do mal / Genealogia da moral",
     "local": "Além do bem e do mal §§108 e 260; Genealogia, prefácio §6",
@@ -2615,6 +2850,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": false,
    "fonte": {
     "titulo": "Friedrich Nietzsche — Assim Falou Zaratustra",
     "local": "Primeira parte, Dos desprezadores do corpo",
@@ -2626,6 +2862,7 @@
    "s": "recusa",
    "tipo": "explicita",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Friedrich Nietzsche — Além do Bem e do Mal",
     "local": "§21: crítica à vontade livre como causa de si e à vontade não livre como mitologia",
@@ -2637,6 +2874,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "O Anticristo",
     "local": "§2",
@@ -2648,6 +2886,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "O Anticristo",
     "local": "§43",
@@ -2659,6 +2898,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Além do bem e do mal",
     "local": "§§12 e 16–19, crítica do atomismo da alma e do eu como causa gramatical do pensar",
@@ -2670,6 +2910,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "O Anticristo",
     "local": "§57, ordem de castas, tipos e justificação da desigualdade de direitos",
@@ -2681,6 +2922,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Crepúsculo dos ídolos",
     "local": "Incursões de um extemporâneo, §§19–20",
@@ -2692,6 +2934,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": false,
    "fonte": {
     "titulo": "Friedrich Nietzsche — Assim Falou Zaratustra",
     "local": "Primeira parte, Dos desprezadores do corpo: corpo, alma e espírito",
@@ -2703,6 +2946,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Assim falou Zaratustra / A gaia ciência",
     "local": "Zaratustra I, Das mil e uma metas; A gaia ciência §335",
@@ -2714,6 +2958,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Humano, demasiado humano; Além do bem e do mal",
     "local": "Humano I.106, cascata e cálculo das ações; Além I.21–22, crítica à reificação de causas e leis",
@@ -2725,6 +2970,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Além do bem e do mal",
     "local": "IX, §§257–258, justificação da sociedade aristocrática",
@@ -2736,6 +2982,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": true,
    "fonte": {
     "titulo": "Além do bem e do mal / Genealogia da moral",
     "local": "Além do bem e do mal §§108 e 260; Genealogia, prefácio §6",
@@ -2749,6 +2996,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Manuscritos Econômico-Filosóficos: Propriedade Privada e Comunismo",
     "local": "Final, questões sobre criação, ser acima de natureza/humano e superação da mediação ateísta",
@@ -2760,6 +3008,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "O Capital I",
     "local": "Posfácio de 1873, resposta ao resenhista e parágrafos sobre pesquisa/apresentação e Hegel",
@@ -2771,6 +3020,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": false,
    "fonte": {
     "titulo": "Karl Marx — O Capital, livro III",
     "local": "Capítulo 48, passagem sobre regulação consciente da produção e reino da liberdade",
@@ -2782,6 +3032,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "O capital; Manifesto do Partido Comunista",
     "local": "Capital I.6, parágrafo sobre origem não natural de proprietários e vendedores de força de trabalho; Manifesto II, superação das classes",
@@ -2793,6 +3044,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": false,
    "fonte": {
     "titulo": "A Ideologia Alemã",
     "local": "I.A, Primeiras Premissas e produção de consciência: recortes de abertura e final do primeiro bloco",
@@ -2804,6 +3056,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Manifesto do Partido Comunista; discurso de Amsterdã",
     "local": "Manifesto IV, conclusão; discurso publicado em La Liberté, 15/09/1872, sobre pronunciamento de 08/09",
@@ -2815,6 +3068,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "O capital, livro III",
     "local": "Cap.48, fórmula trinitária, seção III, aparência das relações econômicas e conexão interna",
@@ -2826,6 +3080,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": true,
    "fonte": {
     "titulo": "O capital, livro III",
     "local": "Capítulo 48, parágrafos finais sobre o reino da necessidade e o desenvolvimento humano como fim em si",
@@ -2837,6 +3092,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "A guerra civil na França",
     "local": "Terceira mensagem, III, Comuna, agentes responsáveis, sufrágio e funções legítimas do poder",
@@ -2848,6 +3104,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "O julgamento do Comitê Distrital Renano dos Democratas",
     "local": "Discurso de 08/02/1849, publicado em 25–27/02; crítica à base legal e defesa da recusa fiscal",
@@ -2861,6 +3118,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "O existencialismo é um humanismo",
     "local": "Conferência de 1945, publicada em 1946; passagens sobre cogito, ateísmo, escolha de valores e vida sem sentido a priori",
@@ -2872,6 +3130,7 @@
    "v": 25,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "O existencialismo é um humanismo",
     "local": "Conferência de 1945, publicada em 1946; passagens sobre cogito, ateísmo, escolha de valores e vida sem sentido a priori",
@@ -2883,6 +3142,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Jean-Paul Sartre — Stanford Encyclopedia of Philosophy",
     "local": "Seção 4.1: distinção ontológica entre em-si e para-si em O Ser e o Nada",
@@ -2894,6 +3154,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Jean-Paul Sartre — O Existencialismo é um Humanismo",
     "local": "Passagens sobre escolha, responsabilidade e ser condenado à liberdade",
@@ -2905,6 +3166,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "O ser e o nada",
     "local": "IV, capítulo I, II, Minha morte",
@@ -2916,6 +3178,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Jean-Paul Sartre — Stanford Encyclopedia of Philosophy; A transcendência do ego",
     "local": "SEP §2: consciência pré-reflexiva, ego como objeto constituído e unidade sem ego transcendental; obra primária 1936/37",
@@ -2927,6 +3190,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Prefácio a Os condenados da terra, de Frantz Fanon; O existencialismo é um humanismo",
     "local": "Prefácio de 1961, crítica da fabricação colonial do subumano; conferência sobre ausência de essência humana que predestine o indivíduo",
@@ -2938,6 +3202,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": false,
    "fonte": {
     "titulo": "O imaginário",
     "local": "1940; conclusão II, A obra de arte; tradução de 2004, p. 193",
@@ -2949,6 +3214,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Jean-Paul Sartre — Stanford Encyclopedia of Philosophy",
     "local": "Seções 3 e 4.1: consciência pré-reflexiva e distinção ontológica entre em-si e para-si",
@@ -2960,6 +3226,7 @@
    "s": "recusa",
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "O existencialismo é um humanismo",
     "local": "Caso do estudante entre a mãe e a Resistência, e retomada do caso na discussão de moral concreta",
@@ -2971,6 +3238,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Prefácio a Os condenados da terra",
     "local": "1961, diagnóstico do colonialismo, descolonização e substituição das estruturas existentes",
@@ -2982,6 +3250,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "O existencialismo é um humanismo",
     "local": "Conferência de 1945, publicada em 1946; passagens sobre cogito, ateísmo, escolha de valores e vida sem sentido a priori",
@@ -2993,6 +3262,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "O existencialismo é um humanismo",
     "local": "Trecho sobre abandono, ausência de determinismo e responsabilidade, antes do caso do aluno",
@@ -3004,6 +3274,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": false,
    "fonte": {
     "titulo": "Declaração sobre o direito à insubmissão na guerra da Argélia",
     "local": "Setembro de 1960, parágrafo sobre responsabilidade cívica e duas primeiras conclusões; lista de assinaturas",
@@ -3017,6 +3288,7 @@
    "v": 0,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Por uma moral da ambiguidade",
     "local": "I; III, especialmente Os fins e os meios",
@@ -3028,6 +3300,7 @@
    "v": 75,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Por uma moral da ambiguidade",
     "local": "I; III, especialmente Os fins e os meios",
@@ -3039,6 +3312,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Simone de Beauvoir — Por uma Moral da Ambiguidade",
     "local": "I: Ambiguidade e liberdade; passagem da liberdade original à liberdade ética assumida",
@@ -3050,6 +3324,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "O segundo sexo",
     "local": "I, Introdução, mulher como Outro, naturalização da diferença e projeto de liberdade concreta",
@@ -3061,6 +3336,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Por uma moral da ambiguidade",
     "local": "I; III, especialmente Os fins e os meios",
@@ -3072,6 +3348,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Por uma moral da ambiguidade",
     "local": "III.2, Liberdade e libertação, opressão como situação humana e rejeição do regime",
@@ -3083,6 +3360,7 @@
    "v": 50,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Por uma moral da ambiguidade",
     "local": "I; III, especialmente Os fins e os meios",
@@ -3094,6 +3372,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": false,
    "fonte": {
     "titulo": "Declaração sobre o direito à insubmissão na guerra da Argélia",
     "local": "Setembro de 1960, parágrafo sobre responsabilidade cívica e duas primeiras conclusões; lista de assinaturas",
@@ -3107,6 +3386,7 @@
    "s": "suspensao",
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Carnets / Albert Camus — Stanford Encyclopedia of Philosophy",
     "local": "Entrada de 1/11/1954; SEP §6 sobre não crença e ausência de afirmação segura de inexistência de Deus",
@@ -3118,6 +3398,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "O homem revoltado",
     "local": "I, O homem revoltado; V, O pensamento mediterrâneo, A medida e a desmedida",
@@ -3129,6 +3410,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": false,
    "fonte": {
     "titulo": "Albert Camus — O Mito de Sísifo",
     "local": "A liberdade absurda; liberdade de pensamento e ação, PDF p. 30, índice zero 29",
@@ -3140,6 +3422,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Nuptials at Tipasa, em Lyrical and Critical Essays",
     "local": "Alfred A. Knopf, 1968, p. 76 [N na bibliografia de Aronson]; passagem da morte como porta fechada",
@@ -3151,6 +3434,7 @@
    "v": 100,
    "tipo": "explicita",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "O homem revoltado",
     "local": "I, O homem revoltado; V, O pensamento mediterrâneo, A medida e a desmedida",
@@ -3162,6 +3446,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "O mito de Sísifo",
     "local": "O raciocínio absurdo, O suicídio filosófico, sobretudo o contraste com Chestov e Kierkegaard, pp.24–29 do PDF",
@@ -3173,6 +3458,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "O homem revoltado",
     "local": "V, O pensamento do meio-dia: Revolta e revolução, Medida e desmedida e O pensamento mediterrâneo",
@@ -3184,6 +3470,7 @@
    "v": 50,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": true,
    "fonte": {
     "titulo": "O mito de Sísifo; O homem revoltado",
     "local": "Ensaio final de O mito de Sísifo; O homem revoltado I e V",
@@ -3195,6 +3482,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Nem vítimas nem carrascos",
     "local": "Artigos V–VI, vontade comum, democracia internacional e parlamento dos povos; politics, julho–agosto de 1947, pp.144–145, PDF pp.16–17",
@@ -3206,6 +3494,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "O homem revoltado",
     "local": "V, A revolta e a medida, seção Além do niilismo: exemplo dos prisioneiros católicos na Espanha",
@@ -3219,6 +3508,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Brahmajāla Sutta",
     "local": "DN 1, 2.1–2.6, narrativa da crença em um Brahma criador",
@@ -3230,6 +3520,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Kālāma Sutta",
     "local": "AN 3.65 (3.66 na numeração tailandesa indicada), avaliação das qualidades",
@@ -3241,6 +3532,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Buda, segundo o cânone páli — Attakārī Sutta",
     "local": "AN 6.38: início, esforço e sustentação da ação; tradução de K. Nizamis",
@@ -3252,6 +3544,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Dhammacakkappavattana Sutta",
     "local": "SN 56.11, extremos, caminho e origem/cessação de dukkha",
@@ -3263,6 +3556,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Mahāsaccaka Sutta",
     "local": "MN 36, passagem da rejeição de prazer não sensual à recordação de vidas, recortes finais",
@@ -3274,6 +3568,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Anattalakkhaṇa/Pañcavaggi Sutta e Phagguna Sutta",
     "local": "SN 22.59, exame dos cinco agregados como não eu; SN 12.12, substituição de quem sente por condições do sentir",
@@ -3285,6 +3580,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Dhammapada",
     "local": "129–132, identificação com a vulnerabilidade alheia",
@@ -3296,6 +3592,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": false,
    "fonte": {
     "titulo": "Sigālovāda Sutta",
     "local": "DN 31, seção das seis direções: deveres recíprocos com pais, filhos, professores, cônjuges e amigos",
@@ -3307,6 +3604,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": false,
    "fonte": {
     "titulo": "Mahāparinibbāna Sutta",
     "local": "DN 16, I.1–5, especialmente I.4, condições dos Vajjis; contraponto VI.3, regras menores",
@@ -3318,6 +3616,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Dhammapada",
     "local": "XVII, versos 221–224",
@@ -3329,6 +3628,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Aññatra Sutta; Mahātaṇhāsaṅkhaya Sutta",
     "local": "SN 12.46, agente e experienciador, extremos de identidade e alteridade; MN 38, consciência condicionada",
@@ -3340,6 +3640,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Dhammacakkappavattana Sutta",
     "local": "SN 56.11, extremos, caminho e origem/cessação de dukkha",
@@ -3351,6 +3652,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Dhammapada",
     "local": "X, versos 129–132, temor da violência, apreço pela vida e não causar sofrimento",
@@ -3364,6 +3666,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Analectos",
     "local": "III.12–13; VII.23 (VII.22 em Legge); contraste com VII.21 (VII.20 em Legge)",
@@ -3375,6 +3678,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Analectos",
     "local": "III.12–13; VII.23 (VII.22 em Legge); contraste com VII.21 (VII.20 em Legge)",
@@ -3386,6 +3690,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": false,
    "fonte": {
     "titulo": "Confúcio — Analectos",
     "local": "XII.1: prática de ren e governo da própria conduta; tradução de James Legge",
@@ -3397,6 +3702,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": true,
    "fonte": {
     "titulo": "Analectos",
     "local": "XII.19, resposta a Ji Kangzi",
@@ -3408,6 +3714,7 @@
    "v": 100,
    "tipo": "reconstruida",
    "c": "alta",
+   "central": true,
    "fonte": {
     "titulo": "Analectos",
     "local": "XIII.18, pai/filho e furto da ovelha; XII.11, deveres dos papéis",
@@ -3419,6 +3726,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Analectos",
     "local": "VII.1 e IX.3; II.23, continuidade com mudanças entre dinastias",
@@ -3430,6 +3738,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "media",
+   "central": true,
    "fonte": {
     "titulo": "Analectos",
     "local": "II.4; VII.23: amadurecimento da vida e mandamento de Tian",
@@ -3441,6 +3750,7 @@
    "v": 0,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": true,
    "fonte": {
     "titulo": "Analectos",
     "local": "XII.7, XII.11 e XII.17–19; XIII.3, confiança, retificação e papéis",
@@ -3452,6 +3762,7 @@
    "v": 75,
    "tipo": "reconstruida",
    "c": "baixa",
+   "central": true,
    "fonte": {
     "titulo": "Analectos",
     "local": "II.3; III.3; XII.1 e XII.20",

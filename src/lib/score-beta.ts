@@ -20,6 +20,7 @@ interface Stance {
   s?: "suspensao" | "recusa";
   tipo: string;
   c: string;
+  central?: boolean;
   fonte: { titulo: string; local: string; url: string };
   porque: string;
 }

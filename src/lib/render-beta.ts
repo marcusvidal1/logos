@@ -3,7 +3,7 @@
 // Ainda sem escolas: elas vêm da etapa 7 da pesquisa.
 import { PHILOSOPHERS } from "../data/philosophers";
 import obras from "../data/beta-obras.json";
-import { avatar, ideaBox, meandro } from "./render";
+import { avatar, meandro } from "./render";
 import {
   THESIS,
   THEMES_BY_BRANCH,
@@ -57,38 +57,64 @@ function gapCard(g: ThemeGap, name: string, apart = false): string {
   </li>`;
 }
 
-// Rosa dos 27 temas, agrupados por frente: a sua forma e a do filósofo
-function rosaPair(profile: BetaProfile, id: string, name: string): string {
+// Rosa das 8 frentes: a ponta de cada raio é a afinidade com o filósofo naquela frente
+// (só temas em que você respondeu e há posição dele). Frente sem comparação fica no
+// tracejado, com um anel vazio, para não inventar concordância.
+function rosaFronts(profile: BetaProfile, id: string, name: string): string {
   const R = 150;
-  const all = THEMES_BY_BRANCH.flatMap((b) => b.themes);
-  const n = all.length;
+  const fronts = THEMES_BY_BRANCH.map((b) => {
+    const gs = themeGaps(profile, id).filter((g) => THESIS[g.theme].branch === b.branch);
+    return { label: short(b.branch), v: gs.length ? 1 - gs.reduce((s, g) => s + g.gap / 2, 0) / gs.length : null, n: gs.length };
+  });
+  const n = fronts.length;
   const ang = (i: number) => (i / n) * Math.PI * 2 - Math.PI / 2;
   const pt = (i: number, r: number) => [Math.cos(ang(i)) * r, Math.sin(ang(i)) * r].map((x) => +x.toFixed(1));
-  const rad = (v: number | null) => R * (0.12 + 0.88 * (((v ?? 0) + 1) / 2));
-  const spokes = all.map((_, i) => `<line class="rosa-spoke" x1="0" y1="0" x2="${pt(i, R)[0]}" y2="${pt(i, R)[1]}"/>`).join("");
-  const shape = (vals: (number | null)[], cls: string) => `<polygon class="rosa-shape ${cls}" points="${vals.map((v, i) => pt(i, rad(v)).join(",")).join(" ")}"/>`;
-  const you = all.map((t) => profile[t]);
-  const them = all.map((t) => positionOf(id, t));
-  let k = 0;
-  const labels = THEMES_BY_BRANCH.map((b) => {
-    const mid = k + (b.themes.length - 1) / 2;
-    k += b.themes.length;
-    const [x, y] = pt(mid, R + 26);
-    const anchor = Math.abs(x) < 20 ? "middle" : x > 0 ? "start" : "end";
-    return `<text class="rosa-label" x="${x}" y="${y}" text-anchor="${anchor}" dominant-baseline="middle">${esc(short(b.branch))}</text>`;
-  }).join("");
-  const dots = you.map((v, i) => (v === null ? "" : `<circle class="rosa-dot" cx="${pt(i, rad(v))[0]}" cy="${pt(i, rad(v))[1]}" r="3.5"/>`)).join("");
-  // O filósofo só tem ponto onde há posição documentada: sem linha, para não inventar o resto
-  const theirs = them.map((v, i) => (v === null ? "" : `<circle class="bres-them" cx="${pt(i, rad(v))[0]}" cy="${pt(i, rad(v))[1]}" r="6"/>`)).join("");
-  const caption = `Cada raio é um tema, agrupado por frente. A forma azul é você; os anéis dourados, ${name}, nos temas em que há posição documentada.`;
+  const rad = (v: number | null) => R * (0.12 + 0.88 * (v ?? 0.5));
+  const spokes = fronts.map((_, i) => `<line class="rosa-spoke" x1="0" y1="0" x2="${pt(i, R)[0]}" y2="${pt(i, R)[1]}"/>`).join("");
+  const labels = fronts
+    .map((f, i) => {
+      const [x, y] = pt(i, R + 24);
+      const anchor = Math.abs(x) < 4 ? "middle" : x > 0 ? "start" : "end";
+      return `<text class="rosa-label${f.v === null ? " is-empty" : ""}" x="${x}" y="${y}" text-anchor="${anchor}" dominant-baseline="middle">${esc(f.label)}</text>`;
+    })
+    .join("");
+  const points = fronts.map((f, i) => pt(i, rad(f.v)).join(",")).join(" ");
+  const dots = fronts
+    .map((f, i) => {
+      const [x, y] = pt(i, rad(f.v));
+      return `<circle class="rosa-dot${f.v === null ? " is-empty" : ""}" cx="${x}" cy="${y}" r="${f.v === null ? 5 : 4.5}"><title>${esc(f.label)}: ${f.v === null ? "sem posição documentada" : `${Math.round(100 * f.v)}% (${f.n} ${f.n === 1 ? "tema" : "temas"})`}</title></circle>`;
+    })
+    .join("");
+  const caption = `Cada ponta é uma frente. Quanto mais longe do centro, mais você concorda com ${name} ali. Anel vazio: frente sem posição documentada de ${name}.`;
   return `
   <figure class="rosa">
-    <svg viewBox="-290 -205 580 410" role="img" aria-label="${esc(`Você e ${name} nos 27 temas. ${caption}`)}">
-      ${labels}<circle class="rosa-ring" r="${R}"/><circle class="rosa-mid" r="${rad(0)}"/>${spokes}
-      <g class="rosa-data">${shape(you, "")}${dots}${theirs}</g>
+    <svg viewBox="-268 -200 536 400" role="img" aria-label="${esc(caption)}">
+      ${labels}<circle class="rosa-ring" r="${R}"/><circle class="rosa-mid" r="${rad(0.5)}"/>${spokes}
+      <g class="rosa-data"><polygon class="rosa-shape" points="${points}"/>${dots}</g>
     </svg>
-    <figcaption><span class="rosa-tag">Você e ${esc(name)}</span><span>${esc(caption)}</span></figcaption>
+    <figcaption><span class="rosa-tag">Você e ${esc(name)}, frente por frente</span><span>${esc(caption)}</span></figcaption>
   </figure>`;
+}
+
+// Ideias centrais: a frase famosa e as posições que a pesquisa marcou como centrais nele
+function ideasBox(p: { id: string; idea: string; ideaNote?: string; ideaParaphrase?: boolean }): string {
+  const rank = (t: string) => {
+    const s = stanceOf(p.id, t)!;
+    return (s.tipo === "explicita" ? 0 : 2) + (s.c === "alta" ? 0 : 1);
+  };
+  const central = THEMES_BY_BRANCH.flatMap((b) => b.themes)
+    .filter((t) => stanceOf(p.id, t)?.central && typeof stanceOf(p.id, t)?.v === "number")
+    .sort((a, b) => rank(a) - rank(b))
+    .slice(0, 3)
+    .map((t) => (stanceOf(p.id, t)!.v! >= 50 ? THESIS[t].p100 : THESIS[t].p0));
+  const quote = `${p.idea}${p.ideaNote ? `<small>${p.ideaNote}</small>` : ""}`;
+  if (!central.length) return `<p class="res-idea"><span>${p.ideaParaphrase ? "Ideia central, em paráfrase" : "Ideia central"}</span>${quote}</p>`;
+  return `
+  <div class="res-idea bres-ideas">
+    <span>Ideias centrais</span>
+    <p class="bres-quote">${quote}</p>
+    <ul>${central.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>
+  </div>`;
 }
 
 function hero(m: BetaMatch, tie: BetaMatch | undefined, profile: BetaProfile): string {
@@ -103,9 +129,9 @@ function hero(m: BetaMatch, tie: BetaMatch | undefined, profile: BetaProfile): s
       ${tie ? `<p class="res-ties">Empatado com <strong>${esc(tie.philosopher.name)}</strong>, também com ${pct(tie)}%. Os dois pensam parecido com você na mesma medida.</p>` : ""}
       <p class="lead">${esc(p.bio)}</p>
       ${p.intro ? `<p class="res-intro">${p.intro}</p>` : ""}
-      ${ideaBox(p)}
+      ${ideasBox(p)}
     </div>
-    <div class="res-hero-rosa">${rosaPair(profile, p.id, p.name)}</div>
+    <div class="res-hero-rosa">${rosaFronts(profile, p.id, p.name)}</div>
   </section>`;
 }
 
@@ -229,7 +255,7 @@ export function betaResultPage(profile: BetaProfile, ranked: BetaMatch[], review
         <span class="res-pct">${pct(nemesis)}%</span>
       </div>
       <p>${esc(nemesis.philosopher.bio)}</p>
-      ${ideaBox(nemesis.philosopher)}
+      ${ideasBox(nemesis.philosopher)}
     </article>
     <ul class="res-why res-why-nemesis">
       ${nemesisGaps.map((g) => gapCard(g, nemesis.philosopher.name)).join("")}
