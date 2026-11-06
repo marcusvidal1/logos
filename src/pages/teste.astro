@@ -247,7 +247,8 @@ const options = [
     notes.hidden = !q.notes.length;
     notes.innerHTML = q.notes.map((n) => `<li>${n}</li>`).join("");
     $("q-refs").innerHTML = q.refs;
-    understand.open = false;
+    // No beta, a explicação já vem aberta: muita gente responde sem abrir
+    understand.open = isBeta;
     deep.open = false;
 
     const value = answers[current];
