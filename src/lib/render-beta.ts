@@ -12,6 +12,7 @@ import {
   themeGaps,
   type RankedMatch as BetaMatch,
   type BetaProfile,
+  themeWeight,
   type ThemeGap,
 } from "./score-beta";
 
@@ -67,16 +68,30 @@ function constellation(profile: BetaProfile): string {
   const F = THEMES_BY_BRANCH.length;
   const slice = (Math.PI * 2) / F;
   const start = -Math.PI / 2 - slice / 2;
-  const angOf = (f: number, j: number, m: number) => start + f * slice + slice * (m === 1 ? 0.5 : 0.18 + (0.64 * j) / (m - 1));
+  // Um pequeno deslocamento fixo por tema, para as estrelas não ficarem alinhadas (sempre o mesmo para o mesmo tema)
+  const hash = (s: string) => {
+    let h = 2166136261;
+    for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
+    h = Math.imul(h ^ (h >>> 13), 0x5bd1e995);
+    return ((h ^ (h >>> 15)) >>> 0) / 4294967296;
+  };
+  const angOf = (f: number, j: number, m: number, t: string) =>
+    start + f * slice + slice * (m === 1 ? 0.5 : 0.12 + (0.76 * j) / (m - 1)) + (hash(t) - 0.5) * slice * 0.1;
   const pt = (a: number, r: number) => [Math.cos(a) * r, Math.sin(a) * r].map((x) => +x.toFixed(1));
-  const rad = (v: number) => R * (0.14 + 0.86 * ((v + 1) / 2));
-  const rings = [0.25, 0.5, 0.75, 1].map((k) => `<circle class="bres-ring${k === 1 ? " is-outer" : ""}" r="${R * k}"/>`).join("");
+  // As estrelas ficam na faixa do meio do céu (de 34% a 84% do raio): "concordo" e "discordo" não grudam na borda
+  const rad = (v: number, t: string) => R * (0.34 + 0.5 * ((v + 1) / 2) + (hash(t + "r") - 0.5) * 0.08);
+  // Tamanho: maior onde a pessoa respondeu "totalmente", menor onde ficou no meio; o tema mais forte é dourado
+  const size = (t: string, v: number) => (themeWeight(profile, t) > 1 ? 4 : Math.abs(v) < 0.2 ? 2.2 : 3);
+  const strongest = THEMES_BY_BRANCH.flatMap((b) => b.themes)
+    .filter((t) => profile[t] !== null && themeWeight(profile, t) > 1)
+    .sort((a, b) => Math.abs(profile[b]!) - Math.abs(profile[a]!))[0];
+  const rings = [0.5, 1].map((k) => `<circle class="bres-ring${k === 1 ? " is-outer" : ""}" r="${R * k}"/>`).join("");
   let lines = "", stars = "", labels = "";
   THEMES_BY_BRANCH.forEach((b, f) => {
     const m = b.themes.length;
-    const pts = b.themes.map((t, j) => ({ t, a: angOf(f, j, m), v: profile[t] })).filter((p) => p.v !== null).map((p) => ({ ...p, xy: pt(p.a, rad(p.v!)) }));
+    const pts = b.themes.map((t, j) => ({ t, a: angOf(f, j, m, t), v: profile[t] })).filter((p) => p.v !== null).map((p) => ({ ...p, xy: pt(p.a, rad(p.v!, p.t)) }));
     if (pts.length > 1) lines += `<polyline class="bres-link" points="${pts.map((p) => p.xy.join(",")).join(" ")}"/>`;
-    stars += pts.map((p) => `<g class="bres-star"><circle class="bres-glow" cx="${p.xy[0]}" cy="${p.xy[1]}" r="7"/><circle cx="${p.xy[0]}" cy="${p.xy[1]}" r="3"/><title>${esc(THESIS[p.t].name)}</title></g>`).join("");
+    stars += pts.map((p) => { const s = size(p.t, p.v!); return `<g class="bres-star${p.t === strongest ? " is-gold" : ""}"><circle class="bres-glow" cx="${p.xy[0]}" cy="${p.xy[1]}" r="${(s * 2.4).toFixed(1)}"/><circle cx="${p.xy[0]}" cy="${p.xy[1]}" r="${s}"/><title>${esc(THESIS[p.t].name)}</title></g>`; }).join("");
     const [x, y] = pt(start + (f + 0.5) * slice, R + 22);
     const anchor = Math.abs(x) < 10 ? "middle" : x > 0 ? "start" : "end";
     labels += `<text class="rosa-label" x="${x}" y="${y}" text-anchor="${anchor}" dominant-baseline="middle">${esc(short(b.branch))}</text>`;

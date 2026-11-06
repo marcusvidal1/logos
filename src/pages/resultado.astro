@@ -354,6 +354,16 @@ import "../styles/result.css";
     opacity: 0.18;
   }
 
+  /* O tema mais forte da pessoa: a estrela dourada, como no λ da página inicial */
+  .beta-full :global(.bres-star.is-gold circle:last-of-type) {
+    fill: var(--gold);
+  }
+
+  .beta-full :global(.bres-star.is-gold .bres-glow) {
+    fill: var(--gold);
+    opacity: 0.24;
+  }
+
   .beta-full :global(.rosa-dot.is-empty) {
     fill: var(--bg, var(--surface));
     stroke: var(--ink-3);
