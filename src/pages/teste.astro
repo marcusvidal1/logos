@@ -184,8 +184,10 @@ const options = [
   // Formato pelo endereço (/teste?modo=ensaio); sem ele, o Diálogo
   const modeParam = new URLSearchParams(location.search).get("modo");
   // O beta testa a compreensão das perguntas novas: sem rosa de progresso e sem resultado
+  // Dois testes: Casos (27) e Ideias e casos (54). Os modos da primeira versão saíram: sem modo válido, volta ao início
   const isCases = modeParam === "casos";
-  const isBeta = modeParam === "beta" || isCases;
+  const isBeta = modeParam === "ideias" || modeParam === "beta" || isCases;
+  if (!isBeta) location.replace("/");
   const mode = isCases ? CASOS : isBeta ? BETA : (MODE_BY_ID[modeParam as ModeId] ?? MODES[0]);
   const QUESTIONS: (Question | BetaQuestion)[] = mode.questions;
   // A versão no nome evita retomar respostas dadas às perguntas antigas; cada formato guarda as suas
@@ -354,7 +356,7 @@ const options = [
     try {
       localStorage.removeItem(KEY);
     } catch {}
-    location.href = isBeta ? `/beta#${encodeAnswers(answers)}&b=${BETA.version}${isCases ? "&m=casos" : ""}` : `/resultado#${encodeAnswers(answers)}`;
+    location.href = isBeta ? `/resultado#${encodeAnswers(answers)}&b=${BETA.version}${isCases ? "&m=casos" : ""}` : `/resultado#${encodeAnswers(answers)}`;
   }
 
   function go(delta: number) {
