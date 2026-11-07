@@ -18,8 +18,10 @@
     "test": "node scripts/verificar-dados.mjs"
   },
   "dependencies": {
+    "@astrojs/vercel": "^11.0.20",
     "@fontsource/poppins": "^5.2.0",
     "@fontsource/sora": "^5.2.0",
+    "@neondatabase/serverless": "^1.2.0",
     "astro": "^7.4.2"
   }
 }

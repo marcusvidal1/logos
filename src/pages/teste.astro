@@ -209,6 +209,8 @@ const options = [
     }
     try {
       localStorage.removeItem(KEY);
+      // Marca este resultado como recém-terminado, para ser guardado uma vez (anônimo) na página do resultado
+      sessionStorage.setItem("logos-novo", answers.map((v) => String(v || 0)).join(""));
     } catch {}
     location.href = `/resultado#${encodeAnswers(answers)}&b=${IDEIAS.version}${isCases ? "&m=casos" : ""}`;
   }

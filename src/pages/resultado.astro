@@ -137,9 +137,35 @@ import "../styles/result.css";
     done.addEventListener("click", finish);
   }
 
+  // Guarda o resultado de forma anônima (só respostas e resultado), uma vez, quando a pessoa acabou de
+  // terminar o teste: quem só abre um link compartilhado não grava de novo
+  const FRESH = "logos-novo";
+  function store(review: Review, ranked: ReturnType<typeof rank>) {
+    let fresh = false;
+    try {
+      fresh = sessionStorage.getItem(FRESH) === code;
+      if (fresh) sessionStorage.removeItem(FRESH);
+    } catch {}
+    if (!fresh) return;
+    const eligible = ranked.filter((m) => m.eligible);
+    const top = eligible[0];
+    const body = {
+      teste: isCases ? "casos" : "ideias",
+      versao: params.get("b") ?? "",
+      respostas: code,
+      revisao: Object.keys(review).length ? encodeReview(review) : null,
+      filosofo: top?.philosopher.id ?? null,
+      proximos: eligible.slice(1, 4).map((m) => m.philosopher.id),
+      concordam: top?.same ?? null,
+      comparados: top?.firm ?? null,
+    };
+    fetch("/api/resultado", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body), keepalive: true }).catch(() => {});
+  }
+
   function showResult(original: number[], review: Review) {
     const profile = profileOf(applyReview(original, review));
     const ranked = rank(profile, isCases);
+    store(review, ranked);
     $("feedback").hidden = false;
     if (!ranked.some((m) => m.eligible)) {
       $("none").hidden = false;
