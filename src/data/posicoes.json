@@ -182,6 +182,18 @@
    },
    "porque": "O mito de Er atribui às almas a escolha de suas vidas e a responsabilidade pelo que escolhem."
   },
+  "E29": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "Leis",
+    "local": "II, 666a–c, restrições ao vinho entre dezoito e trinta anos",
+    "url": "https://classics.mit.edu/Plato/laws.2.ii.html"
+   },
+   "porque": "A restrição legal da embriaguez entre dezoito e trinta anos é justificada pelo cuidado e formação do corpo e da alma do próprio jovem."
+  },
   "E11": {
    "v": 100,
    "tipo": "reconstruida",
@@ -651,6 +663,18 @@
     "url": "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html"
    },
    "porque": "Virtude e sabedoria prática dão ao agente a capacidade de reconhecer o que cabe fazer no caso, em vez de uma regra independente esgotar o juízo."
+  },
+  "E27": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": false,
+   "fonte": {
+    "titulo": "Ética a Nicômaco; Política",
+    "local": "Ética a Nicômaco VIII.11, 1161b1–8; Política I.8, 1256b15–22",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.8.viii.html"
+   },
+   "porque": "A exclusão de justiça e amizade com animais, combinada à sua ordenação ao uso humano, sustenta a reconstrução de uma consideração instrumental."
   }
  },
  "agostinho": {
@@ -857,6 +881,18 @@
     "url": "https://www.newadvent.org/fathers/110101.htm"
    },
    "porque": "A orientação última da vida é encontrar seu repouso em Deus, e não instituir qualquer fim apenas por escolha pessoal."
+  },
+  "E08": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "A cidade de Deus",
+    "local": "XII.6, comparação de duas pessoas de igual constituição física e moral, submetidas à mesma tentação",
+    "url": "https://www.newadvent.org/fathers/120112.htm"
+   },
+   "porque": "Pessoas de igual constituição e igualmente tentadas podem consentir ou resistir; a diferença é atribuída à vontade, sem causa antecedente suficiente que a explique."
   },
   "E31": {
    "v": 0,
@@ -1681,6 +1717,18 @@
     "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1644.pdf"
    },
    "porque": "A coerência de muitas explicações fundamenta certeza moral de mecanismos imperceptíveis, para além de sua utilidade de cálculo."
+  },
+  "E27": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": false,
+   "fonte": {
+    "titulo": "Carta a Henry More de 5 de fevereiro de 1649",
+    "local": "05/02/1649, AT V 278–279, CSMK 365–366; conclusão sobre ausência de crime em comer ou matar animais",
+    "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1619_4.pdf"
+   },
+   "porque": "Ao afastar a culpa por comer ou matar animais com base em sua concepção desses seres, Descartes os exclui de uma proteção moral direta fundada na senciência."
   }
  },
  "espinosa": {
@@ -1986,6 +2034,18 @@
    },
    "porque": "Relações de ideias, como as da aritmética, são demonstráveis pelo pensamento, mesmo sem depender da existência dos objetos correspondentes."
   },
+  "E23": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "Hume’s Hedonism — Roger Crisp",
+    "local": "Introdução e pp.8–10 do manuscrito, hedonismo avaliativo e distinção entre bem-estar e aprovação moral",
+    "url": "https://ora.ox.ac.uk/objects/uuid%3A3561ca7b-138c-42d0-803a-33e4fe696e4e/files/rbk128b63b"
+   },
+   "porque": "Na leitura de Crisp, o bem para quem vive depende do prazer e da ausência de dor, incluindo satisfações complexas."
+  },
   "E39": {
    "v": 0,
    "tipo": "reconstruida",
@@ -2045,6 +2105,18 @@
     "url": "https://davidhume.org/texts/t/3/2/1"
    },
    "porque": "O cuidado dos próprios filhos é tratado como dever, e a afeição leal aos amigos recebe mérito que não se reduz a maximizar vantagens agregadas."
+  },
+  "E13": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "Tratado da natureza humana",
+    "local": "I.3.1.2 e I.3.1.5, SBN 70–71; contraponto I.4.1.1–6",
+    "url": "https://davidhume.org/texts/t/1/3/1"
+   },
+   "porque": "No uso estrito de conhecimento, Hume o associa à certeza das relações de ideias e o distingue da crença provável."
   },
   "E38": {
    "v": 0,
@@ -2602,6 +2674,18 @@
    },
    "porque": "A justificação última considera imparcialmente a felicidade de todos, sem dar à felicidade de um parente peso maior apenas pelo vínculo."
   },
+  "E13": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "John Stuart Mill — Fred Wilson, Stanford Encyclopedia of Philosophy",
+    "local": "§3, Induction, parágrafos sobre conhecimento falível e ausência de certeza apodítica",
+    "url": "https://plato.stanford.edu/archives/sum2002/entries/mill/"
+   },
+   "porque": "Na leitura de Wilson, a investigação empírica milliana produz conhecimento genuíno, embora sua evidência indutiva não alcance certeza apodítica."
+  },
   "E38": {
    "v": 0,
    "tipo": "reconstruida",
@@ -2637,6 +2721,18 @@
     "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm"
    },
    "porque": "O ressentimento moralizado pela consideração do bem social pode e deve integrar o sentimento de justiça."
+  },
+  "E06": {
+   "s": "suspensao",
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "Exame da filosofia de Sir William Hamilton",
+    "local": "XII, CW IX, pp.193–194; PDF P204–205, memórias e expectativas da mesma série e aceitação do fato sem teoria",
+    "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/240/Mill_0223-09_EBk_v6.0.pdf"
+   },
+   "porque": "Ao tratar das memórias e expectativas da mesma série, Mill deixa sem teoria a alternativa entre um eu adicional e uma série consciente de si no tempo."
   },
   "E30": {
    "v": 0,
