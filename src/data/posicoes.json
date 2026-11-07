@@ -1499,6 +1499,18 @@
     "url": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X"
    },
    "porque": "Prudência e virtudes se justificam por sua relação inseparável com viver prazerosamente, tendo o prazer como princípio da escolha."
+  },
+  "E32": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": false,
+   "fonte": {
+    "titulo": "The Social Contract in Epicureanism — Elizabeth Asmis",
+    "local": "§1, pp.2–3 e 7–9 do manuscrito, distinção entre pacto de justiça e lei, com leitura das Máximas principais 31–38",
+    "url": "https://knowledge.uchicago.edu/record/13937/files/Social-Contract-in-Epicureanism.pdf?ln=en"
+   },
+   "porque": "A lei que perde o fundamento de benefício mútuo perde sua justificação como exigência de justiça; seu cumprimento pode conservar razões prudenciais, sem obrigar só por ser lei."
   }
  },
  "descartes": {
