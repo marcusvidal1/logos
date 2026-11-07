@@ -41,7 +41,7 @@ export const POST: APIRoute = async ({ request }) => {
     return json(400, { ok: false });
   }
   const teste = d.teste;
-  const size = teste === "casos" ? 27 : teste === "ideias" ? 54 : 0;
+  const size = teste === "casos" || teste === "curto" ? 27 : teste === "ideias" ? 54 : 0;
   const respostas = typeof d.respostas === "string" ? d.respostas : "";
   const str = (v: unknown, max: number) => (typeof v === "string" && v.length <= max ? v : null);
   const int = (v: unknown) => (Number.isInteger(v) && (v as number) >= 0 && (v as number) <= 100 ? (v as number) : null);

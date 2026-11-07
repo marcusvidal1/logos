@@ -1,6 +1,6 @@
 ---
 // Janela de escolha do teste: abre em qualquer botão com data-open-length
-import { IDEIAS, CASOS } from "../data/questions";
+import { IDEIAS, CURTO } from "../data/questions";
 ---
 
 <dialog class="picker" id="length-picker" aria-labelledby="picker-title">
@@ -14,19 +14,19 @@ import { IDEIAS, CASOS } from "../data/questions";
     </div>
     <ul class="picker-list">
       <li>
-        <a class="picker-opt" href="/teste?modo=casos">
+        <a class="picker-opt" href="/teste?modo=curto">
           <span class="picker-text">
-            <b>Casos</b>
-            <span>Só os experimentos de pensamento: uma situação concreta para cada um dos {CASOS.questions.length} temas.</span>
+            <b>Ideias</b>
+            <span>Uma ideia geral para cada um dos {CURTO.questions.length} temas, com a explicação ao lado. O jeito mais rápido de saber de quem você está perto.</span>
           </span>
-          <span class="picker-meta">{CASOS.questions.length} perguntas<br />cerca de 6 min →</span>
+          <span class="picker-meta">{CURTO.questions.length} perguntas<br />cerca de 6 min →</span>
         </a>
       </li>
       <li>
         <a class="picker-opt" href="/teste?modo=ideias">
           <span class="picker-text">
             <b>Ideias e casos</b>
-            <span>Cada tema duas vezes, como ideia geral e como caso. Mostra onde as duas respostas não batem e dá um resultado mais firme.</span>
+            <span>As mesmas ideias e, depois, um caso concreto para cada tema, que refina a sua resposta. Mostra onde as duas não batem e dá um resultado mais firme.</span>
           </span>
           <span class="picker-meta">{IDEIAS.questions.length} perguntas<br />cerca de 12 min →</span>
         </a>

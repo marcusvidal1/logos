@@ -1,9 +1,9 @@
 ---
-// Página inicial: apresenta o teste e abre a janela de escolha (Casos, Ideias e casos, Completo)
+// Página inicial: apresenta o teste e abre a janela de escolha (Ideias, Ideias e casos, Completo)
 import Base from "../layouts/Base.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
-import { IDEIAS, CASOS } from "../data/questions";
+import { IDEIAS, CURTO } from "../data/questions";
 import posicoes from "../data/posicoes.json";
 
 // Constelação em forma de λ, o símbolo do logos
@@ -12,7 +12,7 @@ const leg = [[164, 226, 2.4], [144, 280, 2.8], [126, 322, 3.2]];
 const faint = [[58, 96, 1.6], [332, 74, 1.4], [96, 300, 1.2], [318, 318, 1.8], [250, 52, 1.2], [40, 214, 1.4], [360, 210, 1.2], [168, 360, 1.4], [296, 146, 1.1], [120, 150, 1.1], [226, 348, 1.2]];
 const line = (pts: number[][]) => pts.map(([x, y]) => `${x},${y}`).join(" ");
 
-const cases = CASOS.questions.length;
+const cases = CURTO.questions.length;
 const full = IDEIAS.questions.length;
 // Quantos filósofos o teste compara hoje: cresce sozinho quando a pesquisa acrescenta nomes
 const names = Object.keys(posicoes).length;
@@ -33,7 +33,7 @@ const faq = [
   },
   {
     q: "Qual teste eu faço?",
-    a: `O de ${cases} perguntas mostra só os casos concretos e é o mais rápido. O de ${full} pergunta cada tema duas vezes, como ideia geral e como caso, e mostra onde as suas respostas não batem: o resultado fica mais firme. O teste completo, com muito mais temas e filósofos, ainda está em desenvolvimento.`,
+    a: `O de ${cases} perguntas traz uma ideia geral para cada tema e é o mais rápido. O de ${full} acrescenta um caso concreto para cada tema, que refina a sua resposta, e mostra onde as duas não batem: o resultado fica mais firme. Quem faz o de ${cases} pode continuar depois no de ${full} sem repetir nada. O teste completo, com muito mais temas e filósofos, ainda está em desenvolvimento.`,
   },
   {
     q: "De onde vêm as posições dos filósofos?",

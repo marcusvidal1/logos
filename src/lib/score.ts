@@ -243,8 +243,9 @@ function compareOne(profile: Profile, id: string): Omit<BetaMatch, "philosopher"
 // Recalcula sozinha quando as posições da pesquisa mudam.
 const CAL_RUNS = 1500;
 type Calibration = Record<string, { mean: number; sd: number; sorted: number[] }>;
-// Uma régua para cada modo: no de 27 (só casos), as respostas ao acaso também são só nos casos
-const CAL: Partial<Record<"full" | "cases", Calibration>> = {};
+// Uma régua para cada modo: no teste de 27, as respostas ao acaso também ficam só na metade respondida
+export type Part = "full" | "ideas" | "cases";
+const CAL: Partial<Record<Part, Calibration>> = {};
 
 function rng(seed: number) {
   return () => {
@@ -255,14 +256,15 @@ function rng(seed: number) {
   };
 }
 
-function calibration(cases: boolean) {
-  const key = cases ? "cases" : "full";
+function calibration(key: Part) {
   if (CAL[key]) return CAL[key]!;
   const rand = rng(20261106);
   const ids = PHILOSOPHERS.filter((p) => POS[p.id]).map((p) => p.id);
   const runs: Record<string, number[]> = Object.fromEntries(ids.map((id) => [id, []]));
   for (let i = 0; i < CAL_RUNS; i++) {
-    const answers = IDEIAS.questions.map((_, j) => (cases && j < CASES_FROM ? UNCLEAR : 1 + Math.floor(rand() * 5)));
+    const answers = IDEIAS.questions.map((_, j) =>
+      (key === "cases" && j < CASES_FROM) || (key === "ideas" && j >= CASES_FROM) ? UNCLEAR : 1 + Math.floor(rand() * 5),
+    );
     const profile = profileOf(answers);
     for (const id of ids) runs[id].push(compareOne(profile, id).match);
   }
@@ -284,8 +286,8 @@ export interface RankedMatch extends BetaMatch {
   pct: number;
 }
 
-export function rank(profile: Profile, cases = false): RankedMatch[] {
-  const cal = calibration(cases);
+export function rank(profile: Profile, part: Part = "full"): RankedMatch[] {
+  const cal = calibration(part);
   return PHILOSOPHERS.filter((p) => POS[p.id])
     .map((philosopher) => {
       const m = compareOne(profile, philosopher.id);

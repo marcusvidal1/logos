@@ -1,5 +1,6 @@
 ---
-// Página do teste: os dois testes do site, Casos (27, /teste?modo=casos) e Ideias e casos (54, /teste?modo=ideias)
+// Página do teste: Ideias (27, /teste?modo=curto) e Ideias e casos (54, /teste?modo=ideias).
+// /teste?modo=casos (só os casos) foi o teste de 27 até 07/11/2026 e continua funcionando.
 import Base from "../layouts/Base.astro";
 import Logo from "../components/Logo.astro";
 import ThemeToggle from "../components/ThemeToggle.astro";
@@ -87,7 +88,7 @@ const options = [
 </Base>
 
 <script>
-  import { IDEIAS, CASOS, CASES_FROM } from "../data/questions";
+  import { IDEIAS, CASOS, CURTO, CASES_FROM } from "../data/questions";
   import { UNCLEAR, answerStorageKey, encodeAnswers } from "../lib/score";
   import { avatar } from "../lib/html";
   import { PHILOSOPHER_BY_ID } from "../data/philosophers";
@@ -134,9 +135,10 @@ const options = [
 
   // Dois testes: Casos (27) e Ideias e casos (54). Sem um modo válido (como os da primeira versão), volta ao início
   const modeParam = new URLSearchParams(location.search).get("modo");
+  const isShort = modeParam === "curto";
   const isCases = modeParam === "casos";
-  if (!isCases && modeParam !== "ideias") location.replace("/");
-  const mode = isCases ? CASOS : IDEIAS;
+  if (!isShort && !isCases && modeParam !== "ideias") location.replace("/");
+  const mode = isShort ? CURTO : isCases ? CASOS : IDEIAS;
   const QUESTIONS = mode.questions;
   // Cada teste guarda as próprias respostas pela metade
   const KEY = answerStorageKey(mode.id);
@@ -155,8 +157,20 @@ const options = [
     }
   } catch {}
   // Vindo do resultado de 27 (#c=…): os casos já respondidos entram no teste de 54, que começa nas ideias gerais
-  const carried = new URLSearchParams(location.hash.slice(1)).get("c") ?? "";
-  if (!isCases && new RegExp(`^[0-${UNCLEAR}]{${QUESTIONS.length - CASES_FROM}}$`).test(carried)) {
+  // Vindo do teste de 27 de ideias (#i=…): as ideias já respondidas entram, e o teste segue nos casos
+  const hash = new URLSearchParams(location.hash.slice(1));
+  const carried = hash.get("c") ?? "";
+  const carriedIdeas = hash.get("i") ?? "";
+  const half = new RegExp(`^[0-${UNCLEAR}]{${CASES_FROM}}$`);
+  if (mode === IDEIAS && half.test(carriedIdeas)) {
+    answers = [...carriedIdeas.split("").map(Number), ...new Array(QUESTIONS.length - CASES_FROM).fill(-1)];
+    current = CASES_FROM;
+    history.replaceState(null, "", location.pathname + location.search);
+    try {
+      localStorage.setItem(KEY, JSON.stringify(answers));
+      sessionStorage.setItem("logos-continuou", "1");
+    } catch {}
+  } else if (mode === IDEIAS && half.test(carried)) {
     answers = [...new Array(CASES_FROM).fill(-1), ...carried.split("").map(Number)];
     current = 0;
     skipCases = true;
@@ -226,7 +240,7 @@ const options = [
       // Marca este resultado como recém-terminado, para ser guardado uma vez (anônimo) na página do resultado
       sessionStorage.setItem("logos-novo", answers.map((v) => String(v || 0)).join(""));
     } catch {}
-    location.href = `/resultado#${encodeAnswers(answers)}&b=${IDEIAS.version}${isCases ? "&m=casos" : ""}`;
+    location.href = `/resultado#${encodeAnswers(answers)}&b=${IDEIAS.version}${isShort ? "&m=curto" : isCases ? "&m=casos" : ""}`;
   }
 
   function go(delta: number) {

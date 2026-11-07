@@ -54,8 +54,8 @@ import "../styles/result.css";
       <span class="eyebrow">Quer um resultado mais firme?</span>
       <h2>Continue no teste de 54</h2>
       <p class="lead">
-        Os 27 casos que você respondeu já entram no teste de 54. Faltam só as 27 ideias gerais, e no fim você vê onde a sua resposta à ideia
-        e ao caso não batem.
+        <span id="more-text">As 27 ideias gerais que você respondeu já entram no teste de 54. Faltam só os 27 casos concretos, e no fim você
+        vê onde a sua resposta à ideia e ao caso não batem.</span>
       </p>
       <div class="beta-actions">
         <a class="btn btn-primary" id="more-link" href="/teste?modo=ideias">Continuar com as minhas respostas</a>
@@ -90,6 +90,7 @@ import "../styles/result.css";
     decodeReview,
     type Review,
     type Contradiction,
+    type Part,
   } from "../lib/score";
 
   const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
@@ -164,11 +165,11 @@ import "../styles/result.css";
     const top = eligible[0];
     let continuou = false;
     try {
-      continuou = !isCases && sessionStorage.getItem("logos-continuou") === "1";
+      continuou = part === "full" && sessionStorage.getItem("logos-continuou") === "1";
       sessionStorage.removeItem("logos-continuou");
     } catch {}
     const body = {
-      teste: isCases ? "casos" : "ideias",
+      teste: part === "cases" ? "casos" : part === "ideas" ? "curto" : "ideias",
       continuou,
       versao: params.get("b") ?? "",
       respostas: code,
@@ -183,7 +184,7 @@ import "../styles/result.css";
 
   function showResult(original: number[], review: Review) {
     const profile = profileOf(applyReview(original, review));
-    const ranked = rank(profile, isCases);
+    const ranked = rank(profile, part);
     store(review, ranked);
     $("feedback").hidden = false;
     if (!ranked.some((m) => m.eligible)) {
@@ -195,9 +196,11 @@ import "../styles/result.css";
     document.title = `${ranked[0].philosopher.name} · logos`;
   }
 
-  // Modo de 27 (&m=casos): só os casos; as ideias gerais entram como não respondidas
-  const isCases = params.get("m") === "casos";
-  const size = isCases ? IDEIAS.questions.length - CASES_FROM : IDEIAS.questions.length;
+  // Teste de 27 (&m=curto): só as ideias gerais, e os casos entram como não respondidos.
+  // Links antigos do teste de 27 (&m=casos) tinham só os casos.
+  const m = params.get("m");
+  const part: Part = m === "casos" ? "cases" : m === "curto" ? "ideas" : "full";
+  const size = part === "full" ? IDEIAS.questions.length : part === "cases" ? IDEIAS.questions.length - CASES_FROM : CASES_FROM;
   const code = params.get("r") ?? "";
   const valid = new RegExp(`^[0-${UNCLEAR}]{${size}}$`).test(code);
   // Link da primeira versão do site (sem a marca b= do teste novo, ou de outro tamanho)
@@ -206,12 +209,16 @@ import "../styles/result.css";
     $("old").hidden = false;
   } else if (valid) {
     const given = code.split("").map(Number);
-    // No teste de 27, convida a continuar no de 54 levando as respostas dos casos
-    if (isCases) {
+    // No teste de 27, convida a continuar no de 54 levando as respostas que a pessoa já deu
+    if (part !== "full") {
       $("more").hidden = false;
-      $<HTMLAnchorElement>("more-link").href = `/teste?modo=ideias#c=${code}`;
+      $<HTMLAnchorElement>("more-link").href = `/teste?modo=ideias#${part === "cases" ? "c" : "i"}=${code}`;
+      if (part === "cases")
+        $("more-text").textContent =
+          "Os 27 casos que você respondeu já entram no teste de 54. Faltam só as 27 ideias gerais, e no fim você vê onde a sua resposta à ideia e ao caso não batem.";
     }
-    const answers = isCases ? [...new Array(CASES_FROM).fill(UNCLEAR), ...given] : given;
+    const blank = new Array(CASES_FROM).fill(UNCLEAR);
+    const answers = part === "cases" ? [...blank, ...given] : part === "ideas" ? [...given, ...blank] : given;
     $("intro").hidden = true;
     document.querySelectorAll(".beta-divider").forEach((d) => (d.innerHTML = meandro()));
     // Com duas opiniões em algum tema e sem revisão no endereço, a revisão vem antes do resultado

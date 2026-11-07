@@ -24,6 +24,9 @@ const version = [...questions.map((q) => q.version).join("|")].reduce((h, c) => 
 
 // Ideias e casos: as 54 perguntas
 export const IDEIAS = { id: "ideias" as const, name: "Ideias e casos", questions, version };
-// Casos: só a segunda volta, um caso concreto por tema
+// Onde começa a segunda volta (os casos)
 export const CASES_FROM = questions.findIndex((q) => q.scene);
+// Ideias (teste de 27): só a primeira volta, uma ideia geral por tema
+export const CURTO = { id: "curto" as const, name: "Ideias", questions: questions.slice(0, CASES_FROM), version };
+// Casos: só a segunda volta, um caso concreto por tema (o teste de 27 até 07/11/2026; vale para links antigos)
 export const CASOS = { id: "casos" as const, name: "Casos", questions: questions.slice(CASES_FROM), version };
