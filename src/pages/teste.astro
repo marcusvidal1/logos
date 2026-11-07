@@ -87,7 +87,7 @@ const options = [
 </Base>
 
 <script>
-  import { IDEIAS, CASOS } from "../data/questions";
+  import { IDEIAS, CASOS, CASES_FROM } from "../data/questions";
   import { UNCLEAR, answerStorageKey, encodeAnswers } from "../lib/score";
   import { avatar } from "../lib/html";
   import { PHILOSOPHER_BY_ID } from "../data/philosophers";
@@ -143,6 +143,8 @@ const options = [
   // -1 = ainda não respondida; 0 = não sei; 1..5 = resposta; UNCLEAR = pulou
   let answers: number[] = new Array(QUESTIONS.length).fill(-1);
   let current = 0;
+  // Quem veio do teste de 27 já respondeu os casos: ao avançar, eles são pulados
+  let skipCases = false;
 
   try {
     const saved = JSON.parse(localStorage.getItem(KEY) ?? "null");
@@ -152,6 +154,18 @@ const options = [
       current = answers.indexOf(-1);
     }
   } catch {}
+  // Vindo do resultado de 27 (#c=…): os casos já respondidos entram no teste de 54, que começa nas ideias gerais
+  const carried = new URLSearchParams(location.hash.slice(1)).get("c") ?? "";
+  if (!isCases && new RegExp(`^[0-${UNCLEAR}]{${QUESTIONS.length - CASES_FROM}}$`).test(carried)) {
+    answers = [...new Array(CASES_FROM).fill(-1), ...carried.split("").map(Number)];
+    current = 0;
+    skipCases = true;
+    history.replaceState(null, "", location.pathname + location.search);
+    try {
+      localStorage.setItem(KEY, JSON.stringify(answers));
+      sessionStorage.setItem("logos-continuou", "1");
+    } catch {}
+  }
 
   const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
   const opts = [...document.querySelectorAll<HTMLButtonElement>(".q-opt")];
@@ -216,7 +230,8 @@ const options = [
   }
 
   function go(delta: number) {
-    const target = current + delta;
+    let target = current + delta;
+    if (skipCases && delta > 0) while (target >= CASES_FROM && target < QUESTIONS.length && answers[target] >= 0) target++;
     if (target < 0) return;
     if (target >= QUESTIONS.length) return finish();
     current = target;

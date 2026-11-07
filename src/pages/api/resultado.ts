@@ -18,6 +18,8 @@ const TABLE = `
     concordam int,
     comparados int
   )`;
+// Colunas acrescentadas depois da criação da tabela
+const COLUMNS = "alter table resultados add column if not exists continuou boolean";
 
 let ready: Promise<unknown> | null = null;
 
@@ -48,11 +50,11 @@ export const POST: APIRoute = async ({ request }) => {
 
   try {
     const sql = neon(url);
-    ready ??= sql.query(TABLE);
+    ready ??= sql.query(TABLE).then(() => sql.query(COLUMNS));
     await ready;
     await sql`
-      insert into resultados (teste, versao, respostas, revisao, filosofo, proximos, concordam, comparados)
-      values (${teste}, ${str(d.versao, 40) ?? ""}, ${respostas}, ${str(d.revisao, 400)}, ${str(d.filosofo, 40)}, ${proximos}, ${int(d.concordam)}, ${int(d.comparados)})`;
+      insert into resultados (teste, versao, respostas, revisao, filosofo, proximos, concordam, comparados, continuou)
+      values (${teste}, ${str(d.versao, 40) ?? ""}, ${respostas}, ${str(d.revisao, 400)}, ${str(d.filosofo, 40)}, ${proximos}, ${int(d.concordam)}, ${int(d.comparados)}, ${d.continuou === true})`;
     return json(200, { ok: true });
   } catch {
     ready = null;

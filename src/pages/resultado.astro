@@ -49,6 +49,19 @@ import "../styles/result.css";
       <button class="btn btn-primary" type="button" data-open-length>Refazer o teste <span aria-hidden="true">→</span></button>
     </section>
 
+    <section class="beta beta-more" id="more" hidden>
+      <div class="res-divider beta-divider" aria-hidden="true"></div>
+      <span class="eyebrow">Quer um resultado mais firme?</span>
+      <h2>Continue no teste de 54</h2>
+      <p class="lead">
+        Os 27 casos que você respondeu já entram no teste de 54. Faltam só as 27 ideias gerais, e no fim você vê onde a sua resposta à ideia
+        e ao caso não batem.
+      </p>
+      <div class="beta-actions">
+        <a class="btn btn-primary" id="more-link" href="/teste?modo=ideias">Continuar com as minhas respostas</a>
+      </div>
+    </section>
+
     <section class="beta beta-feedback" id="feedback" hidden>
       <div class="res-divider beta-divider" aria-hidden="true"></div>
       <span class="eyebrow">Participe</span>
@@ -149,8 +162,14 @@ import "../styles/result.css";
     if (!fresh) return;
     const eligible = ranked.filter((m) => m.eligible);
     const top = eligible[0];
+    let continuou = false;
+    try {
+      continuou = !isCases && sessionStorage.getItem("logos-continuou") === "1";
+      sessionStorage.removeItem("logos-continuou");
+    } catch {}
     const body = {
       teste: isCases ? "casos" : "ideias",
+      continuou,
       versao: params.get("b") ?? "",
       respostas: code,
       revisao: Object.keys(review).length ? encodeReview(review) : null,
@@ -187,9 +206,14 @@ import "../styles/result.css";
     $("old").hidden = false;
   } else if (valid) {
     const given = code.split("").map(Number);
+    // No teste de 27, convida a continuar no de 54 levando as respostas dos casos
+    if (isCases) {
+      $("more").hidden = false;
+      $<HTMLAnchorElement>("more-link").href = `/teste?modo=ideias#c=${code}`;
+    }
     const answers = isCases ? [...new Array(CASES_FROM).fill(UNCLEAR), ...given] : given;
     $("intro").hidden = true;
-    document.querySelector(".beta-divider")!.innerHTML = meandro();
+    document.querySelectorAll(".beta-divider").forEach((d) => (d.innerHTML = meandro()));
     // Com duas opiniões em algum tema e sem revisão no endereço, a revisão vem antes do resultado
     const contra = contradictions(answers);
     const saved = decodeReview(params.get("x"));
