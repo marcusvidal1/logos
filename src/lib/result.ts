@@ -16,7 +16,7 @@ import {
   type ThemeGap,
 } from "./score";
 
-const CORRENTES = correntes as Record<string, { grupo: "escola" | "fundador" | "sem-escola"; nome: string | null; texto: string; defende: string[] | null; fonte: { titulo: string; url: string } }>;
+const CORRENTES = correntes as Record<string, { grupo: "escola" | "fundador" | "sem-escola"; nome: string | null; texto: string; defende: string[] | null; fontes: { titulo: string; url: string }[] }>;
 const OBRAS = obras as Record<string, { titulo: string; autor: string; porque: string; editora: string; ano: string | number; url: string }>;
 const esc = (s: string | number) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 // O número mostrado: em quantos dos temas com posição firme dele vocês estão do mesmo lado.
@@ -360,7 +360,7 @@ function currentSection(id: string, name: string): string {
   const c = CORRENTES[id];
   if (!c) return "";
   const role = c.grupo === "escola" ? `${name} fez parte desta corrente` : c.grupo === "fundador" ? `Corrente que nasceu com ${name}` : "";
-  const source = c.fonte.url ? `<a href="${esc(c.fonte.url)}" target="_blank" rel="noopener noreferrer">${esc(c.fonte.titulo)}</a>` : esc(c.fonte.titulo);
+  const source = c.fontes.map((f) => (f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.titulo)}</a>` : esc(f.titulo))).join("; ");
   return `
   ${divider}
 
@@ -373,7 +373,7 @@ function currentSection(id: string, name: string): string {
     <div class="card bres-current">
       <p>${esc(c.texto)}</p>
       ${c.defende?.length ? `<h3>O que defende</h3><ul>${c.defende.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>` : ""}
-      <p class="muted bres-current-src">Fonte: ${source}</p>
+      <p class="muted bres-current-src">${c.fontes.length > 1 ? "Fontes" : "Fonte"}: ${source}</p>
     </div>
   </section>`;
 }

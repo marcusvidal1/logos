@@ -49,7 +49,7 @@ for (const id of Object.keys(posicoes)) if (!obras[id]) erro(`${id} sem obra`);
 for (const id of Object.keys(posicoes)) {
   const c = correntes[id];
   if (!c) erro(`${id} sem corrente`);
-  else if ((c.grupo === "sem-escola") !== (c.nome === null) || !c.texto || !c.fonte?.titulo) erro(`${id}: corrente incompleta`);
+  else if ((c.grupo === "sem-escola") !== (c.nome === null) || !c.texto || !c.fontes?.[0]?.titulo) erro(`${id}: corrente incompleta`);
 }
 
 if (erros.length) {

@@ -4,199 +4,333 @@
   "nome": null,
   "texto": "Não deixou escritos nem fundou uma corrente. Conhecemos as ideias dele pelos relatos de Platão e Xenofonte, que nem sempre coincidem.",
   "defende": null,
-  "fonte": {
-   "titulo": "Socrates — Stanford Encyclopedia of Philosophy",
-   "url": "https://plato.stanford.edu/entries/socrates/"
-  }
+  "fontes": [
+   {
+    "titulo": "Socrates — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/socrates/"
+   }
+  ]
  },
  "platao": {
   "grupo": "fundador",
   "nome": "Platonismo",
   "texto": "Platão fundou a Academia, em Atenas. Quem desenvolveu as ideias dele ao longo dos séculos formou o platonismo.",
-  "defende": null,
-  "fonte": {
-   "titulo": "Plato — Internet Encyclopedia of Philosophy",
-   "url": "https://iep.utm.edu/plato/"
-  }
+  "defende": [
+   "Além do mundo que vemos, existem as Formas: modelos perfeitos e eternos, como o Bem e a Justiça, dos quais as coisas são cópias.",
+   "Conhecer de verdade é chegar às Formas pela razão; o que os sentidos mostram é só opinião.",
+   "Uma pessoa justa é aquela em que a razão governa as outras partes da alma."
+  ],
+  "fontes": [
+   {
+    "titulo": "Plato — Internet Encyclopedia of Philosophy",
+    "url": "https://iep.utm.edu/plato/"
+   }
+  ]
  },
  "aristoteles": {
   "grupo": "fundador",
   "nome": "Aristotelismo",
   "texto": "Aristóteles fundou o Liceu, em Atenas. Os seguidores ficaram conhecidos como peripatéticos, e a tradição dele, como aristotelismo.",
-  "defende": null,
-  "fonte": {
-   "titulo": "Aristotle — Stanford Encyclopedia of Philosophy",
-   "url": "https://plato.stanford.edu/entries/aristotle/"
-  }
+  "defende": [
+   "Cada coisa da natureza é feita de matéria e de uma forma que a organiza.",
+   "Entender algo é descobrir as suas causas: do que é feito, o que é, o que o produziu e para que serve.",
+   "A felicidade é viver usando bem a razão, com excelência."
+  ],
+  "fontes": [
+   {
+    "titulo": "Aristotle — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/aristotle/"
+   }
+  ]
  },
  "agostinho": {
   "grupo": "fundador",
   "nome": "Agostinianismo",
   "texto": "As ideias de Agostinho deram origem ao agostinianismo, uma tradição de filosofia e teologia cristã.",
-  "defende": null,
-  "fonte": {
-   "titulo": "The Blackwell Dictionary of Western Philosophy",
-   "url": "https://catalogimages.wiley.com/images/db/pdf/9781405191128.excerpt.pdf"
-  }
+  "defende": [
+   "Tudo o que Deus criou é bom; o mal não é uma coisa, é a falta de um bem.",
+   "A vida moral se organiza pelo amor a Deus e ao próximo.",
+   "Sem a graça de Deus, a vontade humana não consegue se libertar do pecado."
+  ],
+  "fontes": [
+   {
+    "titulo": "The Blackwell Dictionary of Western Philosophy",
+    "url": "https://catalogimages.wiley.com/images/db/pdf/9781405191128.excerpt.pdf"
+   },
+   {
+    "titulo": "Augustine of Hippo — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/augustine/"
+   }
+  ]
  },
  "aquino": {
   "grupo": "fundador",
   "nome": "Tomismo",
   "texto": "A obra de Tomás de Aquino deu origem ao tomismo, tradição de filosofia e teologia que teve seguidores ao longo dos séculos.",
-  "defende": null,
-  "fonte": {
-   "titulo": "Thomism — Routledge Encyclopedia of Philosophy, John J. Haldane",
-   "url": "https://www.rep.routledge.com/articles/thematic/thomism/v-1"
-  }
+  "defende": [
+   "Fé e razão não se contradizem, embora algumas verdades da fé vão além do que a razão consegue demonstrar.",
+   "Tudo o que existe depende de Deus como causa primeira.",
+   "Existe uma lei natural: princípios do bem agir que a razão humana consegue reconhecer."
+  ],
+  "fontes": [
+   {
+    "titulo": "Thomism — Routledge Encyclopedia of Philosophy, John J. Haldane",
+    "url": "https://www.rep.routledge.com/articles/thematic/thomism/v-1"
+   },
+   {
+    "titulo": "Thomas Aquinas — Internet Encyclopedia of Philosophy",
+    "url": "https://iep.utm.edu/thomas-aquinas/"
+   }
+  ]
  },
  "marco-aurelio": {
   "grupo": "escola",
   "nome": "Estoicismo",
-  "texto": "Marco Aurélio foi um estoico. Para o estoicismo, a virtude é viver segundo a razão e a natureza, e a paz vem de separar o que depende de nós do que não depende.",
-  "defende": null,
-  "fonte": {
-   "titulo": "Marcus Aurelius — Stanford Encyclopedia of Philosophy",
-   "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
-  }
+  "texto": "Marco Aurélio, imperador romano, foi um estoico.",
+  "defende": [
+   "A virtude é o único bem verdadeiro e basta para ser feliz.",
+   "Viver bem é agir guiado pela razão, de acordo com a natureza.",
+   "O universo é ordenado por uma razão divina, da qual a nossa razão faz parte."
+  ],
+  "fontes": [
+   {
+    "titulo": "Marcus Aurelius — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+   },
+   {
+    "titulo": "Stoicism — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/stoicism/"
+   }
+  ]
  },
  "epicuro": {
   "grupo": "fundador",
   "nome": "Epicurismo",
   "texto": "Epicuro fundou o Jardim, em Atenas, a escola dos epicuristas.",
-  "defende": null,
-  "fonte": {
-   "titulo": "Epicurus — Stanford Encyclopedia of Philosophy",
-   "url": "https://plato.stanford.edu/entries/epicurus/"
-  }
+  "defende": [
+   "Tudo o que é corpo é feito de átomos e vazio.",
+   "O prazer é o objetivo da vida, e não ter dor no corpo nem perturbação na alma já é uma forma de prazer.",
+   "Ser feliz exige escolher bem os desejos e se livrar de medos sem fundamento."
+  ],
+  "fontes": [
+   {
+    "titulo": "Epicurus — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/epicurus/"
+   }
+  ]
  },
  "descartes": {
   "grupo": "fundador",
   "nome": "Cartesianismo",
   "texto": "Os seguidores de Descartes formaram o cartesianismo, que desenvolveu as ideias dele.",
-  "defende": null,
-  "fonte": {
-   "titulo": "René Descartes — Stanford Encyclopedia of Philosophy",
-   "url": "https://plato.stanford.edu/entries/descartes/"
-  }
+  "defende": [
+   "O conhecimento deve partir do que não se pode pôr em dúvida, examinando tudo com método.",
+   "A mente, que pensa, e o corpo, que ocupa espaço, são duas coisas realmente diferentes.",
+   "O que acontece com os corpos se explica por mecanismos e leis do movimento."
+  ],
+  "fontes": [
+   {
+    "titulo": "René Descartes — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/descartes/"
+   }
+  ]
  },
  "espinosa": {
   "grupo": "fundador",
   "nome": "Espinosismo",
   "texto": "O nome de Espinosa batiza o espinosismo: o conjunto de leituras, defesas e polêmicas em torno da obra dele.",
-  "defende": null,
-  "fonte": {
-   "titulo": "Spinoza’s reception and influence — Pierre-François Moreau, The Cambridge Companion to Spinoza",
-   "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-spinoza/spinozas-reception-and-influence/20226B7D948380C45C974E234CD74D8E"
-  }
+  "defende": [
+   "Existe uma única substância, Deus ou a Natureza, e cada coisa é um modo dela.",
+   "Tudo acontece por necessidade, a partir da natureza de Deus.",
+   "Ser livre é agir pela razão e compreender por que as coisas são como são."
+  ],
+  "fontes": [
+   {
+    "titulo": "Spinoza’s reception and influence — Pierre-François Moreau, The Cambridge Companion to Spinoza",
+    "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-spinoza/spinozas-reception-and-influence/20226B7D948380C45C974E234CD74D8E"
+   },
+   {
+    "titulo": "Baruch Spinoza — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/spinoza/"
+   }
+  ]
  },
  "hume": {
   "grupo": "sem-escola",
   "nome": null,
   "texto": "Costuma ser chamado de empirista, mas esse rótulo foi dado depois, por historiadores. Ele não fez parte de uma corrente com esse nome.",
   "defende": null,
-  "fonte": {
-   "titulo": "Empiricism and Rationalism in Nineteenth-Century Histories of Philosophy — Alberto Vanzo",
-   "url": "https://wrap.warwick.ac.uk/78420/13/WRAP-empiricism-rationalism-nineteenth-century-histories-philosophy-Vanzo-2016.pdf"
-  }
+  "fontes": [
+   {
+    "titulo": "Empiricism and Rationalism in Nineteenth-Century Histories of Philosophy — Alberto Vanzo",
+    "url": "https://wrap.warwick.ac.uk/78420/13/WRAP-empiricism-rationalism-nineteenth-century-histories-philosophy-Vanzo-2016.pdf"
+   }
+  ]
  },
  "kant": {
   "grupo": "fundador",
   "nome": "Kantismo",
   "texto": "A obra de Kant deu origem ao kantismo, a tradição de quem retomou e reelaborou as ideias dele.",
-  "defende": null,
-  "fonte": {
-   "titulo": "Neo-Kantianism — Stanford Encyclopedia of Philosophy",
-   "url": "https://plato.stanford.edu/entries/neo-kantianism/"
-  }
+  "defende": [
+   "A experiência que temos do mundo é organizada por formas que a nossa mente traz antes de qualquer experiência.",
+   "O conhecimento teórico só alcança aquilo que pode ser experimentado.",
+   "Agir moralmente é seguir regras que você poderia querer que valessem para todos."
+  ],
+  "fontes": [
+   {
+    "titulo": "Neo-Kantianism — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/neo-kantianism/"
+   },
+   {
+    "titulo": "Immanuel Kant — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/kant/"
+   }
+  ]
  },
  "mill": {
   "grupo": "escola",
   "nome": "Utilitarismo",
-  "texto": "Mill foi um utilitarista. Para o utilitarismo, o certo é o que produz mais felicidade para todos, contando cada pessoa igualmente, e felicidade é prazer e ausência de sofrimento.",
-  "defende": null,
-  "fonte": {
-   "titulo": "Utilitarianism — John Stuart Mill",
-   "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm"
-  }
+  "texto": "Mill defendeu o utilitarismo e escreveu um livro com esse nome.",
+  "defende": [
+   "O certo é o que produz o maior bem-estar possível para todos.",
+   "O bem-estar de cada pessoa conta igualmente.",
+   "Na versão clássica, felicidade é prazer e ausência de dor."
+  ],
+  "fontes": [
+   {
+    "titulo": "Utilitarianism — John Stuart Mill",
+    "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm"
+   },
+   {
+    "titulo": "The History of Utilitarianism — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/utilitarianism-history/"
+   }
+  ]
  },
  "kierkegaard": {
   "grupo": "sem-escola",
   "nome": null,
   "texto": "É visto como precursor do existencialismo, mas morreu quase um século antes de o movimento existir.",
   "defende": null,
-  "fonte": {
-   "titulo": "Søren Kierkegaard — Stanford Encyclopedia of Philosophy",
-   "url": "https://plato.stanford.edu/entries/kierkegaard/"
-  }
+  "fontes": [
+   {
+    "titulo": "Søren Kierkegaard — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/kierkegaard/"
+   }
+  ]
  },
  "nietzsche": {
   "grupo": "sem-escola",
   "nome": null,
   "texto": "Não queria discípulos: pedia que os leitores pensassem por conta própria.",
   "defende": null,
-  "fonte": {
-   "titulo": "Ecce Homo — Friedrich Nietzsche",
-   "url": "https://www.gutenberg.org/files/52190/52190-h/52190-h.htm"
-  }
+  "fontes": [
+   {
+    "titulo": "Ecce Homo — Friedrich Nietzsche",
+    "url": "https://www.gutenberg.org/files/52190/52190-h/52190-h.htm"
+   }
+  ]
  },
  "marx": {
   "grupo": "fundador",
   "nome": "Marxismo",
   "texto": "A obra de Marx, escrita em parte com Engels, deu origem ao marxismo, que ganhou muitas versões diferentes.",
-  "defende": null,
-  "fonte": {
-   "titulo": "Marxism — Paul Le Blanc, The International Encyclopedia of Revolution and Protest: 1500 to the Present",
-   "url": "https://onlinelibrary.wiley.com/doi/10.1002/9781405198073.wbierp0984"
-  }
+  "defende": [
+   "O modo como a sociedade produz a vida material molda as instituições e as ideias de cada época.",
+   "No capitalismo, quem trabalha por salário produz mais valor do que recebe, e o capital fica com a diferença.",
+   "Libertar as pessoas exige superar as relações sociais que tornam o trabalho estranho a quem o faz."
+  ],
+  "fontes": [
+   {
+    "titulo": "Marxism — Paul Le Blanc, The International Encyclopedia of Revolution and Protest: 1500 to the Present",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/9781405198073.wbierp0984"
+   },
+   {
+    "titulo": "Karl Marx — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/marx/"
+   }
+  ]
  },
  "sartre": {
   "grupo": "escola",
   "nome": "Existencialismo",
-  "texto": "Sartre se declarou existencialista. Para o existencialismo, não nascemos com uma essência pronta: somos livres e responsáveis pelo que fazemos de nós.",
-  "defende": null,
-  "fonte": {
-   "titulo": "O existencialismo é um humanismo — Jean-Paul Sartre",
-   "url": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm"
-  }
+  "texto": "Sartre se declarou existencialista.",
+  "defende": [
+   "A pessoa se faz existindo e agindo; não nasce com uma essência que decida o que ela vai ser.",
+   "Toda escolha envolve liberdade e responsabilidade, sempre em condições históricas e sociais concretas."
+  ],
+  "fontes": [
+   {
+    "titulo": "O existencialismo é um humanismo — Jean-Paul Sartre",
+    "url": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm"
+   },
+   {
+    "titulo": "Existentialism — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/existentialism/"
+   }
+  ]
  },
  "beauvoir": {
   "grupo": "escola",
   "nome": "Existencialismo",
-  "texto": "Beauvoir defendeu o existencialismo nas obras dela. Para essa corrente, não nascemos com uma essência pronta: somos livres e responsáveis pelo que fazemos de nós.",
-  "defende": null,
-  "fonte": {
-   "titulo": "Por uma moral da ambiguidade — Simone de Beauvoir",
-   "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch01.htm"
-  }
+  "texto": "Beauvoir defendeu o existencialismo nas obras dela.",
+  "defende": [
+   "A pessoa se faz existindo e agindo; não nasce com uma essência que decida o que ela vai ser.",
+   "Toda escolha envolve liberdade e responsabilidade, sempre em condições históricas e sociais concretas."
+  ],
+  "fontes": [
+   {
+    "titulo": "Por uma moral da ambiguidade — Simone de Beauvoir",
+    "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch01.htm"
+   },
+   {
+    "titulo": "Existentialism — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/existentialism/"
+   }
+  ]
  },
  "camus": {
   "grupo": "sem-escola",
   "nome": null,
   "texto": "Muitos o chamam de existencialista, mas ele recusava esse rótulo.",
   "defende": null,
-  "fonte": {
-   "titulo": "Albert Camus — Stanford Encyclopedia of Philosophy",
-   "url": "https://plato.stanford.edu/entries/camus/"
-  }
+  "fontes": [
+   {
+    "titulo": "Albert Camus — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/camus/"
+   }
+  ]
  },
  "buda": {
   "grupo": "fundador",
   "nome": "Budismo",
   "texto": "O Buda é a figura de origem do budismo.",
-  "defende": null,
-  "fonte": {
-   "titulo": "Buddha — Stanford Encyclopedia of Philosophy",
-   "url": "https://plato.stanford.edu/entries/buddha/"
-  }
+  "defende": [
+   "O sofrimento e a insatisfação têm causas, como a ignorância e o apego.",
+   "A pessoa é feita de processos que mudam o tempo todo, sem um eu fixo por trás.",
+   "O sofrimento pode cessar por um caminho de prática, com meditação e compreensão."
+  ],
+  "fontes": [
+   {
+    "titulo": "Buddha — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/buddha/"
+   }
+  ]
  },
  "confucio": {
   "grupo": "fundador",
   "nome": "Confucionismo",
   "texto": "Confúcio é a figura de origem do confucionismo, tradição que recebeu o nome dele e foi reelaborada ao longo dos séculos.",
-  "defende": null,
-  "fonte": {
-   "titulo": "Confucius — Stanford Encyclopedia of Philosophy",
-   "url": "https://plato.stanford.edu/entries/confucius/"
-  }
+  "defende": [
+   "O caráter se forma pelo estudo, pela prática e pelos ritos.",
+   "Humanidade e retidão devem guiar a conduta com os outros.",
+   "O bom governo depende do exemplo virtuoso de quem governa e do cuidado com o povo."
+  ],
+  "fontes": [
+   {
+    "titulo": "Confucius — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/confucius/"
+   }
+  ]
  }
 }
