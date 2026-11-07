@@ -2408,6 +2408,18 @@
    },
    "porque": "O vínculo parental gera obrigações próprias com os filhos; a universalidade da máxima permite diferenças práticas ligadas às relações."
   },
+  "E13": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "Crítica da razão pura",
+    "local": "Doutrina transcendental do método, II, Cânone, seção III, A820–A822/B848–B850",
+    "url": "https://www.gutenberg.org/files/4280/4280-h/4280-h.htm"
+   },
+   "porque": "Na leitura de Willaschek e Watkins, o saber kantiano exige fundamento objetivamente suficiente que exclui a falsidade do juízo, além da convicção subjetiva."
+  },
   "E38": {
    "v": 100,
    "tipo": "reconstruida",
@@ -2928,6 +2940,18 @@
    },
    "porque": "O amor ao próximo é um dever que não perde sua exigência por faltar retorno favorável ao agente."
   },
+  "E26": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "baixa",
+   "central": true,
+   "fonte": {
+    "titulo": "As obras do amor",
+    "local": "Primeira série, II.B–C; tradução Swenson, pp.50–52, crítica da preferência e conservação dos amores particulares",
+    "url": "https://antilogicalism.com/wp-content/uploads/2023/12/WOL.pdf"
+   },
+   "porque": "O mandamento do amor ao próximo retira da preferência pessoal a autoridade de justificar o amor: também os amores particulares devem responder à exigência comum."
+  },
   "E38": {
    "v": 100,
    "tipo": "reconstruida",
@@ -3109,6 +3133,18 @@
     "url": "https://www.gutenberg.org/files/1998/1998-h/1998-h.htm"
    },
    "porque": "O papel do corpo e dos impulsos na vida mental, junto da crítica à alma separada, favorece uma aproximação física do sentir."
+  },
+  "E25": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": false,
+   "fonte": {
+    "titulo": "Genealogia da moral",
+    "local": "Primeira dissertação, §10, ira nobre, reação imediata e ressentimento",
+    "url": "https://www.gutenberg.org/files/52319/52319-h/52319-h.htm"
+   },
+   "porque": "A descrição valorizada do tipo nobre admite explosões de ira e reação imediata sem o envenenamento duradouro do ressentimento; superar toda ira não é o ideal apresentado."
   },
   "E40": {
    "v": 100,
@@ -3413,6 +3449,18 @@
     "url": "https://livrepository.liverpool.ac.uk/3191017/1/201342776_Nov2024.pdf"
    },
    "porque": "A beleza é situada no irreal correlato da consciência imaginante, em vez de pertencer simplesmente à matéria real da obra percebida."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "O existencialismo é um humanismo",
+    "local": "Caso do aluno; resposta à objeção sobre julgar escolhas, de liberdade como fundamento dos valores à comparação de Maggie Tulliver e La Sanseverina",
+    "url": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm"
+   },
+   "porque": "Na comparação final da conferência, escolhas de efeitos semelhantes recebem avaliação distinta conforme o compromisso livre; o resultado sozinho não esgota a justificação moral."
   },
   "E05": {
    "v": 100,
@@ -3911,6 +3959,18 @@
     "url": "https://www.accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html"
    },
    "porque": "A libertação de dukkha e da ignorância oferece uma orientação de vida cuja validade não é instituída por escolher qualquer projeto."
+  },
+  "E24": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "Ambalaṭṭhika-Rāhulovāda Sutta",
+    "local": "MN 61, reflexão sobre ações corporais, verbais e mentais antes, durante e depois de agir",
+    "url": "https://www.accesstoinsight.org/tipitaka/mn/mn.061.than.html"
+   },
+   "porque": "MN 61 manda avaliar o dano a si e aos outros antes, durante e depois da ação, usando esse critério para abandonar condutas e orientar o cultivo das qualidades hábeis."
   },
   "E27": {
    "v": 100,
