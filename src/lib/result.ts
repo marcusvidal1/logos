@@ -86,6 +86,14 @@ function constellation(profile: Profile): string {
   const strongest = THEMES_BY_BRANCH.flatMap((b) => b.themes)
     .filter((t) => profile[t] !== null && themeWeight(profile, t) > 1)
     .sort((a, b) => Math.abs(profile[b]!) - Math.abs(profile[a]!))[0];
+  // Céu de fundo: estrelinhas menores e mais apagadas, sempre nas mesmas posições (não dependem das respostas)
+  let seed = 7;
+  const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  let faint = "";
+  for (let i = 0; i < 46; i++) {
+    const [x, y] = pt(rnd() * Math.PI * 2, Math.sqrt(rnd()) * (R + 18));
+    faint += `<circle class="bres-faint" cx="${x}" cy="${y}" r="${(0.6 + rnd()).toFixed(1)}" style="opacity:${(0.3 + rnd() * 0.3).toFixed(2)}"/>`;
+  }
   const rings = [0.5, 1].map((k) => `<circle class="bres-ring${k === 1 ? " is-outer" : ""}" r="${R * k}"/>`).join("");
   let lines = "", stars = "", labels = "";
   THEMES_BY_BRANCH.forEach((b, f) => {
@@ -101,7 +109,7 @@ function constellation(profile: Profile): string {
   return `
   <figure class="rosa bres-sky">
     <svg viewBox="-262 -196 524 392" role="img" aria-label="Sua constelação nos 27 temas. ${esc(caption)}">
-      ${labels}${rings}<g class="rosa-data">${lines}${stars}</g>
+      ${labels}<g class="bres-faint-sky" aria-hidden="true">${faint}</g>${rings}<g class="rosa-data">${lines}${stars}</g>
     </svg>
     <figcaption><span class="rosa-tag">Sua constelação</span><span>${esc(caption)}</span></figcaption>
   </figure>`;
