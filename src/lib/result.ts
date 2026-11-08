@@ -86,12 +86,12 @@ function constellation(profile: Profile): string {
   const strongest = THEMES_BY_BRANCH.flatMap((b) => b.themes)
     .filter((t) => profile[t] !== null && themeWeight(profile, t) > 1)
     .sort((a, b) => Math.abs(profile[b]!) - Math.abs(profile[a]!))[0];
-  // Céu de fundo: estrelinhas menores e mais apagadas, sempre nas mesmas posições (não dependem das respostas)
+  // Céu de fundo: estrelinhas menores e mais apagadas, só dentro do círculo, sempre nas mesmas posições (não dependem das respostas)
   let seed = 7;
   const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   let faint = "";
   for (let i = 0; i < 46; i++) {
-    const [x, y] = pt(rnd() * Math.PI * 2, Math.sqrt(rnd()) * (R + 18));
+    const [x, y] = pt(rnd() * Math.PI * 2, Math.sqrt(rnd()) * (R - 6));
     faint += `<circle class="bres-faint" cx="${x}" cy="${y}" r="${(0.6 + rnd()).toFixed(1)}" style="opacity:${(0.3 + rnd() * 0.3).toFixed(2)}"/>`;
   }
   const rings = [0.5, 1].map((k) => `<circle class="bres-ring${k === 1 ? " is-outer" : ""}" r="${R * k}"/>`).join("");
