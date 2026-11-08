@@ -5,6 +5,7 @@ import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import { IDEIAS, CURTO } from "../data/questions";
 import posicoes from "../data/posicoes.json";
+import { meandro } from "../lib/html";
 
 // Constelação em forma de λ, o símbolo do logos
 const main = [[140, 86, 3.4], [162, 128, 2.6], [184, 170, 4.2], [207, 214, 2.8], [233, 262, 3], [262, 312, 2.6], [292, 330, 3.4]];
@@ -99,6 +100,9 @@ const faq = [
       </svg>
     </section>
 
+    <!-- Faixa grega abaixo da capa: pedido do autor (01/11/2026); não tirar ao refazer a capa -->
+    <div class="hero-divider" set:html={meandro()} />
+
     <section class="block wrap">
       <div class="block-head">
         <span class="eyebrow">Seu resultado</span>
@@ -175,6 +179,21 @@ const faq = [
 </Base>
 
 <style>
+  /* A faixa fica sobre a linha que abre a seção seguinte, com o fundo da página interrompendo a linha */
+  .hero-divider {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+    margin-bottom: -6px;
+  }
+
+  .hero-divider :global(.meandro) {
+    box-sizing: content-box;
+    padding: 0 16px;
+    background: var(--bg);
+  }
+
   .hero {
     display: grid;
     gap: 32px;
