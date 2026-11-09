@@ -25,14 +25,21 @@ const options = [
   </header>
 
   <main class="wrap q-main">
+    <!-- Voltar fica no alto, perto do progresso: fácil de achar quando a pessoa respondeu errado (decisão do autor, 09/11/2026) -->
     <div class="q-top">
-      <p class="q-where"><span id="q-branch"></span> · <span id="q-axis"></span></p>
+      <button type="button" class="q-back" id="prev" aria-label="Voltar à pergunta anterior">← Voltar</button>
+      <div class="q-bar" aria-hidden="true"><span id="q-bar"></span></div>
       <p class="q-progress" id="q-progress-label"><b id="q-index">1</b> / <span id="q-total"></span></p>
     </div>
 
-    <article class="q-body" aria-live="polite">
-      <p class="q-scene" id="q-scene" hidden></p>
-      <h1 class="q-text" id="q-text"><span id="q-text-inner"></span><a class="q-ref" href="#q-understand" aria-label="Entenda a pergunta">¹</a></h1>
+    <article class="q-body q-card" id="q-card" aria-live="polite">
+      <div class="q-meandro" aria-hidden="true"></div>
+      <p class="q-where"><span id="q-branch"></span> · <span id="q-axis"></span></p>
+      <figure class="q-scene" id="q-scene-box" hidden>
+        <span class="q-scene-label">Imagine</span>
+        <p id="q-scene"></p>
+      </figure>
+      <h1 class="q-text" id="q-text"><span id="q-text-inner"></span></h1>
 
       <div class="q-options" id="q-scale" role="radiogroup" aria-labelledby="q-text">
         {
@@ -46,21 +53,24 @@ const options = [
       </div>
       <div class="q-skips">
         <button type="button" class="q-skip" data-value="0">Não sei</button>
-        <button type="button" class="q-skip" data-value={UNCLEAR}>Pular</button>
+        <!-- "Não entendi a pergunta" fica fora da conta, como antes o "Pular", e grava quais perguntas confundiram -->
+        <button type="button" class="q-skip" data-value={UNCLEAR}>Não entendi a pergunta</button>
       </div>
+    </article>
 
-      <details class="q-understand" id="q-understand" open>
-        <summary><span aria-hidden="true">¹</span> Entenda a pergunta</summary>
+    <div class="q-extras">
+      <details class="q-understand q-und" id="q-understand">
+        <summary><span class="q-ic" aria-hidden="true">?</span>Entenda a pergunta<span class="q-chev" aria-hidden="true">▾</span></summary>
         <div class="q-understand-body">
           <p class="q-context" id="q-plain"></p>
         </div>
       </details>
 
       <details class="q-understand q-who" id="q-who" hidden>
-        <summary id="q-who-summary"><span id="q-who-label">Quem defendeu cada lado</span></summary>
+        <summary id="q-who-summary"><span class="q-ic" aria-hidden="true">✦</span><span id="q-who-label">Quem defendeu cada lado</span><span class="q-chev" aria-hidden="true">▾</span></summary>
         <div class="q-understand-body q-who-body" id="q-who-body"></div>
       </details>
-    </article>
+    </div>
 
     <dialog class="q-who-warn" id="q-who-warn" aria-labelledby="q-who-warn-title">
       <span class="eyebrow">Antes de ver os nomes</span>
@@ -76,7 +86,6 @@ const options = [
     </dialog>
 
     <nav class="q-nav" aria-label="Navegação do teste">
-      <button type="button" class="q-link" id="prev">← Voltar</button>
       <label class="q-auto">
         <input type="checkbox" id="auto" checked />
         <span>Seguir sozinho</span>
@@ -110,15 +119,16 @@ const options = [
       const name = PHILOSOPHER_BY_ID[id]?.name ?? id;
       const src = s.fonte.url ? `<a href="${esc(s.fonte.url)}" target="_blank" rel="noopener noreferrer">${esc(s.fonte.titulo)}</a>` : esc(s.fonte.titulo);
       const local = s.fonte.local ? `, ${esc(s.fonte.local.split(";")[0])}` : "";
-      return `<li class="example">${avatar(name, 30)}<div><strong>${esc(name)}</strong><p>${src}${local}${s.tipo === "reconstruida" ? " · leitura reconstruída" : ""}</p></div></li>`;
+      return `<li class="example q-who-card">${avatar(name, 34)}<div><strong>${esc(name)}</strong><p>${src}${local}${s.tipo === "reconstruida" ? " · leitura reconstruída" : ""}</p></div></li>`;
     };
-    // Três nomes por vez; o resto se vê arrastando para o lado
+    // Um cartão por filósofo, lado a lado: no celular arrasta com o dedo; no PC, setas ou arrastar com o mouse
     const side = (label: string, list: typeof people) => {
       if (!list.length) return "";
-      const pages: (typeof people)[] = [];
-      for (let i = 0; i < list.length; i += 3) pages.push(list.slice(i, i + 3));
-      const more = pages.length > 1 ? `<p class="q-who-more">${list.length} nomes · arraste para o lado</p>` : "";
-      return `<div class="q-who-side"><h2>${label}</h2><div class="q-who-track">${pages.map((p) => `<ul class="q-who-page">${p.map(item).join("")}</ul>`).join("")}</div>${more}</div>`;
+      const arrows =
+        list.length > 1
+          ? `<div class="q-who-arrows"><button type="button" data-dir="-1" aria-label="Anteriores">←</button><button type="button" data-dir="1" aria-label="Próximos">→</button></div>`
+          : "";
+      return `<div class="q-who-side"><div class="q-who-head"><h2>${label}</h2>${arrows}</div><ul class="q-who-track">${list.map(item).join("")}</ul><p class="q-who-more">${list.length === 1 ? "1 nome" : `${list.length} nomes`}</p></div>`;
     };
     const t = TESES[theme];
     const hi = people.filter((p) => typeof p.s.v === "number" && p.s.v >= 50);
@@ -142,7 +152,7 @@ const options = [
   const QUESTIONS = mode.questions;
   // Cada teste guarda as próprias respostas pela metade
   const KEY = answerStorageKey(mode.id);
-  // -1 = ainda não respondida; 0 = não sei; 1..5 = resposta; UNCLEAR = pulou
+  // -1 = ainda não respondida; 0 = não sei; 1..5 = resposta; UNCLEAR = não entendeu a pergunta (fora da conta)
   let answers: number[] = new Array(QUESTIONS.length).fill(-1);
   let current = 0;
   // Quem veio do teste de 27 já respondeu os casos: ao avançar, eles são pulados
@@ -196,6 +206,7 @@ const options = [
     } catch {}
   }
 
+  let shown = -1;
   function render() {
     const q = QUESTIONS[current];
     $("q-index").textContent = String(current + 1);
@@ -203,17 +214,26 @@ const options = [
     $("q-branch").textContent = q.branchName;
     $("q-axis").textContent = q.themeName;
     // Os textos vêm da pesquisa, já em HTML
-    const scene = $("q-scene");
-    scene.hidden = !q.scene;
-    scene.innerHTML = q.scene;
+    $("q-scene-box").hidden = !q.scene;
+    $("q-scene").innerHTML = q.scene;
     $("q-text-inner").innerHTML = q.text;
     $("q-plain").innerHTML = q.understand;
-    // A explicação já vem aberta: muita gente responde sem abrir
-    understand.open = true;
+    // A explicação fica fechada, num quadro com cor própria (decisão do autor, 09/11/2026)
+    understand.open = false;
     // Quem defendeu cada lado: fechado, atrás de um aviso
     who.hidden = !POS_THEMES.has(q.dim);
     who.open = false;
     if (!who.hidden) $("q-who-body").innerHTML = whoHtml(q.dim);
+    // Barra de progresso: quantas já foram respondidas
+    $("q-bar").style.width = `${(100 * answers.filter((v) => v >= 0).length) / QUESTIONS.length}%`;
+    // O cartão da pergunta entra de novo a cada pergunta (uma vez; sem movimento para quem pediu menos animação)
+    if (shown !== current) {
+      shown = current;
+      const card = $("q-card");
+      card.classList.remove("is-in");
+      void card.offsetWidth;
+      card.classList.add("is-in");
+    }
 
     const value = answers[current];
     opts.forEach((o) => {
@@ -293,8 +313,58 @@ const options = [
     warn.close();
     who.open = true;
   });
-  document.querySelector(".q-ref")!.addEventListener("click", () => {
-    understand.open = true;
+  // Carrossel de quem defendeu cada lado: setas e arrastar com o mouse (no toque, o navegador já arrasta)
+  const whoBody = $("q-who-body");
+  const stepOf = (track: HTMLElement) => ((track.firstElementChild as HTMLElement | null)?.offsetWidth ?? 240) + 12;
+  const syncArrows = (side: Element) => {
+    const track = side.querySelector<HTMLElement>(".q-who-track");
+    const [prevBtn, nextBtn] = side.querySelectorAll<HTMLButtonElement>(".q-who-arrows button");
+    if (!track || !prevBtn) return;
+    prevBtn.disabled = track.scrollLeft <= 2;
+    nextBtn.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+  };
+  const syncAll = () => whoBody.querySelectorAll(".q-who-side").forEach(syncArrows);
+  who.addEventListener("toggle", () => who.open && syncAll());
+  whoBody.addEventListener("click", (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>(".q-who-arrows button");
+    if (!b) return;
+    const track = b.closest(".q-who-side")!.querySelector<HTMLElement>(".q-who-track")!;
+    track.scrollBy({ left: stepOf(track) * Number(b.dataset.dir), behavior: "smooth" });
+  });
+  whoBody.addEventListener("scroll", (e) => {
+    const side = (e.target as HTMLElement).closest?.(".q-who-side");
+    if (side) syncArrows(side);
+  }, { capture: true, passive: true });
+  let drag: { track: HTMLElement; x0: number; s0: number; moved: boolean } | null = null;
+  whoBody.addEventListener("pointerdown", (e) => {
+    const track = (e.target as HTMLElement).closest<HTMLElement>(".q-who-track");
+    if (!track || e.pointerType !== "mouse" || e.button !== 0) return;
+    drag = { track, x0: e.clientX, s0: track.scrollLeft, moved: false };
+  });
+  window.addEventListener("pointermove", (e) => {
+    if (!drag) return;
+    const dx = e.clientX - drag.x0;
+    if (!drag.moved && Math.abs(dx) > 4) {
+      drag.moved = true;
+      drag.track.classList.add("is-drag");
+    }
+    if (drag.moved) drag.track.scrollLeft = drag.s0 - dx;
+  });
+  window.addEventListener("pointerup", () => {
+    if (!drag) return;
+    const { track, moved } = drag;
+    drag = null;
+    if (!moved) return;
+    track.classList.remove("is-drag");
+    const step = stepOf(track);
+    track.scrollTo({ left: Math.round(track.scrollLeft / step) * step, behavior: "smooth" });
+    // Um arraste não abre o link do cartão em que terminou
+    const block = (ev: Event) => {
+      ev.preventDefault();
+      ev.stopPropagation();
+    };
+    track.addEventListener("click", block, { capture: true, once: true });
+    setTimeout(() => track.removeEventListener("click", block, { capture: true }), 0);
   });
 
   const keyValue: Record<string, number> = { a: 5, b: 4, c: 3, d: 2, e: 1 };
@@ -329,107 +399,256 @@ const options = [
     gap: 28px;
   }
 
+  /* Topo: Voltar, barra de progresso e contagem */
   .q-top {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    gap: 16px;
+    gap: 12px;
   }
 
-  .q-where {
-    font-size: 0.72rem;
+  .q-back {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 0 14px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--ink-2);
+    font-family: var(--font-display);
+    font-size: 0.85rem;
     font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--accent);
+    white-space: nowrap;
+    cursor: pointer;
+  }
+
+  .q-back:hover {
+    border-color: var(--ink-3);
+    color: var(--ink);
+  }
+
+  .q-back:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+
+  .q-bar {
+    flex: 1;
+    height: 6px;
+    border-radius: 999px;
+    background: var(--line);
+    overflow: hidden;
+  }
+
+  .q-bar span {
+    display: block;
+    width: 0;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--primary);
+    transition: width 0.5s ease;
   }
 
   .q-progress {
-    display: flex;
-    align-items: center;
-    gap: 10px;
     flex-shrink: 0;
-    font-size: 0.86rem;
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 0.82rem;
+    font-weight: 600;
     color: var(--ink-3);
   }
 
   .q-progress b {
     color: var(--ink);
-    font-family: var(--font-display);
   }
 
-  .q-body {
+  /* A pergunta num cartão, com a faixa grega no alto */
+  .q-card {
+    position: relative;
     display: grid;
-    gap: 22px;
+    gap: 18px;
+    padding: 38px 20px 20px;
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    background: var(--surface);
+    overflow: hidden;
   }
 
+  .q-card.is-in {
+    animation: q-enter 0.45s ease both;
+  }
+
+  @keyframes q-enter {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  .q-meandro {
+    position: absolute;
+    inset: 8px 0 auto 0;
+    height: 20px;
+    opacity: 0.28;
+    background: var(--primary);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20'%3E%3Cpath d='M0 18h36V2H12v10h14V8' fill='none' stroke='black' stroke-width='2.4'/%3E%3C/svg%3E") repeat-x center / 40px 20px;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20'%3E%3Cpath d='M0 18h36V2H12v10h14V8' fill='none' stroke='black' stroke-width='2.4'/%3E%3C/svg%3E") repeat-x center / 40px 20px;
+  }
+
+  .q-where {
+    justify-self: start;
+    margin: 0;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--gold-soft);
+    color: var(--accent);
+    font-family: var(--font-display);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  /* A cena do caso: um quadro próprio acima da frase */
   .q-scene {
-    padding-left: 16px;
-    border-left: 2px solid var(--gold);
-    color: var(--ink-2);
-    font-size: 0.98rem;
+    margin: 0;
+    padding: 14px 16px 14px 18px;
+    border-left: 3px solid var(--gold);
+    border-radius: 14px;
+    background: var(--surface-2);
   }
 
   .q-scene[hidden] {
     display: none;
   }
 
+  .q-scene-label {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--accent);
+    font-family: var(--font-display);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .q-scene p {
+    margin: 0;
+    color: var(--ink);
+    font-size: 0.98rem;
+    line-height: 1.6;
+  }
+
+  .q-scene :global(em) {
+    font-style: italic;
+  }
+
   .q-text {
-    font-size: clamp(1.45rem, 4vw, 2rem);
+    margin: 0;
+    font-size: clamp(1.4rem, 4.6vw, 1.9rem);
     letter-spacing: -0.02em;
     line-height: 1.22;
   }
 
-  .q-ref {
-    font-size: 0.55em;
-    vertical-align: super;
-    margin-left: 4px;
-    color: var(--primary);
-    text-decoration: none;
+  .q-scene:not([hidden]) + .q-text {
+    font-size: clamp(1.25rem, 4.2vw, 1.6rem);
   }
 
+  /* Respostas como botões arredondados, com a letra num círculo */
   .q-options {
     display: grid;
-    border-top: 1px solid var(--line);
+    gap: 8px;
   }
 
   .q-opt {
     display: flex;
-    align-items: baseline;
-    gap: 16px;
+    align-items: center;
+    gap: 12px;
     width: 100%;
     min-height: 52px;
-    padding: 14px 4px;
-    text-align: left;
-    border: 0;
-    border-bottom: 1px solid var(--line);
-    background: none;
+    padding: 8px 14px;
+    border: 1.5px solid var(--line);
+    border-radius: 14px;
+    background: var(--bg);
     color: var(--ink);
     font-family: var(--font-body);
     font-size: 1rem;
+    font-weight: 500;
+    text-align: left;
     cursor: pointer;
-    transition: color 0.15s ease, padding 0.15s ease;
+    transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease, transform 0.1s ease;
   }
 
   .q-opt b {
-    width: 14px;
-    font-family: var(--font-display);
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 28px;
+    height: 28px;
+    border: 1.5px solid var(--line);
+    border-radius: 50%;
     color: var(--accent);
+    font-family: var(--font-display);
+    font-size: 0.82rem;
+    transition: inherit;
   }
 
   .q-opt:hover {
-    color: var(--primary);
-    padding-left: 10px;
+    border-color: var(--primary);
+  }
+
+  .q-opt:active {
+    transform: scale(0.99);
   }
 
   .q-opt.is-on {
-    color: var(--primary);
-    font-weight: 600;
-    padding-left: 10px;
-    box-shadow: inset 3px 0 0 var(--primary);
+    border-color: var(--primary);
+    background: var(--primary);
+    color: var(--primary-ink);
   }
 
-  .q-skip,
+  .q-opt.is-on b {
+    border-color: var(--primary-ink);
+    background: var(--primary-ink);
+    color: var(--primary);
+  }
+
+  .q-skips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .q-skip {
+    padding: 7px 14px;
+    border: 1px dashed var(--line);
+    border-radius: 999px;
+    background: none;
+    color: var(--ink-2);
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+  }
+
+  .q-skip:hover {
+    border-color: var(--ink-3);
+    color: var(--ink);
+  }
+
+  .q-skip.is-on {
+    border-style: solid;
+    border-color: var(--ink);
+    background: var(--surface-2);
+    color: var(--ink);
+  }
+
   .q-link {
     background: none;
     border: none;
@@ -440,100 +659,93 @@ const options = [
     cursor: pointer;
   }
 
-  .q-skips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px 20px;
-  }
-
-  .q-skip {
-    text-decoration: underline;
-    text-underline-offset: 3px;
-  }
-
-  .q-skip.is-on {
-    color: var(--ink);
-    font-weight: 600;
-  }
-
   .q-link:hover {
     color: var(--primary);
   }
 
-  .q-link:disabled {
-    opacity: 0.4;
-    cursor: not-allowed;
+  /* Os dois quadros fechados, cada um com a sua cor de fundo */
+  .q-extras {
+    display: grid;
+    gap: 12px;
+    margin-top: -12px;
   }
 
   .q-understand {
-    border-top: 1px solid var(--line);
-    padding-top: 14px;
-    font-size: 0.9rem;
+    border-radius: 16px;
+    font-size: 0.92rem;
+  }
+
+  .q-und {
+    background: var(--surface-2);
+  }
+
+  .q-who {
+    background: var(--gold-soft);
   }
 
   .q-understand summary {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 16px;
     cursor: pointer;
     list-style: none;
-    color: var(--ink-2);
+    color: var(--ink);
+    font-family: var(--font-display);
+    font-size: 0.92rem;
+    font-weight: 600;
   }
 
   .q-understand summary::-webkit-details-marker {
     display: none;
   }
 
-  .q-understand summary span {
-    color: var(--primary);
-    margin-right: 4px;
+  .q-ic {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    font-size: 0.8rem;
+    font-weight: 700;
+  }
+
+  .q-und .q-ic {
+    background: var(--primary);
+    color: var(--primary-ink);
+  }
+
+  .q-who .q-ic {
+    background: var(--gold);
+    color: var(--surface);
+  }
+
+  .q-chev {
+    margin-left: auto;
+    color: var(--ink-3);
+    transition: transform 0.2s ease;
+  }
+
+  .q-understand[open] .q-chev {
+    transform: rotate(180deg);
   }
 
   .q-understand-body {
     display: grid;
-    gap: 18px;
-    padding-top: 16px;
+    gap: 16px;
+    padding: 0 16px 16px;
   }
 
   .q-context {
+    margin: 0;
     color: var(--ink-2);
     font-size: 0.94rem;
   }
 
-  .q-scene :global(em) {
-    font-style: italic;
-  }
-
-  .q-sides h2 {
-    font-size: 0.72rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--ink-3);
-  }
-
   .q-sides {
     display: grid;
-    gap: 20px;
-  }
-
-  .q-sides[hidden],
-  .q-sides > [hidden] {
-    display: none;
-  }
-
-  @media (min-width: 680px) {
-    .q-sides {
-      grid-template-columns: 1fr 1fr;
-    }
-  }
-
-  .q-sides h2 {
-    margin-bottom: 10px;
-  }
-
-  .q-sides ul {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: grid;
-    gap: 12px;
+    gap: 18px;
   }
 
   .q-nav {
@@ -586,30 +798,82 @@ const options = [
     }
   }
 
-  /* Beta: quem defendeu cada lado, atrás de um aviso */
-  .q-who {
-    margin-top: 12px;
-  }
-
+  /* Quem defendeu cada lado: um carrossel de cartões por lado, atrás de um aviso */
   .q-who-body :global(.q-who-side) {
     display: grid;
-    gap: 10px;
+    gap: 8px;
+    min-width: 0;
   }
 
-  .q-who-body :global(.q-who-side h2) {
-    font-size: 0.86rem;
-    letter-spacing: 0;
-    text-transform: none;
-    color: var(--ink-2);
-    font-weight: 600;
+  .q-who-body :global(.q-who-head) {
+    display: flex;
+    align-items: center;
+    gap: 8px;
   }
 
-  .q-who-body :global(.q-who-side ul) {
-    list-style: none;
+  .q-who-body :global(.q-who-head h2) {
+    flex: 1;
     margin: 0;
-    padding: 0;
-    display: grid;
-    gap: 10px;
+    color: var(--ink);
+    font-size: 0.88rem;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+
+  .q-who-body :global(.q-who-arrows) {
+    display: flex;
+    gap: 6px;
+  }
+
+  .q-who-body :global(.q-who-arrows button) {
+    width: 34px;
+    height: 34px;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 1rem;
+    cursor: pointer;
+  }
+
+  .q-who-body :global(.q-who-arrows button:disabled) {
+    opacity: 0.35;
+    cursor: default;
+  }
+
+  .q-who-body :global(.q-who-track) {
+    display: flex;
+    gap: 12px;
+    margin: 0;
+    padding: 0 0 2px;
+    list-style: none;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    cursor: grab;
+  }
+
+  .q-who-body :global(.q-who-track::-webkit-scrollbar) {
+    display: none;
+  }
+
+  .q-who-body :global(.q-who-track.is-drag) {
+    cursor: grabbing;
+    scroll-snap-type: none;
+    user-select: none;
+  }
+
+  .q-who-body :global(.q-who-card) {
+    flex: 0 0 min(270px, 80%);
+    scroll-snap-align: start;
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--surface);
+  }
+
+  .q-who-body :global(.q-who-card:only-child) {
+    flex-basis: 100%;
   }
 
   .q-who-body :global(.example p) {
@@ -618,6 +882,12 @@ const options = [
 
   .q-who-body :global(a) {
     color: var(--primary);
+  }
+
+  .q-who-body :global(.q-who-more) {
+    margin: 0;
+    font-size: 0.78rem;
+    color: var(--ink-3);
   }
 
   .q-who-warn {
@@ -657,41 +927,26 @@ const options = [
     margin-top: 4px;
   }
 
-  .q-who-body :global(.q-who-track) {
-    display: flex;
-    gap: 16px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scrollbar-width: none;
-  }
-
-  .q-who-body :global(.q-who-track::-webkit-scrollbar) {
-    display: none;
-  }
-
-  .q-who-body :global(.q-who-page) {
-    flex: 0 0 88%;
-    scroll-snap-align: start;
-  }
-
-  .q-who-body :global(.q-who-page:only-child) {
-    flex-basis: 100%;
-  }
-
-  .q-who-body :global(.q-who-more) {
-    margin: 0;
-    font-size: 0.78rem;
-    color: var(--ink-3);
-  }
-
   /* Sem a faixa de foco ao tocar; o contorno fica só para quem navega pelo teclado */
-  .q-who summary:focus {
+  .q-understand summary:focus {
     outline: none;
   }
 
-  .q-who summary:focus-visible {
+  .q-understand summary:focus-visible {
     outline: 2px solid var(--primary);
-    outline-offset: 4px;
-    border-radius: 6px;
+    outline-offset: -2px;
+    border-radius: 16px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .q-card.is-in {
+      animation: none;
+    }
+
+    .q-bar span,
+    .q-opt,
+    .q-chev {
+      transition: none;
+    }
   }
 </style>

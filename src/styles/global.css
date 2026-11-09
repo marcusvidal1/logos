@@ -10,6 +10,7 @@
   --primary-ink: #f7f6f2;
   --accent: #7f5b1c;
   --gold: #a87a2a;
+  --gold-soft: #f3ead9;
   --left: #1f4e8c;
   --right: #7f5b1c;
   --good: #1f4e8c;
@@ -34,6 +35,7 @@
     --primary-ink: #0d1524;
     --accent: #e0b25e;
     --gold: #e0b25e;
+    --gold-soft: #3a3428;
     --left: #5c9bff;
     --right: #e0b25e;
     --good: #5c9bff;
@@ -54,6 +56,7 @@
   --primary-ink: #0d1524;
   --accent: #e0b25e;
   --gold: #e0b25e;
+  --gold-soft: #3a3428;
   --left: #5c9bff;
   --right: #e0b25e;
   --good: #5c9bff;
