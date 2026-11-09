@@ -3,6 +3,7 @@
 import { PHILOSOPHERS } from "../data/philosophers";
 import obras from "../data/obras.json";
 import correntes from "../data/correntes.json";
+import ideias from "../data/ideias.json";
 import { avatar, meandro } from "./html";
 import {
   THESIS,
@@ -115,24 +116,20 @@ function constellation(profile: Profile): string {
   </figure>`;
 }
 
-// Ideias centrais: a frase famosa e as posições que a pesquisa marcou como centrais nele
+// Ideias centrais: a frase famosa e as três ideias pelas quais o filósofo é mais lembrado, com a obra.
+// Não dependem dos temas do teste (decisão do autor, 09/11/2026): a comparação com a pessoa fica nas
+// seções de baixo. Texto do site em data/ideias.json.
+const IDEIAS = ideias as Record<string, { ideia: string; fonte: string }[]>;
+
 function ideasBox(p: { id: string; idea: string; ideaNote?: string; ideaParaphrase?: boolean }): string {
-  const rank = (t: string) => {
-    const s = stanceOf(p.id, t)!;
-    return (s.tipo === "explicita" ? 0 : 2) + (s.c === "alta" ? 0 : 1);
-  };
-  const central = THEMES_BY_BRANCH.flatMap((b) => b.themes)
-    .filter((t) => stanceOf(p.id, t)?.central && typeof stanceOf(p.id, t)?.v === "number")
-    .sort((a, b) => rank(a) - rank(b))
-    .slice(0, 3)
-    .map((t) => (stanceOf(p.id, t)!.v! >= 50 ? THESIS[t].p100 : THESIS[t].p0));
+  const central = IDEIAS[p.id] ?? [];
   const quote = `${p.idea}${p.ideaNote ? `<small>${p.ideaNote}</small>` : ""}`;
   if (!central.length) return `<p class="res-idea"><span>${p.ideaParaphrase ? "Ideia central, em paráfrase" : "Ideia central"}</span>${quote}</p>`;
   return `
   <div class="res-idea bres-ideas">
     <span>Ideias centrais</span>
     <p class="bres-quote">${quote}</p>
-    <ul>${central.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>
+    <ul>${central.map((c) => `<li>${esc(c.ideia)}<small>${esc(c.fonte)}</small></li>`).join("")}</ul>
   </div>`;
 }
 

@@ -1,0 +1,282 @@
+{
+  "socrates": [
+    {
+      "ideia": "Reconhecer a própria ignorância é o começo da sabedoria: o mais sábio é quem sabe que não sabe.",
+      "fonte": "Platão, Apologia de Sócrates, 21a–23b"
+    },
+    {
+      "ideia": "Ninguém faz o mal de propósito: quem age mal se engana sobre o que é bom.",
+      "fonte": "Platão, Protágoras, 352b–358d"
+    },
+    {
+      "ideia": "É melhor sofrer uma injustiça do que cometê-la.",
+      "fonte": "Platão, Górgias, 469b–c"
+    }
+  ],
+  "platao": [
+    {
+      "ideia": "A alma tem três partes, razão, ímpeto e desejo, e ser justo é a razão governar as outras duas.",
+      "fonte": "República, IV, 434d–441e"
+    },
+    {
+      "ideia": "A alma é imortal, e aprender é recordar o que ela já conhecia.",
+      "fonte": "Mênon, 81b–86b; Fédon"
+    },
+    {
+      "ideia": "A cidade justa seria governada por filósofos.",
+      "fonte": "República, V, 473c–e"
+    }
+  ],
+  "aristoteles": [
+    {
+      "ideia": "A virtude é o meio-termo entre dois excessos: a coragem fica entre a covardia e a temeridade.",
+      "fonte": "Ética a Nicômaco, II.6–7"
+    },
+    {
+      "ideia": "O ser humano é, por natureza, um animal político: só se realiza vivendo em comunidade.",
+      "fonte": "Política, I.2"
+    },
+    {
+      "ideia": "Tudo na natureza tem uma finalidade, e conhecer algo é conhecer as suas causas.",
+      "fonte": "Física, II.3 e II.8"
+    }
+  ],
+  "epicuro": [
+    {
+      "ideia": "O prazer é o bem, mas o maior prazer é a tranquilidade da alma e a ausência de dor no corpo.",
+      "fonte": "Carta a Meneceu, 128–132"
+    },
+    {
+      "ideia": "Tudo é feito de átomos e vazio, e os deuses não interferem no mundo: não há por que temê-los.",
+      "fonte": "Carta a Heródoto; Carta a Meneceu, 123–124"
+    },
+    {
+      "ideia": "A amizade está entre os maiores bens de uma vida feliz.",
+      "fonte": "Máximas Principais, XXVII"
+    }
+  ],
+  "marco-aurelio": [
+    {
+      "ideia": "Só depende de nós o nosso juízo e a nossa ação; o resto deve ser aceito com serenidade.",
+      "fonte": "Meditações, VIII.47 e XII.22"
+    },
+    {
+      "ideia": "Somos feitos para cooperar uns com os outros, e devemos agir pelo bem comum.",
+      "fonte": "Meditações, II.1 e V.16"
+    },
+    {
+      "ideia": "Tudo passa depressa; lembrar da morte ajuda a viver bem o presente.",
+      "fonte": "Meditações, II.14 e IV.17"
+    }
+  ],
+  "agostinho": [
+    {
+      "ideia": "O mal não é uma coisa criada: é a falta de um bem.",
+      "fonte": "Confissões, VII.12"
+    },
+    {
+      "ideia": "O tempo existe na mente: memória do passado, atenção ao presente e espera do futuro.",
+      "fonte": "Confissões, XI.20 e XI.28"
+    },
+    {
+      "ideia": "A história é o embate de duas cidades: a dos que amam a Deus e a dos que amam a si mesmos.",
+      "fonte": "A Cidade de Deus, XIV.28"
+    }
+  ],
+  "aquino": [
+    {
+      "ideia": "A existência de Deus pode ser demonstrada pela razão, por cinco vias.",
+      "fonte": "Suma Teológica, I, q.2, a.3"
+    },
+    {
+      "ideia": "Fé e razão não se contradizem, porque as duas vêm da mesma verdade.",
+      "fonte": "Suma contra os Gentios, I.7"
+    },
+    {
+      "ideia": "Existe uma lei natural que a razão conhece: fazer o bem e evitar o mal.",
+      "fonte": "Suma Teológica, I–II, q.94, a.2"
+    }
+  ],
+  "descartes": [
+    {
+      "ideia": "Para chegar a uma certeza, é preciso duvidar de tudo o que pode ser posto em dúvida.",
+      "fonte": "Meditações, I"
+    },
+    {
+      "ideia": "A mente e o corpo são duas substâncias diferentes: uma pensa, a outra ocupa espaço.",
+      "fonte": "Meditações, VI"
+    },
+    {
+      "ideia": "Deus existe e não nos engana; por isso, o que percebemos com clareza e distinção é verdadeiro.",
+      "fonte": "Meditações, III–V"
+    }
+  ],
+  "espinosa": [
+    {
+      "ideia": "Não há livre-arbítrio: tudo, inclusive a vontade, segue necessariamente das suas causas.",
+      "fonte": "Ética, I, apêndice; II.48"
+    },
+    {
+      "ideia": "Compreender as emoções como parte da natureza nos torna menos escravos delas.",
+      "fonte": "Ética, III, prefácio; V.3"
+    },
+    {
+      "ideia": "O Estado existe para garantir a liberdade, inclusive a de pensar e dizer o que se pensa.",
+      "fonte": "Tratado Teológico-Político, XX"
+    }
+  ],
+  "hume": [
+    {
+      "ideia": "Todas as nossas ideias vêm de impressões dos sentidos.",
+      "fonte": "Investigação sobre o Entendimento Humano, seção II"
+    },
+    {
+      "ideia": "Não vemos a ligação entre causa e efeito: esperamos que o futuro repita o passado por hábito.",
+      "fonte": "Investigação sobre o Entendimento Humano, seções IV–VII"
+    },
+    {
+      "ideia": "Dos fatos não se tira o que deve ser: de um \"é\" não se deduz um \"deve\".",
+      "fonte": "Tratado da Natureza Humana, III.1.1"
+    }
+  ],
+  "kant": [
+    {
+      "ideia": "Só conhecemos as coisas como elas aparecem para nós, moldadas pela nossa mente, nunca como são em si.",
+      "fonte": "Crítica da Razão Pura, Estética Transcendental"
+    },
+    {
+      "ideia": "Trate a humanidade, em você e nos outros, sempre como um fim, nunca apenas como um meio.",
+      "fonte": "Fundamentação da Metafísica dos Costumes, II"
+    },
+    {
+      "ideia": "Esclarecimento é ter coragem de usar o próprio entendimento, sem a direção de outro.",
+      "fonte": "Resposta à pergunta: o que é o Esclarecimento? (1784)"
+    }
+  ],
+  "mill": [
+    {
+      "ideia": "Uma ação é certa na medida em que promove a felicidade, e errada na medida em que produz o contrário.",
+      "fonte": "O Utilitarismo, cap. II"
+    },
+    {
+      "ideia": "O único motivo para limitar a liberdade de alguém é impedir dano aos outros.",
+      "fonte": "Sobre a Liberdade, cap. I"
+    },
+    {
+      "ideia": "As mulheres devem ter os mesmos direitos que os homens, inclusive o voto.",
+      "fonte": "A Sujeição das Mulheres (1869)"
+    }
+  ],
+  "kierkegaard": [
+    {
+      "ideia": "A vida pode ser vivida em três estágios: o estético, o ético e o religioso.",
+      "fonte": "Ou-Ou; Estádios no Caminho da Vida"
+    },
+    {
+      "ideia": "A fé é um salto: um compromisso pessoal que nenhuma prova garante.",
+      "fonte": "Temor e Tremor; Pós-Escrito Conclusivo Não Científico"
+    },
+    {
+      "ideia": "A angústia é a vertigem da liberdade, diante de tudo o que é possível.",
+      "fonte": "O Conceito de Angústia"
+    }
+  ],
+  "nietzsche": [
+    {
+      "ideia": "A moral tradicional, de humildade e compaixão, nasceu do ressentimento dos fracos, e os valores devem ser reavaliados.",
+      "fonte": "Genealogia da Moral, I"
+    },
+    {
+      "ideia": "A vontade de potência é o impulso fundamental da vida.",
+      "fonte": "Além do Bem e do Mal, §13 e §36"
+    },
+    {
+      "ideia": "O eterno retorno: viver como se você tivesse de repetir a mesma vida infinitas vezes.",
+      "fonte": "A Gaia Ciência, §341"
+    }
+  ],
+  "marx": [
+    {
+      "ideia": "A história de toda sociedade até hoje é a história da luta de classes.",
+      "fonte": "Manifesto do Partido Comunista, I"
+    },
+    {
+      "ideia": "O lucro vem da mais-valia: o trabalhador produz mais valor do que recebe em salário.",
+      "fonte": "O Capital, livro I"
+    },
+    {
+      "ideia": "As condições materiais e econômicas moldam as ideias, as leis e a política de uma sociedade.",
+      "fonte": "Contribuição à Crítica da Economia Política, prefácio (1859)"
+    }
+  ],
+  "sartre": [
+    {
+      "ideia": "A existência precede a essência: primeiro existimos, depois nos definimos pelo que fazemos.",
+      "fonte": "O Existencialismo é um Humanismo"
+    },
+    {
+      "ideia": "Má-fé é fingir para si mesmo que não se é livre.",
+      "fonte": "O Ser e o Nada, parte I, cap. 2"
+    },
+    {
+      "ideia": "Ao escolher, escolhemos por toda a humanidade, por isso somos responsáveis também pelos outros.",
+      "fonte": "O Existencialismo é um Humanismo"
+    }
+  ],
+  "beauvoir": [
+    {
+      "ideia": "Ao longo da história, a mulher foi definida como \"o Outro\" do homem.",
+      "fonte": "O Segundo Sexo, Introdução"
+    },
+    {
+      "ideia": "Ser livre de verdade inclui querer a liberdade dos outros.",
+      "fonte": "Por uma Moral da Ambiguidade"
+    },
+    {
+      "ideia": "A independência econômica é condição para a liberdade das mulheres.",
+      "fonte": "O Segundo Sexo, vol. II, \"A mulher independente\""
+    }
+  ],
+  "camus": [
+    {
+      "ideia": "O absurdo nasce do choque entre a nossa busca de sentido e o silêncio do mundo.",
+      "fonte": "O Mito de Sísifo"
+    },
+    {
+      "ideia": "A questão filosófica mais séria é saber se a vida vale a pena ser vivida.",
+      "fonte": "O Mito de Sísifo, início"
+    },
+    {
+      "ideia": "A revolta diz não à injustiça, mas tem limites: nenhuma causa justifica qualquer meio.",
+      "fonte": "O Homem Revoltado"
+    }
+  ],
+  "confucio": [
+    {
+      "ideia": "A virtude central é a humanidade (ren): amar e cuidar das pessoas.",
+      "fonte": "Analectos, XII.22"
+    },
+    {
+      "ideia": "O respeito à família e aos ritos dá ordem à vida e à sociedade.",
+      "fonte": "Analectos, I.2 e II.5–7"
+    },
+    {
+      "ideia": "O governante deve guiar pelo exemplo e pela virtude, não pela força e pelo castigo.",
+      "fonte": "Analectos, II.1 e II.3"
+    }
+  ],
+  "buda": [
+    {
+      "ideia": "As Quatro Nobres Verdades: há sofrimento, ele tem uma causa, pode cessar, e há um caminho para isso.",
+      "fonte": "Dhammacakkappavattana Sutta (SN 56.11)"
+    },
+    {
+      "ideia": "Nada é permanente, e não existe um eu fixo por trás das experiências.",
+      "fonte": "Anattalakkhaṇa Sutta (SN 22.59)"
+    },
+    {
+      "ideia": "O caminho do meio, longe do excesso de prazer e da mortificação, leva à libertação.",
+      "fonte": "Dhammacakkappavattana Sutta (SN 56.11)"
+    }
+  ]
+}
