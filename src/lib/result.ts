@@ -46,9 +46,13 @@ function themeScale(theme: string, you: number | null, them?: { name: string; va
 const sourceLine = (g: ThemeGap) => {
   const f = g.stance.fonte;
   const title = f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.titulo)}</a>` : esc(f.titulo);
-  const kind = g.stance.s ? "suspende o juízo" : g.stance.tipo === "explicita" ? "posição explícita" : "leitura reconstruída";
+  const kind = g.stance.s ? "suspende o juízo" : g.stance.pessoal ? "leitura debatida" : g.stance.tipo === "explicita" ? "posição explícita" : "leitura reconstruída";
   return `${title}${f.local ? `, ${esc(f.local.split(";")[0])}` : ""} · ${kind}`;
 };
+
+// Adendo das leituras debatidas que o logos escolheu (decisão do autor, 10/11/2026). Abre ao tocar, sem JS
+export const personalNote = (name: string) =>
+  `<details class="pessoal"><summary><i aria-hidden="true">i</i>Interpretação do logos</summary><p>Os estudiosos discordam sobre o que ${esc(name)} pensava aqui, e nenhuma leitura é a mais aceita. Mostramos a que nos parece mais sensata.</p></details>`;
 
 // Um tema lado a lado, com a justificativa da pesquisa
 function gapCard(g: ThemeGap, name: string, apart = false): string {
@@ -59,6 +63,7 @@ function gapCard(g: ThemeGap, name: string, apart = false): string {
     ${themeScale(g.theme, g.you, { name, value: g.them })}
     <div class="bres-keys"><span><i class="key"></i>Você</span><span><i class="key is-them"></i>${esc(name)}</span></div>
     ${g.stance.porque ? `<p class="res-source">${esc(g.stance.porque)} <span>${sourceLine(g)}</span></p>` : ""}
+    ${g.stance.pessoal ? personalNote(name) : ""}
   </li>`;
 }
 
@@ -349,6 +354,7 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number):
     </div>
     <div class="res-coverage">
       <p>Comparamos <strong>${top.compared} temas</strong>: só aqueles em que você respondeu e há uma posição de ${esc(name)} documentada na pesquisa, com obra e trecho. Concordar, aqui, quer dizer estar do mesmo lado do tema. A ordem dos filósofos não é só essa contagem: a conta também corrige a vantagem de quem tem poucos temas documentados, que por acaso concorda com mais gente. É um índice do site, não uma medida científica. A lista de filósofos cresce conforme a pesquisa avança; se você abrir este link no futuro, o resultado pode incluir nomes novos.</p>
+      <p class="muted">Algumas posições são leituras debatidas entre os estudiosos. Nesses casos, o logos escolheu a interpretação que lhe parece mais sensata e a marcou como "Interpretação do logos".</p>
       ${
         undocumented.length
           ? `<details class="bres-more"><summary>Em ${undocumented.length} ${undocumented.length === 1 ? "tema" : "temas"} não há posição documentada de ${esc(name)}</summary><p class="muted">${esc(undocumented.join("; "))}.</p></details>`

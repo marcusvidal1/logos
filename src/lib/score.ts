@@ -38,6 +38,8 @@ interface Stance {
   tipo: string;
   c: string;
   central?: boolean;
+  // Leitura debatida entre os estudiosos, escolhida pelo logos (interpretação pessoal, 10/11/2026)
+  pessoal?: boolean;
   fonte: { titulo: string; local: string; url: string };
   porque: string;
 }

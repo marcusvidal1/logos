@@ -105,7 +105,7 @@ const options = [
   import teses from "../data/teses.json";
 
   // Quem defendeu cada lado do tema, a partir das posições documentadas na pesquisa
-  type Stance = { v?: number; s?: string; tipo: string; fonte: { titulo: string; local: string; url: string } };
+  type Stance = { v?: number; s?: string; tipo: string; pessoal?: boolean; fonte: { titulo: string; local: string; url: string } };
   const POS = posicoes as Record<string, Record<string, Stance>>;
   const TESES = teses as Record<string, { p100: string; p0: string; name: string }>;
   const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -119,7 +119,10 @@ const options = [
       const name = PHILOSOPHER_BY_ID[id]?.name ?? id;
       const src = s.fonte.url ? `<a href="${esc(s.fonte.url)}" target="_blank" rel="noopener noreferrer">${esc(s.fonte.titulo)}</a>` : esc(s.fonte.titulo);
       const local = s.fonte.local ? `, ${esc(s.fonte.local.split(";")[0])}` : "";
-      return `<li class="example q-who-card">${avatar(name, 34)}<div><strong>${esc(name)}</strong><p>${src}${local}${s.tipo === "reconstruida" ? " · leitura reconstruída" : ""}</p></div></li>`;
+      // Leitura debatida escolhida pelo logos: mostra o adendo
+      const note = s.pessoal ? `<details class="pessoal"><summary><i aria-hidden="true">i</i>Interpretação do logos</summary><p>Os estudiosos discordam sobre este ponto. Escolhemos a leitura que nos parece mais sensata.</p></details>` : "";
+      const kind = s.pessoal ? " · leitura debatida" : s.tipo === "reconstruida" ? " · leitura reconstruída" : "";
+      return `<li class="example q-who-card">${avatar(name, 34)}<div><strong>${esc(name)}</strong><p>${src}${local}${kind}</p>${note}</div></li>`;
     };
     // Um cartão por filósofo, lado a lado: no celular arrasta com o dedo; no PC, setas ou arrastar com o mouse
     const side = (label: string, list: typeof people) => {

@@ -442,3 +442,50 @@
 .res-why-nemesis {
   margin-top: 12px;
 }
+
+/* Adendo "Interpretação do logos": leitura debatida que o site escolheu (resultado e perguntas) */
+.pessoal {
+  justify-self: start;
+  margin-top: 4px;
+  font-size: 0.82rem;
+}
+
+.pessoal summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--gold-soft);
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  list-style: none;
+  cursor: pointer;
+}
+
+.pessoal summary::-webkit-details-marker {
+  display: none;
+}
+
+.pessoal summary i {
+  display: grid;
+  place-items: center;
+  width: 15px;
+  height: 15px;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  font-size: 0.62rem;
+  font-style: normal;
+}
+
+.pessoal p {
+  margin: 6px 0 0;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: var(--gold-soft);
+  color: var(--ink-2);
+  font-size: 0.82rem;
+}
