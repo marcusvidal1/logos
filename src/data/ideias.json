@@ -16,7 +16,7 @@
   "platao": [
     {
       "ideia": "A alma tem três partes, razão, ímpeto e desejo, e ser justo é a razão governar as outras duas.",
-      "fonte": "República, IV, 434d–441e"
+      "fonte": "República, IV, 441e–444a"
     },
     {
       "ideia": "A alma é imortal, e aprender é recordar o que ela já conhecia.",
@@ -29,7 +29,7 @@
   ],
   "aristoteles": [
     {
-      "ideia": "A virtude é o meio-termo entre dois excessos: a coragem fica entre a covardia e a temeridade.",
+      "ideia": "A virtude é o meio-termo entre o excesso e a falta: a coragem fica entre a temeridade e a covardia.",
       "fonte": "Ética a Nicômaco, II.6–7"
     },
     {
@@ -37,7 +37,7 @@
       "fonte": "Política, I.2"
     },
     {
-      "ideia": "Tudo na natureza tem uma finalidade, e conhecer algo é conhecer as suas causas.",
+      "ideia": "A natureza age em vista de fins, e conhecer algo é conhecer as suas causas.",
       "fonte": "Física, II.3 e II.8"
     }
   ],
@@ -75,8 +75,8 @@
       "fonte": "Confissões, VII.12"
     },
     {
-      "ideia": "O tempo existe na mente: memória do passado, atenção ao presente e espera do futuro.",
-      "fonte": "Confissões, XI.20 e XI.28"
+      "ideia": "Medimos o tempo na mente: pela memória do passado, pela atenção ao presente e pela espera do futuro.",
+      "fonte": "Confissões, XI.20 e XI.26–28"
     },
     {
       "ideia": "A história é o embate de duas cidades: a dos que amam a Deus e a dos que amam a si mesmos.",
@@ -127,7 +127,7 @@
   ],
   "hume": [
     {
-      "ideia": "Todas as nossas ideias vêm de impressões dos sentidos.",
+      "ideia": "Todas as nossas ideias são cópias de impressões, sejam sensações ou emoções.",
       "fonte": "Investigação sobre o Entendimento Humano, seção II"
     },
     {
@@ -159,7 +159,7 @@
       "fonte": "O Utilitarismo, cap. II"
     },
     {
-      "ideia": "O único motivo para limitar a liberdade de alguém é impedir dano aos outros.",
+      "ideia": "Entre adultos, o único motivo para limitar a liberdade de alguém é impedir dano aos outros.",
       "fonte": "Sobre a Liberdade, cap. I"
     },
     {
@@ -215,7 +215,7 @@
       "fonte": "O Existencialismo é um Humanismo"
     },
     {
-      "ideia": "Má-fé é fingir para si mesmo que não se é livre.",
+      "ideia": "Má-fé é mentir para si mesmo sobre a própria condição, por exemplo fingindo não ser livre.",
       "fonte": "O Ser e o Nada, parte I, cap. 2"
     },
     {
@@ -271,8 +271,8 @@
       "fonte": "Dhammacakkappavattana Sutta (SN 56.11)"
     },
     {
-      "ideia": "Nada é permanente, e não existe um eu fixo por trás das experiências.",
-      "fonte": "Anattalakkhaṇa Sutta (SN 22.59)"
+      "ideia": "As coisas condicionadas são impermanentes, e não existe um eu fixo por trás das experiências.",
+      "fonte": "Anattalakkhaṇa Sutta (SN 22.59); Dhammapada, 277–279"
     },
     {
       "ideia": "O caminho do meio, longe do excesso de prazer e da mortificação, leva à libertação.",
