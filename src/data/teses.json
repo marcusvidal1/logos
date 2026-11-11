@@ -20,7 +20,7 @@
   "entry": "Tudo o que existe é físico?",
   "branch": "Realidade e existência",
   "branchId": "R01",
-  "p100": "Existe algo real que não é feito de matéria nem de energia.",
+  "p100": "Nem tudo o que existe é físico.",
   "p0": "Tudo o que existe, inclusive a mente, é físico."
  },
  "E07": {
@@ -36,7 +36,7 @@
   "entry": "Quando podemos limitar escolhas de adultos?",
   "branch": "Política, justiça e sociedade",
   "branchId": "R06",
-  "p100": "O governo pode, em alguns casos, proibir um adulto de fazer algo só para protegê-lo de si mesmo.",
+  "p100": "O governo pode proibir um adulto de fazer algo só para protegê-lo de si mesmo.",
   "p0": "Se uma escolha só prejudica quem a faz, um adulto bem informado deve poder fazê-la."
  },
  "E11": {
@@ -61,14 +61,14 @@
   "branch": "Religião, morte e sentido da vida",
   "branchId": "R08",
   "p100": "De alguma forma, a nossa experiência continua depois da morte.",
-  "p0": "A morte é o fim de toda a nossa experiência."
+  "p0": "A morte é o fim de tudo o que sentimos e vivemos."
  },
  "E10": {
   "name": "O eu e suas experiências",
   "entry": "Existe um eu além do fluxo de experiências?",
   "branch": "Mente, identidade e liberdade",
   "branchId": "R02",
-  "p100": "Existe um \"eu\" que tem as minhas experiências e que é mais do que elas.",
+  "p100": "Além dos meus pensamentos e sensações, existe um \"eu\" que os tem.",
   "p0": "Não existe um \"eu\" além das experiências: o que chamo de \"eu\" é o fluxo delas."
  },
  "E41": {
@@ -100,7 +100,7 @@
   "entry": "Uma explicação física completa esgotaria a experiência de sentir?",
   "branch": "Mente, identidade e liberdade",
   "branchId": "R02",
-  "p100": "Mesmo que a ciência soubesse tudo sobre o cérebro, faltaria explicar como é sentir algo, como o gosto do café.",
+  "p100": "Mesmo que a ciência soubesse tudo sobre o cérebro, faltaria explicar como é, para quem prova, sentir o gosto do café.",
   "p0": "Sentir algo, como o gosto do café, é um fato físico do cérebro como qualquer outro."
  },
  "E26": {
@@ -109,14 +109,14 @@
   "branch": "Ética e vida boa",
   "branchId": "R05",
   "p100": "Devemos mais à nossa família e aos nossos amigos do que a desconhecidos.",
-  "p0": "Moralmente, um desconhecido merece tanto quanto alguém da família ou um amigo."
+  "p0": "Não temos mais deveres com a família e os amigos do que com desconhecidos."
  },
  "E13": {
   "name": "Conhecimento e possibilidade de erro",
   "entry": "Falibilidade e requisitos do conhecimento",
   "branch": "Conhecimento e verdade",
   "branchId": "R03",
-  "p100": "Podemos saber algo mesmo sem ter certeza absoluta de que não estamos enganados.",
+  "p100": "Podemos saber algo mesmo sem ter certeza absoluta.",
   "p0": "Só sabemos algo de verdade quando não existe nenhuma chance de estarmos enganados."
  },
  "E38": {
@@ -125,14 +125,14 @@
   "branch": "Religião, morte e sentido da vida",
   "branchId": "R08",
   "p100": "Em certas questões, como as religiosas, é legítimo crer além do que as provas mostram.",
-  "p0": "Só devemos crer no que as razões e as provas permitem, nem mais nem menos."
+  "p0": "Só devemos acreditar no que as provas sustentam."
  },
  "E34": {
   "name": "Mudança das instituições",
   "entry": "Quando vale transformar instituições herdadas?",
   "branch": "Política, justiça e sociedade",
   "branchId": "R06",
-  "p100": "Quando uma sociedade é injusta na base, pode ser preciso trocar as suas instituições, e não só reformá-las.",
+  "p100": "Se uma sociedade é injusta na base, pode ser preciso trocar suas instituições, não só reformá-las.",
   "p0": "É melhor mudar uma sociedade aos poucos, corrigindo o que está errado sem derrubar o que existe."
  },
  "E25": {
@@ -148,7 +148,7 @@
   "entry": "O que precisaria continuar para você continuar sendo você?",
   "branch": "Mente, identidade e liberdade",
   "branchId": "R02",
-  "p100": "Para eu continuar sendo eu, não bastam as mesmas lembranças e o mesmo jeito: precisa continuar o mesmo ser.",
+  "p100": "Ter as mesmas lembranças e o mesmo jeito não basta para alguém continuar sendo a mesma pessoa.",
   "p0": "Continuar sendo a mesma pessoa é ter lembranças, personalidade e experiências ligadas umas às outras; não precisa de mais nada."
  },
  "E30": {
