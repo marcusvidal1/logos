@@ -22,11 +22,11 @@ const questions = perguntas as Question[];
 // Muda sempre que alguma pergunta muda de versão: o link do resultado diz qual versão a pessoa respondeu
 const version = [...questions.map((q) => q.version).join("|")].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7).toString(36);
 
-// Ideias e casos: as 54 perguntas
+// Ideias e casos: as 40 perguntas (20 temas × 2)
 export const IDEIAS = { id: "ideias" as const, name: "Ideias e casos", questions, version };
 // Onde começa a segunda volta (os casos)
 export const CASES_FROM = questions.findIndex((q) => q.scene);
-// Ideias (teste de 27): só a primeira volta, uma ideia geral por tema
+// Ideias (teste de 20): só a primeira volta, uma ideia geral por tema
 export const CURTO = { id: "curto" as const, name: "Ideias", questions: questions.slice(0, CASES_FROM), version };
-// Casos: só a segunda volta, um caso concreto por tema (o teste de 27 até 07/11/2026; vale para links antigos)
+// Casos: só a segunda volta, um caso concreto por tema
 export const CASOS = { id: "casos" as const, name: "Casos", questions: questions.slice(CASES_FROM), version };

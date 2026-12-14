@@ -1,12 +1,14 @@
-// Página de resultado: o filósofo mais parecido, por que ele, os próximos, livros, quem mais discorda
-// e o perfil por tema. O desenho vem de result.css e das regras em resultado.astro.
+// Página de resultado: o filósofo mais parecido, por que ele, linhas de pensamento próximas,
+// outros filósofos próximos, livros, quem mais discorda e o perfil por tema.
 import { PHILOSOPHERS } from "../data/philosophers";
 import obras from "../data/obras.json";
 import correntes from "../data/correntes.json";
 import ideias from "../data/ideias.json";
 import { avatar, meandro } from "./html";
 import {
+  PHILOSOPHER_COUNT,
   THESIS,
+  THEMES,
   THEMES_BY_BRANCH,
   positionOf,
   stanceOf,
@@ -17,12 +19,17 @@ import {
   type ThemeGap,
 } from "./score";
 
-const CORRENTES = correntes as Record<string, { grupo: "escola" | "fundador" | "sem-escola"; nome: string | null; texto: string; defende: string[] | null; fontes: { titulo: string; url: string }[] }>;
+interface CorrenteEntry {
+  grupo: "escola" | "fundador" | "sem-escola";
+  nome: string | null;
+  texto: string;
+  defende: string[] | null;
+  fontes: { titulo: string; url: string }[];
+}
+
+const CORRENTES = correntes as Record<string, CorrenteEntry>;
 const OBRAS = obras as Record<string, { titulo: string; autor: string; porque: string; editora: string; ano: string | number; url: string }>;
 const esc = (s: string | number) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-// O número mostrado: em quantos dos temas com posição firme dele vocês estão do mesmo lado.
-// A ordem continua vindo da calibração (z), que não aparece na tela.
-const share = (m: { same: number; firm: number }) => (m.firm ? Math.round((100 * m.same) / m.firm) : 0);
 const at = (v: number) => `${(((v + 1) / 2) * 100).toFixed(1)}%`;
 const short = (branch: string) => branch.split(",")[0].split(" e ")[0];
 
@@ -50,7 +57,7 @@ const sourceLine = (g: ThemeGap) => {
   return `${title}${f.local ? `, ${esc(f.local.split(";")[0])}` : ""} · ${kind}`;
 };
 
-// Adendo das leituras debatidas que o logos escolheu (decisão do autor, 10/11/2026). Abre ao tocar, sem JS
+// Adendo das leituras debatidas que o logos escolheu
 export const personalNote = (name: string) =>
   `<details class="pessoal"><summary><i aria-hidden="true">i</i>Interpretação do logos</summary><p>Os estudiosos discordam sobre o que ${esc(name)} pensava aqui, e nenhuma leitura é a mais aceita. Mostramos a que nos parece mais sensata.</p></details>`;
 
@@ -71,11 +78,9 @@ function gapCard(g: ThemeGap, name: string, apart = false): string {
 // tese da direita do tema (polo 100); no anel do meio, você ficou no meio ou disse "não sei".
 function constellation(profile: Profile): string {
   const R = 150;
-  // Cada frente ocupa 1/8 do círculo, seja qual for o número de temas; os temas se espalham dentro dela
   const F = THEMES_BY_BRANCH.length;
   const slice = (Math.PI * 2) / F;
   const start = -Math.PI / 2 - slice / 2;
-  // Um pequeno deslocamento fixo por tema, para as estrelas não ficarem alinhadas (sempre o mesmo para o mesmo tema)
   const hash = (s: string) => {
     let h = 2166136261;
     for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
@@ -85,14 +90,11 @@ function constellation(profile: Profile): string {
   const angOf = (f: number, j: number, m: number, t: string) =>
     start + f * slice + slice * (m === 1 ? 0.5 : 0.12 + (0.76 * j) / (m - 1)) + (hash(t) - 0.5) * slice * 0.1;
   const pt = (a: number, r: number) => [Math.cos(a) * r, Math.sin(a) * r].map((x) => +x.toFixed(1));
-  // As estrelas ficam na faixa do meio do céu (de 34% a 84% do raio): "concordo" e "discordo" não grudam na borda
   const rad = (v: number, t: string) => R * (0.34 + 0.5 * ((v + 1) / 2) + (hash(t + "r") - 0.5) * 0.08);
-  // Tamanho: maior onde a pessoa respondeu "totalmente", menor onde ficou no meio; o tema mais forte é dourado
   const size = (t: string, v: number) => (themeWeight(profile, t) > 1 ? 4 : Math.abs(v) < 0.2 ? 2.2 : 3);
   const strongest = THEMES_BY_BRANCH.flatMap((b) => b.themes)
     .filter((t) => profile[t] !== null && themeWeight(profile, t) > 1)
     .sort((a, b) => Math.abs(profile[b]!) - Math.abs(profile[a]!))[0];
-  // Céu de fundo: estrelinhas menores e mais apagadas, só dentro do círculo, sempre nas mesmas posições (não dependem das respostas)
   let seed = 7;
   const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   let faint = "";
@@ -114,16 +116,13 @@ function constellation(profile: Profile): string {
   const caption = "Cada estrela é um tema; as da mesma frente se ligam. Para fora: mais perto da frase da direita.";
   return `
   <figure class="rosa bres-sky">
-    <svg viewBox="-262 -196 524 392" role="img" aria-label="Sua constelação nos 27 temas. ${esc(caption)}">
+    <svg viewBox="-262 -196 524 392" role="img" aria-label="Sua constelação nos ${THEMES.length} temas. ${esc(caption)}">
       ${labels}<g class="bres-faint-sky" aria-hidden="true">${faint}</g>${rings}<g class="rosa-data">${lines}${stars}</g>
     </svg>
     <figcaption><span class="rosa-tag">Sua constelação</span><span>${esc(caption)}</span></figcaption>
   </figure>`;
 }
 
-// Ideias centrais: a frase famosa e as três ideias pelas quais o filósofo é mais lembrado, com a obra.
-// Não dependem dos temas do teste (decisão do autor, 09/11/2026): a comparação com a pessoa fica nas
-// seções de baixo. Texto do site em data/ideias.json.
 const IDEIAS = ideias as Record<string, { ideia: string; fonte: string }[]>;
 
 function ideasBox(p: { id: string; idea: string; ideaNote?: string; ideaParaphrase?: boolean }): string {
@@ -145,10 +144,15 @@ function hero(m: Match, tie: Match | undefined, profile: Profile): string {
     <div class="res-hero-text">
       <span class="eyebrow">Suas respostas se aproximam de</span>
       <h1>${esc(p.name)}</h1>
-      <p class="res-match">Vocês concordam em <b>${m.same} de ${m.firm} temas</b> · ${esc(p.dates)} · ${esc(p.origin)}</p>
-      ${tie ? `<p class="res-ties">Empatado com <strong>${esc(tie.philosopher.name)}</strong>. Os dois pensam parecido com você na mesma medida.</p>` : ""}
+      <p class="res-match"><b>${m.match}% de afinidade</b> · concordam em <b>${m.same} de ${m.firm} temas</b> · ${esc(p.dates)} · ${esc(p.origin)}</p>
+      ${tie ? `<p class="res-ties">Praticamente empatado com <strong>${esc(tie.philosopher.name)}</strong> (${tie.match}%). Os dois pensam parecido com você na mesma medida.</p>` : ""}
+      ${m.rupture ? `<p class="res-rupture"><strong>Ponto de atenção:</strong> vocês se separam em <em>${esc(m.rupture)}</em>, um tema central na obra de ${esc(p.name)}.</p>` : ""}
       <p class="lead">${esc(p.bio)}</p>
       ${p.intro ? `<p class="res-intro">${p.intro}</p>` : ""}
+      <div class="res-share-row">
+        <button class="btn btn-ghost btn-small" type="button" id="copy-result-link">Copiar link do resultado</button>
+        <span class="muted" id="copy-result-status" aria-live="polite"></span>
+      </div>
       ${ideasBox(p)}
     </div>
     <div class="res-hero-rosa">${constellation(profile)}</div>
@@ -157,10 +161,70 @@ function hero(m: Match, tie: Match | undefined, profile: Profile): string {
 
 const divider = `<div class="res-divider">${meandro()}</div>`;
 
+// Linhas de pensamento próximas: a corrente do 1º filósofo + até 3 outras correntes distintas entre os próximos
+function currentsSection(top: Match, rest: Match[]): string {
+  const id = top.philosopher.id;
+  const name = top.philosopher.name;
+  const c = CORRENTES[id];
+
+  const seen = new Set<string>(c?.nome ? [c.nome] : []);
+  const nearby: { nome: string; texto: string; defende: string[] | null; sample: string; match: number }[] = [];
+  for (const m of rest) {
+    if (m.match < 55 || nearby.length >= 3) break;
+    const cm = CORRENTES[m.philosopher.id];
+    if (!cm?.nome || seen.has(cm.nome)) continue;
+    seen.add(cm.nome);
+    nearby.push({ nome: cm.nome, texto: cm.texto, defende: cm.defende, sample: m.philosopher.name, match: m.match });
+  }
+
+  if (!c && !nearby.length) return "";
+
+  const role = c?.grupo === "escola" ? `${name} fez parte desta corrente` : c?.grupo === "fundador" ? `Corrente que nasceu com ${name}` : "";
+  const source = c ? c.fontes.map((f) => (f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.titulo)}</a>` : esc(f.titulo))).join("; ") : "";
+
+  return `
+  ${divider}
+
+  <section class="res-section">
+    <div class="section-head">
+      <span class="eyebrow">Linhas de pensamento</span>
+      <h2>${c?.nome ? esc(c.nome) : "Tradições próximas às suas respostas"}</h2>
+      ${role ? `<p class="muted">${esc(role)}</p>` : ""}
+    </div>
+    ${
+      c
+        ? `<div class="card bres-current">
+      <p>${esc(c.texto)}</p>
+      ${c.defende?.length ? `<h3>O que defende</h3><ul>${c.defende.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>` : ""}
+      <p class="muted bres-current-src">${c.fontes.length > 1 ? "Fontes" : "Fonte"}: ${source}</p>
+    </div>`
+        : ""
+    }
+    ${
+      nearby.length
+        ? `<div class="res-nearby-currents">
+      <h3 class="res-branch">Outras linhas de pensamento parecidas com você</h3>
+      <ul class="res-currents-grid">
+        ${nearby
+          .map(
+            (n) => `<li class="card res-current-mini">
+          <div class="res-current-mini-head"><strong>${esc(n.nome)}</strong><span>${n.match}%</span></div>
+          <p class="muted">Via ${esc(n.sample)}</p>
+          <p>${esc(n.defende?.[0] ?? n.texto)}</p>
+        </li>`,
+          )
+          .join("")}
+      </ul>
+    </div>`
+        : ""
+    }
+  </section>`;
+}
+
 export function resultPage(profile: Profile, ranked: Match[], reviewed: number): string {
   const eligible = ranked.filter((m) => m.eligible);
   const [top, ...rest] = eligible;
-  const tie = rest[0] && Math.abs(rest[0].z - top.z) < 0.05 ? rest[0] : undefined;
+  const tie = rest[0] && Math.abs(rest[0].align - top.align) < 0.025 ? rest[0] : undefined;
   const name = top.philosopher.name;
   const gaps = themeGaps(profile, top.philosopher.id);
   const firm = gaps.filter((g) => !g.stance.s);
@@ -168,19 +232,11 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number):
   const apart = [...firm].reverse().find((g) => g.gap / 2 >= 0.5);
   const close = rest.slice(0, 6);
   const books = [top, ...rest.slice(0, 2)].filter((m) => OBRAS[m.philosopher.id]);
-  // Filósofos com poucos temas documentados: não disputam o primeiro lugar, mas aparecem quando
-  // concordam com a pessoa na maior parte do que têm (pelo menos 8 temas em comum)
-  const alike = ranked
-    .filter((m) => m.short && m.compared >= 8)
-    .map((m) => ({ m, same: m.same, total: m.firm }))
-    .filter((a) => a.total && a.same / a.total >= 0.6)
-    .slice(0, 3);
   const nemesis = eligible.at(-1)!;
   const nemesisGaps = themeGaps(profile, nemesis.philosopher.id).filter((g) => !g.stance.s).reverse().slice(0, 2);
   const answered = THEMES_BY_BRANCH.flatMap((b) => b.themes).filter((t) => profile[t] !== null);
   const undocumented = answered.filter((t) => !stanceOf(top.philosopher.id, t)).map((t) => THESIS[t].name.toLowerCase());
 
-  // Filósofos do mesmo lado da pessoa num tema, os mais próximos primeiro
   const sameSide = (t: string, v: number | null) => {
     if (v === null || Math.abs(v) < 0.15) return [];
     return PHILOSOPHERS.map((p) => ({ p, pos: positionOf(p.id, t) }))
@@ -205,7 +261,7 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number):
     </ul>
   </section>
 
-  ${currentSection(top.philosopher.id, name)}
+  ${currentsSection(top, rest)}
 
   ${divider}
 
@@ -213,7 +269,7 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number):
     <div class="section-head">
       <span class="eyebrow">Também pensam como você</span>
       <h2>Outros filósofos próximos</h2>
-      <p class="muted">Em quantos dos temas comparados vocês estão do mesmo lado.</p>
+      <p class="muted">Afinidade direcional nos temas em comum e quantas posições firmes estão do mesmo lado.</p>
     </div>
     <ul class="res-close">
       ${close
@@ -223,42 +279,15 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number):
           ${avatar(c.philosopher.name, 48)}
           <div>
             <strong>${esc(c.philosopher.name)}</strong>
-            <span class="muted">${esc(c.philosopher.dates)}</span>
-            <div class="meter"><span style="width:${share(c)}%"></span></div>
+            <span class="muted">${esc(c.philosopher.dates)} · ${c.same}/${c.firm} temas</span>
+            <div class="meter"><span style="width:${Math.max(0, Math.min(100, c.match))}%"></span></div>
           </div>
-          <b>${c.same}/${c.firm}</b>
+          <b>${c.match}%</b>
         </li>`,
         )
         .join("")}
     </ul>
   </section>
-  ${
-    alike.length
-      ? `${divider}
-  <section class="res-section">
-    <div class="section-head">
-      <span class="eyebrow">Com poucas opiniões registradas</span>
-      <h2>Quem também pensaria como você</h2>
-      <p class="muted">Estes filósofos têm posição documentada em poucos dos 27 temas. Com tão poucos temas a comparação fica instável, por isso eles não disputam o primeiro lugar. Mas, no que deixaram registrado, concordam com você na maior parte.</p>
-    </div>
-    <ul class="res-close">
-      ${alike
-        .map(
-          ({ m, same, total }) => `
-        <li class="card">
-          ${avatar(m.philosopher.name, 48)}
-          <div>
-            <strong>${esc(m.philosopher.name)}</strong>
-            <span class="muted">${esc(m.philosopher.dates)} · concordam em ${same} de ${total} temas</span>
-            ${m.agree[0] ? `<span class="bres-alike">“${esc(m.agree[0].thesis)}”</span>` : ""}
-          </div>
-        </li>`,
-        )
-        .join("")}
-    </ul>
-  </section>`
-      : ""
-  }
 
   ${divider}
 
@@ -290,8 +319,8 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number):
 
   <section class="res-section">
     <div class="section-head">
-      <span class="eyebrow">Seu oposto</span>
-      <h2>Quem mais discorda de você nos temas comparados</h2>
+      <span class="eyebrow">Contraste</span>
+      <h2>Quem mais discorda de você</h2>
     </div>
     <article class="card res-person res-nemesis">
       <div class="res-person-head">
@@ -336,7 +365,7 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number):
                 : v !== null && Math.abs(v) < 0.15
                   ? `<p class="muted">Você ficou no meio.</p>`
                   : v !== null
-                    ? `<p class="muted">Nenhum dos 20 filósofos do teste tem posição documentada do seu lado neste tema.</p>`
+                    ? `<p class="muted">Nenhum dos ${PHILOSOPHER_COUNT} filósofos do teste tem posição documentada do seu lado neste tema.</p>`
                     : ""
             }
           </article>`;
@@ -353,7 +382,7 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number):
       <span class="eyebrow">Como chegamos a este resultado</span>
     </div>
     <div class="res-coverage">
-      <p>Comparamos <strong>${top.compared} temas</strong>: só aqueles em que você respondeu e há uma posição de ${esc(name)} documentada na pesquisa, com obra e trecho. Concordar, aqui, quer dizer estar do mesmo lado do tema. A ordem dos filósofos não é só essa contagem: a conta também corrige a vantagem de quem tem poucos temas documentados, que por acaso concorda com mais gente. É um índice do site, não uma medida científica. A lista de filósofos cresce conforme a pesquisa avança; se você abrir este link no futuro, o resultado pode incluir nomes novos.</p>
+      <p>Comparamos <strong>${top.firm} temas com posição firme</strong>: só aqueles em que você respondeu e há uma posição de ${esc(name)} documentada na pesquisa. A afinidade soma quando vocês apontam para o mesmo lado, subtrai quando apontam para lados opostos e aplica uma cautela para filósofos com menos temas documentados, mantendo todos os ${PHILOSOPHER_COUNT} filósofos na disputa de forma justa. É um convite à leitura, não uma medida científica.</p>
       <p class="muted">Algumas posições são leituras debatidas entre os estudiosos. Nesses casos, o logos escolheu a interpretação que lhe parece mais sensata e a marcou como "Interpretação do logos".</p>
       ${
         undocumented.length
@@ -361,30 +390,6 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number):
           : ""
       }
       ${reviewed ? `<p class="muted">Nos ${reviewed === 1 ? "tema" : `${reviewed} temas`} em que você deu duas opiniões, a conta usou só a que você escolheu.</p>` : ""}
-    </div>
-  </section>`;
-}
-
-// A corrente de pensamento do filósofo: o nome, a relação dele com ela e, quando a pesquisa trouxer,
-// o que ela defende. Quem não tem corrente definida não ganha uma: o texto diz por quê.
-function currentSection(id: string, name: string): string {
-  const c = CORRENTES[id];
-  if (!c) return "";
-  const role = c.grupo === "escola" ? `${name} fez parte desta corrente` : c.grupo === "fundador" ? `Corrente que nasceu com ${name}` : "";
-  const source = c.fontes.map((f) => (f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.titulo)}</a>` : esc(f.titulo))).join("; ");
-  return `
-  ${divider}
-
-  <section class="res-section">
-    <div class="section-head">
-      <span class="eyebrow">Corrente de pensamento</span>
-      <h2>${c.nome ? esc(c.nome) : "Sem corrente definida"}</h2>
-      ${role ? `<p class="muted">${esc(role)}</p>` : ""}
-    </div>
-    <div class="card bres-current">
-      <p>${esc(c.texto)}</p>
-      ${c.defende?.length ? `<h3>O que defende</h3><ul>${c.defende.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>` : ""}
-      <p class="muted bres-current-src">${c.fontes.length > 1 ? "Fontes" : "Fonte"}: ${source}</p>
     </div>
   </section>`;
 }

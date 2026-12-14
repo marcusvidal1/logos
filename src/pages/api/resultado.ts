@@ -2,6 +2,7 @@
 // Não guarda nome, e-mail, endereço de IP, aparelho nem nada que identifique a pessoa.
 import type { APIRoute } from "astro";
 import { neon } from "@neondatabase/serverless";
+import { IDEIAS, CURTO } from "../../data/questions";
 
 export const prerender = false;
 
@@ -19,7 +20,10 @@ const TABLE = `
     comparados int
   )`;
 // Colunas acrescentadas depois da criação da tabela
-const COLUMNS = "alter table resultados add column if not exists continuou boolean";
+const COLUMNS = `
+  alter table resultados add column if not exists continuou boolean;
+  alter table resultados add column if not exists sentido text;
+`;
 
 let ready: Promise<unknown> | null = null;
 
@@ -41,11 +45,14 @@ export const POST: APIRoute = async ({ request }) => {
     return json(400, { ok: false });
   }
   const teste = d.teste;
-  const size = teste === "casos" || teste === "curto" ? 27 : teste === "ideias" ? 54 : 0;
+  const shortLen = CURTO.questions.length;
+  const fullLen = IDEIAS.questions.length;
+  const size = teste === "casos" || teste === "curto" ? shortLen : teste === "ideias" ? fullLen : 0;
   const respostas = typeof d.respostas === "string" ? d.respostas : "";
   const str = (v: unknown, max: number) => (typeof v === "string" && v.length <= max ? v : null);
   const int = (v: unknown) => (Number.isInteger(v) && (v as number) >= 0 && (v as number) <= 100 ? (v as number) : null);
   const proximos = Array.isArray(d.proximos) ? d.proximos.filter((p) => typeof p === "string" && p.length <= 40).slice(0, 6) : [];
+  const sentido = d.sentido === "sim" || d.sentido === "mais-ou-menos" || d.sentido === "nao" ? d.sentido : null;
   if (!size || !new RegExp(`^[0-6]{${size}}$`).test(respostas)) return json(400, { ok: false });
 
   try {
@@ -53,8 +60,8 @@ export const POST: APIRoute = async ({ request }) => {
     ready ??= sql.query(TABLE).then(() => sql.query(COLUMNS));
     await ready;
     await sql`
-      insert into resultados (teste, versao, respostas, revisao, filosofo, proximos, concordam, comparados, continuou)
-      values (${teste}, ${str(d.versao, 40) ?? ""}, ${respostas}, ${str(d.revisao, 400)}, ${str(d.filosofo, 40)}, ${proximos}, ${int(d.concordam)}, ${int(d.comparados)}, ${d.continuou === true})`;
+      insert into resultados (teste, versao, respostas, revisao, filosofo, proximos, concordam, comparados, continuou, sentido)
+      values (${teste}, ${str(d.versao, 40) ?? ""}, ${respostas}, ${str(d.revisao, 400)}, ${str(d.filosofo, 40)}, ${proximos}, ${int(d.concordam)}, ${int(d.comparados)}, ${d.continuou === true}, ${sentido})`;
     return json(200, { ok: true });
   } catch {
     ready = null;

@@ -332,5 +332,173 @@
     "url": "https://plato.stanford.edu/entries/confucius/"
    }
   ]
+ },
+ "locke": {
+  "grupo": "escola",
+  "nome": "Empirismo e Liberalismo clássico",
+  "texto": "Locke é um dos nomes centrais do empirismo britânico e o grande fundador do liberalismo político moderno.",
+  "defende": [
+   "Todo conhecimento sobre o mundo começa na experiência dos sentidos e na reflexão sobre ela.",
+   "As pessoas têm direitos naturais — vida, liberdade e propriedade — anteriores ao Estado.",
+   "O poder político só é legítimo com consentimento dos governados e limites claros."
+  ],
+  "fontes": [
+   {
+    "titulo": "John Locke — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/locke/"
+   }
+  ]
+ },
+ "hobbes": {
+  "grupo": "escola",
+  "nome": "Contratualismo",
+  "texto": "Hobbes inaugura o contratualismo moderno, explicando o Estado não por direito divino, mas por um pacto humano em busca de segurança.",
+  "defende": [
+   "Sem leis nem poder comum, a desconfiança leva ao conflito permanente.",
+   "A autoridade política nasce de um acordo entre indivíduos para garantir a paz.",
+   "A realidade e a mente podem ser explicadas em termos materiais e causais."
+  ],
+  "fontes": [
+   {
+    "titulo": "Thomas Hobbes — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/hobbes/"
+   }
+  ]
+ },
+ "seneca": {
+  "grupo": "escola",
+  "nome": "Estoicismo",
+  "texto": "Sêneca foi um dos principais nomes do estoicismo romano, focado na filosofia como arte prática para viver bem.",
+  "defende": [
+   "A virtude é o único bem verdadeiro e basta para ser feliz.",
+   "Viver bem é agir guiado pela razão, sem se deixar dominar pela raiva ou pelo medo.",
+   "O universo é ordenado por uma razão divina, da qual a nossa razão faz parte."
+  ],
+  "fontes": [
+   {
+    "titulo": "Seneca — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/seneca/"
+   },
+   {
+    "titulo": "Stoicism — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/stoicism/"
+   }
+  ]
+ },
+ "russell": {
+  "grupo": "escola",
+  "nome": "Filosofia analítica",
+  "texto": "Bertrand Russell foi um dos fundadores da filosofia analítica, que valoriza clareza lógica, argumentação rigorosa e diálogo com a ciência.",
+  "defende": [
+   "Muitos impasses filosóficos se esclarecem quando analisamos com precisão a lógica e a linguagem.",
+   "A filosofia deve caminhar junto das ciências e aceitar apenas crenças apoiadas em boas razões.",
+   "A dúvida honesta vale mais do que certezas dogmáticas."
+  ],
+  "fontes": [
+   {
+    "titulo": "Bertrand Russell — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/russell/"
+   }
+  ]
+ },
+ "bentham": {
+  "grupo": "escola",
+  "nome": "Utilitarismo",
+  "texto": "Bentham sistematizou o utilitarismo clássico, propondo reformar a moral e as leis pela régua do bem-estar coletivo.",
+  "defende": [
+   "O certo é o que produz o maior bem-estar possível para todos os afetados.",
+   "O sofrimento e o prazer de cada indivíduo contam igualmente.",
+   "Leis e costumes devem ser reformados quando causam dor desnecessária."
+  ],
+  "fontes": [
+   {
+    "titulo": "Jeremy Bentham — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/bentham/"
+   },
+   {
+    "titulo": "The History of Utilitarianism — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/utilitarianism-history/"
+   }
+  ]
+ },
+ "wollstonecraft": {
+  "grupo": "escola",
+  "nome": "Iluminismo e Feminismo filosófico",
+  "texto": "Wollstonecraft levou os ideais iluministas de razão e direitos universais até suas consequências para a igualdade das mulheres.",
+  "defende": [
+   "A capacidade racional é comum a todos os seres humanos, sem hierarquia por gênero ou nascimento.",
+   "A educação igual e a autonomia são indispensáveis para uma sociedade justa.",
+   "Direitos humanos universais valem para mulheres e homens na mesma medida."
+  ],
+  "fontes": [
+   {
+    "titulo": "Mary Wollstonecraft — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+   }
+  ]
+ },
+ "rousseau": {
+  "grupo": "escola",
+  "nome": "Contratualismo",
+  "texto": "Rousseau deu ao contratualismo uma virada democrática, ligando legitimidade política à soberania popular e à igualdade civil.",
+  "defende": [
+   "Nenhum governo é legítimo se não nasce da participação e da vontade geral dos cidadãos.",
+   "A liberdade verdadeira na sociedade é obedecer às leis que ajudamos a criar.",
+   "Instituições desiguais corrompem os laços humanos e precisam ser repensadas."
+  ],
+  "fontes": [
+   {
+    "titulo": "Jean Jacques Rousseau — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/rousseau/"
+   }
+  ]
+ },
+ "hegel": {
+  "grupo": "fundador",
+  "nome": "Idealismo alemão (Hegelianismo)",
+  "texto": "Hegel levou o idealismo alemão ao seu sistema mais abrangente e deu origem ao hegelianismo, que marcou toda a filosofia posterior.",
+  "defende": [
+   "A realidade e a história são racionais e se desenvolvem por conflitos e superações.",
+   "A liberdade individual só se completa em comunidade, dentro de instituições éticas.",
+   "Nossas ideias mudam historicamente e precisam ser compreendidas em seu tempo."
+  ],
+  "fontes": [
+   {
+    "titulo": "Georg Wilhelm Friedrich Hegel — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/hegel/"
+   }
+  ]
+ },
+ "james": {
+  "grupo": "escola",
+  "nome": "Pragmatismo",
+  "texto": "William James foi um dos criadores e grandes divulgadores do pragmatismo norte-americano.",
+  "defende": [
+   "O valor e o significado de uma ideia se medem pelas consequências práticas que ela produz na experiência.",
+   "Nenhuma teoria é definitiva: o conhecimento cresce por testes e revisões contínuas.",
+   "Em escolhas existenciais sem prova conclusiva, a ação e a crença prática podem abrir caminhos reais."
+  ],
+  "fontes": [
+   {
+    "titulo": "William James — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/james/"
+   },
+   {
+    "titulo": "Pragmatism — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/pragmatism/"
+   }
+  ]
+ },
+ "schopenhauer": {
+  "grupo": "sem-escola",
+  "nome": null,
+  "texto": "Schopenhauer seguiu um caminho independente, ligando a filosofia de Kant ao pessimismo filosófico e a ideias próximas do budismo, sem se filiar a uma escola.",
+  "defende": null,
+  "fontes": [
+   {
+    "titulo": "Arthur Schopenhauer — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/schopenhauer/"
+   }
+  ]
  }
 }

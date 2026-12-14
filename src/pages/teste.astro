@@ -10,7 +10,7 @@ import "../styles/result.css";
 const options = [
   { value: 5, key: "a", label: "Concordo totalmente" },
   { value: 4, key: "b", label: "Concordo" },
-  { value: 3, key: "c", label: "Depende" },
+  { value: 3, key: "c", label: "Depende (fico no meio)" },
   { value: 2, key: "d", label: "Discordo" },
   { value: 1, key: "e", label: "Discordo totalmente" },
 ];
@@ -134,9 +134,9 @@ const options = [
       return `<div class="q-who-side"><div class="q-who-head"><h2>${label}</h2>${arrows}</div><ul class="q-who-track">${list.map(item).join("")}</ul><p class="q-who-more">${list.length === 1 ? "1 nome" : `${list.length} nomes`}</p></div>`;
     };
     const t = TESES[theme];
-    const hi = people.filter((p) => typeof p.s.v === "number" && p.s.v >= 50);
+    const hi = people.filter((p) => typeof p.s.v === "number" && p.s.v > 50);
     const lo = people.filter((p) => typeof p.s.v === "number" && p.s.v < 50);
-    const mid = people.filter((p) => typeof p.s.v !== "number");
+    const mid = people.filter((p) => typeof p.s.v !== "number" || p.s.v === 50);
     return `
       <p class="q-context">Entre os ${NAMES} filósofos do teste, estes têm posição documentada neste tema, com a obra em que ela aparece. Os dois lados são as duas teses do tema, não exatamente a frase da pergunta.</p>
       <div class="q-sides">

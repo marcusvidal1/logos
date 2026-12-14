@@ -16,9 +16,9 @@ import "../styles/result.css";
     </section>
 
     <section class="beta" id="old" hidden>
-      <span class="eyebrow">Primeira versão</span>
-      <h1>Este resultado é da primeira versão do logos</h1>
-      <p class="lead">O teste mudou: agora são novas perguntas, sobre 27 temas, comparadas com posições documentadas de 20 filósofos. Por isso este link antigo não pode ser mostrado. Que tal refazer o teste e ver se o seu filósofo continua o mesmo?</p>
+      <span class="eyebrow">Versão anterior</span>
+      <h1>Este resultado é de uma versão anterior do logos</h1>
+      <p class="lead">O teste foi atualizado: agora são 20 temas essenciais e 30 filósofos comparados com uma conta mais justa e direta. Por isso este link antigo não pode ser mostrado. Que tal refazer o teste e ver se o seu filósofo continua o mesmo?</p>
       <button class="btn btn-primary" type="button" data-open-length>Refazer o teste <span aria-hidden="true">→</span></button>
     </section>
 
@@ -52,9 +52,9 @@ import "../styles/result.css";
     <section class="beta beta-more" id="more" hidden>
       <div class="res-divider beta-divider" aria-hidden="true"></div>
       <span class="eyebrow">Quer um resultado mais firme?</span>
-      <h2>Continue no teste de 54</h2>
+      <h2>Continue no teste de 40</h2>
       <p class="lead">
-        <span id="more-text">As 27 ideias gerais que você respondeu já entram no teste de 54. Faltam só os 27 casos concretos, e no fim você
+        <span id="more-text">As 20 ideias gerais que você respondeu já entram no teste de 40. Faltam só os 20 casos concretos, e no fim você
         vê onde a sua resposta à ideia e ao caso não batem.</span>
       </p>
       <div class="beta-actions">
@@ -64,9 +64,15 @@ import "../styles/result.css";
 
     <section class="beta beta-feedback" id="feedback" hidden>
       <div class="res-divider beta-divider" aria-hidden="true"></div>
-      <span class="eyebrow">Participe</span>
-      <h2>O logos é um projeto em construção</h2>
-      <p class="lead">Achou algo estranho no resultado, tem uma sugestão ou quer ajudar na pesquisa dos filósofos? Toda ajuda é bem-vinda.</p>
+      <span class="eyebrow">Esse resultado fez sentido?</span>
+      <h2>Conte em um toque se combinou com você</h2>
+      <div class="res-sense" id="sense-box">
+        <button class="res-sense-btn" type="button" data-sense="sim" aria-pressed="false">Sim, fez sentido</button>
+        <button class="res-sense-btn" type="button" data-sense="mais-ou-menos" aria-pressed="false">Mais ou menos</button>
+        <button class="res-sense-btn" type="button" data-sense="nao" aria-pressed="false">Não muito</button>
+        <span class="muted" id="sense-status" aria-live="polite"></span>
+      </div>
+      <p class="lead">Quer sugerir melhorias, novos filósofos ou livros? Toda ajuda é bem-vinda.</p>
       <div class="beta-actions">
         <a class="btn btn-primary" href="/#participe">Quero participar</a>
         <a class="btn btn-ghost" href="/">Fazer outro teste</a>
@@ -154,13 +160,8 @@ import "../styles/result.css";
   // Guarda o resultado de forma anônima (só respostas e resultado), uma vez, quando a pessoa acabou de
   // terminar o teste: quem só abre um link compartilhado não grava de novo
   const FRESH = "logos-novo";
+  let lastPayload: Record<string, unknown> | null = null;
   function store(review: Review, ranked: ReturnType<typeof rank>) {
-    let fresh = false;
-    try {
-      fresh = sessionStorage.getItem(FRESH) === code;
-      if (fresh) sessionStorage.removeItem(FRESH);
-    } catch {}
-    if (!fresh) return;
     const eligible = ranked.filter((m) => m.eligible);
     const top = eligible[0];
     let continuou = false;
@@ -168,7 +169,7 @@ import "../styles/result.css";
       continuou = part === "full" && sessionStorage.getItem("logos-continuou") === "1";
       sessionStorage.removeItem("logos-continuou");
     } catch {}
-    const body = {
+    lastPayload = {
       teste: part === "cases" ? "casos" : part === "ideas" ? "curto" : "ideias",
       continuou,
       versao: params.get("b") ?? "",
@@ -179,7 +180,13 @@ import "../styles/result.css";
       concordam: top?.same ?? null,
       comparados: top?.firm ?? null,
     };
-    fetch("/api/resultado", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body), keepalive: true }).catch(() => {});
+    let fresh = false;
+    try {
+      fresh = sessionStorage.getItem(FRESH) === code;
+      if (fresh) sessionStorage.removeItem(FRESH);
+    } catch {}
+    if (!fresh) return;
+    fetch("/api/resultado", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(lastPayload), keepalive: true }).catch(() => {});
   }
 
   function showResult(original: number[], review: Review) {
@@ -194,28 +201,58 @@ import "../styles/result.css";
     $("full").innerHTML = resultPage(profile, ranked, Object.keys(review).length);
     $("full").hidden = false;
     document.title = `${ranked[0].philosopher.name} · logos`;
+    const copyBtn = document.getElementById("copy-result-link");
+    const copyStatus = document.getElementById("copy-result-status");
+    copyBtn?.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(location.href);
+        if (copyStatus) copyStatus.textContent = "Link copiado!";
+      } catch {
+        if (copyStatus) copyStatus.textContent = "Copie o endereço na barra do navegador.";
+      }
+    });
   }
 
-  // Teste de 27 (&m=curto): só as ideias gerais, e os casos entram como não respondidos.
-  // Links antigos do teste de 27 (&m=casos) tinham só os casos.
+  document.getElementById("sense-box")?.addEventListener("click", (e) => {
+    const btn = (e.target as HTMLElement).closest<HTMLButtonElement>(".res-sense-btn");
+    if (!btn) return;
+    const sentido = btn.dataset.sense;
+    document.querySelectorAll<HTMLButtonElement>(".res-sense-btn").forEach((b) => {
+      b.setAttribute("aria-pressed", String(b === btn));
+      b.disabled = true;
+    });
+    const status = document.getElementById("sense-status");
+    if (status) status.textContent = "Obrigado! Isso ajuda a melhorar o teste.";
+    if (lastPayload && sentido) {
+      fetch("/api/resultado", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ ...lastPayload, sentido }),
+        keepalive: true,
+      }).catch(() => {});
+    }
+  });
+
+  // Teste de 20 (&m=curto): só as ideias gerais, e os casos entram como não respondidos.
+  // Links com &m=casos têm só os casos.
   const m = params.get("m");
   const part: Part = m === "casos" ? "cases" : m === "curto" ? "ideas" : "full";
   const size = part === "full" ? IDEIAS.questions.length : part === "cases" ? IDEIAS.questions.length - CASES_FROM : CASES_FROM;
   const code = params.get("r") ?? "";
   const valid = new RegExp(`^[0-${UNCLEAR}]{${size}}$`).test(code);
-  // Link da primeira versão do site (sem a marca b= do teste novo, ou de outro tamanho)
+  // Link de versão anterior do site (sem a marca b= do teste novo, ou de outro tamanho)
   if (code && !(valid && params.has("b"))) {
     $("intro").hidden = true;
     $("old").hidden = false;
   } else if (valid) {
     const given = code.split("").map(Number);
-    // No teste de 27, convida a continuar no de 54 levando as respostas que a pessoa já deu
+    // No teste de 20, convida a continuar no de 40 levando as respostas que a pessoa já deu
     if (part !== "full") {
       $("more").hidden = false;
       $<HTMLAnchorElement>("more-link").href = `/teste?modo=ideias#${part === "cases" ? "c" : "i"}=${code}`;
       if (part === "cases")
         $("more-text").textContent =
-          "Os 27 casos que você respondeu já entram no teste de 54. Faltam só as 27 ideias gerais, e no fim você vê onde a sua resposta à ideia e ao caso não batem.";
+          "Os 20 casos que você respondeu já entram no teste de 40. Faltam só as 20 ideias gerais, e no fim você vê onde a sua resposta à ideia e ao caso não batem.";
     }
     const blank = new Array(CASES_FROM).fill(UNCLEAR);
     const answers = part === "cases" ? [...blank, ...given] : part === "ideas" ? [...given, ...blank] : given;

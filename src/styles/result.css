@@ -201,24 +201,25 @@
 
 .book-spine {
   flex: none;
-  width: 58px;
-  height: 86px;
+  width: 62px;
+  min-height: 88px;
   border-radius: 4px 8px 8px 4px;
   background: var(--primary);
   color: var(--primary-ink);
   display: grid;
   place-items: center;
-  padding: 6px;
+  padding: 8px 6px;
   box-shadow: inset 5px 0 0 rgb(0 0 0 / 0.18);
-  overflow: hidden;
 }
 
 .book-spine span {
   font-family: var(--font-display);
-  font-size: 0.56rem;
+  font-size: 0.52rem;
   font-weight: 600;
   line-height: 1.2;
   text-align: center;
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
 
 .res-branch {
@@ -242,9 +243,9 @@
 
 .res-axis {
   padding: 18px;
-  display: grid;
+  display: flex;
+  flex-direction: column;
   gap: 12px;
-  align-content: start;
 }
 
 .res-axis-q {
@@ -254,6 +255,7 @@
 }
 
 .res-axis-side {
+  margin-top: auto;
   padding-top: 12px;
   border-top: 1px solid var(--line);
   display: grid;
@@ -488,4 +490,106 @@
   background: var(--gold-soft);
   color: var(--ink-2);
   font-size: 0.82rem;
+}
+
+.res-rupture {
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  background: var(--gold-soft);
+  color: var(--ink-2);
+  font-size: 0.9rem;
+  border-left: 3px solid var(--accent);
+}
+
+.res-share-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.res-nearby-currents {
+  margin-top: 24px;
+}
+
+.res-currents-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+@media (min-width: 720px) {
+  .res-currents-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .res-current-mini {
+    grid-template-rows: subgrid;
+    grid-row: span 3;
+  }
+}
+
+.res-current-mini {
+  padding: 18px;
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+
+.res-current-mini-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.res-current-mini-head strong {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--ink);
+}
+
+.res-current-mini-head span {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--accent);
+}
+
+.res-current-mini p:last-child {
+  font-size: 0.9rem;
+  color: var(--ink-2);
+}
+
+.res-sense {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.res-sense-btn {
+  font: inherit;
+  font-size: 0.88rem;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.res-sense-btn:hover,
+.res-sense-btn:focus-visible {
+  border-color: var(--primary);
+}
+
+.res-sense-btn[aria-pressed="true"] {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--primary-ink);
 }

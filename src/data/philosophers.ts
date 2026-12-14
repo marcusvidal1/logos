@@ -185,6 +185,14 @@ export const PHILOSOPHERS: Philosopher[] = [
     bio: "Reformador que queria uma moral calculável: somar prazeres e dores de todos os afetados. Criticou a punição de relações sexuais consentidas e defendeu os animais: a questão não é se podem raciocinar, mas se podem sofrer.",
   },
   {
+    id: "wollstonecraft",
+    name: "Mary Wollstonecraft",
+    dates: "1759–1797",
+    origin: "Londres",
+    idea: "Não desejo que as mulheres tenham poder sobre os homens, mas sobre si mesmas.",
+    bio: "Filósofa e escritora iluminista, pioneira na defesa dos direitos das mulheres. Argumentou que a desigualdade entre homens e mulheres não vem da natureza, mas da educação e das instituições.",
+  },
+  {
     id: "hegel",
     name: "G. W. F. Hegel",
     dates: "1770–1831",

@@ -44,17 +44,6 @@
   "understand": "A pergunta é só se a liberdade existe, não como ela funciona. Agir sem ninguém obrigando nem sempre basta para chamar uma decisão de livre. Se tudo tem uma causa é outra pergunta do teste."
  },
  {
-  "id": "T-05",
-  "version": "teses-5:E29:p100:78",
-  "dim": "E29",
-  "dir": 1,
-  "branchName": "Política, justiça e sociedade",
-  "themeName": "Liberdade política e dano",
-  "scene": "",
-  "text": "O governo pode proibir um adulto de fazer algo só para protegê-lo de si mesmo.",
-  "understand": "A pergunta não é se a escolha é boa ou ruim. É se o governo pode proibi-la quando só a própria pessoa corre risco e ela sabe disso. Proibir para proteger outras pessoas é outra questão."
- },
- {
   "id": "T-06",
   "version": "teses-5:E11:p0:67",
   "dim": "E11",
@@ -132,17 +121,6 @@
   "understand": "Consequências são tudo o que a ação causa: quem sai ganhando, quem sofre e quanto. A pergunta é se isso é tudo o que conta, ou se há coisas que não se fazem com ninguém, seja qual for o resultado."
  },
  {
-  "id": "T-13",
-  "version": "teses-5:E05:p100:117",
-  "dim": "E05",
-  "dir": 1,
-  "branchName": "Mente, identidade e liberdade",
-  "themeName": "Experiência consciente",
-  "scene": "",
-  "text": "Mesmo que a ciência soubesse tudo sobre o cérebro, faltaria explicar como é, para quem prova, sentir o gosto do café.",
-  "understand": "A pergunta é se saber tudo o que acontece no cérebro de alguém bastaria para saber como é, para essa pessoa, sentir algo. Quem diz que bastaria não nega que a experiência exista: diz que ela é o próprio funcionamento do cérebro."
- },
- {
   "id": "T-14",
   "version": "teses-5:E26:p100:72",
   "dim": "E26",
@@ -152,17 +130,6 @@
   "scene": "",
   "text": "Devemos mais à nossa família e aos nossos amigos do que a desconhecidos.",
   "understand": "A pergunta é se o vínculo, sozinho, dá uma razão para dar prioridade a alguém quando todo o resto é igual. Não se trata de nacionalidade, nem de comparar uma necessidade grande com uma pequena."
- },
- {
-  "id": "T-15",
-  "version": "teses-5:E13:p100:50",
-  "dim": "E13",
-  "dir": 1,
-  "branchName": "Conhecimento e verdade",
-  "themeName": "Conhecimento e possibilidade de erro",
-  "scene": "",
-  "text": "Podemos saber algo mesmo sem ter certeza absoluta.",
-  "understand": "Nas duas respostas, só se sabe o que é verdade. A pergunta é quanta certeza é preciso ter para chamar uma crença de conhecimento: toda chance de erro precisa estar excluída, ou basta ter boas razões?"
  },
  {
   "id": "T-16",
@@ -196,39 +163,6 @@
   "scene": "",
   "text": "Sentir raiva diante de uma injustiça pode ser certo, na medida justa.",
   "understand": "Todos condenam a raiva descontrolada. A pergunta é se a raiva na medida certa tem lugar numa vida boa, ou se o ideal é combater a injustiça sem ela, com firmeza e calma."
- },
- {
-  "id": "T-19",
-  "version": "teses-5:E06:p100:94",
-  "dim": "E06",
-  "dir": 1,
-  "branchName": "Mente, identidade e liberdade",
-  "themeName": "Identidade pessoal",
-  "scene": "",
-  "text": "Ter as mesmas lembranças e o mesmo jeito não basta para alguém continuar sendo a mesma pessoa.",
-  "understand": "A pergunta é o que precisa continuar, ao longo da vida, para você continuar sendo você. Ser parecido não é o mesmo que ser o mesmo: duas coisas podem ser idênticas e ainda assim ser duas. O \"mesmo ser\" pode ser o corpo ou a alma."
- },
- {
-  "id": "T-20",
-  "version": "teses-5:E30:p0:97",
-  "dim": "E30",
-  "dir": -1,
-  "branchName": "Política, justiça e sociedade",
-  "themeName": "Justiça distributiva",
-  "scene": "",
-  "text": "Uma riqueza total maior pode valer mais do que deixar os mais pobres na melhor situação possível.",
-  "understand": "As duas respostas podem defender ajudar os pobres. A pergunta é o que vem primeiro quando os dois objetivos se chocam: aumentar a riqueza de todos somada ou melhorar ao máximo a vida de quem está pior."
- },
- {
-  "id": "T-21",
-  "version": "teses-5:E18:p100:129",
-  "dim": "E18",
-  "dir": 1,
-  "branchName": "Linguagem, lógica e ciência",
-  "themeName": "Realismo científico",
-  "scene": "",
-  "text": "Quando uma teoria científica funciona bem, devemos acreditar que existem as coisas invisíveis que ela descreve, como os elétrons.",
-  "understand": "A pergunta não é se a ciência funciona: as duas respostas aceitam que ela acerta as previsões. É se, além disso, devemos acreditar que existem as coisas que ela descreve e que ninguém observa diretamente."
  },
  {
   "id": "T-22",
@@ -273,17 +207,6 @@
   "scene": "",
   "text": "Para saber o que é certo fazer, o melhor guia é perguntar o que faria uma pessoa de bom caráter.",
   "understand": "Todos concordam que o caráter importa. A pergunta é o que vem primeiro: as virtudes definem o que é certo, ou o que é certo define o que são as virtudes?"
- },
- {
-  "id": "T-26",
-  "version": "teses-5:E27:p0:123",
-  "dim": "E27",
-  "dir": -1,
-  "branchName": "Ética e vida boa",
-  "themeName": "Consideração dos animais",
-  "scene": "",
-  "text": "O sofrimento de um animal, sozinho, não cria um dever com ele; maltratá-lo é errado pelo que isso faz com os seres humanos.",
-  "understand": "As duas respostas condenam a crueldade. A pergunta é por quê: o sofrimento do animal importa por si mesmo, ou só pelo que a crueldade revela ou provoca nos humanos? Levar o animal em conta não é dar a ele os mesmos direitos de uma pessoa."
  },
  {
   "id": "T-27",
@@ -339,17 +262,6 @@
   "scene": "Você pesa os prós e os contras e aceita um emprego em outra cidade. Mas tudo o que pesou na decisão veio de antes e não foi escolhido por você: o salário, a sua família, o seu jeito de ser.",
   "text": "Nessa escolha, eu fui livre de verdade.",
   "understand": "Caso criado para o logos. O tema: Há decisões que tomamos livremente?"
- },
- {
-  "id": "T-32",
-  "version": "teses-5:E29:caso:289",
-  "dim": "E29",
-  "dir": -1,
-  "branchName": "Política, justiça e sociedade",
-  "themeName": "Liberdade política e dano",
-  "scene": "Uma pessoa vai atravessar uma ponte que pode cair. Um guarda da prefeitura avisa do risco, e ela responde que sabe e quer atravessar mesmo assim. Ela é adulta, e só ela pode se machucar.",
-  "text": "O governo não deve proibir um adulto de fazer algo que só põe em risco ele mesmo, se ele sabe do risco.",
-  "understand": "Cena adaptada de John Stuart Mill, Sobre a liberdade (1859), cap. V. O tema: Quando podemos limitar escolhas de adultos?"
  },
  {
   "id": "T-33",
@@ -429,17 +341,6 @@
   "understand": "Cena adaptada de Judith Jarvis Thomson (1976), a versão da passarela do problema do bonde. O tema: Um resultado melhor pode justificar qualquer ação?"
  },
  {
-  "id": "T-40",
-  "version": "teses-5:E05:caso:259",
-  "dim": "E05",
-  "dir": -1,
-  "branchName": "Mente, identidade e liberdade",
-  "themeName": "Experiência consciente",
-  "scene": "Mary é cientista e sabe tudo o que a física diz sobre as cores, mas sempre viveu num quarto em preto e branco. Um dia, ela sai e vê um tomate vermelho pela primeira vez.",
-  "text": "Ela não aprende nenhum fato novo: só passa a viver por dentro o que a física já descrevia.",
-  "understand": "Cena adaptada de Frank Jackson, Qualia epifenomenais (1982). O tema: Uma explicação física completa esgotaria a experiência de sentir?"
- },
- {
   "id": "T-41",
   "version": "teses-5:E26:caso:167",
   "dim": "E26",
@@ -449,17 +350,6 @@
   "scene": "Uma casa pega fogo e você só consegue salvar uma de duas pessoas da mesma idade: o seu irmão ou um desconhecido.",
   "text": "Ser meu irmão não me dá uma razão a mais para salvá-lo.",
   "understand": "Cena adaptada de Bernard Williams, Pessoas, caráter e moralidade (1976). O tema: Devemos mais aos próximos do que aos desconhecidos?"
- },
- {
-  "id": "T-42",
-  "version": "teses-5:E13:caso:195",
-  "dim": "E13",
-  "dir": -1,
-  "branchName": "Conhecimento e verdade",
-  "themeName": "Conhecimento e possibilidade de erro",
-  "scene": "Agora você tem certeza de que está acordado. Mas, nos sonhos, também tinha. Nenhum sinal exclui de vez a chance de estar sonhando.",
-  "text": "Se não posso excluir isso, não sei de verdade que estou acordado.",
-  "understand": "Cena adaptada de Descartes, Meditações (1641), I. O tema: Falibilidade e requisitos do conhecimento"
  },
  {
   "id": "T-43",
@@ -493,39 +383,6 @@
   "scene": "Alguém ataca os seus pais na sua frente. Você pode defendê-los com toda a força sentindo raiva, ou com a mesma força mantendo a calma.",
   "text": "Aqui, como em qualquer caso, o melhor é agir sem raiva.",
   "understand": "Cena adaptada de Sêneca, Sobre a ira, I.12. O tema: É melhor superar a raiva ou senti-la na medida adequada?"
- },
- {
-  "id": "T-46",
-  "version": "teses-5:E06:caso:220",
-  "dim": "E06",
-  "dir": -1,
-  "branchName": "Mente, identidade e liberdade",
-  "themeName": "Identidade pessoal",
-  "scene": "Uma máquina desfaz o seu corpo na Terra e monta em Marte um corpo igual, com as mesmas lembranças e o mesmo jeito. Quem acorda lá não percebe diferença nenhuma.",
-  "text": "Quem acorda em Marte é a mesma pessoa que entrou na máquina.",
-  "understand": "Cena adaptada de Derek Parfit, Razões e pessoas (1984), o teletransporte. O tema: O que precisaria continuar para você continuar sendo você?"
- },
- {
-  "id": "T-47",
-  "version": "teses-5:E30:caso:293",
-  "dim": "E30",
-  "dir": 1,
-  "branchName": "Política, justiça e sociedade",
-  "themeName": "Justiça distributiva",
-  "scene": "Você vai escolher as regras de uma sociedade sem saber se vai nascer rico ou pobre. Pode escolher regras que deixam os mais pobres o melhor possível, ou regras que geram mais riqueza no total, com mais desigualdade.",
-  "text": "As regras justas são as que deixam os mais pobres na melhor situação possível.",
-  "understand": "Cena adaptada de John Rawls, Uma teoria da justiça (1971), o véu da ignorância. O tema: O que torna justa uma organização econômica?"
- },
- {
-  "id": "T-48",
-  "version": "teses-5:E18:caso:275",
-  "dim": "E18",
-  "dir": -1,
-  "branchName": "Linguagem, lógica e ciência",
-  "themeName": "Realismo científico",
-  "scene": "Um cientista explica uma doença por seres pequenos demais para ver. A teoria funciona: prevê quem adoece e como evitar. Anos depois, ainda não há microscópio que mostre esses seres.",
-  "text": "Enquanto ninguém conseguir vê-los, basta usar a teoria, sem acreditar que esses seres existem.",
-  "understand": "Cena adaptada de Grover Maxwell (1962), a história dos crobes. O tema: Aceitar uma teoria exige acreditar em suas entidades inobserváveis?"
  },
  {
   "id": "T-49",
@@ -570,17 +427,6 @@
   "scene": "Você precisa tomar uma decisão difícil e pode pedir ajuda a um de dois guias. Um é um livro com as regras morais mais bem pensadas que já existiram. O outro é uma pessoa que todos conhecem como sábia e boa, mas que não sabe explicar as próprias decisões por regras.",
   "text": "Eu confiaria mais no livro de regras do que na pessoa sábia.",
   "understand": "Caso criado para o logos. O tema: Prioridade justificativa da virtude"
- },
- {
-  "id": "T-53",
-  "version": "teses-5:E27:caso:200",
-  "dim": "E27",
-  "dir": 1,
-  "branchName": "Ética e vida boa",
-  "themeName": "Consideração dos animais",
-  "scene": "Alguém machuca um cachorro de rua, sozinho, sem ninguém ver. O cachorro não sabe o que é um direito nem pode retribuir nada.",
-  "text": "Isso é errado pelo que o cachorro sofre, mesmo sem afetar nenhum ser humano.",
-  "understand": "Caso criado para o logos, a partir de Jeremy Bentham (1789): a pergunta não é se podem raciocinar, mas se podem sofrer. O tema: A capacidade de sofrer já dá uma razão moral para proteger um ser?"
  },
  {
   "id": "T-54",

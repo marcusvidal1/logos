@@ -158,5 +158,85 @@
   "editora": "Editora Unesp",
   "ano": 2012,
   "url": "https://editoraunesp.com.br/catalogo/9788539302277,os-analectos"
+ },
+ "locke": {
+  "titulo": "Segundo tratado sobre o governo",
+  "autor": "John Locke",
+  "porque": "Texto direto e influente que apresenta direitos naturais, consentimento e direito de resistência de forma muito acessível para quem está começando.",
+  "editora": "WMF Martins Fontes / Editora Vozes",
+  "ano": "",
+  "url": ""
+ },
+ "hobbes": {
+  "titulo": "Leviatã",
+  "autor": "Thomas Hobbes",
+  "porque": "Os capítulos iniciais e os da parte II (especialmente o XIII e o XVII) apresentam com clareza impressionante sua visão da natureza humana e do Estado.",
+  "editora": "Martins Fontes / Editora Vozes",
+  "ano": "",
+  "url": ""
+ },
+ "seneca": {
+  "titulo": "Sobre a brevidade da vida",
+  "autor": "Sêneca",
+  "porque": "Um ensaio curto, envolvente e muito atual sobre como usamos o tempo, o foco e a tranquilidade — uma das melhores portas de entrada para o estoicismo.",
+  "editora": "Penguin-Companhia / L&PM Pocket",
+  "ano": "",
+  "url": ""
+ },
+ "russell": {
+  "titulo": "Os problemas da filosofia",
+  "autor": "Bertrand Russell",
+  "porque": "Escrito justamente para iniciantes, apresenta de modo cristalino dúvidas sobre realidade, conhecimento, ciência e o valor de filosofar.",
+  "editora": "Edições 70 / Gradiva",
+  "ano": "",
+  "url": ""
+ },
+ "bentham": {
+  "titulo": "Uma introdução aos princípios da moral e da legislação",
+  "autor": "Jeremy Bentham",
+  "porque": "Nos primeiros capítulos, Bentham explica sem rodeios o princípio da utilidade e como avaliar ações e leis pelo bem-estar que produzem.",
+  "editora": "Coleção Os Pensadores (Abril Cultural)",
+  "ano": "",
+  "url": ""
+ },
+ "wollstonecraft": {
+  "titulo": "Reivindicação dos direitos da mulher",
+  "autor": "Mary Wollstonecraft",
+  "porque": "Obra fundadora sobre igualdade, educação e autonomia racional, escrita com energia e clareza que continuam surpreendentemente atuais.",
+  "editora": "Boitempo Editorial",
+  "ano": "",
+  "url": ""
+ },
+ "rousseau": {
+  "titulo": "Do contrato social",
+  "autor": "Jean-Jacques Rousseau",
+  "porque": "Livro curto e marcante sobre liberdade, igualdade e o que torna um governo legítimo — uma das grandes obras da filosofia política.",
+  "editora": "Penguin-Companhia / L&PM",
+  "ano": "",
+  "url": ""
+ },
+ "hegel": {
+  "titulo": "Introdução à filosofia da história",
+  "autor": "G. W. F. Hegel",
+  "porque": "Mais acessível do que a Fenomenologia ou a Lógica, mostra como Hegel enxerga a razão e a liberdade se desenvolvendo através da história.",
+  "editora": "Editora UnB / Civilização Brasileira",
+  "ano": "",
+  "url": ""
+ },
+ "james": {
+  "titulo": "Pragmatismo",
+  "autor": "William James",
+  "porque": "Nascido de palestras para o público geral, explica num estilo vivo e bem-humorado como avaliar ideias pelas diferenças práticas que fazem na vida.",
+  "editora": "Coleção Os Pensadores (Abril Cultural)",
+  "ano": "",
+  "url": ""
+ },
+ "schopenhauer": {
+  "titulo": "Aforismos para a sabedoria de vida",
+  "autor": "Arthur Schopenhauer",
+  "porque": "Escrito em linguagem direta e cheia de observações agudas sobre felicidade, solidão e temperamento, é a melhor entrada antes de sua obra principal.",
+  "editora": "WMF Martins Fontes",
+  "ano": "",
+  "url": ""
  }
 }

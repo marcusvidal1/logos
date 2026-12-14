@@ -31,14 +31,6 @@
   "p100": "Pelo menos algumas das nossas decisões são realmente livres.",
   "p0": "Nenhuma decisão humana é realmente livre; ela só parece ser."
  },
- "E29": {
-  "name": "Liberdade política e dano",
-  "entry": "Quando podemos limitar escolhas de adultos?",
-  "branch": "Política, justiça e sociedade",
-  "branchId": "R06",
-  "p100": "O governo pode proibir um adulto de fazer algo só para protegê-lo de si mesmo.",
-  "p0": "Se uma escolha só prejudica quem a faz, um adulto bem informado deve poder fazê-la."
- },
  "E11": {
   "name": "Conhecimento sem observação",
   "entry": "Podemos conhecer algumas verdades sem confirmá-las pela observação?",
@@ -95,14 +87,6 @@
   "p100": "Há coisas que não se deve fazer nem para conseguir um resultado melhor.",
   "p0": "Uma ação é certa ou errada só pelas consequências que ela produz."
  },
- "E05": {
-  "name": "Experiência consciente",
-  "entry": "Uma explicação física completa esgotaria a experiência de sentir?",
-  "branch": "Mente, identidade e liberdade",
-  "branchId": "R02",
-  "p100": "Mesmo que a ciência soubesse tudo sobre o cérebro, faltaria explicar como é, para quem prova, sentir o gosto do café.",
-  "p0": "Sentir algo, como o gosto do café, é um fato físico do cérebro como qualquer outro."
- },
  "E26": {
   "name": "Obrigações especiais",
   "entry": "Devemos mais aos próximos do que aos desconhecidos?",
@@ -110,14 +94,6 @@
   "branchId": "R05",
   "p100": "Devemos mais à nossa família e aos nossos amigos do que a desconhecidos.",
   "p0": "Não temos mais deveres com a família e os amigos do que com desconhecidos."
- },
- "E13": {
-  "name": "Conhecimento e possibilidade de erro",
-  "entry": "Falibilidade e requisitos do conhecimento",
-  "branch": "Conhecimento e verdade",
-  "branchId": "R03",
-  "p100": "Podemos saber algo mesmo sem ter certeza absoluta.",
-  "p0": "Só sabemos algo de verdade quando não existe nenhuma chance de estarmos enganados."
  },
  "E38": {
   "name": "Fé e evidência",
@@ -142,30 +118,6 @@
   "branchId": "R05",
   "p100": "O ideal é não sentir raiva, mesmo diante de uma injustiça.",
   "p0": "Sentir raiva diante de uma injustiça pode ser certo, na medida justa."
- },
- "E06": {
-  "name": "Identidade pessoal",
-  "entry": "O que precisaria continuar para você continuar sendo você?",
-  "branch": "Mente, identidade e liberdade",
-  "branchId": "R02",
-  "p100": "Ter as mesmas lembranças e o mesmo jeito não basta para alguém continuar sendo a mesma pessoa.",
-  "p0": "Continuar sendo a mesma pessoa é ter lembranças, personalidade e experiências ligadas umas às outras; não precisa de mais nada."
- },
- "E30": {
-  "name": "Justiça distributiva",
-  "entry": "O que torna justa uma organização econômica?",
-  "branch": "Política, justiça e sociedade",
-  "branchId": "R06",
-  "p100": "Uma economia é mais justa quando deixa os mais pobres na melhor situação possível, mesmo que a riqueza total seja menor.",
-  "p0": "Uma riqueza total maior pode valer mais do que deixar os mais pobres na melhor situação possível."
- },
- "E18": {
-  "name": "Realismo científico",
-  "entry": "Aceitar uma teoria exige acreditar em suas entidades inobserváveis?",
-  "branch": "Linguagem, lógica e ciência",
-  "branchId": "R04",
-  "p100": "Quando uma teoria científica funciona bem, devemos acreditar que existem as coisas invisíveis que ela descreve, como os elétrons.",
-  "p0": "Uma teoria científica pode ser aceita porque acerta o que observamos, sem que seja preciso acreditar no que ela diz sobre o que não se vê."
  },
  "E40": {
   "name": "Sentido da vida",
@@ -198,14 +150,6 @@
   "branchId": "R05",
   "p100": "Para saber o que é certo fazer, o melhor guia é perguntar o que faria uma pessoa de bom caráter.",
   "p0": "O que é certo fazer vem de regras ou de consequências; ter bom caráter é ter o hábito de segui-las."
- },
- "E27": {
-  "name": "Consideração dos animais",
-  "entry": "A capacidade de sofrer já dá uma razão moral para proteger um ser?",
-  "branch": "Ética e vida boa",
-  "branchId": "R05",
-  "p100": "Se um animal pode sofrer, isso já é uma razão para levar em conta o que ele sente.",
-  "p0": "O sofrimento de um animal, sozinho, não cria um dever com ele; maltratá-lo é errado pelo que isso faz com os seres humanos."
  },
  "E32": {
   "name": "Obediência e desobediência",
