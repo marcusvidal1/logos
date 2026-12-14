@@ -73,7 +73,7 @@
  },
  "E35": {
   "name": "Beleza e gosto",
-  "entry": "Dependência da beleza em relação à sensibilidade",
+  "entry": "A beleza está nas coisas ou nos olhos de quem vê?",
   "branch": "Arte, beleza e interpretação",
   "branchId": "R07",
   "p100": "Algumas coisas são belas em si mesmas, mesmo que ninguém as aprecie.",
@@ -145,7 +145,7 @@
  },
  "E24": {
   "name": "Caráter e virtude",
-  "entry": "Prioridade justificativa da virtude",
+  "entry": "O certo vem de regras ou do bom caráter?",
   "branch": "Ética e vida boa",
   "branchId": "R05",
   "p100": "Para saber o que é certo fazer, o melhor guia é perguntar o que faria uma pessoa de bom caráter.",

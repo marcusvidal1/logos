@@ -320,14 +320,14 @@
  },
  {
   "id": "T-38",
-  "version": "teses-5:E35:caso:316",
+  "version": "teses-6:E35:caso:316",
   "dim": "E35",
   "dir": -1,
   "branchName": "Arte, beleza e interpretação",
   "themeName": "Beleza e gosto",
   "scene": "Dois provadores dizem que um vinho tem um leve gosto de couro e de ferro, e todos riem. Quando o barril se esvazia, aparece no fundo uma chave presa numa correia de couro. Eles tinham o gosto mais apurado. Mas apurado para notar o que havia no vinho, ou para achá-lo belo?",
   "text": "A beleza está em quem aprecia, não na coisa.",
-  "understand": "Cena adaptada de David Hume, Do padrão do gosto (1757), que retoma uma história de Dom Quixote. O tema: Dependência da beleza em relação à sensibilidade"
+  "understand": "Cena adaptada de David Hume, Do padrão do gosto (1757), que retoma uma história de Dom Quixote. O tema: A beleza está nas coisas ou nos olhos de quem vê?"
  },
  {
   "id": "T-39",
@@ -353,25 +353,25 @@
  },
  {
   "id": "T-43",
-  "version": "teses-5:E38:caso:233",
+  "version": "teses-6:E38:caso:233",
   "dim": "E38",
   "dir": 1,
   "branchName": "Religião, morte e sentido da vida",
   "themeName": "Fé e evidência",
-  "scene": "Pascal dizia: se Deus existe e você crê, ganha tudo; se não existe, perde pouco. Então vale apostar na fé. Por outro lado, crer não parece algo que se escolhe como numa aposta.",
-  "text": "Diante disso, é razoável escolher crer, mesmo sem provas.",
-  "understand": "Cena adaptada de Blaise Pascal, Pensamentos (1670), a aposta. O tema: É legítimo crer além do que as evidências decidem?"
+  "scene": "Uma pessoa confia profundamente em algo maior que dá sentido à sua vida, mas sabe que não existe prova científica para isso. Um amigo diz que, sem provas, ela deveria abandonar essa crença.",
+  "text": "É legítimo manter essa crença mesmo sem provas.",
+  "understand": "Cena inspirada no debate entre William Clifford e William James sobre o direito de crer. O tema: É legítimo crer além do que as evidências decidem?"
  },
  {
   "id": "T-44",
-  "version": "teses-5:E34:caso:287",
+  "version": "teses-6:E34:caso:287",
   "dim": "E34",
   "dir": -1,
   "branchName": "Política, justiça e sociedade",
   "themeName": "Mudança das instituições",
-  "scene": "Para Burke, a sociedade é um acordo entre os vivos, os mortos e os que vão nascer, e por isso não pertence só a quem vive hoje. Paine respondeu que os vivos não devem ser governados pelos mortos.",
+  "scene": "Um país vive há gerações sob instituições antigas que mantêm a estabilidade, mas também preservam injustiças profundas. Um grupo quer corrigi-las aos poucos para não destruir o que funciona; outro diz que só trocando o sistema na base a injustiça acaba.",
   "text": "Mesmo numa sociedade injusta, as instituições devem ser mudadas aos poucos, sem derrubá-las.",
-  "understand": "Edmund Burke, Reflexões sobre a revolução na França (1790); Thomas Paine, Os direitos do homem (1791). O tema: Quando vale transformar instituições herdadas?"
+  "understand": "Inspirado no debate clássico entre Edmund Burke e Thomas Paine sobre reforma e ruptura. O tema: Quando vale transformar instituições herdadas?"
  },
  {
   "id": "T-45",
@@ -408,25 +408,25 @@
  },
  {
   "id": "T-51",
-  "version": "teses-5:E31:caso:249",
+  "version": "teses-6:E31:caso:249",
   "dim": "E31",
   "dir": 1,
   "branchName": "Política, justiça e sociedade",
   "themeName": "Legitimidade política",
-  "scene": "Uma pessoa é levada dormindo para um navio e acorda em alto-mar. Ela só poderia sair pulando na água, então fica e obedece ao capitão. O navio, porém, precisa de alguém no comando.",
-  "text": "Se ela não pôde escolher, o capitão não tem o direito de mandar nela.",
-  "understand": "Cena adaptada de David Hume, Do contrato original (1748). O tema: O que dá a um governo o direito de governar?"
+  "scene": "Imagine um país governado há anos por um grupo de especialistas muito competentes. Eles nunca foram eleitos nem autorizados pela população, mas a economia vai bem, há segurança e a vida melhorou para quase todos.",
+  "text": "Mesmo governando bem, esse grupo não tem o direito de mandar sem a autorização do povo.",
+  "understand": "Caso criado para o logos, contrapondo o governo dos sábios (como em Platão) ao consentimento dos governados (como em Locke e Rousseau). O tema: O que dá a um governo o direito de governar?"
  },
  {
   "id": "T-52",
-  "version": "teses-5:E24:caso:325",
+  "version": "teses-6:E24:caso:325",
   "dim": "E24",
   "dir": -1,
   "branchName": "Ética e vida boa",
   "themeName": "Caráter e virtude",
   "scene": "Você precisa tomar uma decisão difícil e pode pedir ajuda a um de dois guias. Um é um livro com as regras morais mais bem pensadas que já existiram. O outro é uma pessoa que todos conhecem como sábia e boa, mas que não sabe explicar as próprias decisões por regras.",
   "text": "Eu confiaria mais no livro de regras do que na pessoa sábia.",
-  "understand": "Caso criado para o logos. O tema: Prioridade justificativa da virtude"
+  "understand": "Caso criado para o logos. O tema: O certo vem de regras ou do bom caráter?"
  },
  {
   "id": "T-54",
