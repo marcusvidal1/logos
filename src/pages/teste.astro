@@ -13,14 +13,14 @@ const options = RESPOSTAS;
 
 <Base title="Teste · logos" description="Responda às perguntas e descubra com quais filósofos você pensa parecido.">
   <!-- O cabeçalho e o fundo ficam azuis nas ideias gerais e corais nos casos (o script troca a cor) -->
-  <header class="topo azul" id="q-topo">
+  <header class="topo coral" id="q-topo">
     <div class="wrap topo-teste">
       <Logo />
       <ThemeToggle />
     </div>
   </header>
 
-  <main class="azul" id="q-main">
+  <main class="coral" id="q-main">
     <div class="wrap teste" id="q-wrap">
       <!-- Voltar fica no alto, perto do progresso: fácil de achar quando a pessoa respondeu errado (decisão do autor, 09/11/2026) -->
       <div class="t-topo">
@@ -227,10 +227,10 @@ const options = RESPOSTAS;
     $("q-axis").textContent = q.themeName;
     // Os textos vêm da pesquisa, já em HTML
     $("q-scene-box").hidden = !q.scene;
-    // Ideia geral no azul, caso no coral: o fundo e o cabeçalho trocam juntos
+    // Ideia geral no coral, caso no azul: o fundo e o cabeçalho trocam juntos
     for (const el of [$("q-main"), $("q-topo")]) {
-      el.classList.toggle("azul", !q.scene);
-      el.classList.toggle("coral", !!q.scene);
+      el.classList.toggle("coral", !q.scene);
+      el.classList.toggle("azul", !!q.scene);
     }
     $("q-wrap").classList.toggle("com-cena", !!q.scene);
     $("q-scene").innerHTML = q.scene;

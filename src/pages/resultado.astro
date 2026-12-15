@@ -14,7 +14,7 @@ const retratos = await urlsDosRetratos();
   <Header />
   <script type="application/json" id="retratos" set:html={JSON.stringify(retratos)} />
   <main>
-    <section class="sala primeira azul estado" id="intro">
+    <section class="sala primeira coral estado" id="intro">
       <div class="wrap">
         <h1>Ainda não há um resultado aqui</h1>
         <p class="lead">O resultado aparece neste endereço quando você termina o teste. Escolha um dos testes para começar.</p>
@@ -22,7 +22,7 @@ const retratos = await urlsDosRetratos();
       </div>
     </section>
 
-    <section class="sala primeira azul estado" id="old" hidden>
+    <section class="sala primeira coral estado" id="old" hidden>
       <div class="wrap">
         <h1>Este resultado é de uma versão anterior do logos</h1>
         <p class="lead">O teste foi atualizado: agora são 20 temas essenciais e {PHILOSOPHER_COUNT} filósofos comparados com uma conta mais justa e direta. Por isso este link antigo não pode ser mostrado. Que tal refazer o teste e ver se o seu filósofo continua o mesmo?</p>
@@ -32,7 +32,7 @@ const retratos = await urlsDosRetratos();
 
     <!-- Revisão: uma tela de abertura e depois uma tela por tema em que as duas respostas não batem -->
     <div id="review" hidden>
-      <section class="sala primeira azul estado" id="rv-abertura">
+      <section class="sala primeira coral estado" id="rv-abertura">
         <div class="wrap">
           <h1>Você deu duas opiniões em alguns temas</h1>
           <p class="lead">
@@ -55,7 +55,7 @@ const retratos = await urlsDosRetratos();
 
     <div id="full" hidden></div>
 
-    <section class="sala primeira azul estado" id="none" hidden>
+    <section class="sala primeira coral estado" id="none" hidden>
       <div class="wrap">
         <h1>Poucos temas para comparar</h1>
         <p class="lead">Você respondeu poucos temas para comparar com algum filósofo. Refaça o teste respondendo as que puder.</p>
@@ -150,8 +150,8 @@ const retratos = await urlsDosRetratos();
       </section>`,
       )
       .join("");
-    // Uma tela de cada cor, a partir do azul da abertura; o cabeçalho acompanha
-    alternarCores([$("rv-abertura"), ...list.querySelectorAll<HTMLElement>(".sala")], "azul", document.getElementById("topo"));
+    // Uma tela de cada cor, a partir do coral da abertura; o cabeçalho acompanha
+    alternarCores([$("rv-abertura"), ...list.querySelectorAll<HTMLElement>(".sala")], "coral", document.getElementById("topo"));
     revelar();
     const review: Review = {};
     const finish = () => {
@@ -231,8 +231,8 @@ const retratos = await urlsDosRetratos();
     $("feedback").hidden = false;
     if (!ranked.some((m) => m.eligible)) {
       $("none").hidden = false;
-      // Poucos temas: a tela azul, depois as que estiverem visíveis, alternando
-      alternarCores([$("none"), $("more"), $("feedback")].filter((e) => !e.hidden), "azul", document.getElementById("topo"));
+      // Poucos temas: a tela coral, depois as que estiverem visíveis, alternando
+      alternarCores([$("none"), $("more"), $("feedback")].filter((e) => !e.hidden), "coral", document.getElementById("topo"));
       revelar();
       return;
     }
@@ -242,9 +242,9 @@ const retratos = await urlsDosRetratos();
     } catch {}
     $("full").innerHTML = resultPage(profile, ranked, Object.keys(review).length, retratos);
     $("full").hidden = false;
-    // Uma tela de cada cor, a partir do coral; o cabeçalho acompanha a primeira
+    // Uma tela de cada cor, a partir do azul; o cabeçalho acompanha a primeira
     const telas = [...$("full").querySelectorAll<HTMLElement>(":scope > .sala"), ...[$("more"), $("feedback")].filter((e) => !e.hidden)];
-    alternarCores(telas, "coral", document.getElementById("topo"));
+    alternarCores(telas, "azul", document.getElementById("topo"));
     revelar();
     anotarMosaico($("full"));
     document.title = `${ranked[0].philosopher.name} · logos`;

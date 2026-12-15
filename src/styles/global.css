@@ -13,8 +13,7 @@
   color-scheme: light;
 }
 
-/* Cores de cada tela. A raiz usa as do azul, para o que ainda não estiver numa tela */
-:root,
+/* Cores de cada tela. A raiz usa as do coral, para o que ainda não estiver numa tela */
 .azul {
   --fundo: var(--cobalto);
   --tx: var(--creme);
@@ -27,6 +26,7 @@
   --ln2: rgb(246 240 228 / 0.55);
 }
 
+:root,
 .coral {
   --fundo: var(--coral);
   --tx: var(--tinta);
