@@ -2,7 +2,7 @@
  "socrates": {
   "grupo": "sem-escola",
   "nome": null,
-  "texto": "Não deixou escritos nem fundou uma corrente. Conhecemos as ideias dele pelos relatos de Platão e Xenofonte, que nem sempre coincidem.",
+  "texto": "Sócrates não deixou escritos nem fundou uma escola formal, mas seu jeito de conversar fazendo perguntas — o método socrático — inspirou quase toda a filosofia grega posterior, de Platão aos estoicos e cínicos.",
   "defende": null,
   "fontes": [
    {
@@ -14,7 +14,7 @@
  "platao": {
   "grupo": "fundador",
   "nome": "Platonismo",
-  "texto": "Platão fundou a Academia, em Atenas. Quem desenvolveu as ideias dele ao longo dos séculos formou o platonismo.",
+  "texto": "Platão fundou a Academia, em Atenas, e deu origem ao platonismo — uma das tradições mais influentes da história, que busca verdades eternas por trás das aparências mutáveis do mundo.",
   "defende": [
    "Além do mundo que vemos, existem as Formas: modelos perfeitos e eternos, como o Bem e a Justiça, dos quais as coisas são cópias.",
    "Conhecer de verdade é chegar às Formas pela razão; o que os sentidos mostram é só opinião.",
@@ -30,7 +30,7 @@
  "aristoteles": {
   "grupo": "fundador",
   "nome": "Aristotelismo",
-  "texto": "Aristóteles fundou o Liceu, em Atenas. Os seguidores ficaram conhecidos como peripatéticos, e a tradição dele, como aristotelismo.",
+  "texto": "Aristóteles fundou o Liceu, em Atenas, onde ensinava caminhando com os alunos (os peripatéticos). O aristotelismo marcou a ciência, a lógica e a ética ocidentais por mais de dois milênios.",
   "defende": [
    "Cada coisa da natureza é feita de matéria e de uma forma que a organiza.",
    "Entender algo é descobrir as suas causas: do que é feito, o que é, o que o produziu e para que serve.",
@@ -86,7 +86,7 @@
  "marco-aurelio": {
   "grupo": "escola",
   "nome": "Estoicismo",
-  "texto": "Marco Aurélio, imperador romano, foi um estoico.",
+  "texto": "Marco Aurélio foi um dos grandes nomes do estoicismo romano — escola nascida na Grécia que encara a filosofia como treino diário para manter serenidade, caráter e clareza diante do que não controlamos.",
   "defende": [
    "A virtude é o único bem verdadeiro e basta para ser feliz.",
    "Viver bem é agir guiado pela razão, de acordo com a natureza.",
@@ -106,7 +106,7 @@
  "epicuro": {
   "grupo": "fundador",
   "nome": "Epicurismo",
-  "texto": "Epicuro fundou o Jardim, em Atenas, a escola dos epicuristas.",
+  "texto": "Epicuro fundou o Jardim, em Atenas, uma comunidade aberta inclusive a mulheres e escravizados. O epicurismo propõe uma vida simples, baseada na amizade, na ausência de medos irracionais e no prazer sereno.",
   "defende": [
    "Tudo o que é corpo é feito de átomos e vazio.",
    "O prazer é o objetivo da vida, e não ter dor no corpo nem perturbação na alma já é uma forma de prazer.",
@@ -122,7 +122,7 @@
  "descartes": {
   "grupo": "fundador",
   "nome": "Cartesianismo",
-  "texto": "Os seguidores de Descartes formaram o cartesianismo, que desenvolveu as ideias dele.",
+  "texto": "Descartes inaugura o racionalismo moderno e dá origem ao cartesianismo, tradição que confia na clareza da razão e no método rigoroso para reconstruir o conhecimento sobre bases sólidas.",
   "defende": [
    "O conhecimento deve partir do que não se pode pôr em dúvida, examinando tudo com método.",
    "A mente, que pensa, e o corpo, que ocupa espaço, são duas coisas realmente diferentes.",
@@ -138,7 +138,7 @@
  "espinosa": {
   "grupo": "fundador",
   "nome": "Espinosismo",
-  "texto": "O nome de Espinosa batiza o espinosismo: o conjunto de leituras, defesas e polêmicas em torno da obra dele.",
+  "texto": "Espinosa é um dos grandes nomes do racionalismo moderno e batiza o espinosismo — uma visão radical que identifica Deus com a própria Natureza e busca a liberdade pela compreensão lúcida das emoções.",
   "defende": [
    "Existe uma única substância, Deus ou a Natureza, e cada coisa é um modo dela.",
    "Tudo acontece por necessidade, a partir da natureza de Deus.",
@@ -158,7 +158,7 @@
  "hume": {
   "grupo": "sem-escola",
   "nome": null,
-  "texto": "Costuma ser chamado de empirista, mas esse rótulo foi dado depois, por historiadores. Ele não fez parte de uma corrente com esse nome.",
+  "texto": "Costuma ser estudado como o ponto alto do empirismo britânico (ao lado de Locke e Berkeley), embora esse rótulo só tenha sido criado depois por historiadores. Hume preferia se ver como um investigador cético e moderado da natureza humana.",
   "defende": null,
   "fontes": [
    {
@@ -190,7 +190,7 @@
  "mill": {
   "grupo": "escola",
   "nome": "Utilitarismo",
-  "texto": "Mill defendeu o utilitarismo e escreveu um livro com esse nome.",
+  "texto": "John Stuart Mill herdou de Bentham o utilitarismo e escreveu o ensaio clássico com esse nome, refinando a corrente ao defender prazeres intelectuais superiores, liberdades individuais fortes e igualdade para as mulheres.",
   "defende": [
    "O certo é o que produz o maior bem-estar possível para todos.",
    "O bem-estar de cada pessoa conta igualmente.",
@@ -210,7 +210,7 @@
  "kierkegaard": {
   "grupo": "sem-escola",
   "nome": null,
-  "texto": "É visto como precursor do existencialismo, mas morreu quase um século antes de o movimento existir.",
+  "texto": "Kierkegaard não pertenceu a uma escola — aliás, reagiu contra os grandes sistemas filosóficos de sua época, como o de Hegel. Quase um século após sua morte, passou a ser reconhecido como o grande precursor do existencialismo.",
   "defende": null,
   "fontes": [
    {
@@ -222,7 +222,7 @@
  "nietzsche": {
   "grupo": "sem-escola",
   "nome": null,
-  "texto": "Não queria discípulos: pedia que os leitores pensassem por conta própria.",
+  "texto": "Nietzsche recusava escolas e discípulos obedientes: pedia que cada leitor pensasse com as próprias pernas. Ainda assim, sua crítica aos valores tradicionais e à moral herdada influenciou profundamente o existencialismo e a filosofia contemporânea.",
   "defende": null,
   "fontes": [
    {
@@ -254,7 +254,7 @@
  "sartre": {
   "grupo": "escola",
   "nome": "Existencialismo",
-  "texto": "Sartre se declarou existencialista.",
+  "texto": "Jean-Paul Sartre assumiu publicamente o rótulo de existencialismo e tornou a corrente famosa no pós-guerra, defendendo que não nascemos com um roteiro pronto e somos responsáveis por quem escolhemos nos tornar.",
   "defende": [
    "A pessoa se faz existindo e agindo; não nasce com uma essência que decida o que ela vai ser.",
    "Toda escolha envolve liberdade e responsabilidade, sempre em condições históricas e sociais concretas."
@@ -273,7 +273,7 @@
  "beauvoir": {
   "grupo": "escola",
   "nome": "Existencialismo",
-  "texto": "Beauvoir defendeu o existencialismo nas obras dela.",
+  "texto": "Simone de Beauvoir foi uma das grandes formuladoras do existencialismo francês e pioneira do feminismo filosófico, mostrando como liberdade e responsabilidade sempre acontecem dentro de condições sociais e históricas reais.",
   "defende": [
    "A pessoa se faz existindo e agindo; não nasce com uma essência que decida o que ela vai ser.",
    "Toda escolha envolve liberdade e responsabilidade, sempre em condições históricas e sociais concretas."
@@ -292,7 +292,7 @@
  "camus": {
   "grupo": "sem-escola",
   "nome": null,
-  "texto": "Muitos o chamam de existencialista, mas ele recusava esse rótulo.",
+  "texto": "Embora seja frequentemente aproximado do existencialismo, Albert Camus recusava esse rótulo. Sua obra gira em torno da filosofia do absurdo e da revolta lúcida: viver com intensidade e solidariedade mesmo sem respostas definitivas do universo.",
   "defende": null,
   "fontes": [
    {
@@ -304,7 +304,7 @@
  "buda": {
   "grupo": "fundador",
   "nome": "Budismo",
-  "texto": "O Buda é a figura de origem do budismo.",
+  "texto": "Os ensinamentos atribuídos a Sidarta Gautama (o Buda) deram origem ao budismo — tanto uma grande tradição espiritual quanto uma rica tradição filosófica voltada a compreender a mente, a impermanência e o fim do sofrimento.",
   "defende": [
    "O sofrimento e a insatisfação têm causas, como a ignorância e o apego.",
    "A pessoa é feita de processos que mudam o tempo todo, sem um eu fixo por trás.",
@@ -498,6 +498,178 @@
    {
     "titulo": "Arthur Schopenhauer — Stanford Encyclopedia of Philosophy",
     "url": "https://plato.stanford.edu/entries/schopenhauer/"
+   }
+  ]
+ },
+ "epicteto": {
+  "grupo": "escola",
+  "nome": "Estoicismo",
+  "texto": "Epicteto foi um dos mestres mais influentes do estoicismo romano. Ex-escravizado, ensinou a filosofia como prática concreta de liberdade interior, inspirando diretamente Marco Aurélio e leitores até hoje.",
+  "defende": [
+   "Só dependem de nós os nossos juízos, escolhas e atitudes; tudo o mais deve ser aceito com serenidade.",
+   "A virtude e a integridade de caráter são o único bem verdadeiro e bastam para viver bem.",
+   "A liberdade real está na mente que não se dobra ao medo, à raiva nem à tirania."
+  ],
+  "fontes": [
+   {
+    "titulo": "Epictetus — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/epictetus/"
+   },
+   {
+    "titulo": "Stoicism — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/stoicism/"
+   }
+  ]
+ },
+ "leibniz": {
+  "grupo": "escola",
+  "nome": "Racionalismo",
+  "texto": "Ao lado de Descartes e Espinosa, Leibniz é um dos três grandes nomes do racionalismo moderno, corrente que confia na capacidade da razão de alcançar verdades universais sobre a estrutura da realidade.",
+  "defende": [
+   "Existem verdades necessárias e princípios da razão que não vêm apenas dos sentidos.",
+   "Tudo o que acontece tem uma razão suficiente que torna o universo inteligível.",
+   "A matemática, a lógica e a metafísica revelam uma ordem profunda por trás das aparências."
+  ],
+  "fontes": [
+   {
+    "titulo": "Gottfried Wilhelm Leibniz — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/leibniz/"
+   },
+   {
+    "titulo": "Rationalism vs. Empiricism — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/rationalism-empiricism/"
+   }
+  ]
+ },
+ "berkeley": {
+  "grupo": "escola",
+  "nome": "Empirismo e Imaterialismo",
+  "texto": "Berkeley integra o trio clássico do empirismo britânico (junto com Locke e Hume), mas levou o ponto de partida da experiência a uma conclusão ousada chamada imaterialismo ou idealismo subjetivo.",
+  "defende": [
+   "Todo conhecimento sobre o mundo sensível começa nas percepções concretas, sem recorrer a abstrações vazias.",
+   "Não há matéria oculta fora da experiência: existir, para as coisas físicas, é ser percebido.",
+   "A regularidade do mundo que experimentamos é sustentada continuamente pela mente de Deus."
+  ],
+  "fontes": [
+   {
+    "titulo": "George Berkeley — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/berkeley/"
+   }
+  ]
+ },
+ "maquiavel": {
+  "grupo": "escola",
+  "nome": "Realismo político e Republicanismo",
+  "texto": "Maquiavel é considerado o fundador do realismo político moderno e um grande pensador do republicanismo renascentista, separando a análise concreta do poder dos ideais morais abstratos.",
+  "defende": [
+   "A política deve ser estudada a partir de como as pessoas realmente agem, não de como gostaríamos que agissem.",
+   "Manter a estabilidade e a liberdade de um Estado exige estratégia, adaptação e senso prático.",
+   "Repúblicas livres dependem de instituições fortes e da participação ativa do povo contra abusos dos poderosos."
+  ],
+  "fontes": [
+   {
+    "titulo": "Niccolò Machiavelli — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/machiavelli/"
+   }
+  ]
+ },
+ "montaigne": {
+  "grupo": "sem-escola",
+  "nome": null,
+  "texto": "Montaigne não fundou nem se fechou em uma escola rígida: dialogou de perto com o ceticismo antigo e o humanismo renascentista, inventando o ensaio moderno como um espaço livre para duvidar, observar costumes e conhecer a si mesmo.",
+  "defende": null,
+  "fontes": [
+   {
+    "titulo": "Michel de Montaigne — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/montaigne/"
+   }
+  ]
+ },
+ "burke": {
+  "grupo": "fundador",
+  "nome": "Conservadorismo",
+  "texto": "Edmund Burke é amplamente reconhecido como o grande fundador intelectual do conservadorismo moderno, formulado em resposta aos excessos revolucionários do final do século XVIII.",
+  "defende": [
+   "Instituições, leis e tradições incorporam sabedoria prática acumulada por gerações e não devem ser destruídas de repente.",
+   "Mudanças políticas devem ser graduais e prudentes: reformar para conservar o que funciona.",
+   "A vida moral e cívica se sustenta em vínculos concretos como família, comunidade local e deveres herdados."
+  ],
+  "fontes": [
+   {
+    "titulo": "Edmund Burke — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/burke/"
+   },
+   {
+    "titulo": "Conservatism — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/conservatism/"
+   }
+  ]
+ },
+ "rawls": {
+  "grupo": "escola",
+  "nome": "Contratualismo e Liberalismo igualitário",
+  "texto": "John Rawls renovou a tradição do contratualismo no século XX e tornou-se a principal referência do liberalismo igualitário, conciliando liberdades individuais fortes com justiça social.",
+  "defende": [
+   "Instituições justas são aquelas que pessoas livres e iguais escolheriam em condições imparciais, sem saber sua posição na sociedade.",
+   "As liberdades básicas de cada cidadão têm prioridade e não podem ser sacrificadas pelo bem-estar da maioria.",
+   "Desigualdades econômicas só são aceitáveis com igualdade real de oportunidades e quando melhoram a vida dos menos favorecidos."
+  ],
+  "fontes": [
+   {
+    "titulo": "John Rawls — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/rawls/"
+   }
+  ]
+ },
+ "arendt": {
+  "grupo": "sem-escola",
+  "nome": null,
+  "texto": "Hannah Arendt recusava pertencer a escolas ou rótulos fechados — preferia chamar a si mesma de teórica política. Em diálogo crítico com a fenomenologia e o existencialismo, construiu uma obra original sobre liberdade, totalitarismo e espaço público.",
+  "defende": null,
+  "fontes": [
+   {
+    "titulo": "Hannah Arendt — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/arendt/"
+   }
+  ]
+ },
+ "singer": {
+  "grupo": "escola",
+  "nome": "Utilitarismo",
+  "texto": "Peter Singer é um dos principais representantes contemporâneos do utilitarismo, levando o compromisso com a redução do sofrimento para debates práticos sobre direitos dos animais, pobreza extrema e altruísmo eficaz.",
+  "defende": [
+   "O certo é o que mais reduz o sofrimento e promove o bem-estar de todos os afetados.",
+   "Interesses semelhantes devem contar igualmente, sem preconceito de nacionalidade, origem ou espécie.",
+   "A ética exige traduzir argumentos claros em ações concretas e mensuráveis no dia a dia."
+  ],
+  "fontes": [
+   {
+    "titulo": "Consequentialism — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/consequentialism/"
+   },
+   {
+    "titulo": "The Grounds of Moral Status — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/grounds-moral-status/"
+   }
+  ]
+ },
+ "laotse": {
+  "grupo": "fundador",
+  "nome": "Taoísmo",
+  "texto": "Lao-Tsé é a figura tradicional de origem do taoísmo (ou daoísmo), uma das grandes tradições filosóficas e espirituais da China antiga, focada em viver em harmonia espontânea com o fluxo da natureza.",
+  "defende": [
+   "O Tao é o curso natural e indizível que sustenta todas as coisas sem precisar forçá-las.",
+   "A ação mais sábia é o wu wei (não-ação forçada): agir com leveza e no momento certo, sem controle excessivo.",
+   "Simplicidade, humildade e contentamento trazem paz mais profunda do que ambição, poder ou acúmulo."
+  ],
+  "fontes": [
+   {
+    "titulo": "Laozi — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/laozi/"
+   },
+   {
+    "titulo": "Daoism — Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/daoism/"
    }
   ]
  }

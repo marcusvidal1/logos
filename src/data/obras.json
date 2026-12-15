@@ -10,7 +10,7 @@
  "platao": {
   "titulo": "O banquete",
   "autor": "Platão",
-  "porque": "Os discursos sobre o amor oferecem acesso à investigação dialógica e ao percurso até o Belo em si, central ao E35.",
+  "porque": "Os discursos sobre o amor oferecem uma porta de entrada envolvente para os diálogos de Platão e para sua visão da beleza e do mundo das Ideias.",
   "editora": "Editora UFC",
   "ano": 2024,
   "url": "https://editora.ufc.br/pt/catalogo/filosofia/o-banquete/"
@@ -236,6 +236,86 @@
   "autor": "Arthur Schopenhauer",
   "porque": "Escrito em linguagem direta e cheia de observações agudas sobre felicidade, solidão e temperamento, é a melhor entrada antes de sua obra principal.",
   "editora": "WMF Martins Fontes",
+  "ano": "",
+  "url": ""
+ },
+ "epicteto": {
+  "titulo": "Encheiridion (Manual de Epicteto) / A arte de viver",
+  "autor": "Epicteto",
+  "porque": "Curto, direto e prático, reúne em poucas páginas o núcleo da filosofia estoica sobre o que depende de nós, o controle das emoções e a liberdade interior.",
+  "editora": "Edipro / Sextante",
+  "ano": "",
+  "url": ""
+ },
+ "leibniz": {
+  "titulo": "A Monadologia e outros textos",
+  "autor": "Gottfried Wilhelm Leibniz",
+  "porque": "Texto breve escrito como síntese para leitores não especialistas, apresentando razão suficiente, harmonia do universo e a ideia de mônadas num formato condensado.",
+  "editora": "Hedra / Editora Vozes",
+  "ano": "",
+  "url": ""
+ },
+ "berkeley": {
+  "titulo": "Tratado sobre os Princípios do Conhecimento Humano (ou Três Diálogos entre Hilas e Filonous)",
+  "autor": "George Berkeley",
+  "porque": "Com estilo claro e provocador, Berkeley desmonta a noção comum de matéria e convida o leitor a testar passo a passo a ideia de que 'ser é ser percebido'.",
+  "editora": "Editora Unesp (Obras Filosóficas)",
+  "ano": "",
+  "url": ""
+ },
+ "maquiavel": {
+  "titulo": "O Príncipe",
+  "autor": "Nicolau Maquiavel",
+  "porque": "Clássico curto e afiado que dispensa rodeios acadêmicos e inaugura o realismo político moderno ao mostrar como o poder realmente opera.",
+  "editora": "Penguin-Companhia",
+  "ano": "",
+  "url": ""
+ },
+ "montaigne": {
+  "titulo": "Os Ensaios: uma seleção",
+  "autor": "Michel de Montaigne",
+  "porque": "Em vez de encarar os três volumes inteiros de uma vez, uma seleção bem escolhida (como 'Dos canibais', 'Da amizade' e 'Da experiência') mostra o humor, a dúvida e a humanidade de Montaigne.",
+  "editora": "Penguin-Companhia",
+  "ano": "",
+  "url": ""
+ },
+ "burke": {
+  "titulo": "Reflexões sobre a Revolução na França",
+  "autor": "Edmund Burke",
+  "porque": "Escrito em forma de carta apaixonada, apresenta os argumentos clássicos do conservadorismo sobre tradição, reforma gradual e os riscos das revoluções abstratas.",
+  "editora": "Edipro / Editora UnB",
+  "ano": "",
+  "url": ""
+ },
+ "rawls": {
+  "titulo": "Justiça como Equidade: uma reformulação",
+  "autor": "John Rawls",
+  "porque": "Mais curta e didática do que Uma Teoria da Justiça, esta versão nascida das aulas de Rawls explica com clareza o véu de ignorância, as liberdades básicas e a igualdade de oportunidades.",
+  "editora": "WMF Martins Fontes",
+  "ano": "",
+  "url": ""
+ },
+ "arendt": {
+  "titulo": "Eichmann em Jerusalém: um relato sobre a banalidade do mal",
+  "autor": "Hannah Arendt",
+  "porque": "Escrito originalmente como reportagem sobre o julgamento de um burocrata nazista, é uma entrada impactante e acessível para as ideias de Arendt sobre responsabilidade, julgamento e política.",
+  "editora": "Companhia das Letras",
+  "ano": "",
+  "url": ""
+ },
+ "singer": {
+  "titulo": "Ética Prática",
+  "autor": "Peter Singer",
+  "porque": "Texto claro e provocativo que aplica o utilitarismo a dilemas concretos — pobreza global, direitos dos animais, meio ambiente e desobediência civil — sem pressupor formação prévia.",
+  "editora": "WMF Martins Fontes",
+  "ano": "",
+  "url": ""
+ },
+ "laotse": {
+  "titulo": "Tao Te Ching: o livro do caminho e da virtude",
+  "autor": "Lao-Tsé (tradição taoísta)",
+  "porque": "Composto por 81 poemas breves e cheios de imagens da natureza, pode ser lido aos poucos e abre diretamente a sensibilidade taoísta sobre simplicidade e não-ação forçada.",
+  "editora": "Editora Pensamento / WMF Martins Fontes",
   "ano": "",
   "url": ""
  }

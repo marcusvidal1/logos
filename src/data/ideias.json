@@ -418,5 +418,145 @@
    "ideia": "A arte e a música oferecem uma trégua rara ao sofrimento, libertando a mente dos desejos egoístas.",
    "fonte": "O Mundo como Vontade e Representação, Livro III"
   }
+ ],
+ "epicteto": [
+  {
+   "ideia": "A sabedoria começa por separar o que depende de nós (nossos juízos e escolhas) do que não depende (fama, saúde, opinião alheia).",
+   "fonte": "Manual (Encheiridion), 1"
+  },
+  {
+   "ideia": "Não são os acontecimentos que nos perturbam, mas a interpretação que fazemos deles.",
+   "fonte": "Manual (Encheiridion), 5"
+  },
+  {
+   "ideia": "Nenhum tirano pode escravizar uma mente livre: podem prender o corpo, mas nunca a capacidade de escolher o bem.",
+   "fonte": "Discursos, I.1 e IV.1"
+  }
+ ],
+ "leibniz": [
+  {
+   "ideia": "Nada acontece sem uma razão suficiente que explique por que é assim e não de outro modo.",
+   "fonte": "Monadologia, §32"
+  },
+  {
+   "ideia": "A realidade fundamental é feita de mônadas — unidades simples e imateriais dotadas de percepção, em harmonia entre si.",
+   "fonte": "Monadologia, §§1–18"
+  },
+  {
+   "ideia": "Entre infinitos mundos logicamente possíveis, um Deus perfeito escolheu criar o melhor deles.",
+   "fonte": "Ensaios de Teodiceia, §§8 e 53–55"
+  }
+ ],
+ "berkeley": [
+  {
+   "ideia": "Ser é ser percebido: não existe matéria invisível fora das mentes que sentem e percebem o mundo.",
+   "fonte": "Tratado sobre os Princípios do Conhecimento Humano, §3"
+  },
+  {
+   "ideia": "As coisas não desaparecem quando fechamos os olhos porque permanecem constantemente percebidas pela mente infinita de Deus.",
+   "fonte": "Tratado sobre os Princípios do Conhecimento Humano, §§6 e 48"
+  },
+  {
+   "ideia": "As leis da natureza são como uma linguagem regular com a qual Deus orienta nossos sentidos e nossa vida prática.",
+   "fonte": "Tratado sobre os Princípios do Conhecimento Humano, §§30–31 e 65"
+  }
+ ],
+ "maquiavel": [
+  {
+   "ideia": "A política tem regras próprias, distintas da moral comum: quem governa precisa olhar o mundo como ele realmente funciona.",
+   "fonte": "O Príncipe, cap. XV"
+  },
+  {
+   "ideia": "A sorte (fortuna) controla metade das nossas vidas, mas a outra metade depende do nosso preparo, coragem e adaptabilidade (virtù).",
+   "fonte": "O Príncipe, cap. XXV"
+  },
+  {
+   "ideia": "Numa república, o conflito regulado por leis entre o povo e os poderosos é o que protege a liberdade pública.",
+   "fonte": "Discursos sobre a primeira década de Tito Lívio, I.4"
+  }
+ ],
+ "montaigne": [
+  {
+   "ideia": "'Que sei eu?' — reconhecer os limites da nossa razão protege contra o fanatismo e a arrogância intelectual.",
+   "fonte": "Ensaios, II.12 (Apologia de Raymond Sebond)"
+  },
+  {
+   "ideia": "Grande parte do que chamamos de 'barbárie' é apenas aquilo que difere dos nossos próprios costumes.",
+   "fonte": "Ensaios, I.31 (Dos canibais)"
+  },
+  {
+   "ideia": "Estudar a si mesmo com honestidade é uma forma de compreender a condição humana inteira.",
+   "fonte": "Ensaios, III.2 (Do arrependimento)"
+  }
+ ],
+ "burke": [
+  {
+   "ideia": "A sociedade é uma parceria entre os mortos, os vivos e os que ainda vão nascer — não um contrato que uma geração pode rasgar do zero.",
+   "fonte": "Reflexões sobre a Revolução na França"
+  },
+  {
+   "ideia": "Reformas graduais e prudentes preservam a liberdade; revoluções guiadas por teorias abstratas costumam abrir caminho para o terror.",
+   "fonte": "Reflexões sobre a Revolução na França"
+  },
+  {
+   "ideia": "O amor à humanidade começa nos 'pequenos pelotões': a família, os amigos e a comunidade concreta onde vivemos.",
+   "fonte": "Reflexões sobre a Revolução na França"
+  }
+ ],
+ "rawls": [
+  {
+   "ideia": "Para descobrir o que é justo, imagine escolher as regras da sociedade por trás de um 'véu de ignorância', sem saber que lugar você ocupará nela.",
+   "fonte": "Uma Teoria da Justiça, §24"
+  },
+  {
+   "ideia": "Desigualdades econômicas só são justas se houver igualdade real de oportunidades e se beneficiarem os menos favorecidos.",
+   "fonte": "Uma Teoria da Justiça, §§11–13"
+  },
+  {
+   "ideia": "Cada pessoa possui direitos invioláveis que nem mesmo o bem-estar da maioria pode sacrificar.",
+   "fonte": "Uma Teoria da Justiça, §1"
+  }
+ ],
+ "arendt": [
+  {
+   "ideia": "Os piores crimes da história podem ser cometidos não por monstros, mas por pessoas comuns que abrem mão de pensar por si mesmas ('banalidade do mal').",
+   "fonte": "Eichmann em Jerusalém"
+  },
+  {
+   "ideia": "Cada nascimento traz ao mundo a possibilidade de começar algo novo: a liberdade acontece quando agimos juntos no espaço público.",
+   "fonte": "A Condição Humana, cap. V"
+  },
+  {
+   "ideia": "Poder legítimo e violência são opostos: onde o poder genuíno desaparece, a violência entra em cena.",
+   "fonte": "Sobre a Violência"
+  }
+ ],
+ "singer": [
+  {
+   "ideia": "Se podemos evitar uma tragédia sem sacrificar nada de valor moral comparável, temos o dever de agir — mesmo que a vítima esteja do outro lado do mundo.",
+   "fonte": "Famine, Affluence, and Morality (1972)"
+  },
+  {
+   "ideia": "Excluir animais da consideração moral apenas por pertencerem a outra espécie é um preconceito chamado especismo.",
+   "fonte": "Libertação Animal, cap. 1"
+  },
+  {
+   "ideia": "Uma vida com sentido nasce de usar razão e empatia para reduzir o sofrimento real de forma eficaz.",
+   "fonte": "A Vida que Podemos Salvar; Como Devemos Viver?"
+  }
+ ],
+ "laotse": [
+  {
+   "ideia": "Agir sem forçar (wu wei): como a água, a ação sábia acompanha o fluxo natural das coisas em vez de lutar contra ele.",
+   "fonte": "Tao Te Ching, caps. 8, 43 e 48"
+  },
+  {
+   "ideia": "O excesso de desejos, títulos e controle gera inquietação; a verdadeira força está na simplicidade e no contentamento.",
+   "fonte": "Tao Te Ching, caps. 12, 33 e 46"
+  },
+  {
+   "ideia": "Quem governa bem quase não se faz notar, para que o povo diga no fim: 'nós mesmos fizemos isso'.",
+   "fonte": "Tao Te Ching, cap. 17"
+  }
  ]
 }
