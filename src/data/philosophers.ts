@@ -73,6 +73,14 @@ export const PHILOSOPHERS: Philosopher[] = [
     bio: "Escritor, conselheiro de Nero e um dos grandes estoicos romanos. Escreveu sobre a raiva, a brevidade da vida e o medo da morte, ensinando a viver de acordo com a razão.",
   },
   {
+    id: "epicteto",
+    name: "Epicteto",
+    dates: "c. 50–135",
+    origin: "Hierápolis (Frígia)",
+    idea: "Não são os fatos que nos perturbam, mas os juízos que fazemos sobre eles.",
+    bio: "Nasceu escravizado em Roma, conquistou a liberdade e abriu uma das escolas estoicas mais influentes da Antiguidade. Ensinou a distinguir com clareza o que depende das nossas escolhas e o que está fora do nosso controle.",
+  },
+  {
     id: "marco-aurelio",
     name: "Marco Aurélio",
     dates: "121–180",
@@ -143,6 +151,22 @@ export const PHILOSOPHERS: Philosopher[] = [
     origin: "Inglaterra",
     idea: "A mente é uma folha em branco.",
     bio: "Pai do liberalismo político e um dos fundadores do empirismo. Defendeu direitos naturais à vida, à liberdade e à propriedade, e o direito de resistir a governos tirânicos.",
+  },
+  {
+    id: "leibniz",
+    name: "Gottfried Wilhelm Leibniz",
+    dates: "1646–1716",
+    origin: "Leipzig",
+    idea: "Vivemos no melhor dos mundos possíveis.",
+    bio: "Matemático, inventor do cálculo (junto de Newton) e grande racionalista. Acreditava que tudo o que existe tem uma razão suficiente e imaginou a realidade composta por unidades simples de consciência chamadas mônadas.",
+  },
+  {
+    id: "berkeley",
+    name: "George Berkeley",
+    dates: "1685–1753",
+    origin: "Kilkenny (Irlanda)",
+    idea: "Ser é ser percebido.",
+    bio: "Bispo irlandês e um dos grandes empiristas modernos. Defendeu uma ideia radical: não existe matéria independente da mente — o mundo que tocamos e vemos existe enquanto é percebido pelas mentes e por Deus.",
   },
   {
     id: "hume",

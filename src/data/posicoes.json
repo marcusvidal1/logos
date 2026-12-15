@@ -3627,15 +3627,16 @@
    "porque": "Hobbes teme profundamente a derrubada do Estado: dissolver as instituições existentes abre a porta para a guerra civil, o pior dos males."
   },
   "E37": {
-   "v": 100,
+   "v": 75,
    "tipo": "explicita",
-   "c": "media",
+   "c": "baixa",
+   "pessoal": true,
    "fonte": {
     "titulo": "Leviatã",
-    "local": "cap. XII e XXXI",
-    "url": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm"
+    "local": "caps. XII, XXXI e XXXIV; SEP, Thomas Hobbes",
+    "url": "https://plato.stanford.edu/entries/hobbes/"
    },
-   "porque": "Hobbes afirma a existência de Deus como causa primeira eterna do mundo, ainda que considere sua natureza incompreensível para nós."
+   "porque": "Nos textos publicados, Hobbes afirma Deus como causa primeira eterna — ainda que corpórea e incompreensível —, mas historiadores debatem há séculos se sua teologia era sincera ou disfarce contra acusações de ateísmo."
   },
   "E38": {
    "v": 100,
@@ -3835,15 +3836,15 @@
  },
  "russell": {
   "E01": {
-   "v": 25,
-   "tipo": "reconstruida",
-   "c": "media",
+   "s": "recusa",
+   "tipo": "explicita",
+   "c": "alta",
    "fonte": {
     "titulo": "The Analysis of Mind",
-    "local": "Conferência I",
+    "local": "Conferência I; SEP, Bertrand Russell",
     "url": "https://plato.stanford.edu/entries/russell/"
    },
-   "porque": "Russell rejeitou o dualismo tradicional e defendeu o monismo neutro, aproximando mente e matéria de um mesmo tecido natural."
+   "porque": "Russell defendeu o monismo neutro: a realidade fundamental não é puramente mental nem puramente física no sentido tradicional, recusando ambos os rótulos."
   },
   "E07": {
    "v": 100,
@@ -3935,16 +3936,16 @@
    "porque": "Russell defendeu mudanças profundas nas instituições econômicas e políticas para reduzir a concentração de poder e a desigualdade."
   },
   "E37": {
-   "v": 0,
+   "v": 25,
    "tipo": "explicita",
-   "c": "alta",
+   "c": "media",
    "central": true,
    "fonte": {
-    "titulo": "Por que não sou cristão",
-    "local": "conferência de 1927",
+    "titulo": "Am I an Atheist or an Agnostic? / Por que não sou cristão",
+    "local": "ensaio de 1947; conferência de 1927",
     "url": "https://plato.stanford.edu/entries/russell/"
    },
-   "porque": "Russell rejeitou os argumentos clássicos para a existência de Deus e afirmou não haver base racional para acreditar em divindades."
+   "porque": "Filosoficamente, Russell se dizia agnóstico por não ser possível provar a inexistência de Deus; na prática, porém, tratava a crença em Deus como sem fundamento racional, próxima do ateísmo."
   },
   "E38": {
    "v": 0,
@@ -3979,6 +3980,17 @@
     "url": "https://plato.stanford.edu/entries/russell-moral/"
    },
    "porque": "Num universo sem propósito cósmico pronto, Russell escreve que cabe aos seres humanos dar sentido à vida pelo amor e pelo conhecimento."
+  },
+  "E08": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Our Knowledge of the External World",
+    "local": "Conferência VIII; SEP, Bertrand Russell",
+    "url": "https://plato.stanford.edu/entries/russell/"
+   },
+   "porque": "Russell rejeita a ideia de um livre-arbítrio capaz de romper as leis naturais: nossas escolhas decorrem do nosso caráter, desejos e causas anteriores."
   }
  },
  "bentham": {
@@ -4108,13 +4120,14 @@
   "E37": {
    "v": 0,
    "tipo": "reconstruida",
-   "c": "media",
+   "c": "baixa",
+   "pessoal": true,
    "fonte": {
     "titulo": "Jeremy Bentham — Stanford Encyclopedia of Philosophy",
-    "local": "Religião e ateísmo",
+    "local": "Religião e crítica da teologia natural",
     "url": "https://plato.stanford.edu/entries/bentham/"
    },
-   "porque": "Nos estudos de seus manuscritos sobre religião, Bentham rejeita a crença em Deus e critica o uso da religião para sustentar a moral."
+   "porque": "Nos manuscritos críticos sobre religião, Bentham rejeita os argumentos para Deus e o uso moral da fé, embora especialistas debatam se sua posição íntima era ateísmo estrito ou agnosticismo secular."
   },
   "E38": {
    "v": 0,
@@ -4199,13 +4212,13 @@
   "E25": {
    "v": 0,
    "tipo": "explicita",
-   "c": "alta",
+   "c": "media",
    "fonte": {
     "titulo": "Reivindicação dos Direitos da Mulher",
-    "local": "cap. V, seção 1",
+    "local": "cap. V, seção 1; SEP, Mary Wollstonecraft",
     "url": "https://plato.stanford.edu/entries/wollstonecraft/"
    },
-   "porque": "Contra a exigência de docilidade feminina diante da tirania, Wollstonecraft defende que sentir indignação e raiva perante a injustiça é legítimo."
+   "porque": "Embora critique a raiva egoísta em seus textos sobre educação, Wollstonecraft rejeita o ideal de docilidade passiva e defende a indignação justa diante da tirania e da opressão."
   },
   "E26": {
    "v": 100,
@@ -4613,10 +4626,10 @@
    "c": "media",
    "fonte": {
     "titulo": "Ensaios sobre o Empirismo Radical",
-    "local": "Does Consciousness Exist?",
+    "local": "Does Consciousness Exist?; SEP, William James",
     "url": "https://plato.stanford.edu/entries/james/"
    },
-   "porque": "William James rejeita o materialismo redutor: a experiência pura é a matéria-prima da realidade, mais rica do que uma descrição puramente física."
+   "porque": "William James rejeita o materialismo redutor e aproxima-se do monismo neutro: a 'experiência pura' é o tecido fundamental da realidade, mais amplo do que uma explicação puramente física."
   },
   "E07": {
    "v": 100,
@@ -4847,6 +4860,1310 @@
     "url": "https://plato.stanford.edu/entries/schopenhauer/"
    },
    "porque": "Para Schopenhauer, multiplicar projetos pessoais não vence a dor de existir; o que tem valor profundo é a contemplação estética e a compaixão."
+  }
+ },
+ "epicteto": {
+  "E07": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Discursos",
+    "local": "I.1 e I.17; Manual (Encheiridion), 1",
+    "url": "https://plato.stanford.edu/entries/epictetus/"
+   },
+   "porque": "Para Epicteto, a capacidade de escolher e julgar (prohairesis) é radicalmente livre: nem mesmo um tirano ou correntes podem forçar o assentimento interior de alguém."
+  },
+  "E08": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Discursos",
+    "local": "I.12 e IV.1; SEP, Epictetus",
+    "url": "https://plato.stanford.edu/entries/epictetus/"
+   },
+   "porque": "Como estoico, Epicteto entende o universo como ordenado pelo destino e pela providência, conciliando essa ordem causal com a responsabilidade interna pelas próprias escolhas."
+  },
+  "E10": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Discursos",
+    "local": "I.1 e III.1.40; SEP, Epictetus",
+    "url": "https://plato.stanford.edu/entries/epictetus/"
+   },
+   "porque": "Epicteto identifica quem realmente somos com a nossa faculdade racional de escolha — algo mais fundo do que o corpo, os bens ou as impressões passageiras."
+  },
+  "E21": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Discursos",
+    "local": "II.11; SEP, Epictetus",
+    "url": "https://plato.stanford.edu/entries/epictetus/"
+   },
+   "porque": "Epicteto afirma que o bem e o mal morais são objetivos e reconhecíveis pela razão, não meras convenções ou opiniões de cada cultura."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Discursos",
+    "local": "I.2 e IV.1; Manual, 1",
+    "url": "https://plato.stanford.edu/entries/epictetus/"
+   },
+   "porque": "A integridade moral nunca deve ser sacrificada para obter vantagens externas ou evitar perdas: fazer o que é certo vale acima das consequências materiais."
+  },
+  "E23": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Discursos",
+    "local": "III.7 e III.24; SEP, Epictetus",
+    "url": "https://plato.stanford.edu/entries/epictetus/"
+   },
+   "porque": "Epicteto rejeita que o prazer seja o fim da vida: a vida boa consiste na virtude, na liberdade interior e em agir conforme a natureza racional."
+  },
+  "E24": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Discursos",
+    "local": "II.8 e IV.1; Manual, 1–5",
+    "url": "https://plato.stanford.edu/entries/epictetus/"
+   },
+   "porque": "A ética de Epicteto gira em torno de formar um caráter firme, lúcido e sereno, examinando continuamente as próprias impressões e escolhas."
+  },
+  "E25": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Discursos",
+    "local": "I.18 e I.28; Manual, 20",
+    "url": "https://plato.stanford.edu/entries/epictetus/"
+   },
+   "porque": "Epicteto ensina a não responder à injustiça com raiva: quem age mal está enganado sobre o próprio bem, e a ira só destrói a lucidez de quem a sente."
+  },
+  "E32": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Discursos",
+    "local": "I.2.19–24 (caso de Helvídio Prisco); IV.1",
+    "url": "https://plato.stanford.edu/entries/epictetus/"
+   },
+   "porque": "Epicteto elogia quem recusa cumprir ordens injustas de um governante, preferindo enfrentar prisão ou morte a trair a própria consciência moral."
+  },
+  "E37": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Discursos",
+    "local": "I.6, I.14 e I.16; SEP, Epictetus",
+    "url": "https://plato.stanford.edu/entries/epictetus/"
+   },
+   "porque": "Epicteto professa uma profunda reverência pela razão divina (Zeus/Providência) que ordena o cosmos e da qual a mente humana participa."
+  },
+  "E39": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Discursos",
+    "local": "III.13.14–15 e III.24.93; SEP, Afterlife",
+    "url": "https://plato.stanford.edu/entries/epictetus/"
+   },
+   "porque": "Diferente de Platão, Epicteto entende a morte como a dissolução da nossa existência individual e o retorno dos elementos ao universo, sem uma vida pessoal depois dela."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Discursos",
+    "local": "I.6 e II.10; Manual, 17",
+    "url": "https://plato.stanford.edu/entries/epictetus/"
+   },
+   "porque": "O sentido da vida não é inventado arbitrariamente: está em viver em harmonia com a razão cósmica e cumprir bem o papel humano que nos cabe no mundo."
+  },
+  "E41": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Discursos",
+    "local": "I.13 e IV.1; SEP, Epictetus",
+    "url": "https://plato.stanford.edu/entries/epictetus/"
+   },
+   "porque": "Ex-escravizado, Epicteto afirma que todos os seres humanos compartilham a mesma origem racional e dignidade, rejeitando que alguém nasça naturalmente inferior ou feito para ser escravo."
+  }
+ },
+ "leibniz": {
+  "E01": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Monadologia",
+    "local": "§§1–18; SEP, Gottfried Wilhelm Leibniz",
+    "url": "https://plato.stanford.edu/entries/leibniz/"
+   },
+   "porque": "Para Leibniz, a realidade última não é feita de matéria bruta, mas de unidades simples e imateriais dotadas de percepção (mônadas); o mundo físico é fenômeno fundado nelas."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ensaios de Teodiceia",
+    "local": "§§288–302; SEP, Leibniz on Causation / Free Will",
+    "url": "https://plato.stanford.edu/entries/leibniz/"
+   },
+   "porque": "Leibniz defende que os seres humanos são livres quando agem com inteligência, espontaneidade e contingência, guiados pelas razões que consideram melhores."
+  },
+  "E08": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Discurso de Metafísica",
+    "local": "§13; Teodiceia, §§44–45",
+    "url": "https://plato.stanford.edu/entries/leibniz/"
+   },
+   "porque": "Pelo princípio da razão suficiente, nada ocorre sem uma causa ou razão determinante: nossas escolhas são inclinadas sem necessidade lógica absoluta, mas totalmente determinadas pela série completa de razões."
+  },
+  "E10": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Novos Ensaios sobre o Entendimento Humano",
+    "local": "Livro II, cap. 27; Discurso de Metafísica, §34",
+    "url": "https://plato.stanford.edu/entries/leibniz/"
+   },
+   "porque": "Cada pessoa possui uma substância individual (uma alma ou mônada dominante) que sustenta sua identidade contínua além das percepções momentâneas."
+  },
+  "E11": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Novos Ensaios sobre o Entendimento Humano",
+    "local": "Prefácio e Livro I",
+    "url": "https://plato.stanford.edu/entries/leibniz/"
+   },
+   "porque": "Contra Locke, Leibniz defende verdades necessárias e inatas: 'nada há no intelecto que não tenha estado nos sentidos — exceto o próprio intelecto'."
+  },
+  "E21": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Meditação sobre o Conceito Comum de Justiça",
+    "local": "1702–1703; SEP, Leibniz's Ethics",
+    "url": "https://plato.stanford.edu/entries/leibniz-ethics/"
+   },
+   "porque": "A justiça e o bem são verdades eternas e objetivas da razão, válidas tanto para seres humanos quanto para Deus — não meras decisões arbitrárias ou costumes."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Elementos de Direito Natural",
+    "local": "SEP, Leibniz's Ethics",
+    "url": "https://plato.stanford.edu/entries/leibniz-ethics/"
+   },
+   "porque": "Leibniz define a justiça como a caridade do sábio, fundada em deveres universais de não prejudicar ninguém e dar a cada um o que lhe é devido, não no vale-tudo pelo resultado."
+  },
+  "E23": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Sobre a Felicidade",
+    "local": "c. 1694; Novos Ensaios, II.21",
+    "url": "https://plato.stanford.edu/entries/leibniz-ethics/"
+   },
+   "porque": "A felicidade verdadeira não é mero prazer passageiro, mas a alegria duradoura ligada ao conhecimento, à sabedoria e ao amor pelo bem dos outros."
+  },
+  "E35": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Sobre a Sabedoria / Princípios da Natureza e da Graça",
+    "local": "§17; SEP, Leibniz",
+    "url": "https://plato.stanford.edu/entries/leibniz/"
+   },
+   "porque": "Para Leibniz, a beleza é objetiva: expressa a harmonia, a ordem e a unidade na variedade que percebemos — ainda que de forma confusa — na natureza e na arte."
+  },
+  "E37": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Monadologia",
+    "local": "§§38–48; Ensaios de Teodiceia",
+    "url": "https://plato.stanford.edu/entries/leibniz/"
+   },
+   "porque": "Deus é a razão suficiente última de todo o universo — um ser perfeito, sábio e bom que escolheu criar o melhor dos mundos possíveis."
+  },
+  "E38": {
+   "v": 75,
+   "tipo": "explicita",
+   "c": "media",
+   "fonte": {
+    "titulo": "Ensaios de Teodiceia",
+    "local": "Discurso Preliminar sobre a Conformidade da Fé com a Razão",
+    "url": "https://plato.stanford.edu/entries/leibniz/"
+   },
+   "porque": "Leibniz defende que a fé nunca contradiz a razão, mas reconhece verdades reveladas que estão acima da nossa capacidade finita de demonstrar completamente."
+  },
+  "E39": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Monadologia",
+    "local": "§§77–89; Discurso de Metafísica, §34",
+    "url": "https://plato.stanford.edu/entries/leibniz/"
+   },
+   "porque": "As almas racionais são indestrutíveis e preservam sua identidade moral e memória após a morte corporal."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Princípios da Natureza e da Graça",
+    "local": "§§14–18; Monadologia, §§84–90",
+    "url": "https://plato.stanford.edu/entries/leibniz/"
+   },
+   "porque": "A vida humana tem sentido dentro de uma ordem racional e moral maior, na qual conhecer a verdade e promover a perfeição comum nos aproxima de Deus."
+  }
+ },
+ "berkeley": {
+  "E01": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Tratado sobre os Princípios do Conhecimento Humano",
+    "local": "§§1–24; SEP, George Berkeley",
+    "url": "https://plato.stanford.edu/entries/berkeley/"
+   },
+   "porque": "Berkeley defende o imaterialismo radical: não existe matéria independente da mente — tudo o que existe são mentes que percebem e ideias percebidas ('ser é ser percebido')."
+  },
+  "E07": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Tratado sobre os Princípios do Conhecimento Humano",
+    "local": "§§27–28; Alciphron, Diálogo VII",
+    "url": "https://plato.stanford.edu/entries/berkeley/"
+   },
+   "porque": "Diferente das ideias passivas, os espíritos (mentes) são agentes ativos e livres, capazes de querer, escolher e iniciar ações por si mesmos."
+  },
+  "E10": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Tratado sobre os Princípios do Conhecimento Humano",
+    "local": "§§2 e 27; Três Diálogos entre Hilas e Filonous, III",
+    "url": "https://plato.stanford.edu/entries/berkeley/"
+   },
+   "porque": "O 'eu' não é uma coleção de percepções, mas o espírito ativo e indivisível que percebe, pensa e quer todas essas ideias."
+  },
+  "E11": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "Tratado sobre os Princípios do Conhecimento Humano",
+    "local": "Introdução e §§1–3; SEP, George Berkeley",
+    "url": "https://plato.stanford.edu/entries/berkeley/"
+   },
+   "porque": "Como um dos grandes empiristas modernos, Berkeley rejeita ideias abstratas e inatas: nosso conhecimento do mundo parte da experiência sensível e da reflexão sobre a própria mente."
+  },
+  "E21": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Obediência Passiva (Passive Obedience)",
+    "local": "§§6–15; SEP, George Berkeley",
+    "url": "https://plato.stanford.edu/entries/berkeley/"
+   },
+   "porque": "As leis morais são objetivas e universais, fundadas na lei natural e na vontade benevolente de Deus para o bem-estar da humanidade."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "media",
+   "fonte": {
+    "titulo": "Obediência Passiva (Passive Obedience)",
+    "local": "§§8–14; SEP, George Berkeley",
+    "url": "https://plato.stanford.edu/entries/berkeley/"
+   },
+   "porque": "Embora ligue a moral ao bem-estar geral, Berkeley rejeita julgar ações caso a caso pelas consequências imediatas: devemos obedecer a regras morais universais sem exceção."
+  },
+  "E31": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "media",
+   "fonte": {
+    "titulo": "Obediência Passiva (Passive Obedience)",
+    "local": "§§16–25; SEP, George Berkeley",
+    "url": "https://plato.stanford.edu/entries/berkeley/"
+   },
+   "porque": "Berkeley critica a teoria do contrato social revolucionário: a obrigação de respeitar a autoridade civil vem da lei natural e da necessidade de paz, não de consentimento revogável a qualquer momento."
+  },
+  "E32": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Obediência Passiva (Passive Obedience)",
+    "local": "§§1–4 e §§41–48; SEP, George Berkeley",
+    "url": "https://plato.stanford.edu/entries/berkeley/"
+   },
+   "porque": "Na obra Obediência Passiva, Berkeley defende o dever absoluto de nunca se rebelar ativamente contra o poder supremo do Estado — mesmo diante de ordens injustas, deve-se aceitar a punição sem insurgência."
+  },
+  "E34": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Obediência Passiva (Passive Obedience)",
+    "local": "§§20–30",
+    "url": "https://plato.stanford.edu/entries/berkeley/"
+   },
+   "porque": "Berkeley teme que derrubar instituições estabelecidas lance a sociedade no caos e na guerra civil, defendendo estabilidade e respeito às leis vigentes."
+  },
+  "E37": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Tratado sobre os Princípios do Conhecimento Humano",
+    "local": "§§29–33 e 146–149",
+    "url": "https://plato.stanford.edu/entries/berkeley/"
+   },
+   "porque": "Deus é o alicerce da filosofia de Berkeley: é a mente infinita de Deus que sustenta a existência contínua do mundo e produz em nós a ordem regular da natureza."
+  },
+  "E39": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Tratado sobre os Princípios do Conhecimento Humano",
+    "local": "§141",
+    "url": "https://plato.stanford.edu/entries/berkeley/"
+   },
+   "porque": "Sendo uma substância simples, incorpórea e indivisível, a alma é naturalmente imortal e não se dissolve com a morte do corpo."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Tratado sobre os Princípios do Conhecimento Humano",
+    "local": "§§155–156; Alciphron",
+    "url": "https://plato.stanford.edu/entries/berkeley/"
+   },
+   "porque": "O objetivo mais alto da existência humana está em reconhecer a ordem divina do mundo e viver segundo o dever moral e a reverência a Deus."
+  }
+ },
+ "maquiavel": {
+  "E07": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "O Príncipe",
+    "local": "cap. XXV; SEP, Niccolò Machiavelli",
+    "url": "https://plato.stanford.edu/entries/machiavelli/"
+   },
+   "porque": "Maquiavel recusa o fatalismo: a fortuna governa cerca de metade das nossas ações, mas deixa a outra metade aberta à nossa iniciativa, preparo e livre-arbítrio."
+  },
+  "E21": {
+   "v": 25,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "O Príncipe",
+    "local": "caps. XV–XVIII; SEP, Niccolò Machiavelli",
+    "url": "https://plato.stanford.edu/entries/machiavelli/"
+   },
+   "porque": "Maquiavel rompe com a ideia de uma moral única e absoluta capaz de governar a política: o que conta como virtude política depende das circunstâncias e da sobrevivência do Estado."
+  },
+  "E22": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "O Príncipe",
+    "local": "caps. XV e XVIII; Discursos sobre a primeira década de Tito Lívio, I.9",
+    "url": "https://plato.stanford.edu/entries/machiavelli/"
+   },
+   "porque": "Na política, Maquiavel avalia as decisões pelos resultados concretos na estabilidade e preservação do Estado: quem governa precisa saber 'não ser bom' quando a necessidade impõe."
+  },
+  "E24": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "O Príncipe",
+    "local": "caps. XV–XVII; SEP, Niccolò Machiavelli",
+    "url": "https://plato.stanford.edu/entries/machiavelli/"
+   },
+   "porque": "Maquiavel abandona a ética clássica das virtudes morais: para ele, virtù não é bondade de caráter, mas energia, flexibilidade e eficácia prática diante do poder."
+  },
+  "E31": {
+   "v": 25,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "O Príncipe / Discursos sobre a primeira década de Tito Lívio",
+    "local": "O Príncipe, caps. IX e XIX; Discursos, I.2–6",
+    "url": "https://plato.stanford.edu/entries/machiavelli/"
+   },
+   "porque": "Embora admire repúblicas livres nos Discursos, Maquiavel analisa a legitimidade política sobretudo pela capacidade real de manter a ordem, evitar o ódio e sustentar o poder."
+  },
+  "E34": {
+   "v": 75,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Discursos sobre a primeira década de Tito Lívio",
+    "local": "I.4 e III.1; O Príncipe, cap. VI",
+    "url": "https://plato.stanford.edu/entries/machiavelli/"
+   },
+   "porque": "Maquiavel vê o conflito político e a fundação corajosa de novas ordens — ou o retorno periódico aos princípios fundadores — como forças vitais para renovar repúblicas corrompidas."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Discursos sobre a primeira década de Tito Lívio",
+    "local": "I.10 e II.2; SEP, Niccolò Machiavelli",
+    "url": "https://plato.stanford.edu/entries/machiavelli/"
+   },
+   "porque": "Maquiavel valoriza a vida ativa voltada à glória cívica, à defesa da pátria e à liberdade da república — bens públicos maiores do que caprichos privados."
+  },
+  "E41": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Discursos sobre a primeira década de Tito Lívio",
+    "local": "I.55 e I.58; SEP, Niccolò Machiavelli",
+    "url": "https://plato.stanford.edu/entries/machiavelli/"
+   },
+   "porque": "Maquiavel ataca duramente a nobreza hereditária ociosa como inimiga de toda república livre, elogiando a igualdade civil e a capacidade política do povo em comparação aos nobres."
+  }
+ },
+ "montaigne": {
+  "E11": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Ensaios",
+    "local": "II.12 (Apologia de Raymond Sebond) e III.13 (Da experiência)",
+    "url": "https://plato.stanford.edu/entries/montaigne/"
+   },
+   "porque": "Montaigne desconfia profundamente das pretensões da razão pura: sem a observação e a experiência concreta, nossos sistemas intelectuais se perdem em vaidade e contradição."
+  },
+  "E21": {
+   "v": 25,
+   "tipo": "explicita",
+   "c": "media",
+   "central": true,
+   "fonte": {
+    "titulo": "Ensaios",
+    "local": "I.23 (Do costume) e I.31 (Dos canibais)",
+    "url": "https://plato.stanford.edu/entries/montaigne/"
+   },
+   "porque": "Montaigne mostra como grande parte do que chamamos de 'lei da natureza' é, na verdade, costume local e hábito cultural — embora ainda condene frontalmente a crueldade."
+  },
+  "E23": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ensaios",
+    "local": "I.28 (Da amizade) e III.13 (Da experiência)",
+    "url": "https://plato.stanford.edu/entries/montaigne/"
+   },
+   "porque": "Embora aprecie os prazeres simples do corpo e da vida cotidiana, Montaigne coloca no centro da vida boa o autoconhecimento, a lucidez, a amizade e a integridade pessoal."
+  },
+  "E25": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ensaios",
+    "local": "II.31 (Da cólera); SEP, Michel de Montaigne",
+    "url": "https://plato.stanford.edu/entries/montaigne/"
+   },
+   "porque": "No ensaio Da cólera, Montaigne condena a raiva como paixão cega e destrutiva que distorce o juízo: corrigir um erro exige serenidade, nunca fúria."
+  },
+  "E32": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ensaios",
+    "local": "I.23 (Do costume) e III.9 (Da vaidade)",
+    "url": "https://plato.stanford.edu/entries/montaigne/"
+   },
+   "porque": "Para Montaigne, obedecer às leis estabelecidas do próprio país é um dever prático de prudência — não porque sejam perfeitas, mas para evitar o caos da desordem civil."
+  },
+  "E34": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Ensaios",
+    "local": "I.23 (Do costume) e III.9 (Da vaidade); SEP, Montaigne",
+    "url": "https://plato.stanford.edu/entries/montaigne/"
+   },
+   "porque": "Marcado pelas guerras civis religiosas na França, Montaigne desconfia de reformas radicais: derrubar instituições antigas costuma provocar males muito piores do que os que prometia curar."
+  },
+  "E35": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ensaios",
+    "local": "II.12 (Apologia de Raymond Sebond) e I.31",
+    "url": "https://plato.stanford.edu/entries/montaigne/"
+   },
+   "porque": "Montaigne destaca que os padrões de beleza variam radicalmente entre povos, épocas e temperamentos, ligados ao gosto e ao costume mais do que a uma medida única."
+  },
+  "E38": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Ensaios",
+    "local": "II.12 (Apologia de Raymond Sebond); SEP, Montaigne",
+    "url": "https://plato.stanford.edu/entries/montaigne/"
+   },
+   "porque": "Na linha do fideísmo, Montaigne argumenta que a razão humana é fraca demais para provar ou refutar verdades divinas: a fé religiosa se apoia na graça e na confiança, não em demonstrações racionais."
+  },
+  "E39": {
+   "s": "suspensao",
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Ensaios",
+    "local": "II.12 (Apologia de Raymond Sebond); I.20 (Que filosofar é aprender a morrer)",
+    "url": "https://plato.stanford.edu/entries/montaigne/"
+   },
+   "porque": "Embora aceite a fé católica em sua confissão pública, Montaigne sustenta filosoficamente que a razão humana nada consegue provar com certeza sobre o destino da alma após a morte."
+  },
+  "E40": {
+   "v": 75,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Ensaios",
+    "local": "III.2 (Do arrependimento) e III.13 (Da experiência)",
+    "url": "https://plato.stanford.edu/entries/montaigne/"
+   },
+   "porque": "Montaigne convida cada pessoa a conhecer a própria forma particular e construir uma vida autêntica e equilibrada no presente, sem esperar fórmulas universais prontas."
+  },
+  "E41": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ensaios",
+    "local": "I.42 (Da desigualdade que há entre nós) e I.31 (Dos canibais)",
+    "url": "https://plato.stanford.edu/entries/montaigne/"
+   },
+   "porque": "Montaigne zomba da vaidade de títulos e privilégios de nascimento: por baixo das vestes e das coroas, reis e camponeses partilham a mesma condição humana."
+  }
+ },
+ "burke": {
+  "E11": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Reflexões sobre a Revolução na França",
+    "local": "crítica à metafísica abstrata na política; SEP, Edmund Burke",
+    "url": "https://plato.stanford.edu/entries/burke/"
+   },
+   "porque": "Burke rejeita tentar deduzir verdades políticas e práticas só pela razão abstrata: o conhecimento confiável sobre a vida humana nasce da experiência histórica acumulada."
+  },
+  "E21": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Reflexões sobre a Revolução na França / Discursos sobre a Índia",
+    "local": "SEP, Edmund Burke (Moralidade e lei natural)",
+    "url": "https://plato.stanford.edu/entries/burke/"
+   },
+   "porque": "Burke afirma uma ordem moral objetiva e universal (lei natural), usando-a inclusive para denunciar abusos coloniais britânicos na Índia como injustiças reais em qualquer lugar."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Reflexões sobre a Revolução na França",
+    "local": "SEP, Edmund Burke",
+    "url": "https://plato.stanford.edu/entries/burke/"
+   },
+   "porque": "Burke recusa sacrificar direitos, vidas e princípios morais em nome de promessas futuras: fins supostamente nobres nunca justificam meios cruéis ou tirânicos."
+  },
+  "E26": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Reflexões sobre a Revolução na França",
+    "local": "sobre os 'pequenos pelotões' (little platoons); SEP, Edmund Burke",
+    "url": "https://plato.stanford.edu/entries/burke/"
+   },
+   "porque": "Para Burke, o afeto moral começa nos laços próximos — família, vizinhança e comunidade local ('o pequeno pelotão') — que têm prioridade real sobre uma filantropia abstrata e distante."
+  },
+  "E31": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Reflexões sobre a Revolução na França",
+    "local": "crítica ao contrato social abstrato; SEP, Edmund Burke",
+    "url": "https://plato.stanford.edu/entries/burke/"
+   },
+   "porque": "Burke critica a ideia de que a legitimidade política dependa do voto ou consentimento instantâneo de cada geração: o Estado é uma herança histórica que liga mortos, vivos e futuros cidadãos."
+  },
+  "E32": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Reflexões sobre a Revolução na França",
+    "local": "SEP, Edmund Burke",
+    "url": "https://plato.stanford.edu/entries/burke/"
+   },
+   "porque": "Burke defende forte presunção de obediência às leis e instituições constituídas, admitindo resistência apenas como último recurso extremo diante de tirania intolerável."
+  },
+  "E34": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Reflexões sobre a Revolução na França",
+    "local": "reforma para conservar; SEP, Edmund Burke",
+    "url": "https://plato.stanford.edu/entries/burke/"
+   },
+   "porque": "No coração do conservadorismo de Burke está a reforma gradual e prudente: instituições carregam séculos de sabedoria prática e nunca devem ser demolidas de uma vez por projetos revolucionários."
+  },
+  "E35": {
+   "v": 25,
+   "tipo": "explicita",
+   "c": "media",
+   "fonte": {
+    "titulo": "Uma Investigação Filosófica sobre a Origem de Nossas Ideias do Sublime e do Belo",
+    "local": "Partes I e III; SEP, Edmund Burke",
+    "url": "https://plato.stanford.edu/entries/burke/"
+   },
+   "porque": "Burke explica o belo e o sublime sobretudo pelas paixões e respostas sensíveis que certas qualidades provocam em nós — ligadas à nossa natureza humana comum, mas sentidas na experiência subjetiva."
+  },
+  "E37": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Reflexões sobre a Revolução na França",
+    "local": "sobre religião e providência; SEP, Edmund Burke",
+    "url": "https://plato.stanford.edu/entries/burke/"
+   },
+   "porque": "Burke vê a religião e a providência divina como fundamentos indispensáveis da ordem moral e da sociedade civil."
+  },
+  "E38": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "media",
+   "fonte": {
+    "titulo": "Reflexões sobre a Revolução na França",
+    "local": "defesa dos 'preconceitos' herdados e da fé; SEP, Edmund Burke",
+    "url": "https://plato.stanford.edu/entries/burke/"
+   },
+   "porque": "Burke desconfia do racionalismo que exige provar tudo do zero: confia na fé, nos hábitos morais e na sabedoria herdada que vão além do cálculo individual."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Reflexões sobre a Revolução na França",
+    "local": "SEP, Edmund Burke",
+    "url": "https://plato.stanford.edu/entries/burke/"
+   },
+   "porque": "A vida humana ganha sentido dentro de uma ordem moral, histórica e providencial herdada — não como invenção solitária de cada indivíduo."
+  },
+  "E41": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Reflexões sobre a Revolução na França / Appeal from the New to the Old Whigs",
+    "local": "sobre a 'aristocracia natural'; SEP, Edmund Burke",
+    "url": "https://plato.stanford.edu/entries/burke/"
+   },
+   "porque": "Burke defende que toda sociedade estável depende de uma 'aristocracia natural' e de hierarquias herdadas de liderança, criticando o igualitarismo político radical."
+  }
+ },
+ "rawls": {
+  "E07": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Uma Teoria da Justiça / Liberalismo Político",
+    "local": "as duas faculdades morais dos cidadãos livres e iguais",
+    "url": "https://plato.stanford.edu/entries/rawls/"
+   },
+   "porque": "Rawls concebe as pessoas como agentes livres e iguais, capazes de formar, revisar e buscar racionalmente a própria concepção de boa vida e um senso de justiça."
+  },
+  "E21": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Uma Teoria da Justiça",
+    "local": "§§3–4 e §78; Liberalismo Político, Conferência III",
+    "url": "https://plato.stanford.edu/entries/rawls/"
+   },
+   "porque": "Os princípios da justiça não são questão de gosto ou costume local: são padrões racionais e objetivos que pessoas livres e iguais escolheriam em condições imparciais."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Uma Teoria da Justiça",
+    "local": "§1 e §5 (crítica ao utilitarismo)",
+    "url": "https://plato.stanford.edu/entries/rawls/"
+   },
+   "porque": "Logo na abertura de Uma Teoria da Justiça, Rawls afirma que cada pessoa possui uma inviolabilidade fundada na justiça que nem mesmo o bem-estar de toda a sociedade pode atropelar."
+  },
+  "E23": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Uma Teoria da Justiça",
+    "local": "§§60–65 (bens primários e plano racional de vida)",
+    "url": "https://plato.stanford.edu/entries/rawls/"
+   },
+   "porque": "Rawls rejeita reduzir o bem-estar a prazeres: uma boa vida envolve realizar um plano racional de longo prazo com liberdades básicas, oportunidades e bases sociais do autorrespeito."
+  },
+  "E24": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Uma Teoria da Justiça",
+    "local": "§§6 e 66 (prioridade do justo sobre o bem)",
+    "url": "https://plato.stanford.edu/entries/rawls/"
+   },
+   "porque": "Na teoria de Rawls, os princípios públicos de justiça vêm primeiro e definem o marco das virtudes: uma pessoa virtuosa é justamente quem age a partir de princípios justos."
+  },
+  "E31": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Liberalismo Político",
+    "local": "Conferência IV (princípio liberal de legitimidade); SEP, John Rawls",
+    "url": "https://plato.stanford.edu/entries/rawls/"
+   },
+   "porque": "Para Rawls, o poder político só é legítimo quando exercido conforme uma constituição que todos os cidadãos livres e iguais podem razoavelmente aceitar."
+  },
+  "E32": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Uma Teoria da Justiça",
+    "local": "§§55–59 (teoria da desobediência civil)",
+    "url": "https://plato.stanford.edu/entries/rawls/"
+   },
+   "porque": "Rawls oferece uma das defesas filosóficas mais influentes da desobediência civil: diante de injustiças graves e persistentes, violar publicamente e de modo pacífico uma lei injusta pode fortalecer a própria justiça."
+  },
+  "E34": {
+   "v": 25,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Justiça como Equidade: uma reformulação",
+    "local": "Parte IV (instituições de uma democracia de proprietários); SEP, John Rawls",
+    "url": "https://plato.stanford.edu/entries/rawls/"
+   },
+   "porque": "Embora proponha mudanças distributivas profundas no capitalismo de bem-estar, Rawls defende reformar instituições dentro do marco constitucional democrático, preservando as liberdades básicas."
+  },
+  "E40": {
+   "v": 75,
+   "tipo": "explicita",
+   "c": "media",
+   "fonte": {
+    "titulo": "Liberalismo Político",
+    "local": "Conferência I e V (pluralismo razoável)",
+    "url": "https://plato.stanford.edu/entries/rawls/"
+   },
+   "porque": "Numa sociedade livre e plural, cabe a cada cidadão escolher e revisar seu próprio plano de vida e sentido pessoal — respeitados apenas os limites da justiça para com os demais."
+  },
+  "E41": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Uma Teoria da Justiça",
+    "local": "§§12–17 (princípio da diferença e loteria natural)",
+    "url": "https://plato.stanford.edu/entries/rawls/"
+   },
+   "porque": "Ninguém merece os privilégios de berço ou a posição social em que nasce: para Rawls, instituições justas devem neutralizar vantagens arbitrárias de nascimento e assegurar igualdade equitativa de oportunidades."
+  }
+ },
+ "arendt": {
+  "E07": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "A Condição Humana / Entre o Passado e o Futuro",
+    "local": "cap. V (Ação e natalidade); ensaio 'Que é a liberdade?'",
+    "url": "https://plato.stanford.edu/entries/arendt/"
+   },
+   "porque": "Para Arendt, a liberdade humana se manifesta na capacidade de começar algo genuinamente novo no mundo (natalidade), agindo em conjunto com outros no espaço público."
+  },
+  "E08": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "A Condição Humana",
+    "local": "cap. V, §§24 e 33; Entre o Passado e o Futuro ('Que é a liberdade?')",
+    "url": "https://plato.stanford.edu/entries/arendt/"
+   },
+   "porque": "Arendt rejeita o determinismo histórico e causal: cada ação livre interrompe processos automáticos e introduz o imprevisível na história humana."
+  },
+  "E21": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Eichmann em Jerusalém / Responsabilidade e Julgamento",
+    "local": "Epílogo; SEP, Hannah Arendt",
+    "url": "https://plato.stanford.edu/entries/arendt/"
+   },
+   "porque": "Mesmo quando uma sociedade inteira normaliza o crime — como no nazismo —, Arendt sustenta que certos atos permanecem objetivamente inaceitáveis e que cada pessoa é responsável por julgá-los."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "As Origens do Totalitarismo / A Condição Humana",
+    "local": "crítica à lógica instrumental de meios e fins na política",
+    "url": "https://plato.stanford.edu/entries/arendt/"
+   },
+   "porque": "Arendt denuncia a mentalidade de que 'tudo é possível' ou permitido para fabricar um futuro ideal: tratar seres humanos como meios destrói a própria dignidade política."
+  },
+  "E24": {
+   "v": 75,
+   "tipo": "explicita",
+   "c": "media",
+   "fonte": {
+    "titulo": "Responsabilidade e Julgamento",
+    "local": "Pensamento e Considerações Morais; SEP, Hannah Arendt",
+    "url": "https://plato.stanford.edu/entries/arendt/"
+   },
+   "porque": "Diante do colapso das regras comuns, Arendt mostra que seguir normas cegamente falha: o que protege contra o mal é a disposição pessoal de pensar por si mesmo e julgar cada situação."
+  },
+  "E31": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Sobre a Violência / A Condição Humana",
+    "local": "distinção entre poder legítimo e violência; SEP, Hannah Arendt",
+    "url": "https://plato.stanford.edu/entries/arendt/"
+   },
+   "porque": "Para Arendt, o poder político legítimo nunca nasce da força ou da imposição de cima: ele só existe quando pessoas agem em concerto e dão apoio livre às instituições."
+  },
+  "E32": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Crises da República",
+    "local": "ensaio 'Desobediência Civil' (1970); SEP, Hannah Arendt",
+    "url": "https://plato.stanford.edu/entries/arendt/"
+   },
+   "porque": "Arendt defende a desobediência civil coletiva como parte saudável da vida republicana quando canais institucionais falham ou leis violam a integridade da comunidade política."
+  },
+  "E34": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "media",
+   "fonte": {
+    "titulo": "Sobre a Revolução",
+    "local": "caps. I e VI; SEP, Hannah Arendt",
+    "url": "https://plato.stanford.edu/entries/arendt/"
+   },
+   "porque": "Arendt admira revoluções políticas voltadas à fundação de espaços duradouros de liberdade e participação popular (como os conselhos cívicos), distinguindo-as da tirania violenta."
+  },
+  "E40": {
+   "v": 75,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "A Condição Humana",
+    "local": "cap. V (Ação, discurso e narrativa)",
+    "url": "https://plato.stanford.edu/entries/arendt/"
+   },
+   "porque": "O sentido de uma vida não vem pré-escrito por um destino fixo: revela-se nas ações livres, nas palavras e nas histórias que construímos em um mundo compartilhado com outros."
+  },
+  "E41": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "A Condição Humana",
+    "local": "cap. I e V (pluralidade e isonomia); SEP, Hannah Arendt",
+    "url": "https://plato.stanford.edu/entries/arendt/"
+   },
+   "porque": "A política autêntica acontece entre iguais que não mandam nem obedecem por direito de sangue: a pluralidade e a igualdade política excluem qualquer hierarquia natural."
+  }
+ },
+ "singer": {
+  "E01": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ética Prática / The Expanding Circle",
+    "local": "visão naturalista e evolutiva da mente; IEP/SEP",
+    "url": "https://plato.stanford.edu/entries/consequentialism/"
+   },
+   "porque": "Peter Singer parte de uma visão científica e naturalista do mundo, entendendo seres humanos e animais como organismos físicos evoluídos, sem alma imaterial."
+  },
+  "E21": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ética Prática / The Point of View of the Universe (com Katarzyna de Lazari-Radek)",
+    "local": "cap. 1 (Sobre a ética); realismo ético",
+    "url": "https://plato.stanford.edu/entries/moral-realism/"
+   },
+   "porque": "Singer defende que a ética não é questão de gosto ou costume cultural: existem razões morais objetivas, como o fato de que o sofrimento é ruim independentemente de quem o sente."
+  },
+  "E22": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Ética Prática",
+    "local": "cap. 1 e passim (utilitarismo contemporâneo)",
+    "url": "https://plato.stanford.edu/entries/consequentialism/"
+   },
+   "porque": "Como um dos utilitaristas mais conhecidos do mundo, Singer avalia ações pelas consequências reais na redução do sofrimento e no aumento do bem-estar de todos os seres sencientes."
+  },
+  "E23": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ética Prática / The Point of View of the Universe",
+    "local": "bem-estar, prazer e ausência de sofrimento",
+    "url": "https://plato.stanford.edu/entries/well-being/"
+   },
+   "porque": "Para Singer, o que torna uma vida boa — em humanos ou animais — é a presença de experiências positivas, prazer ou preferências satisfeitas e a ausência de dor e sofrimento."
+  },
+  "E24": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ética Prática",
+    "local": "cap. 1 (universalizabilidade e consequências)",
+    "url": "https://plato.stanford.edu/entries/consequentialism/"
+   },
+   "porque": "O critério do certo e do errado não está em traços tradicionais de caráter, mas nos efeitos concretos que nossas escolhas produzem sobre os interesses de todos os afetados."
+  },
+  "E26": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Famine, Affluence, and Morality (1972) / A Vida que Podemos Salvar",
+    "local": "igual consideração de interesses e imparcialidade global",
+    "url": "https://plato.stanford.edu/entries/impartiality/"
+   },
+   "porque": "No famoso argumento da criança se afogando na lagoa, Singer defende que a distância geográfica ou familiar não reduz nosso dever: salvar uma criança desconhecida importa tanto quanto salvar quem está perto."
+  },
+  "E31": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Democracy and Disobedience",
+    "local": "Parte I (procedimentos democráticos)",
+    "url": "https://plato.stanford.edu/entries/civil-disobedience/"
+   },
+   "porque": "Singer defende a democracia como o procedimento mais justo para conciliar interesses em conflito de maneira pacífica e com voz igual para os governados."
+  },
+  "E32": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Democracy and Disobedience / Ética Prática",
+    "local": "cap. 11 (Fins e meios / desobediência civil)",
+    "url": "https://plato.stanford.edu/entries/civil-disobedience/"
+   },
+   "porque": "Singer sustenta que a desobediência civil pacífica pode ser moralmente justificada para chamar atenção a graves injustiças contra minorias ou animais quando o debate comum é ignorado."
+  },
+  "E34": {
+   "v": 75,
+   "tipo": "explicita",
+   "c": "media",
+   "fonte": {
+    "titulo": "Libertação Animal / A Vida que Podemos Salvar",
+    "local": "reforma estrutural das práticas alimentares e da filantropia",
+    "url": "https://plato.stanford.edu/entries/grounds-moral-status/"
+   },
+   "porque": "Singer propõe transformar pela raiz hábitos e instituições profundamente enraizados — como a pecuária industrial e a indiferença à pobreza extrema — por meio de mudança ética e política."
+  },
+  "E37": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Ética Prática",
+    "local": "cap. 1 (ética independente de religião) e entrevistas públicas",
+    "url": "https://plato.stanford.edu/entries/atheism-agnosticism/"
+   },
+   "porque": "Singer é explicitamente ateu e defende que a moralidade não depende de Deus nem de revelação religiosa, mas da razão e da empatia diante do sofrimento real."
+  },
+  "E38": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ética Prática / The Expanding Circle",
+    "local": "racionalismo ético e evidência científica",
+    "url": "https://plato.stanford.edu/entries/ethics-belief/"
+   },
+   "porque": "Para Singer, nossas crenças sobre o mundo e a ação eficaz devem se apoiar em evidências empíricas e raciocínio claro — base do movimento do altruísmo eficaz."
+  },
+  "E39": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Ética Prática / Repensando a Vida e a Morte",
+    "local": "visão secular da morte",
+    "url": "https://plato.stanford.edu/entries/death/"
+   },
+   "porque": "Numa perspectiva secular e naturalista, a morte encerra a consciência e as experiências do indivíduo, o que torna ainda mais urgente reduzir o sofrimento nesta vida."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "How Are We to Live? (Como Devemos Viver?)",
+    "local": "caps. 10–11 (viver eticamente além do interesse próprio)",
+    "url": "https://plato.stanford.edu/entries/life-meaning/"
+   },
+   "porque": "Em Como Devemos Viver?, Singer argumenta que uma vida cheia de sentido nasce de nos conectarmos a causas objetivamente maiores do que o consumo ou o ego — sobretudo aliviar o sofrimento real."
+  },
+  "E41": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Ética Prática / Libertação Animal",
+    "local": "cap. 2 (Igualdade e suas implicações)",
+    "url": "https://plato.stanford.edu/entries/moral-status/"
+   },
+   "porque": "Singer estende o princípio da igual consideração de interesses contra qualquer hierarquia de nascimento, raça, gênero ou mesmo espécie quando está em jogo a capacidade de sofrer."
+  }
+ },
+ "laotse": {
+  "E21": {
+   "v": 25,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Tao Te Ching (Daodejing)",
+    "local": "caps. 2, 18 e 38; SEP, Laozi",
+    "url": "https://plato.stanford.edu/entries/laozi/"
+   },
+   "porque": "O Tao Te Ching desconfia de códigos morais rígidos e artificiais: rótulos de 'certo' e 'errado' surgem justamente quando perdemos a harmonia espontânea com o Tao."
+  },
+  "E22": {
+   "v": 100,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Tao Te Ching (Daodejing)",
+    "local": "caps. 29, 30 e 31; SEP, Laozi",
+    "url": "https://plato.stanford.edu/entries/laozi/"
+   },
+   "porque": "A ética da não-ação forçada (wu wei) rejeita impor planos à força ou usar a violência como instrumento: quem tenta controlar o mundo à força acaba destruindo-o."
+  },
+  "E23": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Tao Te Ching (Daodejing)",
+    "local": "caps. 12, 19 e 46; SEP, Laozi",
+    "url": "https://plato.stanford.edu/entries/laozi/"
+   },
+   "porque": "Lao-Tsé adverte que correr atrás de excessos, luxos e estímulos cega a mente: a vida boa nasce da simplicidade, do contentamento e da paz interior."
+  },
+  "E24": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Tao Te Ching (Daodejing)",
+    "local": "caps. 38, 49 e 67 (os três tesouros: compaixão, moderação e humildade)",
+    "url": "https://plato.stanford.edu/entries/laozi/"
+   },
+   "porque": "Em vez de multiplicar leis e proibições, o taoísmo valoriza cultivar uma virtude espontânea e natural (de), marcada por compaixão, simplicidade e ausência de arrogância."
+  },
+  "E25": {
+   "v": 100,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Tao Te Ching (Daodejing)",
+    "local": "caps. 63, 68 e 78; SEP, Laozi",
+    "url": "https://plato.stanford.edu/entries/laozi/"
+   },
+   "porque": "Lao-Tsé recomenda responder à hostilidade com serenidade e suavidade — como a água, que cede sem brigar e acaba vencendo o que é duro e violento."
+  },
+  "E31": {
+   "v": 0,
+   "tipo": "reconstruida",
+   "c": "media",
+   "fonte": {
+    "titulo": "Tao Te Ching (Daodejing)",
+    "local": "caps. 17, 57 e 60; SEP, Laozi",
+    "url": "https://plato.stanford.edu/entries/laozi/"
+   },
+   "porque": "O Tao Te Ching imagina o bom governo não por eleições modernas, mas por um governante sábio que interfere o mínimo possível e deixa o povo viver em paz."
+  },
+  "E34": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Tao Te Ching (Daodejing)",
+    "local": "caps. 29, 57 e 60 ('governar um grande país é como fritar um peixinho')",
+    "url": "https://plato.stanford.edu/entries/laozi/"
+   },
+   "porque": "Para Lao-Tsé, mexer demais e tentar redesenhar a sociedade à força só aumenta o caos: quanto menos intervenções bruscas e mais equilíbrio natural, melhor."
+  },
+  "E37": {
+   "s": "recusa",
+   "tipo": "reconstruida",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Tao Te Ching (Daodejing)",
+    "local": "caps. 1, 4 e 25; SEP, Laozi",
+    "url": "https://plato.stanford.edu/entries/laozi/"
+   },
+   "porque": "O Tao não é um Deus pessoal que cria e julga o mundo, mas tampouco é 'nada': é o curso silencioso e indizível da natureza, anterior a qualquer rótulo teísta ou ateu."
+  },
+  "E40": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "central": true,
+   "fonte": {
+    "titulo": "Tao Te Ching (Daodejing)",
+    "local": "caps. 25 e 51 (ziran — naturalidade espontânea); SEP, Laozi",
+    "url": "https://plato.stanford.edu/entries/laozi/"
+   },
+   "porque": "Viver bem não é inventar projetos ambiciosos contra a corrente, mas sintonizar-se com a ordem espontânea da natureza e com o fluxo do Tao."
+  },
+  "E41": {
+   "v": 0,
+   "tipo": "explicita",
+   "c": "alta",
+   "fonte": {
+    "titulo": "Tao Te Ching (Daodejing)",
+    "local": "caps. 61, 66 e 75; SEP, Laozi",
+    "url": "https://plato.stanford.edu/entries/laozi/"
+   },
+   "porque": "Lao-Tsé critica governantes vaidosos e hierarquias opressoras: quem lidera com sabedoria coloca-se abaixo do povo, como o mar que recebe todos os rios por estar no lugar mais baixo."
   }
  }
 }

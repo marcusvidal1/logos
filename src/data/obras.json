@@ -10,7 +10,7 @@
  "platao": {
   "titulo": "O banquete",
   "autor": "Platão",
-  "porque": "Os discursos sobre o amor oferecem acesso à investigação dialógica e ao percurso até o Belo em si, central ao E35.",
+  "porque": "Os discursos sobre o amor oferecem uma porta de entrada envolvente para os diálogos de Platão e para sua visão da beleza e do mundo das Ideias.",
   "editora": "Editora UFC",
   "ano": 2024,
   "url": "https://editora.ufc.br/pt/catalogo/filosofia/o-banquete/"
@@ -160,36 +160,36 @@
   "url": "https://editoraunesp.com.br/catalogo/9788539302277,os-analectos"
  },
  "locke": {
-  "titulo": "Segundo tratado sobre o governo",
+  "titulo": "Segundo tratado sobre o governo civil",
   "autor": "John Locke",
   "porque": "Texto direto e influente que apresenta direitos naturais, consentimento e direito de resistência de forma muito acessível para quem está começando.",
-  "editora": "WMF Martins Fontes / Editora Vozes",
+  "editora": "Edipro",
   "ano": "",
-  "url": ""
+  "url": "https://www.edipro.com.br/produto/segundo-tratado-sobre-o-governo-civil/"
  },
  "hobbes": {
   "titulo": "Leviatã",
   "autor": "Thomas Hobbes",
   "porque": "Os capítulos iniciais e os da parte II (especialmente o XIII e o XVII) apresentam com clareza impressionante sua visão da natureza humana e do Estado.",
-  "editora": "Martins Fontes / Editora Vozes",
+  "editora": "WMF Martins Fontes",
   "ano": "",
-  "url": ""
+  "url": "https://www.martinsfontespaulista.com.br/leviata-906520/p"
  },
  "seneca": {
-  "titulo": "Sobre a brevidade da vida",
+  "titulo": "Sobre a brevidade da vida / Sobre a firmeza do sábio",
   "autor": "Sêneca",
   "porque": "Um ensaio curto, envolvente e muito atual sobre como usamos o tempo, o foco e a tranquilidade — uma das melhores portas de entrada para o estoicismo.",
-  "editora": "Penguin-Companhia / L&PM Pocket",
+  "editora": "Penguin-Companhia",
   "ano": "",
-  "url": ""
+  "url": "https://www.companhiadasletras.com.br/livro/9788582850503/sobre-a-brevidade-da-vida-sobre-a-firmeza-do-sabio"
  },
  "russell": {
   "titulo": "Os problemas da filosofia",
   "autor": "Bertrand Russell",
   "porque": "Escrito justamente para iniciantes, apresenta de modo cristalino dúvidas sobre realidade, conhecimento, ciência e o valor de filosofar.",
-  "editora": "Edições 70 / Gradiva",
+  "editora": "Edições 70",
   "ano": "",
-  "url": ""
+  "url": "https://www.travessa.com.br/os-problemas-da-filosofia/artigo/568b0611-b6ee-47c2-9d75-11b68aa7599e"
  },
  "bentham": {
   "titulo": "Uma introdução aos princípios da moral e da legislação",
@@ -205,31 +205,31 @@
   "porque": "Obra fundadora sobre igualdade, educação e autonomia racional, escrita com energia e clareza que continuam surpreendentemente atuais.",
   "editora": "Boitempo Editorial",
   "ano": "",
-  "url": ""
+  "url": "https://www.martinsfontespaulista.com.br/reivindicacao-dos-direitos-da-mulher-938916/p"
  },
  "rousseau": {
   "titulo": "Do contrato social",
   "autor": "Jean-Jacques Rousseau",
   "porque": "Livro curto e marcante sobre liberdade, igualdade e o que torna um governo legítimo — uma das grandes obras da filosofia política.",
-  "editora": "Penguin-Companhia / L&PM",
+  "editora": "Penguin-Companhia",
   "ano": "",
-  "url": ""
+  "url": "https://www.companhiadasletras.com.br/livro/9788563560223/do-contrato-social-ou-principios-do-direito-politico"
  },
  "hegel": {
-  "titulo": "Introdução à filosofia da história",
+  "titulo": "Filosofia da história",
   "autor": "G. W. F. Hegel",
   "porque": "Mais acessível do que a Fenomenologia ou a Lógica, mostra como Hegel enxerga a razão e a liberdade se desenvolvendo através da história.",
-  "editora": "Editora UnB / Civilização Brasileira",
+  "editora": "Editora UnB",
   "ano": "",
-  "url": ""
+  "url": "https://www.travessa.com.br/filosofia-da-historia/artigo/7e9deffb-c268-40a5-8523-2175a9f79930"
  },
  "james": {
-  "titulo": "Pragmatismo",
+  "titulo": "A vontade de crer / O sentimento de racionalidade",
   "autor": "William James",
-  "porque": "Nascido de palestras para o público geral, explica num estilo vivo e bem-humorado como avaliar ideias pelas diferenças práticas que fazem na vida.",
-  "editora": "Coleção Os Pensadores (Abril Cultural)",
+  "porque": "Reúne dois dos ensaios mais envolventes de William James sobre o direito de crer quando as provas não decidem e sobre como nossas ideias ganham sentido na experiência prática.",
+  "editora": "Edições Loyola (via Martins Fontes)",
   "ano": "",
-  "url": ""
+  "url": "https://www.martinsfontespaulista.com.br/a-vontade-de-crer-o-sentimento-de-racionalidade-1188287/p"
  },
  "schopenhauer": {
   "titulo": "Aforismos para a sabedoria de vida",
@@ -237,6 +237,86 @@
   "porque": "Escrito em linguagem direta e cheia de observações agudas sobre felicidade, solidão e temperamento, é a melhor entrada antes de sua obra principal.",
   "editora": "WMF Martins Fontes",
   "ano": "",
-  "url": ""
+  "url": "https://www.martinsfontespaulista.com.br/aforismos-para-a-sabedoria-de-vida-988339/p"
+ },
+ "epicteto": {
+  "titulo": "Manual de Epicteto: a arte de viver melhor",
+  "autor": "Epicteto",
+  "porque": "Curto, direto e prático, reúne em poucas páginas o núcleo da filosofia estoica sobre o que depende de nós, o controle das emoções e a liberdade interior.",
+  "editora": "Edipro",
+  "ano": "",
+  "url": "https://www.edipro.com.br/produto/manual-de-epicteto-a-arte-de-viver-melhor-edicao-bilingue/"
+ },
+ "leibniz": {
+  "titulo": "A Monadologia e outros textos",
+  "autor": "Gottfried Wilhelm Leibniz",
+  "porque": "Texto breve escrito como síntese para leitores não especialistas, apresentando razão suficiente, harmonia do universo e a ideia de mônadas num formato condensado.",
+  "editora": "Hedra",
+  "ano": "",
+  "url": "https://www.martinsfontespaulista.com.br/a-monadologia-e-outros-textos-566479/p"
+ },
+ "berkeley": {
+  "titulo": "Obras filosóficas (Tratado sobre os Princípios do Conhecimento Humano)",
+  "autor": "George Berkeley",
+  "porque": "Com estilo claro e provocador, Berkeley desmonta a noção comum de matéria e convida o leitor a testar passo a passo a ideia de que 'ser é ser percebido'.",
+  "editora": "Editora Unesp",
+  "ano": "",
+  "url": "https://editoraunesp.com.br/catalogo/9788539300365,obras-filosoficas"
+ },
+ "maquiavel": {
+  "titulo": "O Príncipe",
+  "autor": "Nicolau Maquiavel",
+  "porque": "Clássico curto e afiado que dispensa rodeios acadêmicos e inaugura o realismo político moderno ao mostrar como o poder realmente opera.",
+  "editora": "Penguin-Companhia",
+  "ano": "",
+  "url": "https://www.companhiadasletras.com.br/livro/9788563560032/o-principe"
+ },
+ "montaigne": {
+  "titulo": "Os ensaios: uma seleção",
+  "autor": "Michel de Montaigne",
+  "porque": "Em vez de encarar os três volumes inteiros de uma vez, uma seleção bem escolhida (como 'Dos canibais', 'Da amizade' e 'Da experiência') mostra o humor, a dúvida e a humanidade de Montaigne.",
+  "editora": "Penguin-Companhia",
+  "ano": "",
+  "url": "https://www.companhiadasletras.com.br/livro/9788563560063/os-ensaios"
+ },
+ "burke": {
+  "titulo": "Reflexões sobre a Revolução na França",
+  "autor": "Edmund Burke",
+  "porque": "Escrito em forma de carta apaixonada, apresenta os argumentos clássicos do conservadorismo sobre tradição, reforma gradual e os riscos das revoluções abstratas.",
+  "editora": "Edipro",
+  "ano": "",
+  "url": "https://www.edipro.com.br/produto/reflexoes-sobre-a-revolucao-na-franca/"
+ },
+ "rawls": {
+  "titulo": "Justiça como Equidade: uma reformulação",
+  "autor": "John Rawls",
+  "porque": "Mais curta e didática do que Uma Teoria da Justiça, esta versão nascida das aulas de Rawls explica com clareza o véu de ignorância, as liberdades básicas e a igualdade de oportunidades.",
+  "editora": "WMF Martins Fontes",
+  "ano": "",
+  "url": "https://www.martinsfontespaulista.com.br/justica-como-equidade-uma-reformulacao-755069/p"
+ },
+ "arendt": {
+  "titulo": "Eichmann em Jerusalém: um relato sobre a banalidade do mal",
+  "autor": "Hannah Arendt",
+  "porque": "Escrito originalmente como reportagem sobre o julgamento de um burocrata nazista, é uma entrada impactante e acessível para as ideias de Arendt sobre responsabilidade, julgamento e política.",
+  "editora": "Companhia das Letras",
+  "ano": "",
+  "url": "https://www.companhiadasletras.com.br/livro/9788571649620/eichmann-em-jerusalem"
+ },
+ "singer": {
+  "titulo": "Ética Prática",
+  "autor": "Peter Singer",
+  "porque": "Texto claro e provocativo que aplica o utilitarismo a dilemas concretos — pobreza global, direitos dos animais, meio ambiente e desobediência civil — sem pressupor formação prévia.",
+  "editora": "WMF Martins Fontes",
+  "ano": "",
+  "url": "https://www.martinsfontespaulista.com.br/etica-pratica-845011/p"
+ },
+ "laotse": {
+  "titulo": "Tao Te Ching",
+  "autor": "Lao-Tsé (tradição taoísta)",
+  "porque": "Composto por 81 poemas breves e cheios de imagens da natureza, pode ser lido aos poucos e abre diretamente a sensibilidade taoísta sobre simplicidade e não-ação forçada.",
+  "editora": "WMF Martins Fontes",
+  "ano": "",
+  "url": "https://www.martinsfontespaulista.com.br/tao-te-ching-129712/p"
  }
 }
