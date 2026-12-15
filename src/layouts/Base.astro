@@ -5,6 +5,7 @@ import "@fontsource/sora/700.css";
 import "@fontsource/poppins/400.css";
 import "@fontsource/poppins/500.css";
 import "@fontsource/poppins/600.css";
+import "@fontsource/kalam/400.css";
 import "../styles/global.css";
 
 interface Props {
@@ -38,6 +39,8 @@ const url = new URL(Astro.url.pathname, Astro.site);
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <script is:inline>
+      // A classe js deixa o CSS esconder as telas até elas entrarem (sem JavaScript, tudo aparece)
+      document.documentElement.classList.add("js");
       try {
         const t = localStorage.getItem("logos-theme");
         if (t) document.documentElement.dataset.theme = t;
@@ -45,6 +48,10 @@ const url = new URL(Astro.url.pathname, Astro.site);
     </script>
   </head>
   <body>
+    <!-- Traço tremido das anotações à mão e das setas -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <filter id="tremido"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="3" result="r" /><feDisplacementMap in="SourceGraphic" in2="r" scale="2" /></filter>
+    </svg>
     <slot />
 
     <!-- Aviso de fase de teste: aparece uma vez por navegador (decisão do autor, 09/11/2026) -->
@@ -77,6 +84,10 @@ const url = new URL(Astro.url.pathname, Astro.site);
         });
         d.showModal();
       })();
+    </script>
+    <script>
+      import { revelar } from "../lib/telas";
+      revelar();
     </script>
   </body>
 </html>

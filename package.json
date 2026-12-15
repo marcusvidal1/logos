@@ -19,6 +19,7 @@
   },
   "dependencies": {
     "@astrojs/vercel": "^11.0.20",
+    "@fontsource/kalam": "^5.3.1",
     "@fontsource/poppins": "^5.2.0",
     "@fontsource/sora": "^5.2.0",
     "@neondatabase/serverless": "^1.2.0",
