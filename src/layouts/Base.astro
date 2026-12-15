@@ -55,12 +55,12 @@ const url = new URL(Astro.url.pathname, Astro.site);
     <slot />
 
     <!-- Aviso de fase de teste: aparece uma vez por navegador (decisão do autor, 09/11/2026) -->
-    <dialog class="aviso-teste" id="aviso-teste" aria-labelledby="aviso-teste-t">
-      <span class="aviso-tag">Fase de teste</span>
+    <dialog class="janela aviso creme" id="aviso-teste" aria-labelledby="aviso-teste-t">
+      <span class="mao">fase de teste</span>
       <h2 id="aviso-teste-t">O logos está sendo testado com o público</h2>
       <p>O teste já funciona, mas ainda estamos conferindo as posições dos filósofos e ajustando as perguntas. Por isso, o seu resultado pode mudar em versões futuras.</p>
       <p>Achou algo estranho? <a href="mailto:marcusvidal99@gmail.com?subject=logos">Conte para a gente</a>.</p>
-      <div class="aviso-acts"><button class="btn btn-primary" type="button" data-fechar>Entendi, vamos lá</button></div>
+      <div class="acoes"><button class="btn" type="button" data-fechar>Entendi, vamos lá</button></div>
     </dialog>
     <script is:inline>
       (() => {

@@ -2,27 +2,31 @@
 import Logo from "./Logo.astro";
 ---
 
-<footer class="site-footer">
-  <div class="wrap site-footer-inner">
-    <div class="site-footer-brand">
-      <Logo />
-      <p>Um teste para explorar ideias, não um diagnóstico. Concordar com um filósofo aqui quer dizer que suas respostas se parecem com as posições documentadas dele, não que você concorda com tudo o que ele disse.</p>
-    </div>
-    <div class="site-footer-cols">
+<footer class="rodape tinta">
+  <div class="wrap">
+    <div class="grade">
+      <div>
+        <Logo />
+        <p class="sobre-r">Um teste para explorar ideias, não um diagnóstico. Concordar com um filósofo aqui quer dizer que suas respostas se parecem com as posições documentadas dele, não que você concorda com tudo o que ele disse.</p>
+      </div>
       <div>
         <h3>Explorar</h3>
-        <button class="site-footer-link" type="button" data-open-length>Fazer o teste</button>
-        <a href="/#como-funciona">Como funciona</a>
-        <a href="/#perguntas">Perguntas frequentes</a>
+        <ul>
+          <li><button class="link-r" type="button" data-open-length>Fazer o teste</button></li>
+          <li><a href="/#como-funciona">Como funciona</a></li>
+          <li><a href="/#perguntas">Perguntas frequentes</a></li>
+        </ul>
       </div>
       <div>
         <h3>Projeto</h3>
-        <a href="/#participe">Participe</a>
-        <a href="/#participe">Sugestões e erros</a>
-        <a href="/termos">Termos de uso</a>
+        <ul>
+          <li><a href="/#participe">Participe</a></li>
+          <li><a href="/#participe">Sugestões e erros</a></li>
+          <li><a href="/termos">Termos de uso</a></li>
+        </ul>
       </div>
     </div>
-    <p class="site-footer-note">
+    <p class="nota-r">
       © 2026 Marcus Vidal. Todos os direitos reservados. Projeto pessoal em construção: o teste completo está em desenvolvimento.
       Inspirado no <a href="https://12axes.vercel.app">12 Axes</a>; o <a href="https://knowsoda.com/philosophy">KnowSoda</a> serviu de referência de comparação.
     </p>
@@ -30,71 +34,46 @@ import Logo from "./Logo.astro";
 </footer>
 
 <style>
-  .site-footer {
-    border-top: 1px solid var(--line);
-    padding: 48px 0 64px;
-    font-size: 0.9rem;
-    color: var(--ink-2);
+  .rodape {
+    padding-block: 48px 60px;
+    font-size: 14.5px;
+    color: var(--tx2);
   }
 
-  .site-footer-inner {
+  .grade {
     display: grid;
-    gap: 36px;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 32px;
   }
 
-  @media (min-width: 820px) {
-    .site-footer-inner {
-      grid-template-columns: 1.4fr 1fr;
-    }
+  .sobre-r {
+    margin-top: 12px;
+    max-width: 46ch;
   }
 
-  .site-footer-brand {
+  h3 {
+    margin-bottom: 8px;
+    font: 600 14px var(--font-display);
+    color: var(--tx);
+  }
+
+  ul {
     display: grid;
-    gap: 14px;
-    max-width: 52ch;
+    gap: 6px;
+    padding: 0;
+    list-style: none;
   }
 
-  .site-footer-cols {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 24px;
-  }
-
-  .site-footer-cols div {
-    display: grid;
-    gap: 8px;
-    align-content: start;
-  }
-
-  .site-footer-cols h3 {
-    font-size: 0.74rem;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--ink-3);
-    margin-bottom: 4px;
-  }
-
-  .site-footer-cols a {
+  ul a {
     text-decoration: none;
   }
 
-  .site-footer-cols a:hover {
-    color: var(--ink);
+  ul a:hover,
+  .link-r:hover {
+    color: var(--tx);
   }
 
-  .site-footer-note {
-    grid-column: 1 / -1;
-    padding-top: 20px;
-    border-top: 1px solid var(--line);
-    font-size: 0.82rem;
-    color: var(--ink-3);
-  }
-
-  .site-footer-note a {
-    color: var(--ink-2);
-  }
-
-  .site-footer-link {
+  .link-r {
     padding: 0;
     border: 0;
     background: none;
@@ -104,7 +83,19 @@ import Logo from "./Logo.astro";
     cursor: pointer;
   }
 
-  .site-footer-link:hover {
-    color: var(--ink);
+  .nota-r {
+    margin-top: 28px;
+    font-size: 13px;
+    color: var(--tx3);
+  }
+
+  @media (max-width: 860px) {
+    .grade {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .grade > div:first-child {
+      grid-column: 1 / -1;
+    }
   }
 </style>

@@ -497,6 +497,78 @@ footer {
   padding: 20px 22px;
 }
 
+/* Janelas: uma folha creme colada no pôster (escolha do teste, aviso de fase de teste, aviso dos nomes) */
+dialog.janela {
+  max-width: none;
+  max-height: calc(100dvh - 40px);
+  overflow: auto;
+  padding: 38px 36px 26px;
+  border: 0;
+  box-shadow: 0 24px 60px rgb(0 0 0 / 0.35);
+}
+
+dialog.janela::backdrop {
+  background: rgb(12 14 40 / 0.55);
+}
+
+.janela .fecha {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.janela .fecha svg {
+  width: 20px;
+  height: 20px;
+  overflow: visible;
+}
+
+.janela .fecha path {
+  fill: none;
+  stroke: var(--tx);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+
+.janela h2 {
+  max-width: 15ch;
+  margin: 2px 0 20px;
+  font: 700 30px / 1.08 var(--font-display);
+  letter-spacing: -0.045em;
+}
+
+.aviso {
+  width: min(480px, calc(100% - 40px));
+}
+
+.aviso h2 {
+  font-size: 26px;
+}
+
+.aviso p {
+  margin-bottom: 10px;
+  color: var(--tx2);
+  font-size: 16px;
+}
+
+.aviso .acoes {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 18px;
+}
+
+@media (max-width: 560px) {
+  dialog.janela {
+    padding: 34px 22px 22px;
+  }
+}
+
 /* Abre e fecha */
 details > summary {
   list-style: none;
@@ -826,38 +898,4 @@ details[open] > summary .mais {
   font-family: var(--font-display);
   font-weight: 600;
   color: var(--ink);
-}
-
-/* Aviso de fase de teste (Base.astro, sai na Tarefa 3) */
-.aviso-teste {
-  width: min(440px, calc(100vw - 32px));
-  padding: 26px 24px 22px;
-  border: 0;
-  background: var(--creme);
-  color: var(--tinta);
-}
-
-.aviso-teste::backdrop {
-  background: rgb(12 14 40 / 0.55);
-}
-
-.aviso-tag {
-  font: 400 24px var(--font-mao);
-  color: var(--cobalto);
-}
-
-.aviso-teste h2 {
-  margin: 12px 0 8px;
-  font-size: 1.3rem;
-  line-height: 1.25;
-}
-
-.aviso-teste p {
-  margin: 0 0 10px;
-}
-
-.aviso-acts {
-  display: flex;
-  justify-content: flex-end;
-  margin-top: 16px;
 }

@@ -1,91 +1,64 @@
 ---
+// Cabeçalho do Cartaz: da cor da primeira tela da página. No resultado, alternarCores troca a cor.
 import Logo from "./Logo.astro";
 import ThemeToggle from "./ThemeToggle.astro";
 import LengthPicker from "./LengthPicker.astro";
+
+interface Props {
+  cor?: "azul" | "coral";
+}
+
+const { cor = "azul" } = Astro.props;
 ---
 
-<header class="site-header">
-  <div class="wrap site-header-inner">
-    <div class="site-header-brand">
-      <Logo />
-    </div>
-    <nav class="site-nav" aria-label="Seções">
+<header class:list={["topo", cor]} id="topo">
+  <div class="wrap">
+    <Logo />
+    <nav aria-label="Seções">
       <a href="/#como-funciona">Como funciona</a>
       <a href="/#perguntas">Perguntas</a>
     </nav>
-    <div class="site-header-actions">
+    <div class="acoes">
       <ThemeToggle />
-      <button class="btn btn-primary btn-small" type="button" data-open-length>Começar <span class="site-cta-arrow" aria-hidden="true">→</span></button>
+      <button class="btn peq" type="button" data-open-length>Começar</button>
     </div>
   </div>
 </header>
 <LengthPicker />
 
 <style>
-  .site-header {
-    position: sticky;
-    top: 0;
-    z-index: 20;
-    background: color-mix(in srgb, var(--bg) 88%, transparent);
-    backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--line);
-  }
-
-  .site-header-inner {
+  .wrap {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 16px;
-    height: 68px;
+    padding-block: 22px 18px;
   }
 
-  .site-header-brand {
+  nav {
     display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-
-
-  .site-nav {
-    display: none;
     gap: 28px;
-    font-size: 0.9rem;
+    font-size: 15px;
+    color: var(--tx2);
   }
 
-  .site-nav a {
+  nav a {
     text-decoration: none;
-    color: var(--ink-2);
   }
 
-  .site-nav a:hover {
-    color: var(--ink);
+  nav a:hover {
+    color: var(--tx);
   }
 
-  .site-header-actions {
+  .acoes {
     display: flex;
     align-items: center;
     gap: 10px;
   }
 
-  /* Celulares estreitos: tudo precisa caber em uma linha, sem passar da tela */
-  @media (max-width: 420px) {
-    .site-header-inner,
-    .site-header-actions {
-      gap: 8px;
-    }
-
-    .site-header-brand {
-      gap: 6px;
-    }
-
-    .site-cta-arrow {
+  @media (max-width: 860px) {
+    nav {
       display: none;
-    }
-  }
-
-  @media (min-width: 880px) {
-    .site-nav {
-      display: flex;
     }
   }
 </style>

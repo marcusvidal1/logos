@@ -3,53 +3,49 @@
 import { IDEIAS, CURTO } from "../data/questions";
 ---
 
-<dialog class="picker" id="length-picker" aria-labelledby="picker-title">
-  <div class="picker-inner">
-    <div class="picker-head">
-      <div>
-        <span class="eyebrow">Escolha o teste</span>
-        <h2 id="picker-title">Uma conversa rápida ou <span class="em">um exame completo?</span></h2>
+<dialog class="janela creme" id="length-picker" aria-labelledby="picker-title">
+  <button class="fecha" type="button" aria-label="Fechar" data-close>
+    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3.4 L17 16.6 M16.6 3 L3.2 17"></path></svg>
+  </button>
+  <span class="mao">escolha o teste</span>
+  <h2 id="picker-title">Uma conversa rápida ou um exame completo?</h2>
+  <ul class="escolhas">
+    <li>
+      <a class="escolha" href="/teste?modo=curto">
+        <span class="bola" aria-hidden="true"></span>
+        <span>
+          <b>Ideias</b>
+          <span class="d">Uma ideia geral para cada um dos {CURTO.questions.length} temas, com a explicação ao lado. O jeito mais rápido de saber de quem você está perto.</span>
+        </span>
+        <span class="meta">{CURTO.questions.length} perguntas<br />cerca de 4 min</span>
+      </a>
+    </li>
+    <li>
+      <a class="escolha" href="/teste?modo=ideias">
+        <span class="bola" aria-hidden="true"></span>
+        <span>
+          <b>Ideias e casos</b>
+          <span class="d">As mesmas ideias e, depois, um caso concreto para cada tema, que refina a sua resposta. Mostra onde as duas não batem e dá um resultado mais firme.</span>
+        </span>
+        <span class="meta">{IDEIAS.questions.length} perguntas<br />cerca de 8 min</span>
+      </a>
+    </li>
+    <li>
+      <div class="escolha breve" aria-disabled="true">
+        <span class="bola" aria-hidden="true"></span>
+        <span>
+          <b>Completo</b>
+          <span class="d">Muito mais temas e filósofos. As perguntas se abrem conforme você responde, para achar quem pensa exatamente como você.</span>
+        </span>
+        <span class="meta mao">em desenvolvimento</span>
       </div>
-      <button class="picker-close" type="button" aria-label="Fechar" data-close>×</button>
-    </div>
-    <ul class="picker-list">
-      <li>
-        <a class="picker-opt" href="/teste?modo=curto">
-          <span class="picker-text">
-            <b>Ideias</b>
-            <span>Uma ideia geral para cada um dos {CURTO.questions.length} temas, com a explicação ao lado. O jeito mais rápido de saber de quem você está perto.</span>
-          </span>
-          <span class="picker-meta">{CURTO.questions.length} perguntas<br />cerca de 4 min →</span>
-        </a>
-      </li>
-      <li>
-        <a class="picker-opt" href="/teste?modo=ideias">
-          <span class="picker-text">
-            <b>Ideias e casos</b>
-            <span>As mesmas ideias e, depois, um caso concreto para cada tema, que refina a sua resposta. Mostra onde as duas não batem e dá um resultado mais firme.</span>
-          </span>
-          <span class="picker-meta">{IDEIAS.questions.length} perguntas<br />cerca de 8 min →</span>
-        </a>
-      </li>
-      <li>
-        <div class="picker-opt is-soon" aria-disabled="true">
-          <span class="picker-text">
-            <b>Completo</b>
-            <span>Muito mais temas e filósofos. As perguntas se abrem conforme você responde, para achar quem pensa exatamente como você.</span>
-            <span class="picker-lock"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="2" /><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" /></svg>Em desenvolvimento</span>
-          </span>
-          <span class="picker-meta"></span>
-        </div>
-      </li>
-    </ul>
-  </div>
+    </li>
+  </ul>
 </dialog>
 
 <script>
   const dialog = document.getElementById("length-picker") as HTMLDialogElement;
-  document.querySelectorAll("[data-open-length]").forEach((el) =>
-    el.addEventListener("click", () => dialog.showModal()),
-  );
+  document.querySelectorAll("[data-open-length]").forEach((el) => el.addEventListener("click", () => dialog.showModal()));
   dialog.querySelector("[data-close]")?.addEventListener("click", () => dialog.close());
   dialog.addEventListener("click", (e) => {
     if (e.target === dialog) dialog.close();
@@ -57,127 +53,90 @@ import { IDEIAS, CURTO } from "../data/questions";
 </script>
 
 <style>
-  .picker {
-    width: min(620px, calc(100% - 24px));
-    max-height: calc(100dvh - 24px);
-    padding: 0;
-    border: none;
-    border-radius: 24px;
-    background: var(--bg);
-    color: var(--ink);
+  .janela {
+    width: min(620px, calc(100% - 40px));
   }
 
-  .picker::backdrop {
-    background: rgb(20 20 19 / 0.5);
-    backdrop-filter: blur(4px);
-  }
-
-  .picker-inner {
-    padding: 24px 16px;
+  .escolhas {
     display: grid;
-    gap: 24px;
+    padding: 0;
+    list-style: none;
   }
 
-  @media (min-width: 720px) {
-    .picker-inner {
-      padding: 36px;
-    }
-  }
-
-  .picker-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
+  .escolha {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
     gap: 16px;
-  }
-
-  .picker-head h2 {
-    margin-top: 10px;
-    font-size: clamp(1.5rem, 3.4vw, 2.2rem);
-  }
-
-  .picker-close {
-    flex: none;
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    border: 1px solid var(--line);
-    background: var(--surface);
-    font-size: 1.4rem;
-    line-height: 1;
+    align-items: start;
+    padding: 18px 4px;
+    border-top: 2px solid var(--ln);
+    color: inherit;
+    text-decoration: none;
     cursor: pointer;
   }
 
-  .picker-list {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    border-top: 1px solid var(--line);
+  .bola {
+    width: 20px;
+    height: 20px;
+    margin-top: 4px;
+    border: 2px solid var(--tx);
+    border-radius: 50%;
+    transition: background-color 0.2s;
   }
 
-  .picker-opt {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: center;
-    gap: 16px;
-    padding: 18px 4px;
-    border-bottom: 1px solid var(--line);
-    color: var(--ink-2);
-    text-decoration: none;
-    transition: padding 0.15s ease;
+  a.escolha:hover .bola,
+  a.escolha:focus-visible .bola {
+    background: var(--cobalto);
+    border-color: var(--cobalto);
   }
 
-  .picker-text {
-    display: grid;
-    gap: 2px;
-    font-size: 0.9rem;
+  .escolha b {
+    display: block;
+    font: 700 19px var(--font-display);
+    letter-spacing: -0.02em;
   }
 
-  .picker-text b {
-    font-family: var(--font-display);
-    font-size: 1.15rem;
-    color: var(--ink);
+  .escolha .d {
+    display: block;
+    margin-top: 2px;
+    color: var(--tx2);
+    font-size: 15px;
   }
 
-  .picker-meta {
-    font-size: 0.82rem;
-    color: var(--ink-3);
+  .escolha .meta {
+    color: var(--tx2);
+    font-size: 14px;
     text-align: right;
     white-space: nowrap;
   }
 
-  a.picker-opt:hover,
-  a.picker-opt:focus-visible {
-    padding-left: 14px;
-    box-shadow: inset 3px 0 0 var(--primary);
+  .escolha .meta.mao {
+    margin: 0;
+    color: var(--marca);
+    font-size: 20px;
   }
 
-  a.picker-opt:hover .picker-text b,
-  a.picker-opt:focus-visible .picker-text b {
-    color: var(--primary);
+  .escolha.breve {
+    cursor: default;
   }
 
-  .picker-opt.is-soon .picker-text b,
-  .picker-opt.is-soon .picker-text > span:not(.picker-lock) {
-    color: var(--ink-3);
+  .escolha.breve b,
+  .escolha.breve .d {
+    color: #8a8780;
   }
 
-  .picker-lock {
-    display: flex;
-    width: max-content;
-    align-items: center;
-    gap: 6px;
-    margin-top: 8px;
-    padding: 3px 10px;
-    border-radius: 999px;
-    background: var(--surface-2);
-    color: var(--ink-2);
-    font-size: 0.74rem;
-    font-weight: 500;
+  .escolha.breve .bola {
+    border-color: #bdb6a6;
   }
 
-  .picker-lock svg {
-    width: 11px;
-    height: 11px;
+  @media (max-width: 560px) {
+    .escolha {
+      grid-template-columns: auto 1fr;
+    }
+
+    .escolha .meta {
+      grid-column: 2;
+      text-align: left;
+    }
   }
 </style>
