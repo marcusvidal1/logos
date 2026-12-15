@@ -29,25 +29,30 @@ const retratos = await urlsDosRetratos();
       </div>
     </section>
 
-    <section class="wrap beta" id="review" hidden>
-      <span class="eyebrow">Antes do resultado</span>
-      <h1>Você deu duas opiniões em alguns temas</h1>
-      <p class="lead">
-        Nestes temas, você respondeu de um jeito à ideia geral e de outro ao caso concreto. Isso costuma acontecer quando uma ideia é
-        posta em prática: diante de um caso, muita gente percebe que pensa diferente do que achava.
-      </p>
-      <ul class="beta-list rv-list" id="rv-list"></ul>
-      <div class="beta-actions" id="rv-start">
-        <button class="btn btn-primary" type="button" id="rv-revise">Revisar tema por tema</button>
-        <button class="btn btn-ghost" type="button" id="rv-cases">Seguir com o que respondi nos casos</button>
+    <!-- Revisão: uma tela de abertura e depois uma tela por tema em que as duas respostas não batem -->
+    <div id="review" hidden>
+      <section class="sala primeira azul estado" id="rv-abertura">
+        <div class="wrap">
+          <h1>Você deu duas opiniões em alguns temas</h1>
+          <p class="lead">
+            Nestes temas, você respondeu de um jeito à ideia geral e de outro ao caso concreto. Isso costuma acontecer quando uma ideia é
+            posta em prática: diante de um caso, muita gente percebe que pensa diferente do que achava.
+          </p>
+          <div class="cta" id="rv-start">
+            <button class="btn" type="button" id="rv-revise">Revisar tema por tema</button>
+            <button class="lnk" type="button" id="rv-cases">Seguir com o que respondi nos casos</button>
+          </div>
+        </div>
+      </section>
+      <div id="rv-list"></div>
+      <!-- vai para o fim da última tela de tema quando a revisão começa -->
+      <div class="cta" id="rv-finish" hidden>
+        <button class="btn" type="button" id="rv-done" disabled>Ver o resultado</button>
+        <small id="rv-count"></small>
       </div>
-      <div class="beta-actions" id="rv-finish" hidden>
-        <button class="btn btn-primary" type="button" id="rv-done" disabled>Ver o resultado</button>
-        <span class="muted" id="rv-count"></span>
-      </div>
-    </section>
+    </div>
 
-    <div class="beta-full" id="full" hidden></div>
+    <div id="full" hidden></div>
 
     <section class="sala primeira azul estado" id="none" hidden>
       <div class="wrap">
@@ -126,12 +131,27 @@ const retratos = await urlsDosRetratos();
   function showReview(answers: number[], contra: Contradiction[]) {
     $("review").hidden = false;
     const list = $("rv-list");
+    // Uma tela por tema: o nome, as duas respostas em folhas creme, a anotação e as três opções (escondidas até "Revisar")
     list.innerHTML = contra
       .map(
-        (c) => `<li data-theme="${c.id}"><span>${esc(c.theme)}</span>Na ideia geral, você ${verb(c.thesis.agreed)} "${esc(c.thesis.text)}"<small>No caso, você ${verb(c.case.agreed)} "${esc(c.case.text)}"</small>
-          <div class="rv-choices" hidden>${CHOICES.map(([v, label]) => `<button type="button" class="rv-choice" data-v="${v}" aria-pressed="false">${label}</button>`).join("")}</div></li>`,
+        (c) => `<section class="sala rv rv-tema" data-theme="${c.id}">
+        <div class="wrap">
+          <h2>${esc(c.theme)}</h2>
+          <div class="duas">
+            <span class="nota" style="left:calc(50% - 120px); top:-72px; width:240px; text-align:center">estas duas apontam para lados opostos</span>
+            <svg class="seta" viewBox="0 0 60 40" style="left:calc(50% - 168px); top:-38px; width:60px; height:40px" aria-hidden="true"><path d="M56 6 C38 6 18 14 8 34"/><path d="M4 22 L8 35 L19 28"/></svg>
+            <svg class="seta" viewBox="0 0 60 40" style="left:calc(50% + 108px); top:-38px; width:60px; height:40px" aria-hidden="true"><path d="M4 6 C22 6 42 14 52 34"/><path d="M41 28 L52 35 L56 22"/></svg>
+            <div class="folha creme">Na ideia geral, você ${verb(c.thesis.agreed)}<q>${esc(c.thesis.text)}</q></div>
+            <div class="folha creme">No caso, você ${verb(c.case.agreed)}<q>${esc(c.case.text)}</q></div>
+          </div>
+          <ul class="ops rev-ops rv-choices" hidden>${CHOICES.map(([v, label]) => `<li><button type="button" class="op rv-choice" data-v="${v}" aria-pressed="false">${label}</button></li>`).join("")}</ul>
+        </div>
+      </section>`,
       )
       .join("");
+    // Uma tela de cada cor, a partir do azul da abertura; o cabeçalho acompanha
+    alternarCores([$("rv-abertura"), ...list.querySelectorAll<HTMLElement>(".sala")], "azul", document.getElementById("topo"));
+    revelar();
     const review: Review = {};
     const finish = () => {
       params.set("x", encodeReview(review));
@@ -152,16 +172,20 @@ const retratos = await urlsDosRetratos();
     });
     $("rv-revise").addEventListener("click", () => {
       $("rv-start").hidden = true;
+      // "Ver o resultado" e a contagem ficam no fim da última tela
+      list.querySelector(".sala:last-child .wrap")?.append($("rv-finish"));
       $("rv-finish").hidden = false;
       list.querySelectorAll<HTMLElement>(".rv-choices").forEach((e) => (e.hidden = false));
       update();
+      // As opções aparecem nas telas de baixo: leva a pessoa até a primeira
+      list.querySelector(".sala")?.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     });
     list.addEventListener("click", (e) => {
       const b = (e.target as HTMLElement).closest<HTMLButtonElement>(".rv-choice");
       if (!b) return;
-      const li = b.closest<HTMLElement>("li")!;
-      review[li.dataset.theme!] = b.dataset.v as Review[string];
-      li.querySelectorAll(".rv-choice").forEach((o) => o.setAttribute("aria-pressed", String(o === b)));
+      const tema = b.closest<HTMLElement>("[data-theme]")!;
+      review[tema.dataset.theme!] = b.dataset.v as Review[string];
+      tema.querySelectorAll(".rv-choice").forEach((o) => o.setAttribute("aria-pressed", String(o === b)));
       update();
     });
     done.addEventListener("click", finish);
@@ -288,105 +312,62 @@ const retratos = await urlsDosRetratos();
   }
 </script>
 
-<style>
-  .beta {
-    max-width: 720px;
-    padding-top: 72px;
-    padding-bottom: 72px;
+<style is:global>
+  /* Revisão (mockup, linhas 249 a 256). Global porque as telas dos temas são criadas pelo script */
+  #review .rv-tema h2 {
+    max-width: 18ch;
+  }
+
+  /* As duas respostas lado a lado, com a anotação e as setas em cima */
+  #review .duas {
+    position: relative;
     display: grid;
-    gap: 18px;
-    justify-items: start;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    max-width: 880px;
+    /* 10px a mais que o mockup, para a anotação de duas linhas não encostar nas folhas */
+    margin-top: 88px;
   }
 
-  .beta[hidden],
-  .beta-full[hidden],
-  .beta [hidden] {
-    display: none;
+  #review .duas .folha {
+    font-size: 15px;
   }
 
-  .beta h1,
-  .beta h2 {
-    margin: 0;
-  }
-
-
-  .beta-points {
-    margin: 0;
-    padding-left: 20px;
-    display: grid;
-    gap: 8px;
-    color: var(--ink-2);
-  }
-
-  .beta-list {
-    width: 100%;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    display: grid;
-    gap: 12px;
-  }
-
-  /* Itens criados pelo script, fora do escopo do Astro */
-  .beta-list :global(li) {
-    padding: 16px 18px;
-    border-radius: var(--radius-sm);
-    background: var(--surface-2);
-  }
-
-  .beta-list :global(span) {
-    display: block;
-    font-size: 0.78rem;
-    color: var(--ink-3);
-    margin-bottom: 2px;
-  }
-
-  .beta-list :global(small) {
+  #review .duas .folha q {
     display: block;
     margin-top: 6px;
-    font-size: 0.88rem;
-    color: var(--ink-2);
+    font: 600 18px / 1.35 var(--font-display);
+    letter-spacing: -0.02em;
+    quotes: "“" "”";
   }
 
-  .rv-list :global(.rv-choices) {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 14px;
+  #review .rev-ops {
+    margin-top: 40px;
   }
 
-  .rv-list :global(.rv-choices[hidden]) {
+  /* .ops e .cta têm display próprio, que venceria o hidden */
+  #review .rv-choices[hidden],
+  #review .cta[hidden] {
     display: none;
   }
 
-  .rv-list :global(.rv-choice) {
-    font: inherit;
-    font-size: 0.88rem;
-    padding: 8px 14px;
-    border-radius: 999px;
-    border: 1px solid var(--line);
-    background: var(--surface);
-    color: var(--ink);
-    cursor: pointer;
+  #review .btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
   }
 
-  .rv-list :global(.rv-choice[aria-pressed="true"]) {
-    background: var(--ink);
-    color: var(--surface);
-    border-color: var(--ink);
+  @media (max-width: 760px) {
+    #review .duas {
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-top: 30px;
+    }
+
+    /* no celular a anotação fica em cima das folhas, sem setas (regra das anotações em global.css) */
+    #review .duas .nota {
+      width: auto !important;
+      margin: 0;
+      text-align: left !important;
+    }
   }
-
-  .beta-actions {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 12px;
-  }
-
-
-
-
-
-
-
 </style>
