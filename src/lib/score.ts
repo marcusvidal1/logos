@@ -7,7 +7,7 @@ import teses from "../data/teses.json";
 // UNCLEAR = pulou / não entendeu a pergunta (fica fora da conta)
 export const UNCLEAR = 6;
 
-// Versão do formato das respostas no link e na memória do navegador (v5: 20 temas / 40 perguntas, 30 filósofos)
+// Versão do formato das respostas no link e na memória do navegador (v5: 20 temas / 40 perguntas, 40 filósofos)
 export const VERSION = "5";
 export const answerStorageKey = (mode: string) => `logos-respostas-v${VERSION}-${mode}`;
 export const encodeAnswers = (answers: number[]) => `v=${VERSION}&r=${answers.map((v) => String(v || 0)).join("")}`;

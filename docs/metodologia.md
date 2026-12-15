@@ -29,7 +29,7 @@ Quando a resposta à ideia geral e a resposta ao caso do mesmo tema apontam para
 
 ## As posições dos filósofos
 
-O catálogo conta com **30 filósofos** documentados. Em cada tema, o filósofo tem uma posição apoiada em obras ou estudos de referência (com passagem e justificativa), uma suspensão documentada ou nenhuma posição. A posição pode ser:
+O catálogo conta com **40 filósofos** documentados. Em cada tema, o filósofo tem uma posição apoiada em obras ou estudos de referência (com passagem e justificativa), uma suspensão documentada ou nenhuma posição. A posição pode ser:
 
 - **explícita:** o filósofo diz isso numa passagem localizável;
 - **reconstruída:** decorre do que ele escreveu, segundo a obra ou uma interpretação identificada.

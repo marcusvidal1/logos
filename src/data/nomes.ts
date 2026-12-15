@@ -31,7 +31,6 @@ export const NOME_CURTO: Record<string, string> = {
   camus: "Camus",
   rawls: "Rawls",
   foucault: "Foucault",
-  singer: "Singer",
 };
 
 // Todos os filósofos, inclusive os que a pesquisa está acrescentando (Epicteto, Leibniz, Berkeley)

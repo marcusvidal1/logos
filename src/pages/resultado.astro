@@ -4,6 +4,7 @@ import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import "../styles/result.css";
 import { urlsDosRetratos } from "../lib/retratos";
+import { PHILOSOPHER_COUNT } from "../lib/score";
 
 // Retratos dos filósofos (de cada id, o endereço): o resultado é montado no navegador e lê este mapa
 const retratos = await urlsDosRetratos();
@@ -24,7 +25,7 @@ const retratos = await urlsDosRetratos();
     <section class="sala primeira azul estado" id="old" hidden>
       <div class="wrap">
         <h1>Este resultado é de uma versão anterior do logos</h1>
-        <p class="lead">O teste foi atualizado: agora são 20 temas essenciais e 30 filósofos comparados com uma conta mais justa e direta. Por isso este link antigo não pode ser mostrado. Que tal refazer o teste e ver se o seu filósofo continua o mesmo?</p>
+        <p class="lead">O teste foi atualizado: agora são 20 temas essenciais e {PHILOSOPHER_COUNT} filósofos comparados com uma conta mais justa e direta. Por isso este link antigo não pode ser mostrado. Que tal refazer o teste e ver se o seu filósofo continua o mesmo?</p>
         <div class="cta"><button class="btn" type="button" data-open-length>Refazer o teste</button></div>
       </div>
     </section>
