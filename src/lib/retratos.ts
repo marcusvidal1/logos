@@ -6,7 +6,7 @@ import type { ImageMetadata } from "astro";
 
 const arquivos = import.meta.glob<{ default: ImageMetadata }>("../assets/retratos/*.png", { eager: true });
 
-// id do filósofo → endereço do retrato em webp
+// De cada id de filósofo, o endereço do retrato em webp
 export async function urlsDosRetratos(): Promise<Record<string, string>> {
   const pares = await Promise.all(
     Object.entries(arquivos).map(async ([caminho, m]) => {

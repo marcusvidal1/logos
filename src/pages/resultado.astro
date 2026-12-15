@@ -5,7 +5,7 @@ import Footer from "../components/Footer.astro";
 import "../styles/result.css";
 import { urlsDosRetratos } from "../lib/retratos";
 
-// Retratos dos filósofos (id → endereço): o resultado é montado no navegador e lê este mapa
+// Retratos dos filósofos (de cada id, o endereço): o resultado é montado no navegador e lê este mapa
 const retratos = await urlsDosRetratos();
 ---
 
