@@ -728,10 +728,10 @@ details[open] > summary .mais {
     top: auto;
     bottom: auto;
     aspect-ratio: auto;
-    width: 100%;
-    height: 420px;
-    margin: 26px 0 0;
-    padding-top: 52px;
+    width: min(400px, 100%);
+    height: 380px;
+    margin: 18px auto 0;
+    padding-top: 44px;
   }
 
   .seta {
@@ -744,13 +744,24 @@ details[open] > summary .mais {
     margin: 20px 0 8px;
   }
 
-  /* as posições escritas no próprio elemento valem só no computador */
+  /* as posições escritas no próprio elemento valem só no computador;
+     no celular, o texto e a seta acompanham o retrato centralizado */
   .fig .nota {
     position: absolute;
-    left: 22px !important;
-    top: 0 !important;
-    width: auto !important;
+    left: max(18px, calc(50% - 178px)) !important;
+    top: 6px !important;
+    width: 148px !important;
     margin: 0;
+    font-size: 21px;
+    line-height: 1.12;
+  }
+
+  .fig .seta {
+    display: block;
+    left: calc(50% - 134px) !important;
+    top: 60px !important;
+    width: 70px !important;
+    height: 54px !important;
   }
 }
 

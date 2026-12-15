@@ -79,6 +79,17 @@
   }
 }
 
+/* Celular: a seta do resultado aponta para cima no computador; aqui ela vira para baixo, saindo do texto até o retrato */
+@media (max-width: 860px) {
+  .r1 .fig .nota {
+    top: 24px !important;
+  }
+
+  .r1 .fig .seta {
+    transform: scaleY(-1);
+  }
+}
+
 /* 2. Quem é ele */
 .bio {
   max-width: 24ch;
