@@ -1,0 +1,19 @@
+// Retratos dos filósofos em traço de tinta (codigo/ESTILO-RETRATOS.md), um arquivo por id em src/assets/retratos.
+// Basta pôr o arquivo do filósofo na pasta: o resultado passa a mostrá-lo, sem mudar código.
+// Só roda no frontmatter das páginas (no build), nunca no navegador.
+import { getImage } from "astro:assets";
+import type { ImageMetadata } from "astro";
+
+const arquivos = import.meta.glob<{ default: ImageMetadata }>("../assets/retratos/*.png", { eager: true });
+
+// id do filósofo → endereço do retrato em webp
+export async function urlsDosRetratos(): Promise<Record<string, string>> {
+  const pares = await Promise.all(
+    Object.entries(arquivos).map(async ([caminho, m]) => {
+      const id = caminho.split("/").pop()!.replace(/\.png$/, "");
+      const img = await getImage({ src: m.default, format: "webp", width: 1024, quality: 80 });
+      return [id, img.src] as const;
+    }),
+  );
+  return Object.fromEntries(pares);
+}

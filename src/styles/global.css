@@ -899,3 +899,18 @@ details[open] > summary .mais {
   font-weight: 600;
   color: var(--ink);
 }
+
+/* Faixa grega abaixo da capa (faixaGrega em html.ts): o desenho fica com 20px e corta na largura */
+.faixa-grega {
+  display: block;
+  width: 100%;
+  height: 20px;
+  color: var(--marca);
+}
+
+.faixa-grega path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
