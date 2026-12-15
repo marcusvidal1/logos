@@ -12,89 +12,102 @@ const options = RESPOSTAS;
 ---
 
 <Base title="Teste · logos" description="Responda às perguntas e descubra com quais filósofos você pensa parecido.">
-  <header class="q-header">
-    <div class="wrap q-header-inner">
+  <!-- O cabeçalho e o fundo ficam azuis nas ideias gerais e corais nos casos (o script troca a cor) -->
+  <header class="topo azul" id="q-topo">
+    <div class="wrap topo-teste">
       <Logo />
       <ThemeToggle />
     </div>
   </header>
 
-  <main class="wrap q-main">
-    <!-- Voltar fica no alto, perto do progresso: fácil de achar quando a pessoa respondeu errado (decisão do autor, 09/11/2026) -->
-    <div class="q-top">
-      <button type="button" class="q-back" id="prev" aria-label="Voltar à pergunta anterior">← Voltar</button>
-      <div class="q-bar" aria-hidden="true"><span id="q-bar"></span></div>
-      <p class="q-progress" id="q-progress-label"><b id="q-index">1</b> / <span id="q-total"></span></p>
-    </div>
-
-    <article class="q-body q-card" id="q-card" aria-live="polite">
-      <div class="q-meandro" aria-hidden="true"></div>
-      <p class="q-where"><span id="q-branch"></span> · <span id="q-axis"></span></p>
-      <figure class="q-scene" id="q-scene-box" hidden>
-        <span class="q-scene-label">Imagine</span>
-        <p id="q-scene"></p>
-      </figure>
-      <h1 class="q-text" id="q-text"><span id="q-text-inner"></span></h1>
-
-      <div class="q-options" id="q-scale" role="radiogroup" aria-labelledby="q-text">
-        {
-          options.map((o) => (
-            <button type="button" class="q-opt" data-value={o.value} role="radio">
-              <b aria-hidden="true">{o.key}</b>
-              {o.label}
-            </button>
-          ))
-        }
+  <main class="azul" id="q-main">
+    <div class="wrap teste" id="q-wrap">
+      <!-- Voltar fica no alto, perto do progresso: fácil de achar quando a pessoa respondeu errado (decisão do autor, 09/11/2026) -->
+      <div class="t-topo">
+        <button type="button" class="lnk" id="prev" aria-label="Voltar à pergunta anterior">Voltar</button>
+        <div class="prog" aria-hidden="true"><span id="q-bar"></span></div>
+        <p class="conta" id="q-progress-label"><span id="q-index">1</span> de <span id="q-total"></span></p>
       </div>
-      <div class="q-skips">
-        <button type="button" class="q-skip" data-value="0">Não sei</button>
-        <!-- "Não entendi a pergunta" fica fora da conta, como antes o "Pular", e grava quais perguntas confundiram -->
-        <button type="button" class="q-skip" data-value={UNCLEAR}>Não entendi a pergunta</button>
-      </div>
-    </article>
 
-    <div class="q-extras">
-      <details class="q-understand q-und" id="q-understand">
-        <summary><span class="q-ic" aria-hidden="true">?</span>Entenda a pergunta<span class="q-chev" aria-hidden="true">▾</span></summary>
-        <div class="q-understand-body">
-          <p class="q-context" id="q-plain"></p>
+      <article class="t-corpo" id="q-card" aria-live="polite">
+        <div>
+          <p class="t-tema"><span id="q-branch"></span>. <span id="q-axis"></span>.</p>
+          <figure class="cena creme" id="q-scene-box" hidden>
+            <span class="mao">imagine:</span>
+            <p id="q-scene"></p>
+          </figure>
+          <h1 class="t-q" id="q-text"><span id="q-text-inner"></span></h1>
         </div>
-      </details>
+        <div>
+          <ul class="ops" id="q-scale" role="radiogroup" aria-labelledby="q-text">
+            {
+              options.map((o) => (
+                <li role="none">
+                  <button type="button" class="op q-opt" data-value={o.value} role="radio" aria-checked="false">
+                    {o.label}
+                    <b class="letra" aria-hidden="true">
+                      {o.key}
+                    </b>
+                  </button>
+                </li>
+              ))
+            }
+          </ul>
+          <div class="pulos">
+            <button type="button" class="lnk q-skip" data-value="0">Não sei</button>
+            <!-- "Não entendi a pergunta" fica fora da conta, como antes o "Pular", e grava quais perguntas confundiram -->
+            <button type="button" class="lnk q-skip" data-value={UNCLEAR}>Não entendi a pergunta</button>
+          </div>
+        </div>
+      </article>
 
-      <details class="q-understand q-who" id="q-who" hidden>
-        <summary id="q-who-summary"><span class="q-ic" aria-hidden="true">✦</span><span id="q-who-label">Quem defendeu cada lado</span><span class="q-chev" aria-hidden="true">▾</span></summary>
-        <div class="q-understand-body q-who-body" id="q-who-body"></div>
-      </details>
-    </div>
-
-    <dialog class="q-who-warn" id="q-who-warn" aria-labelledby="q-who-warn-title">
-      <span class="eyebrow">Antes de ver os nomes</span>
-      <h2 id="q-who-warn-title">Os nomes podem influenciar a sua resposta</h2>
-      <p>
-        Saber o que um filósofo conhecido pensou pode mudar o seu julgamento: é comum concordar com quem admiramos e discordar de quem não
-        conhecemos, sem pesar a ideia em si. Se puder, responda primeiro e veja os nomes depois.
-      </p>
-      <div class="q-who-warn-actions">
-        <button type="button" class="btn btn-primary btn-small" id="q-who-back">Voltar à pergunta</button>
-        <button type="button" class="btn btn-ghost btn-small" id="q-who-go">Ver os nomes</button>
+      <div class="ajuda">
+        <details id="q-understand">
+          <summary>
+            <svg class="mais" viewBox="0 0 22 22" aria-hidden="true"><path d="M11 3 L11.3 19 M3 11.2 L19 10.8"></path></svg>
+            Entenda a pergunta
+          </summary>
+          <div class="ajuda-corpo">
+            <p class="q-context" id="q-plain"></p>
+          </div>
+        </details>
+        <details id="q-who" hidden>
+          <summary id="q-who-summary">
+            <svg class="mais" viewBox="0 0 22 22" aria-hidden="true"><path d="M11 3 L11.3 19 M3 11.2 L19 10.8"></path></svg>
+            <span id="q-who-label">Quem defendeu cada lado</span>
+          </summary>
+          <div class="ajuda-corpo q-who-body" id="q-who-body"></div>
+        </details>
       </div>
-    </dialog>
 
-    <nav class="q-nav" aria-label="Navegação do teste">
-      <label class="q-auto">
-        <input type="checkbox" id="auto" checked />
-        <span>Seguir sozinho</span>
-      </label>
-      <button type="button" class="btn btn-primary btn-small" id="next">Próxima →</button>
-    </nav>
-    <p class="q-keys">Atalhos: a–e para responder, ← e → para navegar. <button type="button" class="q-link" id="restart">Recomeçar do zero</button></p>
+      <dialog class="janela aviso creme" id="q-who-warn" aria-labelledby="q-who-warn-title">
+        <span class="mao">antes de ver os nomes</span>
+        <h2 id="q-who-warn-title">Os nomes podem influenciar a sua resposta</h2>
+        <p>
+          Saber o que um filósofo conhecido pensou pode mudar o seu julgamento: é comum concordar com quem admiramos e discordar de quem não
+          conhecemos, sem pesar a ideia em si. Se puder, responda primeiro e veja os nomes depois.
+        </p>
+        <div class="acoes">
+          <button type="button" class="lnk" id="q-who-go">Ver os nomes</button>
+          <button type="button" class="btn peq" id="q-who-back">Voltar à pergunta</button>
+        </div>
+      </dialog>
+
+      <nav class="t-nav" aria-label="Navegação do teste">
+        <label class="seguir">
+          <input type="checkbox" id="auto" checked />
+          <span>Seguir sozinho</span>
+        </label>
+        <button type="button" class="btn peq" id="next">Próxima</button>
+      </nav>
+      <p class="atalhos">Atalhos: a–e para responder, ← e → para navegar. <button type="button" class="lnk" id="restart">Recomeçar do zero</button></p>
+    </div>
   </main>
 </Base>
 
 <script>
   import { IDEIAS, CASOS, CURTO, CASES_FROM } from "../data/questions";
   import { UNCLEAR, answerStorageKey, encodeAnswers } from "../lib/score";
-  import { avatar } from "../lib/html";
   import { PHILOSOPHER_BY_ID } from "../data/philosophers";
   import posicoes from "../data/posicoes.json";
   import teses from "../data/teses.json";
@@ -116,15 +129,15 @@ const options = RESPOSTAS;
       const local = s.fonte.local ? `, ${esc(s.fonte.local.split(";")[0])}` : "";
       // Leitura debatida escolhida pelo logos: mostra o adendo
       const note = s.pessoal ? `<details class="pessoal"><summary><i aria-hidden="true">i</i>Interpretação do logos</summary><p>Os estudiosos discordam sobre este ponto. Escolhemos a leitura que nos parece mais sensata.</p></details>` : "";
-      const kind = s.pessoal ? " · leitura debatida" : s.tipo === "reconstruida" ? " · leitura reconstruída" : "";
-      return `<li class="example q-who-card">${avatar(name, 34)}<div><strong>${esc(name)}</strong><p>${src}${local}${kind}</p>${note}</div></li>`;
+      const kind = s.pessoal ? " Leitura debatida." : s.tipo === "reconstruida" ? " Leitura reconstruída." : "";
+      return `<li class="q-who-card"><div><strong>${esc(name)}</strong><p>${src}${local}.${kind}</p>${note}</div></li>`;
     };
     // Um cartão por filósofo, lado a lado: no celular arrasta com o dedo; no PC, setas ou arrastar com o mouse
     const side = (label: string, list: typeof people) => {
       if (!list.length) return "";
       const arrows =
         list.length > 1
-          ? `<div class="q-who-arrows"><button type="button" data-dir="-1" aria-label="Anteriores">←</button><button type="button" data-dir="1" aria-label="Próximos">→</button></div>`
+          ? `<div class="q-who-arrows"><button type="button" data-dir="-1" aria-label="Anteriores"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 L5 8 L10 13"/></svg></button><button type="button" data-dir="1" aria-label="Próximos"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3 L11 8 L6 13"/></svg></button></div>`
           : "";
       return `<div class="q-who-side"><div class="q-who-head"><h2>${label}</h2>${arrows}</div><ul class="q-who-track">${list.map(item).join("")}</ul><p class="q-who-more">${list.length === 1 ? "1 nome" : `${list.length} nomes`}</p></div>`;
     };
@@ -213,8 +226,16 @@ const options = RESPOSTAS;
     $("q-axis").textContent = q.themeName;
     // Os textos vêm da pesquisa, já em HTML
     $("q-scene-box").hidden = !q.scene;
+    // Ideia geral no azul, caso no coral: o fundo e o cabeçalho trocam juntos
+    for (const el of [$("q-main"), $("q-topo")]) {
+      el.classList.toggle("azul", !q.scene);
+      el.classList.toggle("coral", !!q.scene);
+    }
+    $("q-wrap").classList.toggle("com-cena", !!q.scene);
     $("q-scene").innerHTML = q.scene;
     $("q-text-inner").innerHTML = q.text;
+    // Ideias longas (mais de 85 letras) vêm na letra da pergunta do caso, para "Próxima" caber na tela
+    $("q-text").classList.toggle("longa", !q.scene && $("q-text-inner").textContent!.length > 85);
     $("q-plain").innerHTML = q.understand;
     // A explicação fica fechada, num quadro com cor própria (decisão do autor, 09/11/2026)
     understand.open = false;
@@ -243,7 +264,7 @@ const options = RESPOSTAS;
 
     $<HTMLButtonElement>("prev").disabled = current === 0;
     const next = $<HTMLButtonElement>("next");
-    next.textContent = current === QUESTIONS.length - 1 ? "Concluir →" : "Próxima →";
+    next.textContent = current === QUESTIONS.length - 1 ? "Concluir" : "Próxima";
     next.disabled = value < 0;
   }
 
@@ -378,428 +399,180 @@ const options = RESPOSTAS;
 </script>
 
 <style>
-  .q-header {
-    border-bottom: 1px solid var(--line);
-  }
-
-  .q-header-inner {
+  /* Pergunta e caso no Cartaz (mockup, linhas 219 a 248). O fundo é do <main>: azul na ideia geral, coral no caso */
+  .topo-teste {
     display: flex;
+    align-items: center;
     justify-content: space-between;
-    align-items: center;
-    height: 64px;
+    gap: 16px;
+    padding-block: 22px 18px;
   }
 
-  .q-main {
-    max-width: 720px;
-    padding-top: 32px;
-    padding-bottom: 64px;
+  main {
+    min-height: calc(100svh - 80px);
+    transition: background-color 0.4s, color 0.4s;
+  }
+
+  .teste {
     display: grid;
-    gap: 28px;
+    align-content: start;
+    padding-bottom: 40px;
   }
 
-  /* Topo: Voltar, barra de progresso e contagem */
-  .q-top {
+  .t-topo {
     display: flex;
     align-items: center;
-    gap: 12px;
-  }
-
-  .q-back {
-    flex: none;
-    display: inline-flex;
-    align-items: center;
-    min-height: 36px;
-    padding: 0 14px;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    background: var(--surface);
-    color: var(--ink-2);
-    font-family: var(--font-display);
-    font-size: 0.85rem;
-    font-weight: 600;
-    white-space: nowrap;
-    cursor: pointer;
-  }
-
-  .q-back:hover {
-    border-color: var(--ink-3);
-    color: var(--ink);
-  }
-
-  .q-back:disabled {
-    opacity: 0.4;
-    cursor: not-allowed;
-  }
-
-  .q-bar {
-    flex: 1;
-    height: 6px;
-    border-radius: 999px;
-    background: var(--line);
-    overflow: hidden;
-  }
-
-  .q-bar span {
-    display: block;
-    width: 0;
-    height: 100%;
-    border-radius: inherit;
-    background: var(--primary);
-    transition: width 0.5s ease;
-  }
-
-  .q-progress {
-    flex-shrink: 0;
-    margin: 0;
-    font-family: var(--font-display);
-    font-size: 0.82rem;
-    font-weight: 600;
-    color: var(--ink-3);
-  }
-
-  .q-progress b {
-    color: var(--ink);
-  }
-
-  /* A pergunta num cartão, com a faixa grega no alto */
-  .q-card {
-    position: relative;
-    display: grid;
     gap: 18px;
-    padding: 38px 20px 20px;
-    border: 1px solid var(--line);
-    border-radius: 22px;
-    background: var(--surface);
-    overflow: hidden;
   }
 
-  .q-card.is-in {
-    animation: q-enter 0.45s ease both;
+  .t-topo .lnk:disabled {
+    opacity: 0.4;
+    cursor: default;
   }
 
-  @keyframes q-enter {
+  .prog {
+    position: relative;
+    flex: 1;
+    height: 3px;
+    background: var(--ln);
+  }
+
+  .prog span {
+    position: absolute;
+    inset: 0 auto 0 0;
+    background: var(--marca);
+    transition: width 0.3s;
+  }
+
+  .conta {
+    color: var(--tx3);
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  .t-corpo {
+    padding: 7vh 0 5vh;
+  }
+
+  /* A cada pergunta o conteúdo aparece de novo, uma vez, só com a opacidade */
+  .t-corpo.is-in {
+    animation: entra 0.35s ease;
+  }
+
+  @keyframes entra {
     from {
       opacity: 0;
-      transform: translateY(10px);
-    }
-    to {
-      opacity: 1;
-      transform: none;
     }
   }
 
-  .q-meandro {
-    position: absolute;
-    inset: 8px 0 auto 0;
-    height: 20px;
-    opacity: 0.28;
-    background: var(--primary);
-    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20'%3E%3Cpath d='M0 18h36V2H12v10h14V8' fill='none' stroke='black' stroke-width='2.4'/%3E%3C/svg%3E") repeat-x center / 40px 20px;
-    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20'%3E%3Cpath d='M0 18h36V2H12v10h14V8' fill='none' stroke='black' stroke-width='2.4'/%3E%3C/svg%3E") repeat-x center / 40px 20px;
+  .t-tema {
+    color: var(--tx3);
+    font-size: 15px;
   }
 
-  .q-where {
-    justify-self: start;
-    margin: 0;
-    padding: 4px 10px;
-    border-radius: 999px;
-    background: var(--gold-soft);
-    color: var(--accent);
-    font-family: var(--font-display);
-    font-size: 0.7rem;
-    font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+  .t-q {
+    max-width: 16ch;
+    margin: 10px 0 30px;
+    font: 700 clamp(2.2rem, 4.6vw, 3.6rem) / 1.04 var(--font-display);
+    letter-spacing: -0.05em;
   }
 
-  /* A cena do caso: um quadro próprio acima da frase */
-  .q-scene {
-    margin: 0;
-    padding: 14px 16px 14px 18px;
-    border-left: 3px solid var(--gold);
-    border-radius: 14px;
-    background: var(--surface-2);
+  /* Com a cena, a pergunta ocupa mais altura: menos espaço em volta, para "Próxima" caber na tela */
+  .com-cena .t-corpo {
+    padding: 4vh 0 3vh;
   }
 
-  .q-scene[hidden] {
-    display: none;
+  /* No caso, a pergunta vem um pouco menor que a ideia geral */
+  .cena:not([hidden]) + .t-q,
+  .t-q.longa {
+    max-width: 20ch;
+    font-size: clamp(1.9rem, 3.5vw, 2.75rem);
   }
 
-  .q-scene-label {
-    display: block;
+  .cena {
+    max-width: 580px;
+    margin: 14px 0 26px;
+    padding: 22px 24px 20px;
+  }
+
+  .cena .mao {
     margin-bottom: 4px;
-    color: var(--accent);
-    font-family: var(--font-display);
-    font-size: 0.7rem;
-    font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
   }
 
-  .q-scene p {
-    margin: 0;
-    color: var(--ink);
-    font-size: 0.98rem;
-    line-height: 1.6;
+  .cena p {
+    font-size: 17px;
   }
 
-  .q-scene :global(em) {
-    font-style: italic;
-  }
-
-  .q-text {
-    margin: 0;
-    font-size: clamp(1.4rem, 4.6vw, 1.9rem);
-    letter-spacing: -0.02em;
-    line-height: 1.22;
-  }
-
-  .q-scene:not([hidden]) + .q-text {
-    font-size: clamp(1.25rem, 4.2vw, 1.6rem);
-  }
-
-  /* Respostas como botões arredondados, com a letra num círculo */
-  .q-options {
-    display: grid;
-    gap: 8px;
-  }
-
-  .q-opt {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    width: 100%;
-    min-height: 52px;
-    padding: 8px 14px;
-    border: 1.5px solid var(--line);
-    border-radius: 14px;
-    background: var(--bg);
-    color: var(--ink);
-    font-family: var(--font-body);
-    font-size: 1rem;
-    font-weight: 500;
-    text-align: left;
-    cursor: pointer;
-    transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease, transform 0.1s ease;
-  }
-
-  .q-opt b {
-    display: grid;
-    place-items: center;
-    flex: none;
-    width: 28px;
-    height: 28px;
-    border: 1.5px solid var(--line);
-    border-radius: 50%;
-    color: var(--accent);
-    font-family: var(--font-display);
-    font-size: 0.82rem;
-    transition: inherit;
-  }
-
-  .q-opt:hover {
-    border-color: var(--primary);
-  }
-
-  .q-opt:active {
-    transform: scale(0.99);
-  }
-
-  .q-opt.is-on {
-    border-color: var(--primary);
-    background: var(--primary);
-    color: var(--primary-ink);
-  }
-
-  .q-opt.is-on b {
-    border-color: var(--primary-ink);
-    background: var(--primary-ink);
-    color: var(--primary);
-  }
-
-  .q-skips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-
-  .q-skip {
-    padding: 7px 14px;
-    border: 1px dashed var(--line);
-    border-radius: 999px;
-    background: none;
-    color: var(--ink-2);
-    font-family: var(--font-body);
-    font-size: 0.85rem;
-    font-weight: 500;
-    cursor: pointer;
-  }
-
-  .q-skip:hover {
-    border-color: var(--ink-3);
-    color: var(--ink);
-  }
-
-  .q-skip.is-on {
-    border-style: solid;
-    border-color: var(--ink);
-    background: var(--surface-2);
-    color: var(--ink);
-  }
-
-  .q-link {
-    background: none;
-    border: none;
-    padding: 4px 0;
-    font: inherit;
-    font-size: 0.88rem;
-    color: var(--ink-3);
-    cursor: pointer;
-  }
-
-  .q-link:hover {
-    color: var(--primary);
-  }
-
-  /* Os dois quadros fechados, cada um com a sua cor de fundo */
-  .q-extras {
-    display: grid;
-    gap: 12px;
-    margin-top: -12px;
-  }
-
-  .q-understand {
-    border-radius: 16px;
-    font-size: 0.92rem;
-  }
-
-  .q-und {
-    background: var(--surface-2);
-  }
-
-  .q-who {
-    background: var(--gold-soft);
-  }
-
-  .q-understand summary {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 14px 16px;
-    cursor: pointer;
-    list-style: none;
-    color: var(--ink);
-    font-family: var(--font-display);
-    font-size: 0.92rem;
-    font-weight: 600;
-  }
-
-  .q-understand summary::-webkit-details-marker {
-    display: none;
-  }
-
-  .q-ic {
-    display: grid;
-    place-items: center;
-    flex: none;
-    width: 26px;
-    height: 26px;
-    border-radius: 50%;
-    font-size: 0.8rem;
-    font-weight: 700;
-  }
-
-  .q-und .q-ic {
-    background: var(--primary);
-    color: var(--primary-ink);
-  }
-
-  .q-who .q-ic {
-    background: var(--gold);
-    color: var(--surface);
-  }
-
-  .q-chev {
+  /* Opções: a letra do atalho fica no fim, discreta, só onde há teclado */
+  .op .letra {
     margin-left: auto;
-    color: var(--ink-3);
-    transition: transform 0.2s ease;
-  }
-
-  .q-understand[open] .q-chev {
-    transform: rotate(180deg);
-  }
-
-  .q-understand-body {
-    display: grid;
-    gap: 16px;
-    padding: 0 16px 16px;
-  }
-
-  .q-context {
-    margin: 0;
-    color: var(--ink-2);
-    font-size: 0.94rem;
-  }
-
-  .q-sides {
-    display: grid;
-    gap: 18px;
-  }
-
-  .q-nav {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-  }
-
-  .q-nav .btn:disabled {
-    opacity: 0.4;
-    cursor: not-allowed;
-  }
-
-  .q-auto {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 0.82rem;
-    color: var(--ink-3);
-    cursor: pointer;
-  }
-
-  .q-auto input {
-    accent-color: var(--primary);
-    width: 15px;
-    height: 15px;
-  }
-
-  .q-keys {
-    font-size: 0.78rem;
-    color: var(--ink-3);
-    text-align: center;
-  }
-
-  .q-keys .q-link {
-    font-size: inherit;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-    margin-left: 6px;
+    font: 500 13px var(--font-body);
+    opacity: 0.55;
   }
 
   @media (hover: none) {
-    .q-keys {
-      font-size: 0;
-    }
-
-    .q-keys .q-link {
-      font-size: 0.82rem;
+    .op .letra {
+      display: none;
     }
   }
 
-  /* Quem defendeu cada lado: um carrossel de cartões por lado, atrás de um aviso */
+  .pulos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 16px;
+  }
+
+  .q-skip.is-on {
+    color: var(--tx);
+    font-weight: 600;
+    text-decoration-color: var(--marca);
+  }
+
+  /* Entenda a pergunta e quem defendeu cada lado */
+  .ajuda {
+    border-top: 2px solid var(--ln);
+  }
+
+  .ajuda details {
+    border-bottom: 2px solid var(--ln);
+  }
+
+  .ajuda summary {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 0;
+    font: 600 16px var(--font-display);
+    color: var(--tx2);
+  }
+
+  .ajuda summary:hover {
+    color: var(--tx);
+  }
+
+  .ajuda-corpo {
+    display: grid;
+    gap: 16px;
+    padding: 0 0 18px 34px;
+  }
+
+  .q-context {
+    max-width: 58ch;
+    color: var(--tx2);
+    font-size: 16px;
+  }
+
+  .q-who-body :global(.q-sides) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+  }
+
   .q-who-body :global(.q-who-side) {
     display: grid;
-    gap: 8px;
+    gap: 10px;
+    align-content: start;
     min-width: 0;
   }
 
@@ -811,11 +584,8 @@ const options = RESPOSTAS;
 
   .q-who-body :global(.q-who-head h2) {
     flex: 1;
-    margin: 0;
-    color: var(--ink);
-    font-size: 0.88rem;
-    font-weight: 600;
-    line-height: 1.35;
+    font: 600 15px / 1.35 var(--font-display);
+    letter-spacing: -0.01em;
   }
 
   .q-who-body :global(.q-who-arrows) {
@@ -824,14 +594,26 @@ const options = RESPOSTAS;
   }
 
   .q-who-body :global(.q-who-arrows button) {
-    width: 34px;
-    height: 34px;
-    border: 1px solid var(--line);
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 2px solid var(--ln2);
     border-radius: 50%;
-    background: var(--surface);
-    color: var(--ink);
-    font-size: 1rem;
+    background: none;
+    color: var(--tx);
     cursor: pointer;
+  }
+
+  .q-who-body :global(.q-who-arrows svg) {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
   }
 
   .q-who-body :global(.q-who-arrows button:disabled) {
@@ -861,89 +643,152 @@ const options = RESPOSTAS;
     user-select: none;
   }
 
+  /* Cada filósofo numa folha creme */
   .q-who-body :global(.q-who-card) {
     flex: 0 0 min(270px, 80%);
     scroll-snap-align: start;
-    padding: 12px;
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    background: var(--surface);
+    padding: 14px 16px;
+    border: 0;
+    border-radius: 0;
+    background: var(--creme);
+    color: var(--tinta);
   }
 
   .q-who-body :global(.q-who-card:only-child) {
     flex-basis: 100%;
   }
 
-  .q-who-body :global(.example p) {
-    font-size: 0.8rem;
+  .q-who-body :global(.q-who-card strong) {
+    font: 600 15px var(--font-display);
   }
 
-  .q-who-body :global(a) {
-    color: var(--primary);
+  .q-who-body :global(.q-who-card p) {
+    margin-top: 2px;
+    color: #3e4049;
+    font-size: 13.5px;
+  }
+
+  .q-who-body :global(.q-who-card a) {
+    color: var(--cobalto);
   }
 
   .q-who-body :global(.q-who-more) {
-    margin: 0;
-    font-size: 0.78rem;
-    color: var(--ink-3);
+    color: var(--tx3);
+    font-size: 13px;
   }
 
-  .q-who-warn {
-    width: min(460px, calc(100% - 32px));
-    padding: 28px;
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    background: var(--surface);
-    color: var(--ink);
-    box-shadow: var(--shadow);
-  }
-
-  .q-who-warn[open] {
-    display: grid;
-    gap: 14px;
-    justify-items: start;
-  }
-
-  .q-who-warn::backdrop {
-    background: rgb(13 21 36 / 0.45);
-  }
-
-  .q-who-warn h2 {
-    margin: 0;
-    font-size: 1.3rem;
-  }
-
-  .q-who-warn p {
-    margin: 0;
-    color: var(--ink-2);
-  }
-
-  .q-who-warn-actions {
+  /* Navegação */
+  .t-nav {
     display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 4px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 24px;
   }
 
-  /* Sem a faixa de foco ao tocar; o contorno fica só para quem navega pelo teclado */
-  .q-understand summary:focus {
-    outline: none;
+  .t-nav .btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
   }
 
-  .q-understand summary:focus-visible {
-    outline: 2px solid var(--primary);
-    outline-offset: -2px;
-    border-radius: 16px;
+  /* "Seguir sozinho": a mesma caixa de marcar de antes, com cara de chave */
+  .seguir {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--tx2);
+    font-size: 15px;
+    cursor: pointer;
+  }
+
+  .seguir input {
+    position: relative;
+    flex: none;
+    width: 44px;
+    height: 26px;
+    margin: 0;
+    border-radius: 999px;
+    background: var(--ln2);
+    appearance: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+
+  .seguir input::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--fundo);
+    transition: translate 0.2s;
+  }
+
+  .seguir input:checked {
+    background: var(--marca);
+  }
+
+  .seguir input:checked::after {
+    translate: 18px 0;
+  }
+
+  .seguir input:focus-visible {
+    outline: 3px solid var(--marca);
+    outline-offset: 3px;
+  }
+
+  .atalhos {
+    margin-top: 14px;
+    color: var(--tx3);
+    font-size: 13.5px;
+  }
+
+  .atalhos .lnk {
+    margin-left: 6px;
+    font-size: inherit;
+  }
+
+  /* No toque não há teclado: fica só "Recomeçar do zero" */
+  @media (hover: none) {
+    .atalhos {
+      font-size: 0;
+    }
+
+    .atalhos .lnk {
+      margin: 0;
+      font-size: 13.5px;
+    }
+  }
+
+  .aviso .acoes {
+    align-items: center;
+    gap: 20px;
+  }
+
+  @media (min-width: 1000px) {
+    .t-corpo {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 72px;
+      align-items: center;
+    }
+
+    .t-corpo .t-q {
+      margin-bottom: 0;
+    }
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .q-card.is-in {
+    .t-corpo.is-in {
       animation: none;
     }
 
-    .q-bar span,
-    .q-opt,
-    .q-chev {
+    main,
+    .prog span,
+    .seguir input,
+    .seguir input::after {
       transition: none;
     }
   }
