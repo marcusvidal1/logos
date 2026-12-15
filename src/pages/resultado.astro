@@ -13,18 +13,20 @@ const retratos = await urlsDosRetratos();
   <Header />
   <script type="application/json" id="retratos" set:html={JSON.stringify(retratos)} />
   <main>
-    <section class="wrap beta beta-intro" id="intro">
-      <span class="eyebrow">Seu resultado</span>
-      <h1>Ainda não há um resultado aqui</h1>
-      <p class="lead">O resultado aparece neste endereço quando você termina o teste. Escolha um dos testes para começar.</p>
-      <button class="btn btn-primary" type="button" data-open-length>Começar o teste <span aria-hidden="true">→</span></button>
+    <section class="sala primeira azul estado" id="intro">
+      <div class="wrap">
+        <h1>Ainda não há um resultado aqui</h1>
+        <p class="lead">O resultado aparece neste endereço quando você termina o teste. Escolha um dos testes para começar.</p>
+        <div class="cta"><button class="btn" type="button" data-open-length>Começar o teste</button></div>
+      </div>
     </section>
 
-    <section class="wrap beta" id="old" hidden>
-      <span class="eyebrow">Versão anterior</span>
-      <h1>Este resultado é de uma versão anterior do logos</h1>
-      <p class="lead">O teste foi atualizado: agora são 20 temas essenciais e 30 filósofos comparados com uma conta mais justa e direta. Por isso este link antigo não pode ser mostrado. Que tal refazer o teste e ver se o seu filósofo continua o mesmo?</p>
-      <button class="btn btn-primary" type="button" data-open-length>Refazer o teste <span aria-hidden="true">→</span></button>
+    <section class="sala primeira azul estado" id="old" hidden>
+      <div class="wrap">
+        <h1>Este resultado é de uma versão anterior do logos</h1>
+        <p class="lead">O teste foi atualizado: agora são 20 temas essenciais e 30 filósofos comparados com uma conta mais justa e direta. Por isso este link antigo não pode ser mostrado. Que tal refazer o teste e ver se o seu filósofo continua o mesmo?</p>
+        <div class="cta"><button class="btn" type="button" data-open-length>Refazer o teste</button></div>
+      </div>
     </section>
 
     <section class="wrap beta" id="review" hidden>
@@ -47,38 +49,43 @@ const retratos = await urlsDosRetratos();
 
     <div class="beta-full" id="full" hidden></div>
 
-    <section class="wrap beta beta-none" id="none" hidden>
-      <span class="eyebrow">Seu resultado</span>
-      <h1>Poucos temas para comparar</h1>
-      <p class="lead">Você respondeu poucos temas para comparar com algum filósofo. Refaça o teste respondendo as que puder.</p>
-      <button class="btn btn-primary" type="button" data-open-length>Refazer o teste <span aria-hidden="true">→</span></button>
-    </section>
-
-    <section class="wrap beta beta-more" id="more" hidden>
-      <span class="eyebrow">Quer um resultado mais firme?</span>
-      <h2>Continue no teste de 40</h2>
-      <p class="lead">
-        <span id="more-text">As 20 ideias gerais que você respondeu já entram no teste de 40. Faltam só os 20 casos concretos, e no fim você
-        vê onde a sua resposta à ideia e ao caso não batem.</span>
-      </p>
-      <div class="beta-actions">
-        <a class="btn btn-primary" id="more-link" href="/teste?modo=ideias">Continuar com as minhas respostas</a>
+    <section class="sala primeira azul estado" id="none" hidden>
+      <div class="wrap">
+        <h1>Poucos temas para comparar</h1>
+        <p class="lead">Você respondeu poucos temas para comparar com algum filósofo. Refaça o teste respondendo as que puder.</p>
+        <div class="cta"><button class="btn" type="button" data-open-length>Refazer o teste</button></div>
       </div>
     </section>
 
-    <section class="wrap beta beta-feedback" id="feedback" hidden>
-      <span class="eyebrow">Esse resultado fez sentido?</span>
-      <h2>Conte em um toque se combinou com você</h2>
-      <div class="res-sense" id="sense-box">
-        <button class="res-sense-btn" type="button" data-sense="sim" aria-pressed="false">Sim, fez sentido</button>
-        <button class="res-sense-btn" type="button" data-sense="mais-ou-menos" aria-pressed="false">Mais ou menos</button>
-        <button class="res-sense-btn" type="button" data-sense="nao" aria-pressed="false">Não muito</button>
-        <span class="muted" id="sense-status" aria-live="polite"></span>
+    <section class="sala rv" id="more" hidden>
+      <div class="wrap">
+        <span class="mao">quer um resultado mais firme?</span>
+        <h2>Continue no teste de 40</h2>
+        <p class="lead">
+          <span id="more-text">As 20 ideias gerais que você respondeu já entram no teste de 40. Faltam só os 20 casos concretos, e no fim você
+          vê onde a sua resposta à ideia e ao caso não batem.</span>
+        </p>
+        <div class="cta"><a class="btn" id="more-link" href="/teste?modo=ideias">Continuar com as minhas respostas</a></div>
       </div>
-      <p class="lead">Quer sugerir melhorias, novos filósofos ou livros? Toda ajuda é bem-vinda.</p>
-      <div class="beta-actions">
-        <a class="btn btn-primary" href="/#participe">Quero participar</a>
-        <a class="btn btn-ghost" href="/">Fazer outro teste</a>
+    </section>
+
+    <section class="sala rv" id="feedback" hidden>
+      <div class="wrap">
+        <span class="mao">esse resultado fez sentido?</span>
+        <h2>Conte em um toque se combinou com você</h2>
+        <ul class="sentido" id="sense-box">
+          <li><button class="op res-sense-btn" type="button" data-sense="sim" aria-pressed="false">Sim, fez sentido</button></li>
+          <li><button class="op res-sense-btn" type="button" data-sense="mais-ou-menos" aria-pressed="false">Mais ou menos</button></li>
+          <li><button class="op res-sense-btn" type="button" data-sense="nao" aria-pressed="false">Não muito</button></li>
+        </ul>
+        <p class="aviso-tx" id="sense-status" aria-live="polite"></p>
+        <p class="lead">Quer sugerir melhorias, novos filósofos ou livros? Toda ajuda é bem-vinda.</p>
+        <div class="cta">
+          <a class="btn" href="/#participe">Quero participar</a>
+          <a class="lnk" href="/">Fazer outro teste</a>
+          <button class="lnk" type="button" id="copy-result-link">Copiar link do resultado</button>
+          <span class="aviso-tx" id="copy-result-status" aria-live="polite"></span>
+        </div>
       </div>
     </section>
   </main>
@@ -199,6 +206,9 @@ const retratos = await urlsDosRetratos();
     $("feedback").hidden = false;
     if (!ranked.some((m) => m.eligible)) {
       $("none").hidden = false;
+      // Poucos temas: a tela azul, depois as que estiverem visíveis, alternando
+      alternarCores([$("none"), $("more"), $("feedback")].filter((e) => !e.hidden), "azul", document.getElementById("topo"));
+      revelar();
       return;
     }
     let retratos: Record<string, string> = {};
@@ -210,20 +220,21 @@ const retratos = await urlsDosRetratos();
     // Uma tela de cada cor, a partir do coral; o cabeçalho acompanha a primeira
     const telas = [...$("full").querySelectorAll<HTMLElement>(":scope > .sala"), ...[$("more"), $("feedback")].filter((e) => !e.hidden)];
     alternarCores(telas, "coral", document.getElementById("topo"));
-    revelar($("full"));
+    revelar();
     anotarMosaico($("full"));
     document.title = `${ranked[0].philosopher.name} · logos`;
-    const copyBtn = document.getElementById("copy-result-link");
-    const copyStatus = document.getElementById("copy-result-status");
-    copyBtn?.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(location.href);
-        if (copyStatus) copyStatus.textContent = "Link copiado!";
-      } catch {
-        if (copyStatus) copyStatus.textContent = "Copie o endereço na barra do navegador.";
-      }
-    });
   }
+
+  const copyBtn = document.getElementById("copy-result-link");
+  const copyStatus = document.getElementById("copy-result-status");
+  copyBtn?.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(location.href);
+      if (copyStatus) copyStatus.textContent = "Link copiado!";
+    } catch {
+      if (copyStatus) copyStatus.textContent = "Copie o endereço na barra do navegador.";
+    }
+  });
 
   document.getElementById("sense-box")?.addEventListener("click", (e) => {
     const btn = (e.target as HTMLElement).closest<HTMLButtonElement>(".res-sense-btn");
@@ -298,9 +309,6 @@ const retratos = await urlsDosRetratos();
     margin: 0;
   }
 
-  .beta-feedback {
-    padding-top: 0;
-  }
 
   .beta-points {
     margin: 0;
@@ -377,27 +385,8 @@ const retratos = await urlsDosRetratos();
 
 
 
-  .beta-full :global(.book p:last-child) {
-    font-size: 0.92rem;
-    color: var(--ink-2);
-  }
 
-  .beta-full :global(.bres-more summary) {
-    cursor: pointer;
-    color: var(--ink-2);
-    font-size: 0.9rem;
-  }
 
-  .beta-full :global(.bres-more p) {
-    margin-top: 6px;
-  }
 
-  /* Uma ideia em que o filósofo concorda com a pessoa */
-  .beta-full :global(.bres-alike) {
-    margin-top: 4px;
-    color: var(--ink-2);
-    font-size: 0.86rem;
-    font-style: italic;
-    line-height: 1.45;
-  }
+
 </style>

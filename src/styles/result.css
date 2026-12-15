@@ -1,10 +1,5 @@
 /* Estilos do HTML gerado em src/lib/result.ts e src/lib/html.ts (por isso globais) */
 
-.muted {
-  color: var(--ink-3);
-  font-size: 0.88rem;
-}
-
 /* ===================== Resultado no Cartaz: telas 1 a 6 (mockup, linhas 257 a 318) ===================== */
 
 /* 1. O seu filósofo */
@@ -36,7 +31,7 @@
   letter-spacing: -0.03em;
 }
 
-.r1 .frase-nota {
+.frase-nota {
   max-width: 46ch;
   margin-top: 10px;
   color: var(--tx3);
@@ -343,251 +338,246 @@
   }
 }
 
-/* ===================== Telas 7 a 12 (ainda no desenho antigo; refeitas na Tarefa 7) ===================== */
+/* ===================== Telas 7 a 12 e os estados (mockup, linhas 293 a 312) ===================== */
 
-/* Página de resultado */
-
-.res-section {
-  padding: 40px 0 48px;
+.sala h2 + .muted {
+  margin-top: 12px;
 }
 
-.res-section .section-head {
-  margin-bottom: 28px;
-}
-
-.res-person {
-  padding: 24px;
+/* 7. Outros filósofos próximos */
+.proximos {
   display: grid;
-  gap: 16px;
-  align-content: start;
-}
-
-.res-person-head {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-}
-
-.res-person-head > div {
-  flex: 1;
-  min-width: 0;
-}
-
-.res-person-head h2,
-.res-person-head h3 {
-  font-size: 1.5rem;
-}
-
-.res-close {
-  list-style: none;
-  margin: 0;
+  max-width: 900px;
+  margin-top: 34px;
   padding: 0;
+  list-style: none;
+}
+
+.proximos li {
   display: grid;
-  gap: 12px;
+  grid-template-columns: 1fr auto;
+  gap: 20px;
+  align-items: baseline;
+  padding: 14px 0 16px;
+  border-top: 2px solid var(--ln);
 }
 
-@media (min-width: 720px) {
-  .res-close {
-    grid-template-columns: 1fr 1fr;
-  }
+.proximos li:last-child {
+  border-bottom: 2px solid var(--ln);
 }
 
-@media (min-width: 1000px) {
-  .res-close {
-    grid-template-columns: 1fr 1fr 1fr;
-  }
+.proximos strong,
+.proximos b {
+  font: 700 clamp(1.8rem, 3.6vw, 2.8rem) / 1.05 var(--font-display);
+  letter-spacing: -0.05em;
 }
 
-.res-close li {
+.proximos strong {
+  display: block;
+}
+
+.proximos .muted {
+  margin-top: 2px;
+}
+
+.proximos b {
+  color: var(--marca);
+}
+
+/* 8. Livros: a capa é um bloco de cor com o título; a 1ª e a 3ª na cor do botão da tela, a do meio creme */
+.livros {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-top: 42px;
+  padding: 0;
+  list-style: none;
+}
+
+.livro .capa-l {
   display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 16px;
+  align-items: flex-end;
+  height: 210px;
+  padding: 18px 18px 16px;
+  background: var(--bt);
+  color: var(--bt-tx);
+  font: 700 22px / 1.05 var(--font-display);
+  letter-spacing: -0.04em;
 }
 
-.res-close li > div {
-  flex: 1;
-  min-width: 0;
+.livro:nth-child(2) .capa-l {
+  background: var(--creme);
+  color: var(--tinta);
+}
+
+.livro h3 {
+  margin-top: 18px;
+  font: 700 19px / 1.25 var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+.livro .muted {
+  margin-top: 2px;
+}
+
+.livro .muted a {
+  color: inherit;
+}
+
+.livro p:last-child {
+  margin-top: 8px;
+  color: var(--tx2);
+  font-size: 15.5px;
+}
+
+/* 9. Quem mais discorda. O nome encolhe com a palavra mais longa (--letras), como o título da tela 1 */
+.oposto .wrap {
+  container-type: inline-size;
+}
+
+.oposto .nome {
+  margin-top: 30px;
+  font: 700 min(clamp(3rem, 8vw, 6.4rem), calc(100cqi / (var(--letras, 9) * 0.62))) / 0.9 var(--font-display);
+  letter-spacing: -0.065em;
+}
+
+.oposto .nome + .muted {
+  margin-top: 12px;
+}
+
+.oposto blockquote {
+  max-width: 18ch;
+  margin: 26px 0 0;
+  font: 700 clamp(1.6rem, 3vw, 2.3rem) / 1.1 var(--font-display);
+  letter-spacing: -0.04em;
+}
+
+.oposto .frase-nota {
+  max-width: 46ch;
+  margin-top: 10px;
+  color: var(--tx3);
+  font-size: 14px;
+}
+
+.oposto .mao:not(:first-child) {
+  margin-top: 56px;
+}
+
+.oposto .reguas {
+  margin-top: 56px;
+}
+
+/* 10. Perfil completo: cada frente abre e fecha */
+.frentes {
+  max-width: 820px;
+  margin-top: 30px;
+}
+
+.frentes summary span {
+  margin-left: auto;
+  color: var(--tx3);
+  font: 400 14.5px var(--font-body);
+  letter-spacing: 0;
+}
+
+.frentes .dentro {
   display: grid;
-  gap: 2px;
+  gap: 30px;
+  padding: 4px 0 28px;
 }
 
-.res-close b {
-  font-family: var(--font-display);
+.frentes h4 {
+  font: 700 18px var(--font-display);
+  letter-spacing: -0.02em;
 }
 
-.meter {
-  height: 5px;
-  border-radius: 999px;
-  background: var(--surface-2);
-  overflow: hidden;
+.frentes h4 + .muted {
   margin-top: 6px;
 }
 
-.meter span {
-  display: block;
-  height: 100%;
-  background: var(--good);
+.lado-seu {
+  margin-top: 4px;
+  color: var(--tx2);
+  font-size: 15px;
 }
 
-.res-books {
-  display: grid;
-  gap: 16px;
-}
-
-@media (min-width: 900px) {
-  .res-books {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
-.book {
-  display: flex;
-  gap: 18px;
-  padding: 20px;
-}
-
-.book h3 {
-  font-size: 1.08rem;
-}
-
-.book > div:last-child {
-  display: grid;
-  gap: 6px;
-  align-content: start;
-}
-
-.book-spine {
-  flex: none;
-  width: 62px;
-  min-height: 88px;
-  border-radius: 4px 8px 8px 4px;
-  background: var(--primary);
-  color: var(--primary-ink);
-  display: grid;
-  place-items: center;
-  padding: 8px 6px;
-  box-shadow: inset 5px 0 0 rgb(0 0 0 / 0.18);
-}
-
-.book-spine span {
-  font-family: var(--font-display);
-  font-size: 0.52rem;
-  font-weight: 600;
-  line-height: 1.2;
-  text-align: center;
-  overflow-wrap: break-word;
-  hyphens: auto;
-}
-
-.res-branch {
-  font-size: 0.78rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--ink-3);
-  margin: 28px 0 12px;
-}
-
-.res-profile {
+/* Como chegamos a este resultado: no fim do perfil */
+.como {
   display: grid;
   gap: 12px;
+  max-width: 820px;
+  margin-top: 64px;
 }
 
-@media (min-width: 720px) {
-  .res-profile {
-    grid-template-columns: repeat(3, 1fr);
-  }
+.como h3 {
+  font: 700 22px var(--font-display);
+  letter-spacing: -0.03em;
 }
 
-.res-axis {
-  padding: 18px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
+.como p {
+  max-width: 62ch;
+  color: var(--tx2);
+  font-size: 15.5px;
 }
 
-.res-axis-q {
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 0.98rem;
+.sem-posicao summary {
+  color: var(--tx2);
+  font-size: 15px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
 }
 
-.res-axis-side {
-  margin-top: auto;
-  padding-top: 12px;
-  border-top: 1px solid var(--line);
-  display: grid;
-  gap: 8px;
+.sem-posicao p {
+  margin-top: 6px;
 }
 
-.res-axis-side > span {
-  font-size: 0.7rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--ink-3);
-  font-weight: 600;
-}
-
-.res-axis-side ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
+/* 12. Fechamento */
+.sentido {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
-}
-
-.res-axis-side li {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 3px 10px 3px 3px;
-  border-radius: 999px;
-  background: var(--surface-2);
-  font-size: 0.8rem;
-}
-
-/* Exemplos (Entenda) */
-
-.example {
-  display: flex;
   gap: 10px;
-  align-items: flex-start;
+  margin-top: 30px;
+  padding: 0;
+  list-style: none;
 }
 
-.example strong {
-  font-family: var(--font-display);
-  font-size: 0.88rem;
-  font-weight: 600;
+.sentido .op {
+  width: auto;
 }
 
-.example p {
-  font-size: 0.84rem;
-  color: var(--ink-2);
-  line-height: 1.45;
+.sentido .op:disabled {
+  cursor: default;
 }
 
-/* Por que este filósofo: afinidades e a maior divergência */
-
-/* Régua de concordância: tracejado no meio = equilíbrio */
-
-.res-coverage {
-  display: grid;
-  gap: 6px;
-  max-width: 720px;
-  margin-top: 24px;
-  font-size: 0.92rem;
-  color: var(--ink-2);
+.aviso-tx {
+  color: var(--tx2);
+  font-size: 15px;
 }
 
-/* Perfil completo: cor pelo lado da resposta (azul discorda, ouro concorda) */
-
-.res-axis.is-against {
-  box-shadow: inset 0 3px 0 var(--left), var(--shadow);
+#sense-status:not(:empty) {
+  margin-top: 14px;
 }
 
-.res-axis.is-for {
-  box-shadow: inset 0 3px 0 var(--right), var(--shadow);
+#sense-status + .lead {
+  margin-top: 44px;
+}
+
+/* Os três estados (sem resultado, link antigo e poucos temas) */
+.estado h1 {
+  max-width: 16ch;
+  font: 700 clamp(2.4rem, 5.4vw, 4.4rem) / 1 var(--font-display);
+  letter-spacing: -0.055em;
+}
+
+@media (max-width: 960px) {
+  .livros {
+    grid-template-columns: 1fr;
+  }
+
+  .livro .capa-l {
+    height: 150px;
+  }
 }
 
 /* Adendo "Interpretação do logos": leitura debatida que o site escolheu (resultado e perguntas) */
@@ -604,8 +594,8 @@
   gap: 6px;
   padding: 3px 10px;
   border-radius: 999px;
-  background: var(--gold-soft);
-  color: var(--accent);
+  background: var(--ln);
+  color: var(--marca);
   font-family: var(--font-display);
   font-size: 0.72rem;
   font-weight: 600;
@@ -633,38 +623,7 @@
   margin: 6px 0 0;
   padding: 8px 12px;
   border-radius: 12px;
-  background: var(--gold-soft);
-  color: var(--ink-2);
+  background: var(--ln);
+  color: var(--tx2);
   font-size: 0.82rem;
-}
-
-.res-sense {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 12px;
-}
-
-.res-sense-btn {
-  font: inherit;
-  font-size: 0.88rem;
-  padding: 8px 16px;
-  border-radius: 999px;
-  border: 1px solid var(--line);
-  background: var(--surface);
-  color: var(--ink);
-  cursor: pointer;
-  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
-}
-
-.res-sense-btn:hover,
-.res-sense-btn:focus-visible {
-  border-color: var(--primary);
-}
-
-.res-sense-btn[aria-pressed="true"] {
-  background: var(--primary);
-  border-color: var(--primary);
-  color: var(--primary-ink);
 }

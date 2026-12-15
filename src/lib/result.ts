@@ -248,6 +248,70 @@ function telaMosaico(profile: Profile): string {
   </section>`;
 }
 
+// O "+" desenhado à mão dos <details> (o mesmo das perguntas frequentes)
+const MAIS = `<svg class="mais" viewBox="0 0 22 22" aria-hidden="true"><path d="M11 3 L11.3 19 M3 11.2 L19 10.8"/></svg>`;
+
+// 7. Outros filósofos próximos
+function telaProximos(close: Match[]): string {
+  if (!close.length) return "";
+  return `
+  <section class="sala rv">
+    <div class="wrap">
+      <span class="mao">também pensam como você</span>
+      <h2>Outros filósofos próximos</h2>
+      <p class="muted">Afinidade direcional nos temas em comum e quantas posições firmes estão do mesmo lado.</p>
+      <ul class="proximos">
+        ${close
+          .map(
+            (c) => `<li><div><strong>${esc(c.philosopher.name)}</strong><p class="muted">${esc(c.philosopher.dates)}. ${c.same} de ${c.firm} temas</p></div><b>${c.match}%</b></li>`,
+          )
+          .join("")}
+      </ul>
+    </div>
+  </section>`;
+}
+
+// 8. Livros para começar: uma obra de cada filósofo próximo
+function telaLivros(books: Match[]): string {
+  if (!books.length) return "";
+  return `
+  <section class="sala rv">
+    <div class="wrap">
+      <span class="mao">livros para começar</span>
+      <h2>Uma obra de cada filósofo próximo</h2>
+      <ul class="livros">
+        ${books
+          .map((b) => {
+            const o = OBRAS[b.philosopher.id];
+            const ed = [o.editora, o.ano].filter(Boolean).join(", ");
+            return `<li class="livro"><div class="capa-l" aria-hidden="true">${esc(o.titulo.split(":")[0])}</div><h3>${esc(o.titulo)}</h3><p class="muted">${esc(o.autor)}${ed ? `. ${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">${esc(ed)}</a>` : esc(ed)}` : ""}</p><p>${esc(o.porque)}</p></li>`;
+          })
+          .join("")}
+      </ul>
+    </div>
+  </section>`;
+}
+
+// 9. Quem mais discorda: o nome, a frase famosa, as ideias centrais e os temas de maior distância
+function telaOposto(nemesis: Match, gaps: ThemeGap[]): string {
+  const p = nemesis.philosopher;
+  return `
+  <section class="sala rv oposto">
+    <div class="wrap">
+      <span class="mao">contraste</span>
+      <h2>Quem mais discorda de você</h2>
+      <p class="nome" style="--letras:${Math.max(...p.name.split(" ").map((w) => w.length))}">${esc(p.name)}</p>
+      <p class="muted">${esc(p.dates)}, ${esc(p.origin)}. Vocês discordam em ${nemesis.opposed} de ${nemesis.firm} temas.</p>
+      <p class="lead">${esc(p.bio)}</p>
+      <blockquote>${p.ideaParaphrase ? p.idea : `“${p.idea}”`}</blockquote>
+      ${p.ideaNote ? `<p class="frase-nota">${p.ideaNote}</p>` : ""}
+      ${ideiasCentrais(p.id)}
+      ${gaps.length ? `<ul class="reguas">${gaps.map((g) => gapCard(g, p)).join("")}</ul>` : ""}
+    </div>
+  </section>`;
+}
+
+
 export function resultPage(profile: Profile, ranked: Match[], reviewed: number, retratos: Record<string, string> = {}): string {
   const eligible = ranked.filter((m) => m.eligible);
   const [top, ...rest] = eligible;
@@ -270,7 +334,7 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number, 
       .filter(({ pos }) => pos !== null && pos * v > 0)
       .sort((a, b) => Math.abs(a.pos! - v) - Math.abs(b.pos! - v))
       .slice(0, 3)
-      .map(({ p }) => p.name);
+      .map(({ p }) => nomeCurto(p));
   };
 
   return `
@@ -281,122 +345,56 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number, 
   ${currentsSection(top, rest)}
   ${telaMosaico(profile)}
 
-  <section class="res-section">
-    <div class="section-head">
-      <span class="eyebrow">Também pensam como você</span>
-      <h2>Outros filósofos próximos</h2>
-      <p class="muted">Afinidade direcional nos temas em comum e quantas posições firmes estão do mesmo lado.</p>
-    </div>
-    <ul class="res-close">
-      ${close
-        .map(
-          (c) => `
-        <li class="card">
-          <div>
-            <strong>${esc(c.philosopher.name)}</strong>
-            <span class="muted">${esc(c.philosopher.dates)}. ${c.same} de ${c.firm} temas</span>
-            <div class="meter"><span style="width:${Math.max(0, Math.min(100, c.match))}%"></span></div>
-          </div>
-          <b>${c.match}%</b>
-        </li>`,
-        )
-        .join("")}
-    </ul>
-  </section>
+  ${telaProximos(close)}
+  ${telaLivros(books)}
+  ${telaOposto(nemesis, nemesisGaps)}
 
-  <section class="res-section">
-    <div class="section-head">
-      <span class="eyebrow">Livros para começar</span>
-      <h2>Uma obra de cada filósofo próximo</h2>
-    </div>
-    <div class="res-books">
-      ${books
-        .map((b) => {
-          const o = OBRAS[b.philosopher.id];
-          const ed = [o.editora, o.ano].filter(Boolean).join(", ");
-          return `
-        <article class="card book">
-          <div class="book-spine"><span>${esc(o.titulo.split(":")[0])}</span></div>
-          <div>
-            <h3>${esc(o.titulo)}</h3>
-            <p class="muted">${esc(o.autor)}${ed ? `. ${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">${esc(ed)}</a>` : esc(ed)}` : ""}</p>
-            <p>${esc(o.porque)}</p>
-          </div>
-        </article>`;
-        })
-        .join("")}
-    </div>
-  </section>
-
-  <section class="res-section">
-    <div class="section-head">
-      <span class="eyebrow">Contraste</span>
-      <h2>Quem mais discorda de você</h2>
-    </div>
-    <article class="card res-person res-nemesis">
-      <div class="res-person-head">
-        <div>
-          <h3>${esc(nemesis.philosopher.name)}</h3>
-          <p class="muted">${esc(nemesis.philosopher.dates)}, ${esc(nemesis.philosopher.origin)}</p>
-          <p class="muted">Vocês discordam em <b>${nemesis.opposed} de ${nemesis.firm} temas</b></p>
-        </div>
-      </div>
-      <p>${esc(nemesis.philosopher.bio)}</p>
-      ${fraseFamosa(nemesis.philosopher)}
-      ${ideiasCentrais(nemesis.philosopher.id)}
-    </article>
-    <ul class="reguas">
-      ${nemesisGaps.map((g) => gapCard(g, nemesis.philosopher)).join("")}
-    </ul>
-  </section>
-
-  <section class="res-section">
-    <div class="section-head">
-      <span class="eyebrow">Seu perfil completo</span>
+  <section class="sala rv">
+    <div class="wrap">
+      <span class="mao">seu perfil completo</span>
       <h2>Onde você está em cada tema</h2>
       <p class="lead">Em cada régua, a frase da esquerda e a da direita são os dois lados do tema. O ponto é você; embaixo, os filósofos mais próximos do seu lado.</p>
-    </div>
-    ${THEMES_BY_BRANCH.map(
-      (b) => `
-      <h3 class="res-branch">${esc(b.branch)}</h3>
-      <div class="res-profile">
-        ${b.themes
-          .map((t) => {
-            const v = profile[t];
-            const side = sameSide(t, v);
-            return `
-          <article class="card res-axis">
-            <p class="res-axis-q">${esc(THESIS[t].entry)}</p>
-            ${v === null ? `<p class="muted">Sem resposta neste tema.</p>` : themeScale(t, v)}
-            ${
-              side.length
-                ? `<div class="res-axis-side"><span>Do seu lado</span><ul>${side.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></div>`
-                : v !== null && Math.abs(v) < 0.15
-                  ? `<p class="muted">Você ficou no meio.</p>`
-                  : v !== null
-                    ? `<p class="muted">Nenhum dos ${PHILOSOPHER_COUNT} filósofos do teste tem posição documentada do seu lado neste tema.</p>`
-                    : ""
-            }
-          </article>`;
-          })
-          .join("")}
-      </div>`,
-    ).join("")}
-  </section>
-
-  <section class="res-section res-closing">
-    <div class="section-head">
-      <span class="eyebrow">Como chegamos a este resultado</span>
-    </div>
-    <div class="res-coverage">
-      <p>Comparamos <strong>${top.firm} temas com posição firme</strong>: só aqueles em que você respondeu e há uma posição de ${esc(name)} documentada na pesquisa. A afinidade soma quando vocês apontam para o mesmo lado, subtrai quando apontam para lados opostos e aplica uma cautela para filósofos com menos temas documentados, mantendo todos os ${PHILOSOPHER_COUNT} filósofos na disputa de forma justa. É um convite à leitura, não uma medida científica.</p>
-      <p class="muted">Algumas posições são leituras debatidas entre os estudiosos. Nesses casos, o logos escolheu a interpretação que lhe parece mais sensata e a marcou como "Interpretação do logos".</p>
-      ${
-        undocumented.length
-          ? `<details class="bres-more"><summary>Em ${undocumented.length} ${undocumented.length === 1 ? "tema" : "temas"} não há posição documentada de ${esc(name)}</summary><p class="muted">${esc(undocumented.join("; "))}.</p></details>`
-          : ""
-      }
-      ${reviewed ? `<p class="muted">Nos ${reviewed === 1 ? "tema" : `${reviewed} temas`} em que você deu duas opiniões, a conta usou só a que você escolheu.</p>` : ""}
+      <div class="lista frentes">
+        ${THEMES_BY_BRANCH.map(
+          (b) => `
+        <details>
+          <summary>${esc(b.branch)}<span>${b.themes.length} ${b.themes.length === 1 ? "tema" : "temas"}</span>${MAIS}</summary>
+          <div class="dentro">
+            ${b.themes
+              .map((t) => {
+                const v = profile[t];
+                const side = sameSide(t, v);
+                return `
+            <div>
+              <h4>${esc(THESIS[t].entry)}</h4>
+              ${v === null ? `<p class="muted">Sem resposta neste tema.</p>` : themeScale(t, v)}
+              ${
+                side.length
+                  ? `<p class="lado-seu">Do seu lado: ${side.map(esc).join(", ")}</p>`
+                  : v !== null && Math.abs(v) < 0.15
+                    ? `<p class="lado-seu">Você ficou no meio.</p>`
+                    : v !== null
+                      ? `<p class="lado-seu">Nenhum dos ${PHILOSOPHER_COUNT} filósofos do teste tem posição documentada do seu lado neste tema.</p>`
+                      : ""
+              }
+            </div>`;
+              })
+              .join("")}
+          </div>
+        </details>`,
+        ).join("")}
+      </div>
+      <div class="como">
+        <h3>Como chegamos a este resultado</h3>
+        <p>Comparamos <strong>${top.firm} temas com posição firme</strong>: só aqueles em que você respondeu e há uma posição de ${esc(name)} documentada na pesquisa. A afinidade soma quando vocês apontam para o mesmo lado, subtrai quando apontam para lados opostos e aplica uma cautela para filósofos com menos temas documentados, mantendo todos os ${PHILOSOPHER_COUNT} filósofos na disputa de forma justa. É um convite à leitura, não uma medida científica.</p>
+        <p class="muted">Algumas posições são leituras debatidas entre os estudiosos. Nesses casos, o logos escolheu a interpretação que lhe parece mais sensata e a marcou como "Interpretação do logos".</p>
+        ${
+          undocumented.length
+            ? `<details class="sem-posicao"><summary>Em ${undocumented.length} ${undocumented.length === 1 ? "tema" : "temas"} não há posição documentada de ${esc(name)}</summary><p class="muted">${esc(undocumented.join("; "))}.</p></details>`
+            : ""
+        }
+        ${reviewed ? `<p class="muted">Nos ${reviewed === 1 ? "tema" : `${reviewed} temas`} em que você deu duas opiniões, a conta usou só a que você escolheu.</p>` : ""}
+      </div>
     </div>
   </section>`;
 }

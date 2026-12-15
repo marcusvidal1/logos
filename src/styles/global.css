@@ -220,6 +220,11 @@ footer {
   overflow: hidden;
 }
 
+/* Telas que o script mostra ou esconde (estados do resultado): o display:grid acima venceria o hidden do navegador */
+.sala[hidden] {
+  display: none;
+}
+
 .sala.primeira {
   min-height: calc(100svh - 80px);
   padding-top: 24px;
