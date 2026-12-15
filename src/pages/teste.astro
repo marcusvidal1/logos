@@ -5,15 +5,10 @@ import Base from "../layouts/Base.astro";
 import Logo from "../components/Logo.astro";
 import ThemeToggle from "../components/ThemeToggle.astro";
 import { UNCLEAR } from "../lib/score";
+import { RESPOSTAS } from "../data/respostas";
 import "../styles/result.css";
 
-const options = [
-  { value: 5, key: "a", label: "Concordo totalmente" },
-  { value: 4, key: "b", label: "Concordo" },
-  { value: 3, key: "c", label: "Depende (fico no meio)" },
-  { value: 2, key: "d", label: "Discordo" },
-  { value: 1, key: "e", label: "Discordo totalmente" },
-];
+const options = RESPOSTAS;
 ---
 
 <Base title="Teste · logos" description="Responda às perguntas e descubra com quais filósofos você pensa parecido.">
