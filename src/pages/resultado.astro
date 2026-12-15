@@ -3,26 +3,31 @@ import Base from "../layouts/Base.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import "../styles/result.css";
+import { urlsDosRetratos } from "../lib/retratos";
+
+// Retratos dos filósofos (id → endereço): o resultado é montado no navegador e lê este mapa
+const retratos = await urlsDosRetratos();
 ---
 
 <Base title="Seu resultado · logos" description="O filósofo que pensa como você, por que ele e livros para começar.">
   <Header />
-  <main class="wrap">
-    <section class="beta beta-intro" id="intro">
+  <script type="application/json" id="retratos" set:html={JSON.stringify(retratos)} />
+  <main>
+    <section class="wrap beta beta-intro" id="intro">
       <span class="eyebrow">Seu resultado</span>
       <h1>Ainda não há um resultado aqui</h1>
       <p class="lead">O resultado aparece neste endereço quando você termina o teste. Escolha um dos testes para começar.</p>
       <button class="btn btn-primary" type="button" data-open-length>Começar o teste <span aria-hidden="true">→</span></button>
     </section>
 
-    <section class="beta" id="old" hidden>
+    <section class="wrap beta" id="old" hidden>
       <span class="eyebrow">Versão anterior</span>
       <h1>Este resultado é de uma versão anterior do logos</h1>
       <p class="lead">O teste foi atualizado: agora são 20 temas essenciais e 30 filósofos comparados com uma conta mais justa e direta. Por isso este link antigo não pode ser mostrado. Que tal refazer o teste e ver se o seu filósofo continua o mesmo?</p>
       <button class="btn btn-primary" type="button" data-open-length>Refazer o teste <span aria-hidden="true">→</span></button>
     </section>
 
-    <section class="beta" id="review" hidden>
+    <section class="wrap beta" id="review" hidden>
       <span class="eyebrow">Antes do resultado</span>
       <h1>Você deu duas opiniões em alguns temas</h1>
       <p class="lead">
@@ -42,15 +47,14 @@ import "../styles/result.css";
 
     <div class="beta-full" id="full" hidden></div>
 
-    <section class="beta beta-none" id="none" hidden>
+    <section class="wrap beta beta-none" id="none" hidden>
       <span class="eyebrow">Seu resultado</span>
       <h1>Poucos temas para comparar</h1>
       <p class="lead">Você respondeu poucos temas para comparar com algum filósofo. Refaça o teste respondendo as que puder.</p>
       <button class="btn btn-primary" type="button" data-open-length>Refazer o teste <span aria-hidden="true">→</span></button>
     </section>
 
-    <section class="beta beta-more" id="more" hidden>
-      <div class="res-divider beta-divider" aria-hidden="true"></div>
+    <section class="wrap beta beta-more" id="more" hidden>
       <span class="eyebrow">Quer um resultado mais firme?</span>
       <h2>Continue no teste de 40</h2>
       <p class="lead">
@@ -62,8 +66,7 @@ import "../styles/result.css";
       </div>
     </section>
 
-    <section class="beta beta-feedback" id="feedback" hidden>
-      <div class="res-divider beta-divider" aria-hidden="true"></div>
+    <section class="wrap beta beta-feedback" id="feedback" hidden>
       <span class="eyebrow">Esse resultado fez sentido?</span>
       <h2>Conte em um toque se combinou com você</h2>
       <div class="res-sense" id="sense-box">
@@ -85,7 +88,7 @@ import "../styles/result.css";
 <script>
   import { IDEIAS, CASES_FROM } from "../data/questions";
   import { UNCLEAR } from "../lib/score";
-  import { meandro } from "../lib/html";
+  import { alternarCores, revelar, anotarMosaico } from "../lib/telas";
   import { resultPage } from "../lib/result";
   import {
     profileOf,
@@ -198,8 +201,17 @@ import "../styles/result.css";
       $("none").hidden = false;
       return;
     }
-    $("full").innerHTML = resultPage(profile, ranked, Object.keys(review).length);
+    let retratos: Record<string, string> = {};
+    try {
+      retratos = JSON.parse($("retratos").textContent ?? "{}");
+    } catch {}
+    $("full").innerHTML = resultPage(profile, ranked, Object.keys(review).length, retratos);
     $("full").hidden = false;
+    // Uma tela de cada cor, a partir do coral; o cabeçalho acompanha a primeira
+    const telas = [...$("full").querySelectorAll<HTMLElement>(":scope > .sala"), ...[$("more"), $("feedback")].filter((e) => !e.hidden)];
+    alternarCores(telas, "coral", document.getElementById("topo"));
+    revelar($("full"));
+    anotarMosaico($("full"));
     document.title = `${ranked[0].philosopher.name} · logos`;
     const copyBtn = document.getElementById("copy-result-link");
     const copyStatus = document.getElementById("copy-result-status");
@@ -257,7 +269,6 @@ import "../styles/result.css";
     const blank = new Array(CASES_FROM).fill(UNCLEAR);
     const answers = part === "cases" ? [...blank, ...given] : part === "ideas" ? [...given, ...blank] : given;
     $("intro").hidden = true;
-    document.querySelectorAll(".beta-divider").forEach((d) => (d.innerHTML = meandro()));
     // Com duas opiniões em algum tema e sem revisão no endereço, a revisão vem antes do resultado
     const contra = contradictions(answers);
     const saved = decodeReview(params.get("x"));
@@ -289,11 +300,6 @@ import "../styles/result.css";
 
   .beta-feedback {
     padding-top: 0;
-  }
-
-  .beta-divider {
-    justify-self: stretch;
-    padding: 0 0 24px;
   }
 
   .beta-points {
@@ -370,182 +376,6 @@ import "../styles/result.css";
   }
 
 
-
-  /* Resultado: o desenho vem de result.css; aqui só o que é específico desta página */
-  .beta-full :global(.bres-poles) {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
-    font-size: 0.74rem;
-    line-height: 1.35;
-    color: var(--ink-3);
-  }
-
-  .beta-full :global(.bres-poles span:last-child) {
-    text-align: right;
-  }
-
-  .beta-full :global(.bres-keys) {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
-    font-size: 0.82rem;
-    color: var(--ink-2);
-  }
-
-  .beta-full :global(.bres-keys-center) {
-    justify-content: center;
-    margin-top: 4px;
-  }
-
-  .beta-full :global(.bres-keys > span) {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-  }
-
-  .beta-full :global(.bres-keys .key) {
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    background: var(--primary);
-  }
-
-  .beta-full :global(.bres-keys .key.is-them) {
-    background: transparent;
-    border: 2.5px solid var(--gold);
-  }
-
-  .beta-full :global(.scale-fill) {
-    background: color-mix(in srgb, var(--primary) 35%, transparent);
-  }
-
-  .beta-full :global(.bres-faint) {
-    fill: var(--ink-3);
-  }
-
-  .beta-full :global(.bres-ring) {
-    fill: none;
-    stroke: var(--line);
-    stroke-width: 1;
-    opacity: 0.6;
-  }
-
-  .beta-full :global(.bres-ring.is-outer) {
-    opacity: 1;
-  }
-
-  .beta-full :global(.bres-link) {
-    fill: none;
-    stroke: var(--primary);
-    stroke-width: 1.5;
-    stroke-linejoin: round;
-    opacity: 0.7;
-  }
-
-  .beta-full :global(.bres-star circle:last-of-type) {
-    fill: var(--ink);
-  }
-
-  .beta-full :global(.bres-glow) {
-    fill: var(--primary);
-    opacity: 0.18;
-  }
-
-  /* A corrente de pensamento do filósofo */
-  .beta-full :global(.bres-current) {
-    display: grid;
-    gap: 12px;
-    padding: 24px;
-    max-width: 720px;
-  }
-
-  .beta-full :global(.bres-current p) {
-    margin: 0;
-  }
-
-  .beta-full :global(.bres-current h3) {
-    margin: 6px 0 0;
-    font-size: 0.78rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--ink-3);
-  }
-
-  .beta-full :global(.bres-current ul) {
-    margin: 0;
-    padding-left: 20px;
-    display: grid;
-    gap: 6px;
-    color: var(--ink-2);
-  }
-
-  .beta-full :global(.bres-current-src) {
-    font-size: 0.82rem;
-  }
-
-  .beta-full :global(.bres-current-src a) {
-    color: var(--primary);
-  }
-
-  /* O tema mais forte da pessoa: a estrela dourada, como no λ da página inicial */
-  .beta-full :global(.bres-star.is-gold circle:last-of-type) {
-    fill: var(--gold);
-  }
-
-  .beta-full :global(.bres-star.is-gold .bres-glow) {
-    fill: var(--gold);
-    opacity: 0.24;
-  }
-
-  .beta-full :global(.rosa-dot.is-empty) {
-    fill: var(--bg, var(--surface));
-    stroke: var(--ink-3);
-    stroke-width: 1.5;
-  }
-
-  .beta-full :global(.rosa-label.is-empty) {
-    opacity: 0.55;
-  }
-
-  .beta-full :global(.bres-ideas) {
-    display: grid;
-    gap: 8px;
-  }
-
-  .beta-full :global(.bres-quote) {
-    margin: 0;
-  }
-
-  .beta-full :global(.bres-ideas ul) {
-    margin: 4px 0 0;
-    padding: 10px 0 0 18px;
-    border-top: 1px solid var(--line);
-    display: grid;
-    gap: 6px;
-    font-family: var(--font-body);
-    font-weight: 400;
-    font-size: 0.9rem;
-    color: var(--ink-2);
-  }
-
-  /* A obra de onde vem cada ideia central */
-  .beta-full :global(.bres-ideas li small) {
-    display: block;
-    margin-top: 1px;
-    font-size: 0.78rem;
-    color: var(--ink-3);
-  }
-
-  .beta-full :global(.res-why .res-axis-q),
-  .beta-full :global(.res-axis .res-axis-q) {
-    margin-bottom: 4px;
-  }
-
-  .beta-full :global(.res-why li),
-  .beta-full :global(.res-axis) {
-    gap: 10px;
-  }
 
   .beta-full :global(.book p:last-child) {
     font-size: 0.92rem;

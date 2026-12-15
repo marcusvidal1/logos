@@ -1,10 +1,15 @@
-// Página de resultado: o filósofo mais parecido, por que ele, linhas de pensamento próximas,
-// outros filósofos próximos, livros, quem mais discorda e o perfil por tema.
+// Página de resultado no Cartaz: uma sequência de telas (<section class="sala">), sem cor;
+// resultado.astro alterna coral e azul a partir da primeira (alternarCores, em telas.ts).
+// Ordem: o filósofo, as ideias centrais, onde pensam parecido, onde se afastam, a corrente, o mosaico,
+// os próximos, os livros, quem mais discorda e o perfil completo.
 import { PHILOSOPHERS } from "../data/philosophers";
 import obras from "../data/obras.json";
 import correntes from "../data/correntes.json";
 import ideias from "../data/ideias.json";
-import { avatar, meandro } from "./html";
+import { nomeCurto, generoDe } from "../data/nomes";
+import { porQue, seuFilosofo } from "./textos";
+import { montarMosaico } from "./mosaico";
+import { desce } from "./html";
 import {
   PHILOSOPHER_COUNT,
   THESIS,
@@ -30,138 +35,129 @@ interface CorrenteEntry {
 const CORRENTES = correntes as Record<string, CorrenteEntry>;
 const OBRAS = obras as Record<string, { titulo: string; autor: string; porque: string; editora: string; ano: string | number; url: string }>;
 const esc = (s: string | number) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const at = (v: number) => `${(((v + 1) / 2) * 100).toFixed(1)}%`;
+// Posição de -1..+1 na régua, de 0 a 100
+const pct = (v: number) => ((v + 1) / 2) * 100;
 const short = (branch: string) => branch.split(",")[0].split(" e ")[0];
 
-// Régua de um tema: à esquerda a tese do polo 0, à direita a do polo 100
+// Régua de um tema: à esquerda a tese do polo 0, à direita a do polo 100. "você" em cima, o filósofo embaixo
 function themeScale(theme: string, you: number | null, them?: { name: string; value: number | null }): string {
   const t = THESIS[theme];
-  const fill =
-    !them && you !== null && Math.abs(you) > 0.01
-      ? `<span class="scale-fill ${you < 0 ? "is-against" : "is-for"}" style="left:${at(Math.min(you, 0))};right:${(100 - parseFloat(at(Math.max(you, 0)))).toFixed(1)}%"></span>`
-      : "";
+  const ponta = (v: number) => (v < 10 ? ' class="a-esq"' : v > 90 ? ' class="a-dir"' : "");
+  const ponto = (classe: string, v: number, rotulo: string) =>
+    `<span class="pt ${classe}" style="left:${v.toFixed(1)}%"><i${ponta(v)}>${esc(rotulo)}</i></span>`;
   return `
-    <div class="scale" role="img" aria-label="${esc(`${t.name}. Esquerda: ${t.p0} Direita: ${t.p100}`)}">
-      ${fill}
-      <span class="scale-mid"></span>
-      ${them && them.value !== null ? `<span class="scale-dot is-them" style="left:${at(them.value)}"></span>` : ""}
-      ${you !== null ? `<span class="scale-dot" style="left:${at(you)}"></span>` : ""}
-    </div>
-    <div class="bres-poles"><span>${esc(t.p0)}</span><span>${esc(t.p100)}</span></div>`;
+    <div class="regua" role="img" aria-label="${esc(`${t.name}. Esquerda: ${t.p0} Direita: ${t.p100}`)}">
+      <div class="linha"><span class="meio"></span>${them && them.value !== null ? ponto("ele", pct(them.value), them.name) : ""}${you !== null ? ponto("voce", pct(you), "você") : ""}</div>
+      <div class="polos"><span>${esc(t.p0)}</span><span>${esc(t.p100)}</span></div>
+    </div>`;
 }
 
 const sourceLine = (g: ThemeGap) => {
   const f = g.stance.fonte;
   const title = f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.titulo)}</a>` : esc(f.titulo);
-  const kind = g.stance.s ? "suspende o juízo" : g.stance.pessoal ? "leitura debatida" : g.stance.tipo === "explicita" ? "posição explícita" : "leitura reconstruída";
-  return `${title}${f.local ? `, ${esc(f.local.split(";")[0])}` : ""} · ${kind}`;
+  const kind = g.stance.s ? "Suspende o juízo" : g.stance.pessoal ? "Leitura debatida" : g.stance.tipo === "explicita" ? "Posição explícita" : "Leitura reconstruída";
+  return `${title}${f.local ? `, ${esc(f.local.split(";")[0])}` : ""}. ${kind}.`;
 };
 
 // Adendo das leituras debatidas que o logos escolheu
 export const personalNote = (name: string) =>
   `<details class="pessoal"><summary><i aria-hidden="true">i</i>Interpretação do logos</summary><p>Os estudiosos discordam sobre o que ${esc(name)} pensava aqui, e nenhuma leitura é a mais aceita. Mostramos a que nos parece mais sensata.</p></details>`;
 
-// Um tema lado a lado, com a justificativa da pesquisa
-function gapCard(g: ThemeGap, name: string, apart = false): string {
-  return `
-  <li class="card${apart ? " res-why-apart" : ""}">
-    ${apart ? `<span class="eyebrow">Onde vocês se afastam</span>` : ""}
-    <p class="res-axis-q">${esc(THESIS[g.theme].name)}</p>
-    ${themeScale(g.theme, g.you, { name, value: g.them })}
-    <div class="bres-keys"><span><i class="key"></i>Você</span><span><i class="key is-them"></i>${esc(name)}</span></div>
-    ${g.stance.porque ? `<p class="res-source">${esc(g.stance.porque)} <span>${sourceLine(g)}</span></p>` : ""}
-    ${g.stance.pessoal ? personalNote(name) : ""}
-  </li>`;
-}
+// A justificativa da pesquisa e a fonte, embaixo de uma régua
+const porqueEFonte = (g: ThemeGap, name: string) =>
+  `${g.stance.porque ? `<p class="porque">${esc(g.stance.porque)}</p><p class="fonte">${sourceLine(g)}</p>` : ""}${g.stance.pessoal ? personalNote(name) : ""}`;
 
-// Constelação: uma estrela por tema, as da mesma frente ligadas. Para fora, mais perto da
-// tese da direita do tema (polo 100); no anel do meio, você ficou no meio ou disse "não sei".
-function constellation(profile: Profile): string {
-  const R = 150;
-  const F = THEMES_BY_BRANCH.length;
-  const slice = (Math.PI * 2) / F;
-  const start = -Math.PI / 2 - slice / 2;
-  const hash = (s: string) => {
-    let h = 2166136261;
-    for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
-    h = Math.imul(h ^ (h >>> 13), 0x5bd1e995);
-    return ((h ^ (h >>> 15)) >>> 0) / 4294967296;
-  };
-  const angOf = (f: number, j: number, m: number, t: string) =>
-    start + f * slice + slice * (m === 1 ? 0.5 : 0.12 + (0.76 * j) / (m - 1)) + (hash(t) - 0.5) * slice * 0.1;
-  const pt = (a: number, r: number) => [Math.cos(a) * r, Math.sin(a) * r].map((x) => +x.toFixed(1));
-  const rad = (v: number, t: string) => R * (0.34 + 0.5 * ((v + 1) / 2) + (hash(t + "r") - 0.5) * 0.08);
-  const size = (t: string, v: number) => (themeWeight(profile, t) > 1 ? 4 : Math.abs(v) < 0.2 ? 2.2 : 3);
-  const strongest = THEMES_BY_BRANCH.flatMap((b) => b.themes)
-    .filter((t) => profile[t] !== null && themeWeight(profile, t) > 1)
-    .sort((a, b) => Math.abs(profile[b]!) - Math.abs(profile[a]!))[0];
-  let seed = 7;
-  const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-  let faint = "";
-  for (let i = 0; i < 46; i++) {
-    const [x, y] = pt(rnd() * Math.PI * 2, Math.sqrt(rnd()) * (R - 6));
-    faint += `<circle class="bres-faint" cx="${x}" cy="${y}" r="${(0.6 + rnd()).toFixed(1)}" style="opacity:${(0.3 + rnd() * 0.3).toFixed(2)}"/>`;
-  }
-  const rings = [0.5, 1].map((k) => `<circle class="bres-ring${k === 1 ? " is-outer" : ""}" r="${R * k}"/>`).join("");
-  let lines = "", stars = "", labels = "";
-  THEMES_BY_BRANCH.forEach((b, f) => {
-    const m = b.themes.length;
-    const pts = b.themes.map((t, j) => ({ t, a: angOf(f, j, m, t), v: profile[t] })).filter((p) => p.v !== null).map((p) => ({ ...p, xy: pt(p.a, rad(p.v!, p.t)) }));
-    if (pts.length > 1) lines += `<polyline class="bres-link" points="${pts.map((p) => p.xy.join(",")).join(" ")}"/>`;
-    stars += pts.map((p) => { const s = size(p.t, p.v!); return `<g class="bres-star${p.t === strongest ? " is-gold" : ""}"><circle class="bres-glow" cx="${p.xy[0]}" cy="${p.xy[1]}" r="${(s * 2.4).toFixed(1)}"/><circle cx="${p.xy[0]}" cy="${p.xy[1]}" r="${s}"/><title>${esc(THESIS[p.t].name)}</title></g>`; }).join("");
-    const [x, y] = pt(start + (f + 0.5) * slice, R + 22);
-    const anchor = Math.abs(x) < 10 ? "middle" : x > 0 ? "start" : "end";
-    labels += `<text class="rosa-label" x="${x}" y="${y}" text-anchor="${anchor}" dominant-baseline="middle">${esc(short(b.branch))}</text>`;
-  });
-  const caption = "Cada estrela é um tema; as da mesma frente se ligam. Para fora: mais perto da frase da direita.";
-  return `
-  <figure class="rosa bres-sky">
-    <svg viewBox="-262 -196 524 392" role="img" aria-label="Sua constelação nos ${THEMES.length} temas. ${esc(caption)}">
-      ${labels}<g class="bres-faint-sky" aria-hidden="true">${faint}</g>${rings}<g class="rosa-data">${lines}${stars}</g>
-    </svg>
-    <figcaption><span class="rosa-tag">Sua constelação</span><span>${esc(caption)}</span></figcaption>
-  </figure>`;
+// Um tema lado a lado: o nome, a régua com você e o filósofo, e a justificativa
+function gapCard(g: ThemeGap, p: { id: string; name: string }): string {
+  return `<li><h3>${esc(THESIS[g.theme].name)}</h3>${themeScale(g.theme, g.you, { name: nomeCurto(p), value: g.them })}${porqueEFonte(g, p.name)}</li>`;
 }
 
 const IDEIAS = ideias as Record<string, { ideia: string; fonte: string }[]>;
 
-function ideasBox(p: { id: string; idea: string; ideaNote?: string; ideaParaphrase?: boolean }): string {
-  const central = IDEIAS[p.id] ?? [];
-  const quote = `${p.idea}${p.ideaNote ? `<small>${p.ideaNote}</small>` : ""}`;
-  if (!central.length) return `<p class="res-idea"><span>${p.ideaParaphrase ? "Ideia central, em paráfrase" : "Ideia central"}</span>${quote}</p>`;
-  return `
-  <div class="res-idea bres-ideas">
-    <span>Ideias centrais</span>
-    <p class="bres-quote">${quote}</p>
-    <ul>${central.map((c) => `<li>${esc(c.ideia)}<small>${esc(c.fonte)}</small></li>`).join("")}</ul>
-  </div>`;
-}
+// Ideias centrais de um filósofo (a frase famosa fica na primeira tela)
+const ideiasCentrais = (id: string) => {
+  const central = IDEIAS[id] ?? [];
+  return central.length
+    ? `<span class="mao">ideias centrais</span><ul class="ideias">${central.map((c) => `<li>${esc(c.ideia)}<small>${esc(c.fonte)}</small></li>`).join("")}</ul>`
+    : "";
+};
 
-function hero(m: Match, tie: Match | undefined, profile: Profile): string {
+// A frase famosa: entre aspas, ou sem aspas quando é paráfrase
+const fraseFamosa = (p: { idea: string; ideaNote?: string; ideaParaphrase?: boolean }) =>
+  `<p class="frase">${p.ideaParaphrase ? p.idea : `“${p.idea}”`}</p>${p.ideaNote ? `<p class="frase-nota">${p.ideaNote}</p>` : ""}`;
+
+// 1. O seu filósofo: o nome curto enorme, a frase famosa, a afinidade e o retrato
+function telaFilosofo(m: Match, tie: Match | undefined, retrato: string | undefined): string {
   const p = m.philosopher;
+  const curto = nomeCurto(p);
+  const g = generoDe(p);
+  // O tamanho da letra acompanha a palavra mais longa do nome, para nenhuma passar da tela nem quebrar no meio
+  const letras = Math.max(...curto.split(" ").map((w) => w.length));
   return `
-  <section class="res-hero">
-    <div class="res-hero-text">
-      <span class="eyebrow">Suas respostas se aproximam de</span>
-      <h1>${esc(p.name)}</h1>
-      <p class="res-match"><b>${m.match}% de afinidade</b> · concordam em <b>${m.same} de ${m.firm} temas</b> · ${esc(p.dates)} · ${esc(p.origin)}</p>
-      ${tie ? `<p class="res-ties">Praticamente empatado com <strong>${esc(tie.philosopher.name)}</strong> (${tie.match}%). Os dois pensam parecido com você na mesma medida.</p>` : ""}
-      ${m.rupture ? `<p class="res-rupture"><strong>Ponto de atenção:</strong> vocês se separam em <em>${esc(m.rupture)}</em>, um tema central na obra de ${esc(p.name)}.</p>` : ""}
-      <p class="lead">${esc(p.bio)}</p>
-      ${p.intro ? `<p class="res-intro">${p.intro}</p>` : ""}
-      <div class="res-share-row">
-        <button class="btn btn-ghost btn-small" type="button" id="copy-result-link">Copiar link do resultado</button>
-        <span class="muted" id="copy-result-status" aria-live="polite"></span>
+  <section class="sala primeira r1">
+    <div class="wrap">
+      <div class="sobre">
+        <p class="pre">Suas respostas se aproximam de</p>
+        <h1 style="--letras:${letras}">${esc(curto)}</h1>
+        ${fraseFamosa(p)}
+        <p class="meta"><strong>${m.match}% de afinidade.</strong> Concordam em ${m.same} de ${m.firm} temas.<span>${esc(p.name)}, ${esc(p.dates)}, ${esc(p.origin)}</span></p>
+        ${tie ? `<p class="res-ties">Praticamente empatado com <strong>${esc(tie.philosopher.name)}</strong> (${tie.match}%). Os dois pensam parecido com você na mesma medida.</p>` : ""}
+        ${m.rupture ? `<p class="res-rupture"><strong>Ponto de atenção:</strong> vocês se separam em <em>${esc(m.rupture)}</em>, um tema central na obra de ${esc(p.name)}.</p>` : ""}
       </div>
-      ${ideasBox(p)}
     </div>
-    <div class="res-hero-rosa">${constellation(profile)}</div>
+    ${
+      retrato
+        ? `<figure class="fig">
+      <span class="nota" style="left:-60px; top:300px; width:150px">${seuFilosofo(g)}</span>
+      <svg class="seta" viewBox="0 0 80 60" style="left:24px; top:240px; width:80px; height:60px" aria-hidden="true"><path d="M6 56 C18 30 40 14 74 8"/><path d="M60 1 L75 8 L62 18"/></svg>
+      <img class="retrato" src="${esc(retrato)}" width="1024" height="559" alt="Retrato de ${esc(p.name)} em traço de tinta">
+    </figure>`
+        : ""
+    }
+    ${desce(porQue(g))}
   </section>`;
 }
 
-const divider = `<div class="res-divider">${meandro()}</div>`;
+// 2. Quem é ele: a bio, a apresentação e as ideias centrais
+function telaIdeias(p: { id: string; bio: string; intro?: string }): string {
+  return `
+  <section class="sala rv">
+    <div class="wrap">
+      <p class="bio">${esc(p.bio)}</p>
+      ${p.intro ? `<p class="intro">${p.intro}</p>` : ""}
+      ${ideiasCentrais(p.id)}
+    </div>
+  </section>`;
+}
 
-// Linhas de pensamento próximas: a corrente do 1º filósofo + até 3 outras correntes distintas entre os próximos
+// 3. Onde pensam parecido
+function telaParecido(together: ThemeGap[], p: { id: string; name: string }): string {
+  if (!together.length) return "";
+  return `
+  <section class="sala rv">
+    <div class="wrap">
+      <span class="mao">por que ${esc(nomeCurto(p))}</span>
+      <h2>Onde vocês pensam parecido</h2>
+      <ul class="reguas">${together.map((g) => gapCard(g, p)).join("")}</ul>
+    </div>
+  </section>`;
+}
+
+// 4. Onde se afastam (só quando há um tema em que estão em lados opostos)
+function telaAfastam(apart: ThemeGap | undefined, p: { id: string; name: string }): string {
+  if (!apart) return "";
+  return `
+  <section class="sala rv">
+    <div class="wrap">
+      <span class="mao">onde vocês se afastam</span>
+      <h2>${esc(THESIS[apart.theme].name)}</h2>
+      <div class="regua-so">${themeScale(apart.theme, apart.you, { name: nomeCurto(p), value: apart.them })}</div>
+      ${porqueEFonte(apart, p.name)}
+    </div>
+  </section>`;
+}
+
+// 5. Linhas de pensamento próximas: a corrente do 1º filósofo + até 3 outras correntes distintas entre os próximos
 function currentsSection(top: Match, rest: Match[]): string {
   const id = top.philosopher.id;
   const name = top.philosopher.name;
@@ -183,45 +179,76 @@ function currentsSection(top: Match, rest: Match[]): string {
   const source = c ? c.fontes.map((f) => (f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.titulo)}</a>` : esc(f.titulo))).join("; ") : "";
 
   return `
-  ${divider}
-
-  <section class="res-section">
-    <div class="section-head">
-      <span class="eyebrow">Linhas de pensamento</span>
+  <section class="sala rv corrente">
+    <div class="wrap">
+      <span class="mao">linhas de pensamento</span>
       <h2>${c?.nome ? esc(c.nome) : "Tradições próximas às suas respostas"}</h2>
-      ${role ? `<p class="muted">${esc(role)}</p>` : ""}
+      ${role ? `<p class="papel">${esc(role)}</p>` : ""}
+      ${
+        c
+          ? `<p class="lead">${esc(c.texto)}</p>
+      ${c.defende?.length ? `<h3>O que defende</h3><ul class="defende">${c.defende.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>` : ""}
+      <p class="fonte">${c.fontes.length > 1 ? "Fontes" : "Fonte"}: ${source}</p>`
+          : ""
+      }
+      ${
+        nearby.length
+          ? `<h3>Outras linhas de pensamento parecidas com você</h3>
+      <ul class="vizinhas">${nearby
+        .map(
+          (n) => `<li><div><strong>${esc(n.nome)}</strong><span class="via">Via ${esc(n.sample)}</span><p>${esc(n.defende?.[0] ?? n.texto)}</p></div><b>${n.match}%</b></li>`,
+        )
+        .join("")}</ul>`
+          : ""
+      }
     </div>
-    ${
-      c
-        ? `<div class="card bres-current">
-      <p>${esc(c.texto)}</p>
-      ${c.defende?.length ? `<h3>O que defende</h3><ul>${c.defende.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>` : ""}
-      <p class="muted bres-current-src">${c.fontes.length > 1 ? "Fontes" : "Fonte"}: ${source}</p>
-    </div>`
-        : ""
-    }
-    ${
-      nearby.length
-        ? `<div class="res-nearby-currents">
-      <h3 class="res-branch">Outras linhas de pensamento parecidas com você</h3>
-      <ul class="res-currents-grid">
-        ${nearby
-          .map(
-            (n) => `<li class="card res-current-mini">
-          <div class="res-current-mini-head"><strong>${esc(n.nome)}</strong><span>${n.match}%</span></div>
-          <p class="muted">Via ${esc(n.sample)}</p>
-          <p>${esc(n.defende?.[0] ?? n.texto)}</p>
-        </li>`,
-          )
-          .join("")}
-      </ul>
-    </div>`
-        : ""
-    }
   </section>`;
 }
 
-export function resultPage(profile: Profile, ranked: Match[], reviewed: number): string {
+// 6. Seu mosaico: cada tema é um círculo, cada fileira uma frente (decisão do autor, 14/12/2026)
+function telaMosaico(profile: Profile): string {
+  const frentes = montarMosaico(
+    THEMES_BY_BRANCH.map((b) => ({
+      frente: short(b.branch),
+      temas: b.themes.map((t) => ({
+        id: t,
+        nome: THESIS[t].name,
+        p0: THESIS[t].p0,
+        p100: THESIS[t].p100,
+        valor: profile[t],
+        firme: themeWeight(profile, t) > 1,
+      })),
+    })),
+  );
+  let i = 0;
+  const total = frentes.reduce((n, f) => n + f.circulos.length, 0);
+  return `
+  <section class="sala rv">
+    <div class="wrap">
+      <div class="mapa">
+        <div>
+          <h2>Seu mosaico</h2>
+          <p class="lead">Cada círculo é um tema, e cada fileira é uma frente. A metade pintada é o lado de que você ficou mais perto: esquerda ou direita. Contorno grosso: resposta firme.</p>
+        </div>
+        <div class="quadro-meias" aria-label="Suas respostas nos ${total} temas, em círculos" role="group">
+          ${frentes
+            .map(
+              (f) =>
+                `<div class="fileira" role="group" aria-label="${esc(f.frente)}"><span aria-hidden="true">${esc(f.frente)}</span><div>${f.circulos
+                  .map(
+                    (c) =>
+                      `<i class="meia ${c.metade}${c.firme ? " firme" : ""}${c.destaque ? " destaque" : ""}" style="--i:${i++}" role="img" aria-label="${esc(c.rotulo)}" title="${esc(c.nome)}"></i>`,
+                  )
+                  .join("")}</div></div>`,
+            )
+            .join("")}
+        </div>
+      </div>
+    </div>
+  </section>`;
+}
+
+export function resultPage(profile: Profile, ranked: Match[], reviewed: number, retratos: Record<string, string> = {}): string {
   const eligible = ranked.filter((m) => m.eligible);
   const [top, ...rest] = eligible;
   const tie = rest[0] && Math.abs(rest[0].align - top.align) < 0.025 ? rest[0] : undefined;
@@ -247,23 +274,12 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number):
   };
 
   return `
-  ${hero(top, tie, profile)}
-  ${divider}
-
-  <section class="res-section">
-    <div class="section-head">
-      <span class="eyebrow">Por que ${esc(name)}</span>
-      <h2>Onde vocês pensam parecido</h2>
-    </div>
-    <ul class="res-why">
-      ${together.map((g) => gapCard(g, name)).join("")}
-      ${apart ? gapCard(apart, name, true) : ""}
-    </ul>
-  </section>
-
+  ${telaFilosofo(top, tie, retratos[top.philosopher.id])}
+  ${telaIdeias(top.philosopher)}
+  ${telaParecido(together, top.philosopher)}
+  ${telaAfastam(apart, top.philosopher)}
   ${currentsSection(top, rest)}
-
-  ${divider}
+  ${telaMosaico(profile)}
 
   <section class="res-section">
     <div class="section-head">
@@ -276,10 +292,9 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number):
         .map(
           (c) => `
         <li class="card">
-          ${avatar(c.philosopher.name, 48)}
           <div>
             <strong>${esc(c.philosopher.name)}</strong>
-            <span class="muted">${esc(c.philosopher.dates)} · ${c.same}/${c.firm} temas</span>
+            <span class="muted">${esc(c.philosopher.dates)}. ${c.same} de ${c.firm} temas</span>
             <div class="meter"><span style="width:${Math.max(0, Math.min(100, c.match))}%"></span></div>
           </div>
           <b>${c.match}%</b>
@@ -288,8 +303,6 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number):
         .join("")}
     </ul>
   </section>
-
-  ${divider}
 
   <section class="res-section">
     <div class="section-head">
@@ -306,7 +319,7 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number):
           <div class="book-spine"><span>${esc(o.titulo.split(":")[0])}</span></div>
           <div>
             <h3>${esc(o.titulo)}</h3>
-            <p class="muted">${esc(o.autor)}${ed ? ` · ${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">${esc(ed)}</a>` : esc(ed)}` : ""}</p>
+            <p class="muted">${esc(o.autor)}${ed ? `. ${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">${esc(ed)}</a>` : esc(ed)}` : ""}</p>
             <p>${esc(o.porque)}</p>
           </div>
         </article>`;
@@ -315,8 +328,6 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number):
     </div>
   </section>
 
-  ${divider}
-
   <section class="res-section">
     <div class="section-head">
       <span class="eyebrow">Contraste</span>
@@ -324,22 +335,20 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number):
     </div>
     <article class="card res-person res-nemesis">
       <div class="res-person-head">
-        ${avatar(nemesis.philosopher.name, 72)}
         <div>
           <h3>${esc(nemesis.philosopher.name)}</h3>
-          <p class="muted">${esc(nemesis.philosopher.dates)} · ${esc(nemesis.philosopher.origin)}</p>
+          <p class="muted">${esc(nemesis.philosopher.dates)}, ${esc(nemesis.philosopher.origin)}</p>
           <p class="muted">Vocês discordam em <b>${nemesis.opposed} de ${nemesis.firm} temas</b></p>
         </div>
       </div>
       <p>${esc(nemesis.philosopher.bio)}</p>
-      ${ideasBox(nemesis.philosopher)}
+      ${fraseFamosa(nemesis.philosopher)}
+      ${ideiasCentrais(nemesis.philosopher.id)}
     </article>
-    <ul class="res-why res-why-nemesis">
-      ${nemesisGaps.map((g) => gapCard(g, nemesis.philosopher.name)).join("")}
+    <ul class="reguas">
+      ${nemesisGaps.map((g) => gapCard(g, nemesis.philosopher)).join("")}
     </ul>
   </section>
-
-  ${divider}
 
   <section class="res-section">
     <div class="section-head">
@@ -361,7 +370,7 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number):
             ${v === null ? `<p class="muted">Sem resposta neste tema.</p>` : themeScale(t, v)}
             ${
               side.length
-                ? `<div class="res-axis-side"><span>Do seu lado</span><ul>${side.map((n) => `<li>${avatar(n, 26)}${esc(n)}</li>`).join("")}</ul></div>`
+                ? `<div class="res-axis-side"><span>Do seu lado</span><ul>${side.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></div>`
                 : v !== null && Math.abs(v) < 0.15
                   ? `<p class="muted">Você ficou no meio.</p>`
                   : v !== null
@@ -374,8 +383,6 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number):
       </div>`,
     ).join("")}
   </section>
-
-  ${divider}
 
   <section class="res-section res-closing">
     <div class="section-head">

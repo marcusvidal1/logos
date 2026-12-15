@@ -635,7 +635,8 @@ details[open] > summary .mais {
 .regua .linha {
   position: relative;
   height: 3px;
-  margin: 46px 8px 36px;
+  /* embaixo, espaço para o nome do filósofo não encostar nas frases dos polos */
+  margin: 46px 8px 44px;
   background: var(--ln2);
 }
 
