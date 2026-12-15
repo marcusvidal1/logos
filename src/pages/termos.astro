@@ -1,100 +1,177 @@
 ---
-// Termos de uso do site
+// Termos de uso do site, no Cartaz: quatro telas curtas que se alternam (azul, coral, azul, coral)
 import Base from "../layouts/Base.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+
+// "Pode" e "não pode" desenhados à mão, na cor de destaque da tela
+const SIM = "M3 12 L9 18 L20 3";
+const NAO = "M4 4 L18 18 M18 3.6 L4 18.4";
+
+const pode = [
+  "Fazer os testes quantas vezes quiser, de graça.",
+  "Compartilhar o link do seu resultado e falar sobre ele, em qualquer lugar.",
+  'Citar trechos curtos do site, com o crédito "logos" e o link para o site.',
+  "Usar o logos em sala de aula ou numa conversa, mandando as pessoas para o site.",
+];
+
+const naoPode = [
+  "Copiar ou reproduzir as perguntas, os casos, as explicações, as posições dos filósofos, as justificativas e as fontes, no todo ou em grande parte, em outro site, aplicativo, livro ou produto, mesmo com outro visual ou com o texto reescrito.",
+  "Coletar o conteúdo do site de forma automática, com robôs ou programas.",
+  "Usar o conteúdo para treinar ou alimentar sistemas de inteligência artificial.",
+  "Apresentar o logos, ou uma cópia dele, como se fosse seu.",
+];
 ---
 
 <Base title="Termos de uso · logos" description="O que você pode e o que não pode fazer com o conteúdo do logos.">
   <Header />
-  <main class="wrap terms">
-    <span class="eyebrow">Termos de uso</span>
-    <h1>O que você pode fazer com o logos</h1>
-    <p class="lead">
-      O logos é um projeto pessoal, feito com muitas horas de pesquisa e escrita. Estes termos existem para que ele continue crescendo
-      com quem quiser colaborar, e não seja copiado.
-    </p>
+  <main class="termos">
+    <section class="sala curta azul abre">
+      <div class="wrap">
+        <span class="mao">termos de uso</span>
+        <h1>O que você pode fazer com o logos</h1>
+        <p class="lead">
+          O logos é um projeto pessoal, feito com muitas horas de pesquisa e escrita. Estes termos existem para que ele continue crescendo
+          com quem quiser colaborar, e não seja copiado.
+        </p>
+      </div>
+    </section>
 
-    <h2>Pode, à vontade</h2>
-    <ul>
-      <li>Fazer os testes quantas vezes quiser, de graça.</li>
-      <li>Compartilhar o link do seu resultado e falar sobre ele, em qualquer lugar.</li>
-      <li>Citar trechos curtos do site, com o crédito "logos" e o link para o site.</li>
-      <li>Usar o logos em sala de aula ou numa conversa, mandando as pessoas para o site.</li>
-    </ul>
+    <section class="sala curta coral">
+      <div class="wrap">
+        <h2>Pode, à vontade</h2>
+        <ul>
+          {
+            pode.map((t) => (
+              <li>
+                <svg viewBox="0 0 22 22" aria-hidden="true">
+                  <path d={SIM} />
+                </svg>
+                {t}
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </section>
 
-    <h2>Não pode sem autorização</h2>
-    <ul>
-      <li>
-        Copiar ou reproduzir as perguntas, os casos, as explicações, as posições dos filósofos, as justificativas e as fontes, no todo ou em
-        grande parte, em outro site, aplicativo, livro ou produto, mesmo com outro visual ou com o texto reescrito.
-      </li>
-      <li>Coletar o conteúdo do site de forma automática, com robôs ou programas.</li>
-      <li>Usar o conteúdo para treinar ou alimentar sistemas de inteligência artificial.</li>
-      <li>Apresentar o logos, ou uma cópia dele, como se fosse seu.</li>
-    </ul>
+    <section class="sala curta azul">
+      <div class="wrap">
+        <h2>Não pode sem autorização</h2>
+        <ul>
+          {
+            naoPode.map((t) => (
+              <li>
+                <svg viewBox="0 0 22 22" aria-hidden="true">
+                  <path d={NAO} />
+                </svg>
+                {t}
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </section>
 
-    <h2>Por quê</h2>
-    <p>
-      O código, os textos e a base de posições dos filósofos, com a seleção, a organização e as justificativas, são obra protegida pela
-      Lei de Direitos Autorais (Lei 9.610/98). Todos os direitos são reservados ao autor, Marcus Vidal.
-    </p>
+    <section class="sala curta coral">
+      <div class="wrap">
+        <h2 class="menor">Por quê</h2>
+        <p>
+          O código, os textos e a base de posições dos filósofos, com a seleção, a organização e as justificativas, são obra protegida pela
+          Lei de Direitos Autorais (Lei 9.610/98). Todos os direitos são reservados ao autor, Marcus Vidal.
+        </p>
 
-    <h2>Privacidade</h2>
-    <p>
-      O logos não pede nome, e-mail nem cadastro e não usa cookies: no seu navegador, ele só guarda o teste em andamento e a sua preferência de tema claro ou escuro. Quando você termina um teste, o site guarda de forma anônima só as suas
-      respostas e o resultado, sem nome, e-mail, endereço de IP ou qualquer dado que identifique você. Esses dados servem só para entender
-      como as pessoas respondem e melhorar o teste. Quem só abre um link de resultado compartilhado não tem nada guardado.
-    </p>
+        <h2 class="menor">Privacidade</h2>
+        <p>
+          O logos não pede nome, e-mail nem cadastro e não usa cookies: no seu navegador, ele só guarda o teste em andamento e a sua preferência
+          de tema claro ou escuro. Quando você termina um teste, o site guarda de forma anônima só as suas respostas e o resultado, sem nome,
+          e-mail, endereço de IP ou qualquer dado que identifique você. Esses dados servem só para entender como as pessoas respondem e melhorar
+          o teste. Quem só abre um link de resultado compartilhado não tem nada guardado.
+        </p>
 
-    <h2>Quer colaborar?</h2>
-    <p>
-      Ótimo: é exatamente isso que o projeto procura. Sugestões, correções, ajuda na pesquisa dos filósofos e ideias são muito bem-vindas.
-      Escreva para <a href="mailto:marcusvidal99@gmail.com?subject=logos">marcusvidal99@gmail.com</a>.
-    </p>
+        <h2 class="menor">Quer colaborar?</h2>
+        <p>
+          Ótimo: é exatamente isso que o projeto procura. Sugestões, correções, ajuda na pesquisa dos filósofos e ideias são muito bem-vindas.
+          Escreva para <a href="mailto:marcusvidal99@gmail.com?subject=logos">marcusvidal99@gmail.com</a>.
+        </p>
 
-    <p class="muted terms-date">Atualizado em 6 de novembro de 2026.</p>
+        <p class="muted data">Atualizado em 6 de novembro de 2026.</p>
+      </div>
+    </section>
   </main>
   <Footer />
 </Base>
 
 <style>
-  .terms {
-    max-width: 720px;
-    padding-top: 64px;
-    padding-bottom: 72px;
+  /* Termos (mockup, linhas 320 a 330) */
+  .abre {
+    padding-top: 40px;
+  }
+
+  .termos h1 {
+    max-width: 12ch;
+    font: 700 clamp(2.8rem, 7vw, 5.6rem) / 0.94 var(--font-display);
+    letter-spacing: -0.06em;
+  }
+
+  .termos h2 {
+    margin-bottom: 26px;
+    font-size: clamp(2rem, 4.4vw, 3.2rem);
+  }
+
+  /* Os títulos da última tela, menores (h3 no mockup; h2 aqui para a ordem dos títulos não pular um nível) */
+  .termos h2.menor {
+    margin: 36px 0 10px;
+    font: 700 24px var(--font-display);
+    letter-spacing: -0.03em;
+  }
+
+  .termos h2.menor:first-child {
+    margin-top: 0;
+  }
+
+  .termos ul {
     display: grid;
     gap: 16px;
-    justify-items: start;
+    max-width: 760px;
+    padding: 0;
+    list-style: none;
   }
 
-  .terms h1 {
-    font-size: clamp(1.9rem, 5vw, 2.6rem);
+  .termos li {
+    position: relative;
+    padding-left: 42px;
+    font-size: 18px;
   }
 
-  .terms h2 {
-    margin-top: 20px;
-    font-size: 1.25rem;
+  .termos li svg {
+    position: absolute;
+    top: 3px;
+    left: 0;
+    width: 24px;
+    height: 24px;
+    overflow: visible;
   }
 
-  .terms ul {
-    margin: 0;
-    padding-left: 20px;
-    display: grid;
-    gap: 8px;
-    color: var(--ink-2);
+  .termos li path {
+    fill: none;
+    stroke: var(--marca);
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    filter: url(#tremido);
   }
 
-  .terms p {
-    color: var(--ink-2);
+  .termos p {
+    max-width: 64ch;
+    color: var(--tx2);
   }
 
-  .terms a {
-    color: var(--primary);
+  .termos a {
+    color: inherit;
   }
 
-  .terms-date {
-    margin-top: 16px;
-    font-size: 0.85rem;
+  .termos .data {
+    margin-top: 36px;
   }
 </style>
