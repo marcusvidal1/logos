@@ -232,14 +232,14 @@
  },
  {
   "id": "T-29",
-  "version": "teses-5:E21:caso:231",
+  "version": "teses-6:E21:caso:231",
   "dim": "E21",
   "dir": 1,
   "branchName": "Ética e vida boa",
   "themeName": "Objetividade da moral",
-  "scene": "Numa cultura, esconder de um doente que ele vai morrer é um gesto de carinho. Em outra, é uma traição. As duas querem o bem do doente, e cada uma acha a outra errada.",
-  "text": "Mesmo aqui, o que é certo não depende da opinião de cada cultura.",
-  "understand": "Caso criado para o logos. O tema: Objetividade e fundamento das exigências morais"
+  "scene": "Em certas sociedades, casamentos arranjados pela família ou a obediência estrita aos pais na vida adulta são vistos como dever moral sagrado; em outras, são vistos como violação da liberdade individual.",
+  "text": "Mesmo quando duas culturas discordam assim, existe um certo e errado objetivo acima dos costumes de cada uma.",
+  "understand": "Caso criado para o logos. A pergunta é se há padrões morais válidos para além da cultura local, ou se certo e errado dependem, no fim, dos costumes de cada sociedade."
  },
  {
   "id": "T-30",
@@ -265,14 +265,14 @@
  },
  {
   "id": "T-33",
-  "version": "teses-5:E11:caso:310",
+  "version": "teses-6:E11:caso:310",
   "dim": "E11",
   "dir": 1,
   "branchName": "Conhecimento e verdade",
   "themeName": "Conhecimento sem observação",
-  "scene": "Sócrates desenha um quadrado na areia e só faz perguntas a um rapaz que nunca estudou geometria. Respondendo, o rapaz descobre como desenhar um quadrado com o dobro da área. O desenho ajudou, mas a resposta veio do raciocínio dele ou do que ele viu?",
-  "text": "Ele descobriu uma verdade só pensando, sem precisar observar.",
-  "understand": "Cena adaptada de Platão, Mênon, 82b–85b. O tema: Podemos conhecer algumas verdades sem confirmá-las pela observação?"
+  "scene": "Sem sair da cadeira nem testar nada em laboratório, alguém conclui só pensando que 'nenhum objeto pode ser todo verde e todo vermelho ao mesmo tempo' e que '7 + 5 sempre será 12', em qualquer lugar do universo.",
+  "text": "É possível descobrir verdades seguras assim só pelo raciocínio, sem precisar confirmá-las na experiência.",
+  "understand": "Caso criado para o logos, inspirado no debate entre racionalistas (como Descartes e Leibniz) e empiristas (como Locke e Hume). O tema: Podemos conhecer algumas verdades sem confirmá-las pela observação?"
  },
  {
   "id": "T-34",
@@ -320,14 +320,14 @@
  },
  {
   "id": "T-38",
-  "version": "teses-6:E35:caso:316",
+  "version": "teses-7:E35:caso:316",
   "dim": "E35",
   "dir": -1,
   "branchName": "Arte, beleza e interpretação",
   "themeName": "Beleza e gosto",
-  "scene": "Dois provadores dizem que um vinho tem um leve gosto de couro e de ferro, e todos riem. Quando o barril se esvazia, aparece no fundo uma chave presa numa correia de couro. Eles tinham o gosto mais apurado. Mas apurado para notar o que havia no vinho, ou para achá-lo belo?",
-  "text": "A beleza está em quem aprecia, não na coisa.",
-  "understand": "Cena adaptada de David Hume, Do padrão do gosto (1757), que retoma uma história de Dom Quixote. O tema: A beleza está nas coisas ou nos olhos de quem vê?"
+  "scene": "Duas pessoas escutam a mesma música — ou olham o mesmo pôr do sol. Uma fica profundamente emocionada e acha aquilo extraordinário; a outra presta atenção, mas não sente nada e acha comum. Nenhuma das duas está fingindo.",
+  "text": "A beleza não está na música nem na paisagem em si: ela nasce só no olhar e na sensibilidade de quem aprecia.",
+  "understand": "Caso criado para o logos. A pergunta é se a beleza existe como qualidade real da obra ou da natureza, ou se só existe na experiência de quem sente."
  },
  {
   "id": "T-39",
@@ -342,14 +342,14 @@
  },
  {
   "id": "T-41",
-  "version": "teses-5:E26:caso:167",
+  "version": "teses-6:E26:caso:167",
   "dim": "E26",
   "dir": -1,
   "branchName": "Ética e vida boa",
   "themeName": "Obrigações especiais",
-  "scene": "Uma casa pega fogo e você só consegue salvar uma de duas pessoas da mesma idade: o seu irmão ou um desconhecido.",
-  "text": "Ser meu irmão não me dá uma razão a mais para salvá-lo.",
-  "understand": "Cena adaptada de Bernard Williams, Pessoas, caráter e moralidade (1976). O tema: Devemos mais aos próximos do que aos desconhecidos?"
+  "scene": "Você tem tempo livre num sábado e pode ajudar apenas uma de duas pessoas que enfrentam exatamente a mesma dificuldade séria: um amigo próximo de longa data ou um desconhecido do seu bairro.",
+  "text": "A amizade não me dá um dever moral maior: ajudar o desconhecido vale exatamente o mesmo.",
+  "understand": "Caso criado para o logos, inspirado no debate entre obrigações especiais (como em Confúcio e Edmund Burke) e imparcialidade moral (como em Bentham e Peter Singer). O tema: Devemos mais aos próximos do que aos desconhecidos?"
  },
  {
   "id": "T-43",
