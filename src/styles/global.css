@@ -63,8 +63,8 @@
   --ln2: #b9b1a1;
 }
 
-/* De noite: o coral vira preto, o cobalto fica. O seletor precisa do :root porque
-   a revisão usa data-theme nos itens da lista */
+/* De noite (só quando a pessoa ativa o botão da lua): o coral vira preto, o cobalto fica.
+   O seletor precisa do :root porque a revisão usa data-theme nos itens da lista */
 :root[data-theme="dark"] .coral {
   --fundo: var(--tinta);
   --tx: var(--creme);
@@ -75,20 +75,6 @@
   --bt-tx: var(--tinta);
   --ln: rgb(246 240 228 / 0.2);
   --ln2: rgb(246 240 228 / 0.45);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .coral {
-    --fundo: var(--tinta);
-    --tx: var(--creme);
-    --tx2: rgb(246 240 228 / 0.84);
-    --tx3: rgb(246 240 228 / 0.68);
-    --marca: var(--coral);
-    --bt: var(--coral);
-    --bt-tx: var(--tinta);
-    --ln: rgb(246 240 228 / 0.2);
-    --ln2: rgb(246 240 228 / 0.45);
-  }
 }
 
 .azul,
@@ -322,9 +308,8 @@ footer {
   filter: url(#tremido);
 }
 
-/* Retrato: no azul o traço fica creme, no coral fica tinta. Nada entre o retrato e o
-   fundo da tela pode criar um contexto de empilhamento (z-index, transform, opacity < 1,
-   isolation): a mistura deixaria de alcançar o fundo e o retrato viraria um bloco preto. */
+/* Retrato em traço de tinta com fundo transparente: no coral/creme fica em tinta (#15161c),
+   no azul/tinta e no modo escuro fica em creme/branco, sem mix-blend-mode (evita caixa clara no iOS Safari). */
 .fig {
   position: absolute;
   margin: 0;
@@ -342,21 +327,8 @@ footer {
 .azul .retrato,
 .tinta .retrato,
 :root[data-theme="dark"] .coral .retrato {
-  filter: grayscale(1) contrast(1.4) brightness(1.08) invert(1);
-  mix-blend-mode: screen;
-}
-
-.coral .retrato,
-.creme .retrato {
-  filter: grayscale(1) contrast(1.4) brightness(1.08);
-  mix-blend-mode: multiply;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .coral .retrato {
-    filter: grayscale(1) contrast(1.4) brightness(1.08) invert(1);
-    mix-blend-mode: screen;
-  }
+  filter: brightness(0) invert(1);
+  opacity: 0.94;
 }
 
 .sobre {
