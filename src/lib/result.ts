@@ -7,7 +7,7 @@ import obras from "../data/obras.json";
 import correntes from "../data/correntes.json";
 import ideias from "../data/ideias.json";
 import { nomeCurto, generoDe } from "../data/nomes";
-import { porQue, seuFilosofo } from "./textos";
+import { porQue, seuFilosofo, fechaFrase } from "./textos";
 import { montarMosaico } from "./mosaico";
 import { desce } from "./html";
 import {
@@ -56,7 +56,7 @@ const sourceLine = (g: ThemeGap) => {
   const f = g.stance.fonte;
   const title = f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.titulo)}</a>` : esc(f.titulo);
   const kind = g.stance.s ? "Suspende o juízo" : g.stance.pessoal ? "Leitura debatida" : g.stance.tipo === "explicita" ? "Posição explícita" : "Leitura reconstruída";
-  return `${title}${f.local ? `, ${esc(f.local.split(";")[0])}` : ""}. ${kind}.`;
+  return `${fechaFrase(title + (f.local ? `, ${esc(f.local.split(";")[0])}` : ""))} ${kind}.`;
 };
 
 // Adendo das leituras debatidas que o logos escolheu

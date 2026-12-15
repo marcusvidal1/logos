@@ -106,6 +106,7 @@ const options = RESPOSTAS;
 </Base>
 
 <script>
+  import { fechaFrase } from "../lib/textos";
   import { IDEIAS, CASOS, CURTO, CASES_FROM } from "../data/questions";
   import { UNCLEAR, answerStorageKey, encodeAnswers } from "../lib/score";
   import { PHILOSOPHER_BY_ID } from "../data/philosophers";
@@ -130,7 +131,7 @@ const options = RESPOSTAS;
       // Leitura debatida escolhida pelo logos: mostra o adendo
       const note = s.pessoal ? `<details class="pessoal"><summary><i aria-hidden="true">i</i>Interpretação do logos</summary><p>Os estudiosos discordam sobre este ponto. Escolhemos a leitura que nos parece mais sensata.</p></details>` : "";
       const kind = s.pessoal ? " Leitura debatida." : s.tipo === "reconstruida" ? " Leitura reconstruída." : "";
-      return `<li class="q-who-card"><div><strong>${esc(name)}</strong><p>${src}${local}.${kind}</p>${note}</div></li>`;
+      return `<li class="q-who-card"><div><strong>${esc(name)}</strong><p>${fechaFrase(src + local)}${kind}</p>${note}</div></li>`;
     };
     // Um cartão por filósofo, lado a lado: no celular arrasta com o dedo; no PC, setas ou arrastar com o mouse
     const side = (label: string, list: typeof people) => {

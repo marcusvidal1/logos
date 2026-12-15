@@ -2,7 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { porQue, seuFilosofo } from "../../src/lib/textos.ts";
+import { porQue, seuFilosofo, fechaFrase } from "../../src/lib/textos.ts";
 import { nomeCurto, generoDe, GENERO } from "../../src/data/nomes.ts";
 
 test("por que ele / por que ela", () => {
@@ -30,4 +30,13 @@ test("todo filósofo com posições tem o gênero escrito", () => {
   const posicoes = JSON.parse(fs.readFileSync(new URL("../../src/data/posicoes.json", import.meta.url), "utf8"));
   const faltam = Object.keys(posicoes).filter((id) => GENERO[id] !== "m" && GENERO[id] !== "f");
   assert.deepEqual(faltam, []);
+});
+
+// A linha da fonte termina em ponto, mas sem dobrar a pontuação de títulos como "Is Life Worth Living?"
+test("fecha a frase com ponto só quando falta pontuação", () => {
+  assert.equal(fechaFrase("Meditações, II"), "Meditações, II.");
+  assert.equal(fechaFrase("Is Life Worth Living?"), "Is Life Worth Living?");
+  assert.equal(fechaFrase("Ética, Parte I."), "Ética, Parte I.");
+  assert.equal(fechaFrase('<a href="x">Does Consciousness Exist?</a>'), '<a href="x">Does Consciousness Exist?</a>');
+  assert.equal(fechaFrase('<a href="x">Ética</a>'), '<a href="x">Ética</a>.');
 });
