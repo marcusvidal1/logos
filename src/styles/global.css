@@ -103,6 +103,67 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* Barra de rolagem no Cartaz: trilho em tinta e cápsula coral (creme no hover),
+   combinando com azul-cobalto, coral e modo escuro.
+   scrollbar-color fica em @supports not para não desativar o visual em cápsula no Chrome/Edge. */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--tinta);
+}
+
+::-webkit-scrollbar-thumb {
+  min-height: 48px;
+  border: 3px solid var(--tinta);
+  border-radius: 999px;
+  background: var(--coral);
+}
+
+::-webkit-scrollbar-thumb:hover,
+::-webkit-scrollbar-thumb:active {
+  background: var(--creme);
+}
+
+::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+::-webkit-scrollbar-corner {
+  background: var(--tinta);
+}
+
+.creme::-webkit-scrollbar-track,
+.creme::-webkit-scrollbar-corner {
+  background: var(--creme);
+}
+
+.creme::-webkit-scrollbar-thumb {
+  border-color: var(--creme);
+  background: var(--cobalto);
+}
+
+.creme::-webkit-scrollbar-thumb:hover,
+.creme::-webkit-scrollbar-thumb:active {
+  background: var(--tinta);
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--coral) var(--tinta);
+  }
+
+  .creme {
+    scrollbar-width: thin;
+    scrollbar-color: var(--cobalto) var(--creme);
+  }
+}
+
 h1,
 h2,
 h3,
