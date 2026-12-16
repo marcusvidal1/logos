@@ -79,8 +79,8 @@ const faq = [
       {
         retratos.descartes && (
           <figure class="fig capa-fig">
-            <span class="nota" style="left:10px; top:104px; width:140px">este aqui duvidou de tudo</span>
-            <svg class="seta" viewBox="0 0 90 70" style="left:60px; top:178px; width:90px; height:70px" aria-hidden="true">
+            <span class="nota" style="left:-14px; top:128px; width:120px">este aqui duvidou de tudo</span>
+            <svg class="seta" viewBox="0 0 90 70" style="left:36px; top:208px; width:82px; height:64px" aria-hidden="true">
               <path d="M4 4 C12 36 40 56 84 58" />
               <path d="M70 49 L85 58 L71 67" />
             </svg>
@@ -217,7 +217,7 @@ const faq = [
   }
 
   .capa h1 {
-    max-width: 8ch;
+    max-width: 9.2ch;
     font: 700 var(--titulo) / 0.92 var(--font-display);
     letter-spacing: -0.065em;
     text-wrap: wrap;
@@ -228,18 +228,17 @@ const faq = [
     margin-top: 28px;
   }
 
-  /* Capa no computador: ela e a faixa grega enchem a primeira tela (80px do cabeçalho + 46px da faixa).
-     O desenho começa logo depois do fim da linha "pensa como" (5,64 vezes o tamanho da letra do título),
-     tem 85% da altura da capa (até 750px) e fica centrado na altura, como o texto. */
+  /* Capa no computador: título em escala de pôster (3 linhas) e retrato grande ancorado embaixo à direita,
+     como no mockup do Cartaz. */
   @media (min-width: 861px) {
     .sala.primeira.capa {
       min-height: max(608px, calc(100svh - 80px - 46px));
-      padding-block: 18px 80px;
+      padding-block: 18px 72px;
     }
 
     .capa {
-      --titulo: clamp(2.9rem, 7.3vw, 6.4rem);
-      --alt-desenho: min(calc((100% + 32px) * 0.85), 750px);
+      --titulo: clamp(3.2rem, 8vw, 7.1rem);
+      --alt-desenho: min(calc(100% + 16px), 740px);
     }
 
     .capa .lead {
@@ -252,8 +251,10 @@ const faq = [
     }
 
     .capa-fig {
-      top: calc(50% - var(--alt-desenho) / 2);
-      left: calc(max(0px, (100% - 1200px) / 2) + 56px + 5.64 * var(--titulo));
+      top: auto;
+      bottom: -28px;
+      left: auto;
+      right: max(12px, calc((100% - 1240px) / 2));
       width: auto;
       height: var(--alt-desenho);
       aspect-ratio: 560 / 640;
