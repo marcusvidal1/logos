@@ -75,26 +75,26 @@ const faq = [
             <small>{cases} ou {full} perguntas, grátis e sem cadastro.</small>
           </div>
         </div>
+        {
+          retratos.descartes && (
+            <figure class="fig capa-fig">
+              <span class="nota" style="left:10px; top:92px; width:140px">este aqui duvidou de tudo</span>
+              <svg class="seta" viewBox="0 0 90 70" style="left:60px; top:168px; width:90px; height:70px" aria-hidden="true">
+                <path d="M4 4 C12 36 40 56 84 58" />
+                <path d="M70 49 L85 58 L71 67" />
+              </svg>
+              <img
+                class="retrato"
+                src={retratos.descartes}
+                width="1024"
+                height="559"
+                fetchpriority="high"
+                alt="Retrato de René Descartes em traço de tinta"
+              />
+            </figure>
+          )
+        }
       </div>
-      {
-        retratos.descartes && (
-          <figure class="fig capa-fig">
-            <span class="nota" style="left:24px; top:76px; width:128px">este aqui duvidou de tudo</span>
-            <svg class="seta" viewBox="0 0 90 70" style="left:66px; top:156px; width:78px; height:60px" aria-hidden="true">
-              <path d="M4 4 C12 36 40 56 84 58" />
-              <path d="M70 49 L85 58 L71 67" />
-            </svg>
-            <img
-              class="retrato"
-              src={retratos.descartes}
-              width="1024"
-              height="559"
-              fetchpriority="high"
-              alt="Retrato de René Descartes em traço de tinta"
-            />
-          </figure>
-        )
-      }
       <Fragment set:html={desce("role")} />
     </section>
     <!-- Faixa grega abaixo da capa: pedido do autor (01/11/2026); não tirar ao refazer a capa -->
@@ -217,7 +217,7 @@ const faq = [
   }
 
   .capa h1 {
-    max-width: 9.2ch;
+    max-width: 8ch;
     font: 700 var(--titulo) / 0.92 var(--font-display);
     letter-spacing: -0.065em;
     text-wrap: wrap;
@@ -228,36 +228,35 @@ const faq = [
     margin-top: 28px;
   }
 
-  /* Capa no computador: título em escala de pôster (3 linhas) e retrato grande ancorado embaixo à direita,
-     como no mockup do Cartaz. */
+  /* Capa no computador: proporções exatas do mockup aprovado (visual-direcoes-2.html):
+     título 7.6rem em 3 linhas, retrato 560x640 ancorado embaixo à direita dentro do .wrap,
+     e "este aqui duvidou de tudo" encaixado logo ao lado de "pensa como". */
   @media (min-width: 861px) {
     .sala.primeira.capa {
       min-height: max(608px, calc(100svh - 80px - 46px));
-      padding-block: 18px 72px;
+      padding-block: 18px 80px;
     }
 
     .capa {
-      --titulo: clamp(2.8rem, 7.2vw, 6.8rem);
-      --alt-desenho: min(calc(100% + 16px), 740px);
+      --titulo: clamp(3.4rem, 8.6vw, 7.6rem);
     }
 
     .capa .lead {
-      margin-top: 24px;
-      font-size: 17px;
+      margin-top: 28px;
+      font-size: 18px;
     }
 
     .capa .cta {
-      margin-top: 30px;
+      margin-top: 34px;
     }
 
     .capa-fig {
-      top: auto;
-      bottom: -28px;
-      left: calc(max(0px, (100% - 1200px) / 2) + 56px + 5.95 * var(--titulo));
+      top: 12px;
+      bottom: auto;
+      left: calc(56px + 5.4 * var(--titulo));
       right: auto;
-      width: auto;
-      height: var(--alt-desenho);
-      aspect-ratio: 560 / 640;
+      width: 560px;
+      height: 640px;
     }
   }
 
