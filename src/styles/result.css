@@ -5,7 +5,7 @@
 /* 1. O seu filósofo */
 .sala.primeira.r1 {
   align-content: start;
-  padding-top: 48px;
+  padding-top: 24px;
 }
 
 .r1 .pre {
@@ -64,7 +64,7 @@
 
 @media (min-width: 861px) {
   .r1 .fig {
-    top: 40px;
+    top: 20px;
     right: max(30px, calc((100% - 1240px) / 2 + 30px));
     width: 520px;
     height: 600px;
@@ -79,9 +79,26 @@
   }
 }
 
-/* Celular: a seta do resultado aponta para cima no computador; aqui ela vira para baixo, saindo do texto até o retrato */
+/* Celular: sobe as informações para aproveitar o topo da tela e vira a seta para baixo, até o retrato */
 @media (max-width: 860px) {
+  .sala.primeira.r1 {
+    padding-top: 8px;
+  }
+
+  .r1 .frase {
+    margin-top: 22px;
+  }
+
+  .r1 .meta {
+    margin-top: 16px;
+  }
+
+  .r1 .fig {
+    margin-top: 8px;
+  }
+
   .r1 .fig .nota {
+    left: max(22px, calc(50% - 173px)) !important;
     top: 24px !important;
   }
 
