@@ -407,6 +407,57 @@ const faq = [
   }
 
   @media (max-width: 860px) {
+    /* Celular: a primeira tela mostra só título, texto, botão e "role";
+       Descartes + anotação + seta entram inteiros logo abaixo quando a pessoa rola */
+    .sala.primeira.capa {
+      padding-top: 0;
+      padding-bottom: 36px;
+    }
+
+    .capa .sobre {
+      min-height: calc(100svh - 80px);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding-block: 16px 88px;
+    }
+
+    .capa :global(.desce) {
+      top: calc(100svh - 150px);
+      bottom: auto;
+    }
+
+    .capa-fig {
+      margin-top: 16px;
+    }
+
+    :global(.js) .capa-fig {
+      transition: opacity 0.65s ease, transform 0.65s cubic-bezier(0.2, 0.7, 0.2, 1);
+    }
+
+    :global(.js) .capa-fig:not(.fig-vista) {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    :global(.js) .capa-fig:not(.fig-vista) .nota {
+      opacity: 0;
+    }
+
+    :global(.js) .capa-fig:not(.fig-vista) .seta path {
+      stroke-dashoffset: 260;
+    }
+
+    :global(.js) .capa-fig.fig-vista .nota {
+      opacity: 1;
+      transition: opacity 0.6s ease 0.25s;
+    }
+
+    :global(.js) .capa-fig.fig-vista .seta path {
+      stroke-dashoffset: 0;
+      transition: stroke-dashoffset 0.85s ease 0.35s;
+    }
+
     .dois {
       grid-template-columns: 1fr;
       gap: 36px;
@@ -426,4 +477,22 @@ const faq = [
     const b = (e.target as HTMLElement).closest(".op");
     if (b) grupo.querySelectorAll(".op").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
   });
+
+  // No celular, revela Descartes + anotação + seta quando a pessoa rola até o retrato
+  const capaFig = document.querySelector<HTMLElement>(".capa-fig");
+  if (capaFig) {
+    if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      capaFig.classList.add("fig-vista");
+    } else {
+      const io = new IntersectionObserver(
+        (es) => {
+          if (!es[0]?.isIntersecting) return;
+          capaFig.classList.add("fig-vista");
+          io.disconnect();
+        },
+        { threshold: 0.22 },
+      );
+      io.observe(capaFig);
+    }
+  }
 </script>
