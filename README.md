@@ -12,19 +12,19 @@ Um teste de filosofia em português: você responde a ideias e casos concretos s
 
 A pessoa escolhe um de dois testes:
 
-- **Casos**, com 27 perguntas: um caso concreto para cada tema;
-- **Ideias e casos**, com 54: cada tema como ideia geral e como caso, com uma revisão quando as duas respostas não batem.
+- **Ideias**, com 20 perguntas: uma ideia geral para cada tema;
+- **Ideias e casos**, com 40: cada tema como ideia geral e como caso concreto, com uma revisão quando as duas respostas apontam para lados opostos.
 
 Um teste completo, com mais temas e filósofos, está em desenvolvimento.
 
 O resultado mostra:
 
-- o filósofo mais parecido, entre 20, e em quantos temas vocês concordam;
-- onde vocês pensam parecido e onde se afastam, com a obra de onde vem cada posição;
-- outros filósofos próximos e quem também pensaria como você;
-- livros para começar;
-- quem mais discorda de você;
-- uma constelação com o que você pensa em cada área.
+- o filósofo mais parecido, entre 40, com retrato em traço de tinta e em quantos temas vocês concordam;
+- suas ideias centrais, onde vocês pensam parecido e onde se afastam, com a obra de onde vem cada posição;
+- a corrente filosófica de que ele faz parte, outros filósofos próximos e um mosaico do seu perfil;
+- livros em português para começar;
+- quem mais discorda de você, com os temas de maior distância;
+- seu perfil completo, régua por régua, em cada tema.
 
 Cada posição de filósofo tem fonte e diz se é explícita ou reconstruída. Quando não há base nos textos, o tema fica sem posição em vez de ser preenchido por suposição. A [metodologia](docs/metodologia.md) explica o cálculo.
 
@@ -48,7 +48,7 @@ O site abre em `http://localhost:4321`.
 | `npm run dev` | servidor local com recarga automática |
 | `npm run build` | gera o site estático em `dist/` |
 | `npm run preview` | serve o `dist/` para conferir o build |
-| `npm test` | confere se perguntas, teses, posições e obras batem entre si |
+| `npm test` | confere integridade dos dados e roda os testes unitários |
 
 ## Estrutura
 
@@ -56,20 +56,26 @@ O site abre em `http://localhost:4321`.
 docs/
   metodologia.md       como o resultado é calculado
 scripts/
-  verificar-dados.mjs  confere os dados (npm test)
+  verificar-dados.mjs  confere perguntas, teses, posições, obras e correntes (npm test)
+  testes/              testes unitários de textos e mosaico
 src/
-  pages/               as três páginas: início, teste e resultado
+  pages/               início, teste, resultado, termos e API de registro anônimo
   components/          cabeçalho, rodapé, janela de escolha do teste, logo, tema claro/escuro
   layouts/             o esqueleto HTML comum
-  lib/score.ts         a conta: perfil, revisão, comparação, calibração e ordem
-  lib/result.ts        o HTML do resultado (constelação, cartões, réguas)
-  lib/html.ts          pequenas peças de HTML (iniciais, faixa grega)
-  data/                perguntas, teses, posições, obras e filósofos
-  styles/              estilos globais e do resultado
-public/                arquivos servidos como estão (ícone, imagem de compartilhamento)
+  assets/retratos/     40 retratos dos filósofos em SVG vetorial
+  lib/score.ts         perfil, revisão e alinhamento direcional regularizado
+  lib/result.ts        montagem do resultado (cartões, réguas, correntes, livros e contraste)
+  lib/retratos.ts      carregamento dos retratos em SVG/PNG
+  lib/mosaico.ts       mosaico de meias-luas por frente filosófica
+  lib/telas.ts         alternância de cores, entrada das telas e anotações
+  lib/textos.ts        concordância de gênero e pontuação das fontes
+  lib/html.ts          pequenas peças de HTML (faixa grega, seta de rolagem)
+  data/                perguntas, teses, posições, ideias, correntes, obras, nomes e filósofos
+  styles/              estilos globais (visual Cartaz) e do resultado
+public/                arquivos servidos como estão (ícone, robots e imagem de compartilhamento)
 ```
 
-Os arquivos `perguntas.json`, `teses.json`, `posicoes.json` e `obras.json`, em `src/data/`, vêm da pesquisa do projeto e não são editados à mão. Para corrigir uma pergunta ou uma posição, abra uma issue.
+Os arquivos `perguntas.json`, `teses.json`, `posicoes.json`, `ideias.json`, `correntes.json` e `obras.json`, em `src/data/`, vêm da pesquisa do projeto (com referências primárias e da *Stanford Encyclopedia of Philosophy*). Para sugerir correções em uma pergunta ou posição, abra uma issue com a fonte.
 
 A primeira versão do site, com os testes Diálogo e Ensaio, está guardada na etiqueta [`v1-primeira-versao`](https://github.com/marcusvidal1/logos/tree/v1-primeira-versao).
 
