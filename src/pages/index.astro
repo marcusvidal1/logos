@@ -91,14 +91,18 @@ const faq = [
                 <path d="M4 4 C12 36 40 56 84 58" />
                 <path d="M70 49 L85 58 L71 67" />
               </svg>
-              <img
-                class="retrato"
-                src={retratos.descartes}
-                width="1024"
-                height="559"
-                fetchpriority="high"
-                alt="Retrato de René Descartes em traço de tinta"
-              />
+              <picture>
+                {/* No celular a figura não aparece: este pixel vazio evita baixar o desenho à toa */}
+                <source media="(max-width: 860px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />
+                <img
+                  class="retrato"
+                  src={retratos.descartes}
+                  width="1024"
+                  height="559"
+                  fetchpriority="high"
+                  alt="Retrato de René Descartes em traço de tinta"
+                />
+              </picture>
             </figure>
           )
         }
@@ -303,6 +307,10 @@ const faq = [
     }
   }
 
+  .capa-fig picture {
+    display: contents;
+  }
+
   /* Capa no computador: proporções exatas do mockup aprovado (visual-direcoes-2.html):
      título 7.6rem em 3 linhas, retrato 560x640 ancorado embaixo à direita dentro do .wrap,
      e "este aqui duvidou de tudo" encaixado logo ao lado de "pensa como". */
@@ -482,51 +490,23 @@ const faq = [
   }
 
   @media (max-width: 860px) {
-    /* Celular: a primeira tela mostra só título, texto e botão;
-       Descartes + anotação + seta entram inteiros logo abaixo quando a pessoa rola,
-       mantendo o "role" no rodapé da capa como antes */
+    /* Celular: a capa é só título, texto, botão e "role", sem o Descartes nem a anotação (pedido do autor, 16/12/2026).
+       Enche a primeira tela como no computador: 80px do cabeçalho e 46px da faixa grega ficam de fora */
     .sala.primeira.capa {
-      padding-top: 0;
-      padding-bottom: 90px;
+      min-height: calc(100svh - 80px - 46px);
+      padding-block: 0 90px;
     }
 
     .capa .sobre {
-      min-height: calc(100svh - 80px);
+      min-height: calc(100svh - 80px - 46px - 90px);
       display: flex;
       flex-direction: column;
       justify-content: center;
-      padding-block: 16px 36px;
+      padding-top: 16px;
     }
 
     .capa-fig {
-      margin-top: 16px;
-    }
-
-    :global(.js) .capa-fig {
-      transition: opacity 0.65s ease, transform 0.65s cubic-bezier(0.2, 0.7, 0.2, 1);
-    }
-
-    :global(.js) .capa-fig:not(.fig-vista) {
-      opacity: 0;
-      transform: translateY(20px);
-    }
-
-    :global(.js) .capa-fig:not(.fig-vista) .nota {
-      opacity: 0;
-    }
-
-    :global(.js) .capa-fig:not(.fig-vista) .seta path {
-      stroke-dashoffset: 260;
-    }
-
-    :global(.js) .capa-fig.fig-vista .nota {
-      opacity: 1;
-      transition: opacity 0.6s ease 0.25s;
-    }
-
-    :global(.js) .capa-fig.fig-vista .seta path {
-      stroke-dashoffset: 0;
-      transition: stroke-dashoffset 0.85s ease 0.35s;
+      display: none;
     }
 
     .dois {
@@ -548,22 +528,4 @@ const faq = [
     const b = (e.target as HTMLElement).closest(".op");
     if (b) grupo.querySelectorAll(".op").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
   });
-
-  // No celular, revela Descartes + anotação + seta quando a pessoa rola até o retrato
-  const capaFig = document.querySelector<HTMLElement>(".capa-fig");
-  if (capaFig) {
-    if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      capaFig.classList.add("fig-vista");
-    } else {
-      const io = new IntersectionObserver(
-        (es) => {
-          if (!es[0]?.isIntersecting) return;
-          capaFig.classList.add("fig-vista");
-          io.disconnect();
-        },
-        { threshold: 0.22 },
-      );
-      io.observe(capaFig);
-    }
-  }
 </script>
