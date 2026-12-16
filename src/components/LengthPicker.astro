@@ -45,7 +45,12 @@ import { IDEIAS, CURTO } from "../data/questions";
 
 <script>
   const dialog = document.getElementById("length-picker") as HTMLDialogElement;
-  document.querySelectorAll("[data-open-length]").forEach((el) => el.addEventListener("click", () => dialog.showModal()));
+  document.querySelectorAll("[data-open-length]").forEach((el) =>
+    el.addEventListener("click", () => {
+      dialog.showModal();
+      (document.activeElement as HTMLElement | null)?.blur?.();
+    }),
+  );
   dialog.querySelector("[data-close]")?.addEventListener("click", () => dialog.close());
   dialog.addEventListener("click", (e) => {
     if (e.target === dialog) dialog.close();
@@ -84,8 +89,7 @@ import { IDEIAS, CURTO } from "../data/questions";
     transition: background-color 0.2s;
   }
 
-  a.escolha:hover .bola,
-  a.escolha:focus-visible .bola {
+  a.escolha:hover .bola {
     background: var(--cobalto);
     border-color: var(--cobalto);
   }

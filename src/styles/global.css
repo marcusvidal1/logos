@@ -197,9 +197,17 @@ button {
   color: inherit;
 }
 
+a,
+button,
+summary,
+label,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus,
 :focus-visible {
-  outline: 3px solid var(--marca);
-  outline-offset: 4px;
+  outline: none;
 }
 
 section,
@@ -482,9 +490,9 @@ footer {
   border-color: var(--tx);
 }
 
+.op:focus,
 .op:focus-visible {
-  outline: 3px solid var(--marca);
-  outline-offset: 3px;
+  outline: none;
 }
 
 .op.on,
