@@ -53,38 +53,6 @@ const url = new URL(Astro.url.pathname, Astro.site);
       <filter id="tremido"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="3" result="r" /><feDisplacementMap in="SourceGraphic" in2="r" scale="2" /></filter>
     </svg>
     <slot />
-
-    <!-- Aviso de fase de teste: aparece uma vez por navegador (decisão do autor, 09/11/2026) -->
-    <dialog class="janela aviso creme" id="aviso-teste" aria-labelledby="aviso-teste-t">
-      <span class="mao">fase de teste</span>
-      <h2 id="aviso-teste-t">O logos está sendo testado com o público</h2>
-      <p>O teste já funciona, mas ainda estamos conferindo as posições dos filósofos e ajustando as perguntas. Por isso, o seu resultado pode mudar em versões futuras.</p>
-      <p>Achou algo estranho? <a href="mailto:marcusvidal99@gmail.com?subject=logos">Conte para a gente</a>.</p>
-      <div class="acoes"><button class="btn" type="button" data-fechar>Entendi, vamos lá</button></div>
-    </dialog>
-    <script is:inline>
-      (() => {
-        const KEY = "logos-aviso-teste-v1";
-        const d = document.getElementById("aviso-teste");
-        let seen = false;
-        try {
-          seen = localStorage.getItem(KEY) === "1";
-        } catch {}
-        if (seen || !d || typeof d.showModal !== "function") return;
-        const done = () => {
-          try {
-            localStorage.setItem(KEY, "1");
-          } catch {}
-        };
-        d.addEventListener("close", done);
-        d.querySelector("[data-fechar]").addEventListener("click", () => d.close());
-        // Clique fora da caixa fecha
-        d.addEventListener("click", (e) => {
-          if (e.target === d) d.close();
-        });
-        d.showModal();
-      })();
-    </script>
     <script>
       import { revelar } from "../lib/telas";
       revelar();
