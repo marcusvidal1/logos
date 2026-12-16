@@ -442,8 +442,23 @@
 }
 
 /* 9. Quem mais discorda. O nome encolhe com a palavra mais longa (--letras), como o título da tela 1 */
-.oposto .wrap {
+.oposto-topo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 40px;
+  align-items: center;
+}
+
+.oposto-cabeca {
   container-type: inline-size;
+  min-width: 0;
+}
+
+.oposto-fig {
+  margin: 0;
+  width: 100%;
+  height: 400px;
+  pointer-events: none;
 }
 
 .oposto .nome {
@@ -470,12 +485,25 @@
   font-size: 14px;
 }
 
-.oposto .mao:not(:first-child) {
+.oposto .wrap > .mao {
   margin-top: 56px;
 }
 
 .oposto .reguas {
   margin-top: 56px;
+}
+
+@media (max-width: 860px) {
+  .oposto-topo {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .oposto-fig {
+    width: min(320px, 100%);
+    height: 290px;
+    margin: 12px auto 0;
+  }
 }
 
 /* 10. Perfil completo: cada frente abre e fecha */

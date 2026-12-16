@@ -292,19 +292,28 @@ function telaLivros(books: Match[]): string {
   </section>`;
 }
 
-// 9. Quem mais discorda: o nome, a frase famosa, as ideias centrais e os temas de maior distância
-function telaOposto(nemesis: Match, gaps: ThemeGap[]): string {
+// 9. Quem mais discorda: o nome, o retrato, a frase famosa, as ideias centrais e os temas de maior distância
+function telaOposto(nemesis: Match, gaps: ThemeGap[], retrato: string | undefined): string {
   const p = nemesis.philosopher;
   return `
   <section class="sala rv oposto">
     <div class="wrap">
-      <span class="mao">contraste</span>
-      <h2>Quem mais discorda de você</h2>
-      <p class="nome" style="--letras:${Math.max(...p.name.split(" ").map((w) => w.length))}">${esc(p.name)}</p>
-      <p class="muted">${esc(p.dates)}, ${esc(p.origin)}. Vocês discordam em ${nemesis.opposed} de ${nemesis.firm} temas.</p>
-      <p class="lead">${esc(p.bio)}</p>
-      <blockquote>${p.ideaParaphrase ? p.idea : `“${p.idea}”`}</blockquote>
-      ${p.ideaNote ? `<p class="frase-nota">${p.ideaNote}</p>` : ""}
+      <div class="oposto-topo">
+        <div class="oposto-cabeca">
+          <span class="mao">contraste</span>
+          <h2>Quem mais discorda de você</h2>
+          <p class="nome" style="--letras:${Math.max(...p.name.split(" ").map((w) => w.length))}">${esc(p.name)}</p>
+          <p class="muted">${esc(p.dates)}, ${esc(p.origin)}. Vocês discordam em ${nemesis.opposed} de ${nemesis.firm} temas.</p>
+          <p class="lead">${esc(p.bio)}</p>
+          <blockquote>${p.ideaParaphrase ? p.idea : `“${p.idea}”`}</blockquote>
+          ${p.ideaNote ? `<p class="frase-nota">${p.ideaNote}</p>` : ""}
+        </div>
+        ${
+          retrato
+            ? `<figure class="oposto-fig"><img class="retrato" src="${esc(retrato)}" width="1024" height="576" loading="lazy" alt="Retrato de ${esc(p.name)} em traço de tinta"></figure>`
+            : ""
+        }
+      </div>
       ${ideiasCentrais(p.id)}
       ${gaps.length ? `<ul class="reguas">${gaps.map((g) => gapCard(g, p)).join("")}</ul>` : ""}
     </div>
@@ -347,7 +356,7 @@ export function resultPage(profile: Profile, ranked: Match[], reviewed: number, 
 
   ${telaProximos(close)}
   ${telaLivros(books)}
-  ${telaOposto(nemesis, nemesisGaps)}
+  ${telaOposto(nemesis, nemesisGaps, retratos[nemesis.philosopher.id])}
 
   <section class="sala rv">
     <div class="wrap">

@@ -242,9 +242,9 @@ const retratos = await urlsDosRetratos();
     } catch {}
     $("full").innerHTML = resultPage(profile, ranked, Object.keys(review).length, retratos);
     $("full").hidden = false;
-    // Uma tela de cada cor, a partir do azul; o cabeçalho acompanha a primeira
+    // Uma tela de cada cor, a partir do coral (salmão); o cabeçalho acompanha a primeira
     const telas = [...$("full").querySelectorAll<HTMLElement>(":scope > .sala"), ...[$("more"), $("feedback")].filter((e) => !e.hidden)];
-    alternarCores(telas, "azul", document.getElementById("topo"));
+    alternarCores(telas, "coral", document.getElementById("topo"));
     revelar();
     anotarMosaico($("full"));
     document.title = `${ranked[0].philosopher.name} · logos`;
